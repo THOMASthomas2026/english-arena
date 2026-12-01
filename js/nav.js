@@ -7,7 +7,7 @@ window.EnglishArena.nav = (() => {
   const CREDITS = {
     platform: "English Arena",
     tagline: "Learn English. Practice confidently. Improve every day.",
-    materialsAuthor: "Teacher Derese Getaneh",
+    materialsAuthor: "Derese Getaneh Woldemariam (MA in TEFL)",
     developer: "Thomas Tadege Eshibel"
   };
 

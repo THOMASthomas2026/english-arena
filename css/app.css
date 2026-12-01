@@ -1931,6 +1931,24 @@ body.app-page :is(a, button, input, select, textarea):focus-visible {
   margin-top: 2px;
 }
 
+.credit-contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-top: 4px;
+  font-size: var(--text-xs);
+}
+
+.credit-contact-link {
+  color: var(--primary-text);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.credit-contact-link:hover {
+  text-decoration: underline;
+}
+
 .credit-actions {
   margin-top: 8px;
   display: flex;
