@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Arena — My Progress &amp; Mistake Review</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body class="app-page">
+  <div class="arena-shell">
+    <header id="app-topbar"></header>
+
+    <section class="page-header">
+      <div class="page-header-copy">
+        <span class="badge">Analytics &amp; Mastery</span>
+        <h1>My Progress &amp; Mistake Review</h1>
+        <p>Track real quiz analytics, daily streaks, achievement badges, and review missed questions until you master them twice.</p>
+      </div>
+      <div class="hero-actions">
+        <button id="reset-progress-btn" type="button" class="btn btn-danger">Reset All Progress</button>
+      </div>
+    </section>
+
+    <!-- Core Progress Analytics -->
+    <section class="stats-grid" aria-label="Detailed Quiz Statistics">
+      <div class="surface-card stat-card">
+        <div class="stat-label">Quizzes Completed</div>
+        <div id="p-quizzes" class="stat-value">0</div>
+        <div id="p-best" class="stat-sub">Best score: —</div>
+      </div>
+
+      <div class="surface-card stat-card">
+        <div class="stat-label">Questions Answered</div>
+        <div id="p-answered" class="stat-value">0</div>
+        <div id="p-breakdown" class="stat-sub">0 correct · 0 incorrect</div>
+      </div>
+
+      <div class="surface-card stat-card">
+        <div class="stat-label">Overall Accuracy</div>
+        <div id="p-accuracy" class="stat-value">—</div>
+        <div id="p-xp" class="stat-sub">0 XP earned</div>
+      </div>
+
+      <div class="surface-card stat-card">
+        <div class="stat-label">Daily Streak &amp; Goal</div>
+        <div id="p-streak" class="stat-value">0 days</div>
+        <div id="p-goal-status" class="stat-sub">0 / 20 today</div>
+      </div>
+    </section>
+
+    <!-- Daily Goal Setting & Topic Mastery -->
+    <section class="two-col-grid">
+      <div class="surface-card">
+        <div class="section-header">
+          <h3>Daily Learning Goal</h3>
+        </div>
+        <p class="list-row-sub">Set how many questions you aim to answer each day (5–100).</p>
+        <form id="goal-form" class="goal-form">
+          <input id="goal-input" type="number" min="5" max="100" step="5" class="app-input goal-input" required>
+          <button type="submit" class="btn btn-primary">Save Daily Goal</button>
+          <span id="goal-saved-msg" class="badge badge-ok" hidden>✓ Saved</span>
+        </form>
+      </div>
+
+      <div class="surface-card">
+        <div class="section-header">
+          <h3>Topic Mastery Overview</h3>
+        </div>
+        <div id="topic-mastery-box"></div>
+      </div>
+    </section>
+
+    <!-- Achievement Badges -->
+    <section class="surface-card">
+      <div class="section-header">
+        <h3>Achievement Badges</h3>
+        <span id="badges-count" class="badge">0 / 8 Unlocked</span>
+      </div>
+      <div id="badges-grid" class="badges-grid"></div>
+    </section>
+
+    <!-- Dedicated Mistake Review -->
+    <section id="mistakes" class="surface-card">
+      <div class="section-header">
+        <div>
+          <h3>Mistake Review</h3>
+          <p class="list-row-sub">Answer each missed question correctly <strong>twice</strong> during retry practice to clear it as mastered.</p>
+        </div>
+        <div class="hero-actions">
+          <select id="mistake-topic-filter" class="app-select">
+            <option value="all">All Topics</option>
+          </select>
+          <button id="retry-topic-mistakes-btn" type="button" class="btn btn-secondary">Retry Filtered</button>
+          <button id="retry-all-mistakes-btn" type="button" class="btn btn-primary">Retry All Mistakes</button>
+        </div>
+      </div>
+      <div id="mistakes-list" class="review-list"></div>
+    </section>
+
+    <!-- Quiz History -->
+    <section class="surface-card">
+      <div class="section-header">
+        <h3>Complete Quiz History</h3>
+      </div>
+      <div id="full-history-list" class="stack-list"></div>
+    </section>
+  </div>
+
+  <script src="../js/data-bundle.js" defer></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/storage.js" defer></script>
+  <script src="../js/sound.js" defer></script>
+  <script src="../js/nav.js" defer></script>
+  <script src="../js/progress.js" defer></script>
+</body>
+</html>

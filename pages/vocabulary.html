@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Arena — Vocabulary Practice</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body class="app-page">
+  <div class="arena-shell">
+    <header id="app-topbar"></header>
+
+    <section class="page-header">
+      <div class="page-header-copy">
+        <span class="badge">Lexicon &amp; Idioms</span>
+        <h1>Vocabulary Practice</h1>
+        <p>Build exam-ready vocabulary across sentence completion, synonyms, idioms, phrasal verbs, collocations, and word building with audio pronunciation.</p>
+      </div>
+      <div class="hero-actions">
+        <a href="quiz.html?mode=category&quizMode=learning&category=Vocabulary%20Completion" class="btn btn-primary">Quiz: Vocabulary Completion</a>
+        <a href="quiz.html?mode=category&quizMode=learning&category=Substitution" class="btn btn-secondary">Quiz: Substitution</a>
+      </div>
+    </section>
+
+    <section class="surface-card">
+      <div class="section-header">
+        <div class="section-heading-stack">
+          <h3>Interactive Vocabulary Deck</h3>
+          <div id="vocab-reading-size"></div>
+        </div>
+        <div id="vocab-filters" class="filter-bar">
+          <button type="button" class="filter-pill is-active" data-filter="all">All Vocabulary</button>
+          <button type="button" class="filter-pill" data-filter="Vocabulary Completion">Completion</button>
+          <button type="button" class="filter-pill" data-filter="Substitution">Substitution</button>
+          <button type="button" class="filter-pill" data-filter="collocations">Collocations &amp; Affixes</button>
+        </div>
+      </div>
+
+      <div id="vocab-card-area"></div>
+    </section>
+  </div>
+
+  <script src="../js/data-bundle.js" defer></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/storage.js" defer></script>
+  <script src="../js/sound.js" defer></script>
+  <script src="../js/nav.js" defer></script>
+  <script src="../js/vocabulary.js" defer></script>
+</body>
+</html>

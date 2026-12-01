@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Arena — Saved Questions</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body class="app-page">
+  <div class="arena-shell">
+    <header id="app-topbar"></header>
+
+    <section class="page-header">
+      <div class="page-header-copy">
+        <span class="badge">Personal Study List</span>
+        <h1>Saved Questions</h1>
+        <p>Revisit bookmarked grammar, vocabulary, and reading questions, inspect full explanations, or launch a targeted practice quiz.</p>
+      </div>
+      <div class="hero-actions">
+        <a id="practice-saved-btn" href="quiz.html?mode=saved" class="btn btn-primary">Practice Saved Questions</a>
+        <a href="quiz.html" class="btn btn-secondary">Open Exam Arena</a>
+      </div>
+    </section>
+
+    <section class="surface-card">
+      <div class="section-header">
+        <div>
+          <h3>Bookmarked Items</h3>
+          <p id="saved-count-sub" class="section-sub">Loading saved questions...</p>
+        </div>
+        <div class="quiz-controls-group">
+          <div id="saved-reading-size"></div>
+          <select id="saved-topic-filter" class="app-select">
+            <option value="all">All Topics</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="saved-questions-list" class="review-list"></div>
+    </section>
+  </div>
+
+  <script src="../js/data-bundle.js" defer></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/storage.js" defer></script>
+  <script src="../js/sound.js" defer></script>
+  <script src="../js/nav.js" defer></script>
+  <script src="../js/saved.js" defer></script>
+</body>
+</html>

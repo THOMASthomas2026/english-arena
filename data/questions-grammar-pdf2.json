@@ -1,0 +1,1700 @@
+{
+  "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+  "questions": [
+    {
+      "id": "pdf2_tense_001",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 1: Tense (2005+)",
+      "originalQuestionNumber": 1,
+      "category": "Grammar",
+      "topic": "Tenses",
+      "difficulty": "easy",
+      "question": "I will see you when I ____________ back.",
+      "options": {
+        "A": "get",
+        "B": "will get",
+        "C": "got",
+        "D": "would get"
+      },
+      "correctAnswer": "A",
+      "explanation": "Use simple present ('get') in a future time clause introduced by 'when'.",
+      "tags": [
+        "tenses",
+        "time-clauses"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "In a future time clause introduced by 'when', English uses simple present ('get') rather than 'will'.",
+        "ruleOrConcept": "Match tense to time anchors: future time clauses ('when', 'as soon as') use simple present; 'since + past' takes present perfect; 'by + future date' takes future perfect.",
+        "whyOthersWrong": "B ('will get') puts future 'will' inside the 'when' clause; C ('got') and D ('would get') shift to past tense against 'will see'.",
+        "examples": [
+          "We will start reviewing when everyone arrives.",
+          "Call me when you reach the station."
+        ],
+        "memoryTip": "Time clause rule: 'when / as soon as / before + Simple Present', main clause + 'will'.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_tense_003",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 1: Tense (2005+)",
+      "originalQuestionNumber": 3,
+      "category": "Grammar",
+      "topic": "Modal Verbs",
+      "difficulty": "easy",
+      "question": "Last night, I ___________ sleep well because I had been drinking too much coffee.",
+      "options": {
+        "A": "wouldn't",
+        "B": "couldn't",
+        "C": "can't",
+        "D": "shouldn't"
+      },
+      "correctAnswer": "B",
+      "explanation": "'Last night' refers to past inability, so 'couldn't' is required.",
+      "tags": [
+        "modals",
+        "tenses"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'Last night' marks finished past time, so inability to sleep uses past modal 'couldn't'.",
+        "ruleOrConcept": "Past deduction/regret uses modal + 'have + V3' ('should have worn', 'needn't have made', 'can't have seen').",
+        "whyOthersWrong": "A ('wouldn't') means refused to rather than was unable to; C ('can't') is present tense; D ('shouldn't') expresses advice rather than inability.",
+        "examples": [
+          "Yesterday I couldn't open the locked drawer."
+        ],
+        "memoryTip": "Past inability = 'couldn't' (never 'can't' with 'last night').",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_tense_005",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 1: Tense (2005+)",
+      "originalQuestionNumber": 5,
+      "category": "Grammar",
+      "topic": "Tenses",
+      "difficulty": "medium",
+      "question": "The suspect told the police officer that he ________________ the cash box.",
+      "options": {
+        "A": "takes",
+        "B": "has taken",
+        "C": "took",
+        "D": "had taken"
+      },
+      "correctAnswer": "D",
+      "explanation": "In reported speech after 'told', the prior past action shifts to past perfect ('had taken').",
+      "tags": [
+        "tenses",
+        "reported-speech"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "Because the reporting verb 'told' is past and the theft happened even earlier, tense backshifts to past perfect ('had taken').",
+        "ruleOrConcept": "Match tense to time anchors: future time clauses ('when', 'as soon as') use simple present; 'since + past' takes present perfect; 'by + future date' takes future perfect.",
+        "whyOthersWrong": "A ('takes') and B ('has taken') fail to backshift after past 'told'; C ('took') does not clearly mark the prior completed step before confessing as cleanly as 'had taken'.",
+        "examples": [
+          "He admitted to the teacher that he had forgotten his notebook."
+        ],
+        "memoryTip": "Past reporting verb ('told/said') + earlier action -> Past Perfect ('had + V3').",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_tense_017",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 1: Tense (2006)",
+      "originalQuestionNumber": 17,
+      "category": "Grammar",
+      "topic": "Tenses",
+      "difficulty": "medium",
+      "question": "I hope we _________________ our tenth round by June. We have already done seven now.",
+      "options": {
+        "A": "Have completed",
+        "B": "Should complete",
+        "C": "will complete",
+        "D": "will have completed"
+      },
+      "correctAnswer": "D",
+      "explanation": "'By June' (a future deadline) pairs with future perfect ('will have completed').",
+      "tags": [
+        "tenses",
+        "future-perfect"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'By June' sets a future deadline before which ten rounds will be finished, requiring future perfect ('will have completed').",
+        "ruleOrConcept": "Match tense to time anchors: future time clauses ('when', 'as soon as') use simple present; 'since + past' takes present perfect; 'by + future date' takes future perfect.",
+        "whyOthersWrong": "A ('Have completed') is present perfect (contradicted by 'seven now'); B ('Should complete') expresses obligation; C ('will complete') misses the 'completed before deadline' aspect signaled by 'by June'.",
+        "examples": [
+          "By next Friday, we will have finished all twelve chapters."
+        ],
+        "memoryTip": "'By + future date' -> will have + V3.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_tense_019",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 1: Tense (2006)",
+      "originalQuestionNumber": 19,
+      "category": "Grammar",
+      "topic": "Tenses",
+      "difficulty": "easy",
+      "question": "I think my father ______________ in this college since 2000.",
+      "options": {
+        "A": "Teaches",
+        "B": "taught",
+        "C": "is teaching",
+        "D": "has taught"
+      },
+      "correctAnswer": "D",
+      "explanation": "'Since 2000' links a past start to the present, requiring present perfect ('has taught').",
+      "tags": [
+        "tenses",
+        "present-perfect"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'Since 2000' connects a past starting year to the present, requiring present perfect ('has taught').",
+        "ruleOrConcept": "Match tense to time anchors: future time clauses ('when', 'as soon as') use simple present; 'since + past' takes present perfect; 'by + future date' takes future perfect.",
+        "whyOthersWrong": "A ('Teaches') only states general habit without duration from 2000; B ('taught') implies he no longer teaches there; C ('is teaching') cannot pair with 'since 2000'.",
+        "examples": [
+          "My aunt has worked at this hospital since 2010."
+        ],
+        "memoryTip": "'Since / For + past point to now' = Present Perfect (has/have + V3).",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_part_001",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 2: Participle Phrases",
+      "originalQuestionNumber": 1,
+      "category": "Grammar",
+      "topic": "Sentence Structure",
+      "difficulty": "medium",
+      "question": "____________ his glasses, the professor shook his head with disappointment.",
+      "options": {
+        "A": "Being removed",
+        "B": "Removed",
+        "C": "Removing",
+        "D": "Have removed"
+      },
+      "correctAnswer": "C",
+      "explanation": "The professor actively removed his glasses, so the active present participle 'Removing' is correct.",
+      "tags": [
+        "participles"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "The professor actively took off his own glasses while shaking his head, requiring the active present participle 'Removing'.",
+        "ruleOrConcept": "Question tags reverse clause polarity; 'So/Neither + aux + S' matches helper verbs; opening participles must share the main subject; negative openers invert aux + S.",
+        "whyOthersWrong": "A ('Being removed') and B ('Removed') are passive (meaning someone removed the professor!); D ('Have removed') is a finite plural verb missing a subject.",
+        "examples": [
+          "Opening her textbook, Sara highlighted the main rule."
+        ],
+        "memoryTip": "If the subject after the comma DOES the opening action, start with V-ing (or Having + V3).",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_part_003",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 2: Participle Phrases",
+      "originalQuestionNumber": 3,
+      "category": "Grammar",
+      "topic": "Sentence Structure",
+      "difficulty": "medium",
+      "question": "____________ the document, Jarso felt the weight of responsibility lift from his shoulders.",
+      "options": {
+        "A": "Being signed",
+        "B": "Signed",
+        "C": "Having been signed",
+        "D": "Having signed"
+      },
+      "correctAnswer": "D",
+      "explanation": "Jarso signed the document first (active completed action), so 'Having signed' is correct.",
+      "tags": [
+        "participles"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "Jarso actively signed the document BEFORE feeling relieved, requiring the active perfect participle 'Having signed'.",
+        "ruleOrConcept": "Question tags reverse clause polarity; 'So/Neither + aux + S' matches helper verbs; opening participles must share the main subject; negative openers invert aux + S.",
+        "whyOthersWrong": "A ('Being signed') and C ('Having been signed') are passive (wrongly making Jarso the one signed!); B ('Signed') is also passive.",
+        "examples": [
+          "Having finished the exam, Dawit checked all his answers."
+        ],
+        "memoryTip": "One active action completed before the next = 'Having + V3'.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_part_005",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 2: Participle Phrases",
+      "originalQuestionNumber": 5,
+      "category": "Grammar",
+      "topic": "Sentence Structure",
+      "difficulty": "medium",
+      "question": "_____________ on the very first press, the document was extremely valuable.",
+      "options": {
+        "A": "Printing",
+        "B": "Having printed",
+        "C": "Printed",
+        "D": "Having been print"
+      },
+      "correctAnswer": "C",
+      "explanation": "The document was printed (passive meaning), so the past participle 'Printed' is used.",
+      "tags": [
+        "participles"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "The subject 'the document' did not print itself — it WAS printed, so the passive past participle opener 'Printed' is needed.",
+        "ruleOrConcept": "Question tags reverse clause polarity; 'So/Neither + aux + S' matches helper verbs; opening participles must share the main subject; negative openers invert aux + S.",
+        "whyOthersWrong": "A ('Printing') and B ('Having printed') are active (meaning the paper printed something); D ('Having been print') uses V1 'print' instead of V3 'printed'.",
+        "examples": [
+          "Built in the 12th century, the churches of Lalibela attract visitors worldwide."
+        ],
+        "memoryTip": "When the subject after the comma RECEIVES the opening action, use V3 ('Printed...').",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_comp_001",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 3/4: Degrees of Comparison",
+      "originalQuestionNumber": 1,
+      "category": "Grammar",
+      "topic": "Degrees of Comparison",
+      "difficulty": "easy",
+      "question": "For the most part, the southern region has the ____________ scenery in Ethiopia.",
+      "options": {
+        "A": "more green",
+        "B": "greener",
+        "C": "most green",
+        "D": "greenest"
+      },
+      "correctAnswer": "D",
+      "explanation": "One-syllable adjective 'green' forms the superlative with '-est' ('the greenest').",
+      "tags": [
+        "superlatives"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "One-syllable adjective 'green' takes '-est' after 'the' ('the greenest') to compare one region against all of Ethiopia.",
+        "ruleOrConcept": "Comparatives ('-er / more ... than') compare two items; superlatives ('the -est / most ...') compare three or more and may be emphasized with 'by far'.",
+        "whyOthersWrong": "A ('more green') and C ('most green') wrongly use 'more/most' with a short one-syllable adjective; B ('greener') compares only two places.",
+        "examples": [
+          "Mount Ras Dashen is the highest peak in Ethiopia."
+        ],
+        "memoryTip": "Short 1-syllable adjectives: '-er' (2 items), 'the -est' (3+ items).",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_comp_029",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 3/4: Degrees of Comparison",
+      "originalQuestionNumber": 29,
+      "category": "Grammar",
+      "topic": "Degrees of Comparison",
+      "difficulty": "medium",
+      "question": "Fossil fuels, coal, oil and gas are __________ contributor to global climate change accounting for over 75 per cent of global greenhouse gas emissions.",
+      "options": {
+        "A": "far the largest",
+        "B": "by far the largest",
+        "C": "much more the largest",
+        "D": "a little bit the largest"
+      },
+      "correctAnswer": "B",
+      "explanation": "Use 'by far the + superlative' ('by far the largest') to emphasize a superlative.",
+      "tags": [
+        "superlatives"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'By far the + superlative' ('by far the largest') is the exact idiomatic phrase used to strongly emphasize a superlative.",
+        "ruleOrConcept": "Comparatives ('-er / more ... than') compare two items; superlatives ('the -est / most ...') compare three or more and may be emphasized with 'by far'.",
+        "whyOthersWrong": "A drops 'by'; C ('much more the largest') mixes comparative 'more' with superlative 'largest'; D ('a little bit') modifies comparatives, not 'the largest'.",
+        "examples": [
+          "English is by far the most widely studied second language here."
+        ],
+        "memoryTip": "Remember the superlative boosters: 'by far the + superlative' or 'easily the + superlative'.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_comp_032",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 3/4: Degrees of Comparison",
+      "originalQuestionNumber": 32,
+      "category": "Grammar",
+      "topic": "Degrees of Comparison",
+      "difficulty": "medium",
+      "question": "Many students in this school prefer to get __________ study time to become competent enough.",
+      "options": {
+        "A": "more farther",
+        "B": "furthermore",
+        "C": "further",
+        "D": "further of"
+      },
+      "correctAnswer": "C",
+      "explanation": "'Further' means extra or additional (whereas 'farther' is strictly physical distance).",
+      "tags": [
+        "comparatives",
+        "vocabulary"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'Further' means 'additional / extra' (as in further study time), whereas 'farther' refers specifically to physical distance.",
+        "ruleOrConcept": "Comparatives ('-er / more ... than') compare two items; superlatives ('the -est / most ...') compare three or more and may be emphasized with 'by far'.",
+        "whyOthersWrong": "A ('more farther') is a double comparative; B ('furthermore') is a sentence connector meaning 'in addition'; D ('further of') is ungrammatical.",
+        "examples": [
+          "Contact the advisor if you need further information."
+        ],
+        "memoryTip": "Farther = physical distance (miles/km); Further = more/extra (time/details).",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_cond_002",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 4: Conditional Sentences",
+      "originalQuestionNumber": 2,
+      "category": "Grammar",
+      "topic": "Conditionals",
+      "difficulty": "easy",
+      "question": "The disaster of climate change is likely to increase ____________ the G8 and G20 countries take a particular measure to control it.",
+      "options": {
+        "A": "unless",
+        "B": "even if",
+        "C": "if not",
+        "D": "till"
+      },
+      "correctAnswer": "A",
+      "explanation": "'Unless' means 'if ... not' and introduces the negative condition ('unless they take a measure').",
+      "tags": [
+        "conditionals",
+        "unless"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'Unless' means 'if ... not' and fits cleanly: climate disaster will worsen IF countries do NOT take measures.",
+        "ruleOrConcept": "Type 1 uses 'if/unless/so long as + V1'; Type 3 uses 'if + had + V3 -> would have + V3'; past regrets use 'wish + had + V3' or 'high time + V2'.",
+        "whyOthersWrong": "B ('even if') reverses logic (meaning disaster grows even when they DO act); C ('if not') cannot introduce a full clause with a subject directly like that; D ('till') means until time passes.",
+        "examples": [
+          "You won't improve unless you practice daily."
+        ],
+        "memoryTip": "Substitute 'if ... not' in your head: if it fits naturally, choose 'unless'.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_cond_029",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 4: Conditional Sentences",
+      "originalQuestionNumber": 29,
+      "category": "Grammar",
+      "topic": "Conditionals",
+      "difficulty": "hard",
+      "question": "Art. Hachalu Hundessa ______________ if he hadn't been the hero of Oromo people.",
+      "options": {
+        "A": "wouldn't be assassinated",
+        "B": "hadn't been assassinated",
+        "C": "wouldn't have been assassinated",
+        "D": "wouldn't have assassinated"
+      },
+      "correctAnswer": "C",
+      "explanation": "Third conditional passive: 'if + had(n't) been ..., ... wouldn't have been + V3'.",
+      "tags": [
+        "conditionals",
+        "passive-voice"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "This Type 3 passive conditional pairs 'if he hadn't been' with 'wouldn't have been assassinated' (receiving the past unreal action).",
+        "ruleOrConcept": "Type 1 uses 'if/unless/so long as + V1'; Type 3 uses 'if + had + V3 -> would have + V3'; past regrets use 'wish + had + V3' or 'high time + V2'.",
+        "whyOthersWrong": "A ('wouldn't be') is Type 2 present; B ('hadn't been') repeats 'if'-clause tense in the main clause; D ('wouldn't have assassinated') is active instead of passive.",
+        "examples": [
+          "The match wouldn't have been postponed if the storm hadn't hit."
+        ],
+        "memoryTip": "Type 3 passive result = would(n't) have been + V3.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_cond_030",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 4: Conditional Sentences",
+      "originalQuestionNumber": 30,
+      "category": "Grammar",
+      "topic": "Conditionals",
+      "difficulty": "hard",
+      "question": "The Italians have written in their history book that if it _________ the Oromo horse-men at the battle of Adwa, we wouldn't have missed the victory.",
+      "options": {
+        "A": "had been for",
+        "B": "were not for",
+        "C": "hadn't been for",
+        "D": "were for"
+      },
+      "correctAnswer": "C",
+      "explanation": "'If it hadn't been for...' expresses a past third-conditional cause.",
+      "tags": [
+        "conditionals"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'If it hadn't been for + noun' is the fixed third-conditional expression meaning 'without X in that past event, Y would/wouldn't have happened'.",
+        "ruleOrConcept": "Type 1 uses 'if/unless/so long as + V1'; Type 3 uses 'if + had + V3 -> would have + V3'; past regrets use 'wish + had + V3' or 'high time + V2'.",
+        "whyOthersWrong": "A ('had been for') reverses the negative meaning; B ('were not for') is Type 2 present unreal against past 'wouldn't have missed'; D ('were for') is also present/positive.",
+        "examples": [
+          "If it hadn't been for my teacher's help, I wouldn't have passed."
+        ],
+        "memoryTip": "Past unreal 'without X' = 'If it hadn't been for X, ... wouldn't have V3'.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_cond_035",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 4: Conditional Sentences",
+      "originalQuestionNumber": 35,
+      "category": "Grammar",
+      "topic": "Conditionals",
+      "difficulty": "medium",
+      "question": "If he ___________ more carefully, he wouldn't have had the accident. (2014)",
+      "options": {
+        "A": "would drive",
+        "B": "has driven",
+        "C": "had driven",
+        "D": "drove"
+      },
+      "correctAnswer": "C",
+      "explanation": "Third conditional requires past perfect ('had driven') in the if-clause.",
+      "tags": [
+        "conditionals"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "Main clause 'wouldn't have had' marks Type 3 conditional, requiring past perfect ('had driven') in the 'if' clause.",
+        "ruleOrConcept": "Type 1 uses 'if/unless/so long as + V1'; Type 3 uses 'if + had + V3 -> would have + V3'; past regrets use 'wish + had + V3' or 'high time + V2'.",
+        "whyOthersWrong": "A ('would drive') puts 'would' inside the 'if' clause; B ('has driven') is present perfect; D ('drove') belongs to Type 2 conditional.",
+        "examples": [
+          "If she had studied earlier, she would have scored higher."
+        ],
+        "memoryTip": "Never put 'would' in the 'if' clause; Type 3 uses 'if + had + V3'.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_mod_003",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 5: Modal Verbs",
+      "originalQuestionNumber": 3,
+      "category": "Grammar",
+      "topic": "Modal Verbs",
+      "difficulty": "medium",
+      "question": "You ______________ so many copies. Two would have been enough.",
+      "options": {
+        "A": "needn't have made",
+        "B": "mustn't have made",
+        "C": "wouldn't have made",
+        "D": "didn't need to make"
+      },
+      "correctAnswer": "A",
+      "explanation": "'Needn't have + V3' means an unnecessary action was actually performed.",
+      "tags": [
+        "modals"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "The copies were already made unnecessarily ('Two would have been enough'), which is expressed by 'needn't have + V3' ('needn't have made').",
+        "ruleOrConcept": "Past deduction/regret uses modal + 'have + V3' ('should have worn', 'needn't have made', 'can't have seen').",
+        "whyOthersWrong": "B ('mustn't have made') is not standard English for prohibition/deduction here; C ('wouldn't have made') requires an 'if' condition; D ('didn't need to make') usually implies you didn't make them because it wasn't needed.",
+        "examples": [
+          "You needn't have brought your heavy coat; the hall is warm."
+        ],
+        "memoryTip": "Did something unnecessary in the past? 'Needn't have + V3'.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_mod_017",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 5: Modal Verbs",
+      "originalQuestionNumber": 17,
+      "category": "Grammar",
+      "topic": "Modal Verbs",
+      "difficulty": "medium",
+      "question": "George went out. He took an umbrella because he thought it was going to rain. But it didn't rain. He ______________ an umbrella.",
+      "options": {
+        "A": "need have taken",
+        "B": "needn't have taken",
+        "C": "needn't have take",
+        "D": "needn't have took"
+      },
+      "correctAnswer": "B",
+      "explanation": "He took the umbrella unnecessarily, so use 'needn't have taken'.",
+      "tags": [
+        "modals"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "George actually carried the umbrella even though no rain fell, so 'needn't have taken' uses 'needn't have + V3' (taken, not take/took).",
+        "ruleOrConcept": "Past deduction/regret uses modal + 'have + V3' ('should have worn', 'needn't have made', 'can't have seen').",
+        "whyOthersWrong": "A ('need have taken') omits negation; C ('needn't have take') and D ('needn't have took') fail to use V3 'taken' after 'have'.",
+        "examples": [
+          "We needn't have worried — the exam was fair."
+        ],
+        "memoryTip": "Always check V3 after 'have': taken (V3), never take (V1) or took (V2).",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_mod_027",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 5: Modal Verbs",
+      "originalQuestionNumber": 27,
+      "category": "Grammar",
+      "topic": "Modal Verbs",
+      "difficulty": "medium",
+      "question": "Alemitu walked past me without speaking. She ______________ me.",
+      "options": {
+        "A": "can't have seen",
+        "B": "can't see",
+        "C": "must have seen",
+        "D": "did saw"
+      },
+      "correctAnswer": "A",
+      "explanation": "'Can't have seen' expresses near-certain negative deduction about a past event.",
+      "tags": [
+        "modals",
+        "deduction"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "Walking right past without speaking is strong evidence she definitely did NOT see me: 'can't have seen'.",
+        "ruleOrConcept": "Past deduction/regret uses modal + 'have + V3' ('should have worn', 'needn't have made', 'can't have seen').",
+        "whyOthersWrong": "B ('can't see') is present tense rather than past; C ('must have seen') means the opposite (she definitely saw me); D ('did saw') is ungrammatical.",
+        "examples": [
+          "His light is off; he can't have arrived home yet."
+        ],
+        "memoryTip": "99% sure it DIDN'T happen in the past = 'can't have + V3'.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_mod_045",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 5: Modal Verbs",
+      "originalQuestionNumber": 45,
+      "category": "Grammar",
+      "topic": "Modal Verbs",
+      "difficulty": "medium",
+      "question": "Alex's job requires him to travel extensively throughout the world. He _____________ by plane.",
+      "options": {
+        "A": "is used to travel",
+        "B": "used to travel",
+        "C": "is used to traveling",
+        "D": "used to traveling"
+      },
+      "correctAnswer": "C",
+      "explanation": "'Be used to + V-ing' ('is used to traveling') means accustomed to an activity.",
+      "tags": [
+        "modals",
+        "gerunds"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'Be used to + V-ing' ('is used to traveling') means he is already accustomed to flying regularly.",
+        "ruleOrConcept": "Past deduction/regret uses modal + 'have + V3' ('should have worn', 'needn't have made', 'can't have seen').",
+        "whyOthersWrong": "A ('is used to travel') uses base verb after 'be used to' (making it look like 'used for the purpose of'); B ('used to travel') implies he no longer travels; D ('used to traveling') drops 'is'.",
+        "examples": [
+          "Medical students are used to reading late at night."
+        ],
+        "memoryTip": "Is/Am/Are + used to + V-ing = accustomed to doing it now.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_pas_004",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 6: Passive Voice",
+      "originalQuestionNumber": 4,
+      "category": "Grammar",
+      "topic": "Passive Voice",
+      "difficulty": "medium",
+      "question": "Ayantu: By whom ___________________?\nBelay: The secretary usually answers it.",
+      "options": {
+        "A": "is the telephone answer",
+        "B": "is answered the telephone",
+        "C": "is the telephone answered",
+        "D": "the telephone answered"
+      },
+      "correctAnswer": "C",
+      "explanation": "Passive question word order: 'By whom + auxiliary (is) + subject (the telephone) + V3 (answered)?'",
+      "tags": [
+        "passive-voice"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "Passive WH-questions invert 'is' before the subject: 'By whom + is + the telephone + answered?'",
+        "ruleOrConcept": "Passive uses 'be (matching tense) + V3' when the subject receives the action; causative 'have + object + V3' arranges a service.",
+        "whyOthersWrong": "A ('answer') uses base verb instead of V3 'answered'; B puts 'answered' before the subject; D omits auxiliary 'is'.",
+        "examples": [
+          "By whom was this poem written?"
+        ],
+        "memoryTip": "Passive question order: Question word + is/was + Subject + V3?",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_pas_008",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 6: Passive Voice",
+      "originalQuestionNumber": 8,
+      "category": "Grammar",
+      "topic": "Passive Voice",
+      "difficulty": "medium",
+      "question": "There is somebody walking behind us. I think ________________.",
+      "options": {
+        "A": "we are following",
+        "B": "we are being following",
+        "C": "we were followed",
+        "D": "we are being followed"
+      },
+      "correctAnswer": "D",
+      "explanation": "Present continuous passive: 'are being followed'.",
+      "tags": [
+        "passive-voice"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "Right now someone is walking behind us ('we are the target'), requiring present continuous passive: 'we are being followed'.",
+        "ruleOrConcept": "Passive uses 'be (matching tense) + V3' when the subject receives the action; causative 'have + object + V3' arranges a service.",
+        "whyOthersWrong": "A ('are following') and B ('are being following') are active/ungrammatical; C ('were followed') shifts to finished past tense.",
+        "examples": [
+          "Our exam papers are being graded this week."
+        ],
+        "memoryTip": "Ongoing passive right now = 'am/is/are + being + V3'.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_pas_010",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 6: Passive Voice",
+      "originalQuestionNumber": 10,
+      "category": "Grammar",
+      "topic": "Passive Voice",
+      "difficulty": "medium",
+      "question": "Where ___________? Which hair dresser did you go to?",
+      "options": {
+        "A": "did you cut your hair",
+        "B": "have you cut you hair",
+        "C": "did you have cut your hair",
+        "D": "did you have your hair cut"
+      },
+      "correctAnswer": "D",
+      "explanation": "Causative structure in past question: 'did you have + object (your hair) + V3 (cut)?'",
+      "tags": [
+        "passive-voice",
+        "causative"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "Causative past question for paying a hairdresser follows 'did + subject + have + object + V3': 'did you have your hair cut?'.",
+        "ruleOrConcept": "Passive uses 'be (matching tense) + V3' when the subject receives the action; causative 'have + object + V3' arranges a service.",
+        "whyOthersWrong": "A ('did you cut your hair') means cutting it yourself; B ('have you cut you hair') has pronoun typo 'you' and active sense; C misplaces 'cut' before 'your hair'.",
+        "examples": [
+          "Where did you have your phone screen fixed?"
+        ],
+        "memoryTip": "Causative question: did you have + [thing] + [V3]?",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_quant_002",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 7: Quantifiers",
+      "originalQuestionNumber": 2,
+      "category": "Grammar",
+      "topic": "Quantifiers",
+      "difficulty": "medium",
+      "question": "Every year, many students sit for the Ethiopian School Leaving Certificate examination, but _________ succeed in passing with distinction.",
+      "options": {
+        "A": "little",
+        "B": "rare",
+        "C": "numerous",
+        "D": "few"
+      },
+      "correctAnswer": "D",
+      "explanation": "'But' signals contrast (very small number of countable students): 'few'.",
+      "tags": [
+        "quantifiers"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'Many students sit... BUT ___ succeed' sets a negative contrast with countable 'students', fitting 'few' (very small number).",
+        "ruleOrConcept": "Match countability ('few' plural vs 'a little' uncountable), avoid double negatives after 'without', and pair 'too + adj + to' vs 'adj + enough + to'.",
+        "whyOthersWrong": "A ('little') is for uncountable nouns; B ('rare') is an adjective not used alone as pronoun here; C ('numerous') supports rather than contrasts with 'many'.",
+        "examples": [
+          "Many applied for the scholarship, but few were selected."
+        ],
+        "memoryTip": "'But' contrast with plural countables -> 'few' (almost none).",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_quant_009",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 7: Quantifiers",
+      "originalQuestionNumber": 9,
+      "category": "Grammar",
+      "topic": "Quantifiers",
+      "difficulty": "medium",
+      "question": "I have got only ___________ time left; so I can help you answer one or two questions of your assignment.",
+      "options": {
+        "A": "much",
+        "B": "a little",
+        "C": "a lot of",
+        "D": "little"
+      },
+      "correctAnswer": "B",
+      "explanation": "'Time' is uncountable and enough exists to help with 1–2 questions, so positive 'a little' fits.",
+      "tags": [
+        "quantifiers"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'Time' is uncountable, and 'I can help you answer one or two questions' shows positive sufficiency, fitting 'a little'.",
+        "ruleOrConcept": "Match countability ('few' plural vs 'a little' uncountable), avoid double negatives after 'without', and pair 'too + adj + to' vs 'adj + enough + to'.",
+        "whyOthersWrong": "A ('much') and C ('a lot of') contradict 'only'; D ('little') means almost none (unable to help).",
+        "examples": [
+          "Add a little salt to the sauce — not much, just enough."
+        ],
+        "memoryTip": "'A little' = small but enough; bare 'little' = almost none.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_quant_022",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 7: Quantifiers",
+      "originalQuestionNumber": 22,
+      "category": "Grammar",
+      "topic": "Quantifiers",
+      "difficulty": "medium",
+      "question": "I understand _____________ of us is responsible. We were out of town when it happened.",
+      "options": {
+        "A": "All",
+        "B": "both",
+        "C": "either",
+        "D": "neither"
+      },
+      "correctAnswer": "D",
+      "explanation": "'Neither of us' takes a singular verb ('is') and means not one of the two.",
+      "tags": [
+        "quantifiers",
+        "subject-verb-agreement"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'We were out of town' clears both people, and 'neither of us' takes a singular verb ('is') to mean not one or the other.",
+        "ruleOrConcept": "Match countability ('few' plural vs 'a little' uncountable), avoid double negatives after 'without', and pair 'too + adj + to' vs 'adj + enough + to'.",
+        "whyOthersWrong": "A ('All') and B ('both') require plural verb 'are' and reverse the meaning; C ('either') means one of the two IS responsible.",
+        "examples": [
+          "Neither of the twins was at school yesterday."
+        ],
+        "memoryTip": "'Neither of + plural noun/pronoun' takes singular verb in formal exams ('is').",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_coh_001",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 8: Cohesive Devices (Practical Questions)",
+      "originalQuestionNumber": 1,
+      "category": "Grammar",
+      "topic": "Sentence Structure",
+      "difficulty": "medium",
+      "question": "Teacher A: Hirut is a very diligent student.\nTeacher B: __________, she scored very low in my subject.",
+      "options": {
+        "A": "Moreover",
+        "B": "Nevertheless",
+        "C": "Despite the fact that",
+        "D": "Even though"
+      },
+      "correctAnswer": "B",
+      "explanation": "'Nevertheless' introduces a contrasting statement between two main sentences followed by a comma.",
+      "tags": [
+        "cohesive-devices"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "Teacher B contrasts with Hirut being diligent ('scored very low'); sentence adverb 'Nevertheless' fits before a comma separating independent clauses.",
+        "ruleOrConcept": "Question tags reverse clause polarity; 'So/Neither + aux + S' matches helper verbs; opening participles must share the main subject; negative openers invert aux + S.",
+        "whyOthersWrong": "A ('Moreover') adds supporting information instead of contrast; C ('Despite the fact that') and D ('Even though') are subordinating conjunctions that cannot stand alone before a comma.",
+        "examples": [
+          "The test was long; nevertheless, most students finished on time."
+        ],
+        "memoryTip": "Before a comma + independent clause, use 'However / Nevertheless', not 'Although / Even though'.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_coh_002",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 8: Cohesive Devices (Practical Questions)",
+      "originalQuestionNumber": 2,
+      "category": "Grammar",
+      "topic": "Sentence Structure",
+      "difficulty": "easy",
+      "question": "We have to either write Aster a letter or telephone her today; ____________, she will feel insulted.",
+      "options": {
+        "A": "If so",
+        "B": "because",
+        "C": "unless",
+        "D": "otherwise"
+      },
+      "correctAnswer": "D",
+      "explanation": "'Otherwise' introduces the negative consequence of not choosing either alternative.",
+      "tags": [
+        "cohesive-devices"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'Otherwise' introduces the negative warning ('or else she will feel insulted') if neither option is taken.",
+        "ruleOrConcept": "Question tags reverse clause polarity; 'So/Neither + aux + S' matches helper verbs; opening participles must share the main subject; negative openers invert aux + S.",
+        "whyOthersWrong": "A ('If so') means if that IS true; B ('because') gives a reason; C ('unless') creates a subordinating clause rather than a semicolon-comma transition.",
+        "examples": [
+          "Leave early; otherwise, you will miss the morning bus."
+        ],
+        "memoryTip": "'Do A or B; otherwise, bad result C happens.'",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_coh_004",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 8: Cohesive Devices (Practical Questions)",
+      "originalQuestionNumber": 4,
+      "category": "Grammar",
+      "topic": "Sentence Structure",
+      "difficulty": "easy",
+      "question": "A good student has to have a regular study time _____________ succeed in his/her studies.",
+      "options": {
+        "A": "Because",
+        "B": "such that",
+        "C": "so that",
+        "D": "in order to"
+      },
+      "correctAnswer": "D",
+      "explanation": "'In order to + base verb' expresses purpose.",
+      "tags": [
+        "cohesive-devices",
+        "purpose"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'In order to + base verb' ('in order to succeed') expresses clear purpose.",
+        "ruleOrConcept": "Question tags reverse clause polarity; 'So/Neither + aux + S' matches helper verbs; opening participles must share the main subject; negative openers invert aux + S.",
+        "whyOthersWrong": "A ('Because'), B ('such that'), and C ('so that') must be followed by a full Subject + Verb clause, not bare verb 'succeed'.",
+        "examples": [
+          "Read the passage twice in order to understand every detail."
+        ],
+        "memoryTip": "'In order to / so as to' + V1; 'so that' + Subject + Verb.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_rep_004",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 9: Direct and Reported Speech",
+      "originalQuestionNumber": 4,
+      "category": "Grammar",
+      "topic": "Reported Speech",
+      "difficulty": "easy",
+      "question": "My mother cried out to me, 'I'll see you next week.'",
+      "options": {
+        "A": "My mother cried out that she would see you the following week.",
+        "B": "My mother cried out that she would see me the following week.",
+        "C": "My mother cried out that will see you next week.",
+        "D": "My mother cried out that I would see you the next week."
+      },
+      "correctAnswer": "B",
+      "explanation": "'I' -> 'she', 'will' -> 'would', 'you' -> 'me', and 'next week' -> 'the following week'.",
+      "tags": [
+        "reported-speech"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "Reporting 'I'll see you next week' to 'me' shifts 'I' -> 'she', 'will' -> 'would', 'you' -> 'me', and 'next week' -> 'the following week'.",
+        "ruleOrConcept": "Indirect questions keep Statement Order (Subject + Verb); commands use 'not to + V1'; universal scientific truths stay in simple present.",
+        "whyOthersWrong": "A leaves 'you' unchanged instead of 'me'; C drops the subject and keeps 'will' / 'next week'; D turns 'I' into 'I' instead of 'she'.",
+        "examples": [
+          "'I will call you tomorrow,' said Aster -> Aster said she would call me the next day."
+        ],
+        "memoryTip": "Check ALL four shifts in reported speech: pronouns, tense, time words, and word order.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_rep_018",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 9: Direct and Reported Speech",
+      "originalQuestionNumber": 18,
+      "category": "Grammar",
+      "topic": "Reported Speech",
+      "difficulty": "medium",
+      "question": "The commander warned his soldiers __________. (2007)",
+      "options": {
+        "A": "don't swim in a still water",
+        "B": "to swim not in a still water",
+        "C": "not to swim in a still water",
+        "D": "to not swim in a still water"
+      },
+      "correctAnswer": "C",
+      "explanation": "Negative imperatives in reported speech follow 'warned + object + not to + verb'.",
+      "tags": [
+        "reported-speech",
+        "imperatives"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "Negative reported commands follow 'verb + object + not to + base verb': 'warned his soldiers not to swim...'.",
+        "ruleOrConcept": "Indirect questions keep Statement Order (Subject + Verb); commands use 'not to + V1'; universal scientific truths stay in simple present.",
+        "whyOthersWrong": "A keeps direct-speech 'don't'; B misplaces 'not' after 'swim'; D splits 'to not' instead of standard 'not to'.",
+        "examples": [
+          "The doctor advised him not to skip breakfast."
+        ],
+        "memoryTip": "Reported negative command = told/warned + someone + NOT TO + V1.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_rep_023",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 9: Direct and Reported Speech",
+      "originalQuestionNumber": 23,
+      "category": "Grammar",
+      "topic": "Reported Speech",
+      "difficulty": "easy",
+      "question": "He said to us, \"water boils at 212° Fahrenheit.\" This means the same as ___________________",
+      "options": {
+        "A": "He told us that water boils at 212° Fahrenheit.",
+        "B": "He told us that that water boils at 212° Fahrenheit.",
+        "C": "He told us that water has boiled at 212° Fahrenheit.",
+        "D": "He told us that water had boiled at 212° Fahrenheit."
+      },
+      "correctAnswer": "A",
+      "explanation": "Scientific or universal truths do not backshift tense in reported speech.",
+      "tags": [
+        "reported-speech"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'Water boils at 212° Fahrenheit' is a scientific fact that remains true always, so the present verb 'boils' stays present in reported speech.",
+        "ruleOrConcept": "Indirect questions keep Statement Order (Subject + Verb); commands use 'not to + V1'; universal scientific truths stay in simple present.",
+        "whyOthersWrong": "B repeats 'that that'; C ('has boiled') and D ('had boiled') wrongly change a timeless law into a finished event.",
+        "examples": [
+          "Our teacher reminded us that the earth orbits the sun."
+        ],
+        "memoryTip": "Universal truths and scientific laws do NOT backshift.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_rel_005",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 10: Relative Clauses",
+      "originalQuestionNumber": 5,
+      "category": "Grammar",
+      "topic": "Relative Clauses",
+      "difficulty": "medium",
+      "question": "The ladder on ________ I was standing began to slip.",
+      "options": {
+        "A": "whom",
+        "B": "which",
+        "C": "who",
+        "D": "that"
+      },
+      "correctAnswer": "B",
+      "explanation": "After a preposition ('on') referring to a thing ('ladder'), only 'which' can be used (never 'that' or 'who').",
+      "tags": [
+        "relative-clauses"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "When a preposition ('on') comes directly before the relative pronoun for a thing ('the ladder'), English requires 'which' ('on which').",
+        "ruleOrConcept": "Use 'whose' for possession, 'who' for people after commas (never 'that'), and 'which' after prepositions ('on which').",
+        "whyOthersWrong": "A ('whom') and C ('who') refer only to people; D ('that') can never appear immediately after a preposition.",
+        "examples": [
+          "The town in which I grew up is peaceful."
+        ],
+        "memoryTip": "Preposition + whom (people) / Preposition + which (things) — NEVER Preposition + that.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_rel_010",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 10: Relative Clauses",
+      "originalQuestionNumber": 10,
+      "category": "Grammar",
+      "topic": "Relative Clauses",
+      "difficulty": "medium",
+      "question": "Have you heard that the police arrested Mr. Gwangu, _______ was our school director? He may have involved in some corruption.",
+      "options": {
+        "A": "that",
+        "B": "who",
+        "C": "which",
+        "D": "whom"
+      },
+      "correctAnswer": "B",
+      "explanation": "Non-defining relative clause after a comma referring to a person as subject requires 'who' (not 'that').",
+      "tags": [
+        "relative-clauses"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "The comma marks a non-defining relative clause referring to a person ('Mr. Gwangu') as the subject of 'was', requiring 'who'.",
+        "ruleOrConcept": "Use 'whose' for possession, 'who' for people after commas (never 'that'), and 'which' after prepositions ('on which').",
+        "whyOthersWrong": "A ('that') is forbidden in non-defining clauses after commas; C ('which') is for things; D ('whom') is object form rather than subject of 'was'.",
+        "examples": [
+          "My uncle, who lives in Jimma, grows coffee."
+        ],
+        "memoryTip": "Comma + person = 'who' (subject) or 'whom' (object), NEVER 'that'.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_ger_004",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 11: Gerunds and Infinitives",
+      "originalQuestionNumber": 4,
+      "category": "Grammar",
+      "topic": "Gerunds and Infinitives",
+      "difficulty": "medium",
+      "question": "Although the doctor has warned him several times, he hasn't stopped _____________ yet.",
+      "options": {
+        "A": "drinks",
+        "B": "to drink",
+        "C": "drinking",
+        "D": "to get drink"
+      },
+      "correctAnswer": "C",
+      "explanation": "'Stop + V-ing' means to quit a habit or ongoing activity.",
+      "tags": [
+        "gerunds"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'Stop + V-ing' ('stopped drinking') means quitting an ongoing habit.",
+        "ruleOrConcept": "Prepositions ('of', 'from', 'accustomed to') take V-ing gerunds; verbs like 'decide' take 'to + V1'; 'let/make + object' take bare V1.",
+        "whyOthersWrong": "A ('drinks') is finite simple present; B ('to drink') means pausing in order to take a drink (the exact opposite of quitting!); D ('to get drink') is ungrammatical.",
+        "examples": [
+          "He stopped smoking last year for his health."
+        ],
+        "memoryTip": "Stop + V-ing = quit a habit; Stop + to V1 = pause to do something.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_ger_013",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 11: Gerunds and Infinitives",
+      "originalQuestionNumber": 13,
+      "category": "Grammar",
+      "topic": "Gerunds and Infinitives",
+      "difficulty": "medium",
+      "question": "I am accustomed ____________________ a big breakfast.",
+      "options": {
+        "A": "to have",
+        "B": "in having",
+        "C": "to having",
+        "D": "for having"
+      },
+      "correctAnswer": "C",
+      "explanation": "'Accustomed to' uses 'to' as a preposition, so it is followed by a gerund ('to having').",
+      "tags": [
+        "gerunds",
+        "prepositions"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "In 'accustomed to', 'to' is a preposition (just like 'look forward to'), so it must be followed by a gerund ('to having').",
+        "ruleOrConcept": "Prepositions ('of', 'from', 'accustomed to') take V-ing gerunds; verbs like 'decide' take 'to + V1'; 'let/make + object' take bare V1.",
+        "whyOthersWrong": "A ('to have') treats 'to' like an infinitive marker; B ('in having') and D ('for having') use the wrong preposition with 'accustomed'.",
+        "examples": [
+          "We are accustomed to speaking English in class."
+        ],
+        "memoryTip": "Accustomed TO + V-ing; Look forward TO + V-ing.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_ger_024",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 11: Gerunds and Infinitives",
+      "originalQuestionNumber": 24,
+      "category": "Grammar",
+      "topic": "Gerunds and Infinitives",
+      "difficulty": "easy",
+      "question": "The school lets the students _________________ because of semester break.",
+      "options": {
+        "A": "going",
+        "B": "go",
+        "C": "went",
+        "D": "to go"
+      },
+      "correctAnswer": "B",
+      "explanation": "'Let + object' is followed by a bare infinitive without 'to' ('go').",
+      "tags": [
+        "infinitives"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "Active causative/permission verb 'let + object' always takes a bare infinitive without 'to': 'lets the students go'.",
+        "ruleOrConcept": "Prepositions ('of', 'from', 'accustomed to') take V-ing gerunds; verbs like 'decide' take 'to + V1'; 'let/make + object' take bare V1.",
+        "whyOthersWrong": "A ('going'), C ('went'), and D ('to go') violate the bare-infinitive pattern after 'let + object'.",
+        "examples": [
+          "My parents let me attend the weekend study camp."
+        ],
+        "memoryTip": "'Let / make + someone + base verb' (no 'to'!).",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_prep_001",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 12: Prepositions",
+      "originalQuestionNumber": 1,
+      "category": "Grammar",
+      "topic": "Prepositions",
+      "difficulty": "easy",
+      "question": "What they are doing is not relevant ________ the instructions in the book. Better tell them to stop.",
+      "options": {
+        "A": "of",
+        "B": "about",
+        "C": "to",
+        "D": "with"
+      },
+      "correctAnswer": "C",
+      "explanation": "The adjective 'relevant' collocates with the preposition 'to'.",
+      "tags": [
+        "prepositions"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "The adjective 'relevant' always pairs with the preposition 'to' ('relevant to the instructions').",
+        "ruleOrConcept": "Pair adjectives and verbs with fixed English prepositions ('kind of you', 'relevant to', 'prohibit from + V-ing').",
+        "whyOthersWrong": "A ('of'), B ('about'), and D ('with') do not collocate idiomatically with 'relevant' in standard English.",
+        "examples": [
+          "Keep your essay points relevant to the prompt."
+        ],
+        "memoryTip": "Chunk to memorize: 'relevant to' (similar to 'related to').",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_prep_011",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 12: Prepositions",
+      "originalQuestionNumber": 11,
+      "category": "Grammar",
+      "topic": "Prepositions",
+      "difficulty": "medium",
+      "question": "The patient is prohibited ___________ doing physical exercises such as acrobat and gymnastics.",
+      "options": {
+        "A": "to",
+        "B": "in",
+        "C": "from",
+        "D": "by"
+      },
+      "correctAnswer": "C",
+      "explanation": "The verb 'prohibit' takes the preposition 'from' (+ gerund).",
+      "tags": [
+        "prepositions",
+        "gerunds"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "The verb 'prohibit' pairs with 'from + V-ing' ('prohibited from doing').",
+        "ruleOrConcept": "Pair adjectives and verbs with fixed English prepositions ('kind of you', 'relevant to', 'prohibit from + V-ing').",
+        "whyOthersWrong": "A ('to'), B ('in'), and D ('by') are wrong prepositions after 'prohibit'.",
+        "examples": [
+          "Students are prohibited from bringing phones into the exam hall."
+        ],
+        "memoryTip": "Prohibit / Prevent / Stop + someone + FROM + V-ing.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_indef_004",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 13: Indefinite Pronouns",
+      "originalQuestionNumber": 4,
+      "category": "Grammar",
+      "topic": "Quantifiers",
+      "difficulty": "easy",
+      "question": "I think ___________________ is standing by the door. The dog is barking continuously. (G.10)",
+      "options": {
+        "A": "no one",
+        "B": "anyone",
+        "C": "someone",
+        "D": "nothing"
+      },
+      "correctAnswer": "C",
+      "explanation": "Affirmative statement referring to an unspecified person takes 'someone'.",
+      "tags": [
+        "indefinite-pronouns"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "Because the dog is barking and the sentence is affirmative, an unspecified person uses 'someone'.",
+        "ruleOrConcept": "Match countability ('few' plural vs 'a little' uncountable), avoid double negatives after 'without', and pair 'too + adj + to' vs 'adj + enough + to'.",
+        "whyOthersWrong": "A ('no one') contradicts the barking cue; B ('anyone') appears in negatives/questions or 'whoever'; D ('nothing') refers to objects rather than a person standing at the door.",
+        "examples": [
+          "Someone left their umbrella near the front gate."
+        ],
+        "memoryTip": "Affirmative existence of a person = 'someone / somebody'.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_indef_021",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 13: Indefinite Pronouns",
+      "originalQuestionNumber": 21,
+      "category": "Grammar",
+      "topic": "Quantifiers",
+      "difficulty": "medium",
+      "question": "___________ in the town could you find any safe place. I ask you to leave before it is too late.",
+      "options": {
+        "A": "No one",
+        "B": "Neither",
+        "C": "Nothing",
+        "D": "Nowhere"
+      },
+      "correctAnswer": "D",
+      "explanation": "Refers to a place with inverted negative opening ('Nowhere in the town could you...').",
+      "tags": [
+        "indefinite-pronouns",
+        "inversion"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "Only 'Nowhere' names a place ('safe place') and triggers negative auxiliary inversion ('Nowhere in the town could you...').",
+        "ruleOrConcept": "Match countability ('few' plural vs 'a little' uncountable), avoid double negatives after 'without', and pair 'too + adj + to' vs 'adj + enough + to'.",
+        "whyOthersWrong": "A ('No one') refers to people; B ('Neither') refers to two items; C ('Nothing') refers to things rather than 'safe place'.",
+        "examples": [
+          "Nowhere else could we find quieter study rooms."
+        ],
+        "memoryTip": "'Safe place' -> place word 'Nowhere' + inverted 'could you'.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_coll_001",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 14: Collocations",
+      "originalQuestionNumber": 1,
+      "category": "Vocabulary Completion",
+      "topic": "Vocabulary",
+      "difficulty": "easy",
+      "question": "He has _____________ two mistakes in the first test.",
+      "options": {
+        "A": "had",
+        "B": "did",
+        "C": "made",
+        "D": "took"
+      },
+      "correctAnswer": "C",
+      "explanation": "'Make a mistake' is the natural English collocation (not 'do a mistake').",
+      "tags": [
+        "collocations"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'Make a mistake' is the fixed English collocation — you 'make' mistakes, not 'do' or 'take' them.",
+        "ruleOrConcept": "Contextual Vocabulary & Collocation: match word meaning, phrasal particle, or fixed verb-noun pairing to the sentence clue.",
+        "whyOthersWrong": "A ('had'), B ('did'), and D ('took') are incorrect verb pairings with 'mistake'.",
+        "examples": [
+          "Everyone makes mistakes when learning new vocabulary."
+        ],
+        "memoryTip": "Make mistakes, make an effort, make progress; Do homework, do exercise.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_coll_002",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 14: Collocations",
+      "originalQuestionNumber": 2,
+      "category": "Vocabulary Completion",
+      "topic": "Vocabulary",
+      "difficulty": "easy",
+      "question": "Archeologists have _____________ a great effort in order to get the fossil of Lucy.",
+      "options": {
+        "A": "done",
+        "B": "taken",
+        "C": "gone",
+        "D": "made"
+      },
+      "correctAnswer": "D",
+      "explanation": "'Make an effort' is the standard collocation (not 'do an effort').",
+      "tags": [
+        "collocations"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'Make an effort' is the standard English collocation (using past participle 'made' after 'have').",
+        "ruleOrConcept": "Contextual Vocabulary & Collocation: match word meaning, phrasal particle, or fixed verb-noun pairing to the sentence clue.",
+        "whyOthersWrong": "A ('done'), B ('taken'), and C ('gone') do not form the natural collocation with 'effort'.",
+        "examples": [
+          "She made a huge effort to improve her essay writing."
+        ],
+        "memoryTip": "Pair 'effort' with 'make' ('make a great effort').",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_coll_008",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 14: Collocations",
+      "originalQuestionNumber": 8,
+      "category": "Vocabulary Completion",
+      "topic": "Vocabulary",
+      "difficulty": "easy",
+      "question": "Try to _______________ regular exercise every morning to have a good physical appearance and health.",
+      "options": {
+        "A": "make",
+        "B": "go",
+        "C": "have",
+        "D": "do"
+      },
+      "correctAnswer": "D",
+      "explanation": "'Do exercise' is the standard collocation.",
+      "tags": [
+        "collocations"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'Do exercise' is the standard English collocation for physical workouts and routines.",
+        "ruleOrConcept": "Contextual Vocabulary & Collocation: match word meaning, phrasal particle, or fixed verb-noun pairing to the sentence clue.",
+        "whyOthersWrong": "A ('make'), B ('go'), and C ('have') do not collocate naturally before 'regular exercise'.",
+        "examples": [
+          "Doing morning exercise keeps your mind sharp for studying."
+        ],
+        "memoryTip": "Do exercise / Do homework vs Make a mistake / Make an effort.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_too_001",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 15: Too, Too Much, Too Many, Enough",
+      "originalQuestionNumber": 1,
+      "category": "Grammar",
+      "topic": "Quantifiers",
+      "difficulty": "easy",
+      "question": "The weather was __________ hot to sit many hours at the meeting. Everyone was sweating and nobody was courageous _________________ to postpone that boring meeting.",
+      "options": {
+        "A": "too/enough",
+        "B": "very/enough",
+        "C": "enough/too",
+        "D": "absolutely/enough"
+      },
+      "correctAnswer": "A",
+      "explanation": "Use 'too + adjective + to...' (too hot to sit) and 'adjective + enough + to...' (courageous enough to postpone).",
+      "tags": [
+        "too-enough"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'Too + adjective + to' ('too hot to sit') shows excess preventing something, while 'adjective + enough + to' ('courageous enough to postpone') puts 'enough' AFTER adjectives.",
+        "ruleOrConcept": "Match countability ('few' plural vs 'a little' uncountable), avoid double negatives after 'without', and pair 'too + adj + to' vs 'adj + enough + to'.",
+        "whyOthersWrong": "B ('very/enough') breaks 'too...to' impossibility meaning; C reverses the positions of 'too' and 'enough'; D uses 'absolutely' wrongly with 'to sit'.",
+        "examples": [
+          "The coffee is too hot to drink, and I am not patient enough to wait."
+        ],
+        "memoryTip": "'Too' goes BEFORE adjectives; 'enough' goes AFTER adjectives (and BEFORE nouns).",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_too_002",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 15: Too, Too Much, Too Many, Enough",
+      "originalQuestionNumber": 2,
+      "category": "Grammar",
+      "topic": "Quantifiers",
+      "difficulty": "easy",
+      "question": "My younger brother spends ____________ time on watching television, so he has not got ______________ time to study his lessons.",
+      "options": {
+        "A": "too much/enough",
+        "B": "too many/enough",
+        "C": "too much/few",
+        "D": "enough/too much"
+      },
+      "correctAnswer": "A",
+      "explanation": "'Time' is uncountable, taking 'too much' for excess and 'enough' for sufficiency.",
+      "tags": [
+        "too-enough"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'Time' is uncountable: 'too much time' shows excess waste, and 'enough time' goes BEFORE the noun 'time'.",
+        "ruleOrConcept": "Match countability ('few' plural vs 'a little' uncountable), avoid double negatives after 'without', and pair 'too + adj + to' vs 'adj + enough + to'.",
+        "whyOthersWrong": "B ('too many') only works with plural countables; C ('few') is also countable; D flips excess and sufficiency meanings.",
+        "examples": [
+          "Don't spend too much time on one tough question."
+        ],
+        "memoryTip": "Uncountable nouns ('time', 'money', 'water') take 'too much', never 'too many'.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_wish_004",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 16: Making Wishes",
+      "originalQuestionNumber": 4,
+      "category": "Grammar",
+      "topic": "Conditionals",
+      "difficulty": "medium",
+      "question": "I wish I _________ enough reference materials when I was at elementary classes and high school.",
+      "options": {
+        "A": "had",
+        "B": "have had",
+        "C": "had had",
+        "D": "could get"
+      },
+      "correctAnswer": "C",
+      "explanation": "'When I was...' marks a past regret, requiring 'wish + past perfect' ('had had').",
+      "tags": [
+        "wishes"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'When I was at elementary classes' marks a past situation, so wishing for a different past requires 'wish + past perfect' ('had had').",
+        "ruleOrConcept": "Type 1 uses 'if/unless/so long as + V1'; Type 3 uses 'if + had + V3 -> would have + V3'; past regrets use 'wish + had + V3' or 'high time + V2'.",
+        "whyOthersWrong": "A ('had') expresses a present wish; B ('have had') is present perfect; D ('could get') expresses present/future ability.",
+        "examples": [
+          "I wish I had saved my Grade 11 notes."
+        ],
+        "memoryTip": "Regret about the PAST ('when I was...') -> wish + had + V3 ('had had').",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_wish_012",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 16: Making Wishes",
+      "originalQuestionNumber": 12,
+      "category": "Grammar",
+      "topic": "Conditionals",
+      "difficulty": "medium",
+      "question": "I wish I _____________ to your advice about spending my money wisely.",
+      "options": {
+        "A": "would listen",
+        "B": "had listened",
+        "C": "have listened",
+        "D": "listen"
+      },
+      "correctAnswer": "B",
+      "explanation": "Past regret about advice not taken uses 'wish + past perfect' ('had listened').",
+      "tags": [
+        "wishes"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "Regretting not taking earlier advice requires 'wish + past perfect' ('had listened').",
+        "ruleOrConcept": "Type 1 uses 'if/unless/so long as + V1'; Type 3 uses 'if + had + V3 -> would have + V3'; past regrets use 'wish + had + V3' or 'high time + V2'.",
+        "whyOthersWrong": "A ('would listen') expresses annoyance about future/present behavior; C ('have listened') and D ('listen') cannot express unreal wishes.",
+        "examples": [
+          "I wish I had listened when you warned me about the deadline."
+        ],
+        "memoryTip": "Past regret = 'wish + had + V3'.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_art_017",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 17: Articles",
+      "originalQuestionNumber": 17,
+      "category": "Grammar",
+      "topic": "Articles",
+      "difficulty": "easy",
+      "question": "To be frank with you, Samrawit is very beautiful girl. She lives in Geneva and has got married to ________________ European man recently. (G.10)",
+      "options": {
+        "A": "That",
+        "B": "an",
+        "C": "a",
+        "D": "the"
+      },
+      "correctAnswer": "C",
+      "explanation": "'European' begins with a consonant /y/ sound, so it takes 'a', not 'an'.",
+      "tags": [
+        "articles"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "Although 'European' starts with the letter 'E', it is pronounced with a consonant /y/ sound ('yoo-ruh-pee-an'), so it takes 'a'.",
+        "ruleOrConcept": "Choose 'a' vs 'an' by opening pronunciation sound (/y/ in 'European' -> 'a'; silent 'h' in 'hour' -> 'an'), and 'to the left/right' in directions.",
+        "whyOthersWrong": "A ('That') leaves out the required indefinite article; B ('an') relies on spelling instead of pronunciation; D ('the') doesn't fit an unintroduced person.",
+        "examples": [
+          "A university campus, a uniform, a European city (all start with /y/ sound!)."
+        ],
+        "memoryTip": "Listen to the FIRST SOUND, not the spelling letter: /y/ takes 'a'!",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_art_018",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 17: Articles",
+      "originalQuestionNumber": 18,
+      "category": "Grammar",
+      "topic": "Articles",
+      "difficulty": "easy",
+      "question": "It took us ___________ hour and a half to arrive at the tourist site. (2012)",
+      "options": {
+        "A": "For",
+        "B": "the",
+        "C": "a",
+        "D": "an"
+      },
+      "correctAnswer": "D",
+      "explanation": "'Hour' begins with a silent 'h' and a vowel sound, so it takes 'an'.",
+      "tags": [
+        "articles"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "Because the 'h' in 'hour' is silent, the word begins with a vowel sound (/aʊ/), taking 'an'.",
+        "ruleOrConcept": "Choose 'a' vs 'an' by opening pronunciation sound (/y/ in 'European' -> 'a'; silent 'h' in 'hour' -> 'an'), and 'to the left/right' in directions.",
+        "whyOthersWrong": "A ('For') breaks grammar after 'took us'; B ('the') makes it specific instead of 'one hour and a half'; C ('a') assumes 'h' is pronounced.",
+        "examples": [
+          "An honest student, an hour ago, an honorable gesture."
+        ],
+        "memoryTip": "Silent 'h' -> starts with a vowel sound -> use 'an'.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_state_008",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 18: State Verbs",
+      "originalQuestionNumber": 8,
+      "category": "Grammar",
+      "topic": "Tenses",
+      "difficulty": "easy",
+      "question": "I can't eat this orange. It ______________ strange.",
+      "options": {
+        "A": "tasting",
+        "B": "tasted",
+        "C": "is tasting",
+        "D": "tastes"
+      },
+      "correctAnswer": "D",
+      "explanation": "Sense-perception state verb 'taste' (describing a quality) is used in simple present ('tastes'), not continuous.",
+      "tags": [
+        "state-verbs",
+        "tenses"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "When sense verb 'taste' describes an inherent quality/flavor of food rather than someone actively tasting it, it is a state verb and stays in simple present ('tastes').",
+        "ruleOrConcept": "Match tense to time anchors: future time clauses ('when', 'as soon as') use simple present; 'since + past' takes present perfect; 'by + future date' takes future perfect.",
+        "whyOthersWrong": "A ('tasting') lacks a helper verb; B ('tasted') clashes with present 'can't eat'; C ('is tasting') implies the orange itself is performing an action!",
+        "examples": [
+          "This soup smells delicious. / That answer sounds right."
+        ],
+        "memoryTip": "Food 'tastes / smells' (simple present quality), never 'is tasting'.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_affix_009",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 19: Affixes",
+      "originalQuestionNumber": 9,
+      "category": "Vocabulary Completion",
+      "topic": "Vocabulary",
+      "difficulty": "medium",
+      "question": "The law states that anyone who had a criminal record is ___________ eligible for election. (G. 12)",
+      "options": {
+        "A": "il-",
+        "B": "in-",
+        "C": "im-",
+        "D": "dis-"
+      },
+      "correctAnswer": "B",
+      "explanation": "'Eligible' takes the negative prefix 'in-' to form 'ineligible'.",
+      "tags": [
+        "affixes",
+        "vocabulary"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "The adjective 'eligible' forms its negative opposite using the prefix 'in-' ('ineligible').",
+        "ruleOrConcept": "Contextual Vocabulary & Collocation: match word meaning, phrasal particle, or fixed verb-noun pairing to the sentence clue.",
+        "whyOthersWrong": "A ('il-') attaches to words starting with 'l' (illegal); C ('im-') attaches to 'b/m/p' (impossible); D ('dis-') does not combine with 'eligible'.",
+        "examples": [
+          "Accurate -> inaccurate; complete -> incomplete; eligible -> ineligible."
+        ],
+        "memoryTip": "Negative prefix patterns: il- + l, im- + m/p/b, ir- + r, and in- + e ('ineligible').",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_word_008",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 20: Word Building",
+      "originalQuestionNumber": 8,
+      "category": "Vocabulary Completion",
+      "topic": "Vocabulary",
+      "difficulty": "medium",
+      "question": "My advice to you is that you should be ________________ to be successful.",
+      "options": {
+        "A": "industrial",
+        "B": "industrialized",
+        "C": "industry",
+        "D": "industrious"
+      },
+      "correctAnswer": "D",
+      "explanation": "'Industrious' is the adjective meaning hard-working and diligent.",
+      "tags": [
+        "word-building",
+        "vocabulary"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "After 'you should be', a positive personal adjective meaning hard-working and diligent is needed: 'industrious'.",
+        "ruleOrConcept": "Contextual Vocabulary & Collocation: match word meaning, phrasal particle, or fixed verb-noun pairing to the sentence clue.",
+        "whyOthersWrong": "A ('industrial') means related to factories/industry; B ('industrialized') describes a developed economy; C ('industry') is a noun.",
+        "examples": [
+          "Industrious students review consistently all year round."
+        ],
+        "memoryTip": "Industrious = hard-working person; Industrial = related to factories.",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_tag_016",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 24: Types of Questions (Tag Questions)",
+      "originalQuestionNumber": 16,
+      "category": "Grammar",
+      "topic": "Sentence Structure",
+      "difficulty": "medium",
+      "question": "She hardly speaks English, __________?",
+      "options": {
+        "A": "can she",
+        "B": "doesn't she",
+        "C": "can't she",
+        "D": "does she"
+      },
+      "correctAnswer": "D",
+      "explanation": "'Hardly' is negative, so the question tag is positive using 'does she'.",
+      "tags": [
+        "question-tags"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "'Hardly' makes the clause negative in simple present ('speaks'), so the tag flips positive with matching auxiliary 'does she'.",
+        "ruleOrConcept": "Question tags reverse clause polarity; 'So/Neither + aux + S' matches helper verbs; opening participles must share the main subject; negative openers invert aux + S.",
+        "whyOthersWrong": "A ('can she') and C ('can't she') invent modal 'can'; B ('doesn't she') keeps the tag negative alongside negative 'hardly'.",
+        "examples": [
+          "They seldom visit here, do they?"
+        ],
+        "memoryTip": "Negative adverb ('hardly / rarely / seldom') + positive tag ('does she').",
+        "isGeneratedNote": true
+      }
+    },
+    {
+      "id": "pdf2_pref_006",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "chapter": "Chapter 24/25: Expressing Preferences",
+      "originalQuestionNumber": 6,
+      "category": "Grammar",
+      "topic": "Gerunds and Infinitives",
+      "difficulty": "medium",
+      "question": "Do you mind if I turn on the radio? I'd rather you _________. I'm trying to study.",
+      "options": {
+        "A": "didn't",
+        "B": "did",
+        "C": "do",
+        "D": "hadn't"
+      },
+      "correctAnswer": "A",
+      "explanation": "'Would rather + subject + past simple' expresses a present/future preference about someone else's action ('I'd rather you didn't').",
+      "tags": [
+        "preferences"
+      ],
+      "explanationDetails": {
+        "whyCorrect": "To express a polite preference about someone ELSE's current/future action, use 'would rather + subject + past simple (didn't)'.",
+        "ruleOrConcept": "Prepositions ('of', 'from', 'accustomed to') take V-ing gerunds; verbs like 'decide' take 'to + V1'; 'let/make + object' take bare V1.",
+        "whyOthersWrong": "B ('did') means 'yes, turn it on', contradicting 'I'm trying to study'; C ('do') keeps present tense instead of unreal past; D ('hadn't') expresses a past regret.",
+        "examples": [
+          "I'd rather you kept the window closed while I study."
+        ],
+        "memoryTip": "'I'd rather + another person + V2' = polite preference about what they do now.",
+        "isGeneratedNote": true
+      }
+    }
+  ]
+}

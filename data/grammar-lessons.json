@@ -1,0 +1,314 @@
+{
+  "lessons": [
+    {
+      "id": "lesson_tenses",
+      "category": "Tenses",
+      "topicTitle": "English Tenses & State Verbs",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "pages": "3-28, 149-150",
+      "grammarRule": "Choose tense based on time markers, aspect (simple, continuous, perfect, perfect continuous), and time clauses.",
+      "explanation": "Simple Present (V1/-s) expresses habits, general truths, timetables, definitions, state verbs, and future time clauses (when/as soon as/before/after). Present Continuous (is/am/are + V-ing) expresses actions happening now or planned near-future arrangements, and is not normally used with state verbs (think, know, understand, love, taste, smell, seem). Present Perfect (has/have + V3) connects past actions to present results, uses 'since + point of time / simple past' and 'for + period of time', and follows 'It is the first time...'. Past Perfect (had + V3) marks the earlier of two past actions (before/after). Future Perfect (will have + V3) and Future Perfect Continuous (will have been + V-ing) pair with 'by / by the time + future point'.",
+      "examples": [
+        "She usually plays tennis, but today she is playing football.",
+        "We have been friends since we met each other. (Not: since we have met)",
+        "When I reached the station, the bus had already left.",
+        "By the end of the day, she will have been studying for her exam for twelve hours."
+      ],
+      "importantNotes": [
+        "Never use 'will' inside time clauses introduced by when, as soon as, after, before, until.",
+        "Short-action verbs (drop, stop, break, explode) and state verbs (know, understand, love) are not normally used in perfect continuous tenses."
+      ],
+      "tags": ["tenses", "time-clauses", "state-verbs"]
+    },
+    {
+      "id": "lesson_participles",
+      "category": "Sentence Structure",
+      "topicTitle": "Participle Phrases & Participle Adjectives",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "pages": "28-33, 155-156",
+      "grammarRule": "Present participle (V-ing) replaces active verbs; Past participle (V3) replaces passive verbs; Perfect participle (having + V3 / having been + V3) shows a completed prior action.",
+      "explanation": "Participle phrases join two clauses sharing the same subject (or two subjects when cause-and-effect is shown, e.g., 'The gate being locked, the students...'). Negative participle phrases place 'not' or 'never' first. For participle adjectives, '-ed' describes how a person feels while '-ing' describes what causes that feeling.",
+      "examples": [
+        "Cleaning the whiteboard, the teacher started writing notes on it.",
+        "Motivated by the school's reward, Jira continued working harder.",
+        "Having finished the class, Maritu came back from school.",
+        "Not knowing where I had lost my wallet, I spent hours searching for it.",
+        "He is bored by the lesson. He finds the lesson boring."
+      ],
+      "importantNotes": [
+        "Avoid dangling modifiers: the subject immediately after the comma must be the doer (or receiver for passive) of the participle phrase."
+      ],
+      "tags": ["participles", "participle-adjectives", "sentence-structure"]
+    },
+    {
+      "id": "lesson_comparison",
+      "category": "Degrees of Comparison",
+      "topicTitle": "Degrees of Comparison & Extreme Adjectives",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "pages": "33-39, 158-160",
+      "grammarRule": "Positive (as...as / not so...as), Comparative (-er/more...than), Superlative (the -est/most), and Double Comparative (the + comparative..., the + comparative).",
+      "explanation": "Adjectives ending in '-or' (senior, junior, superior, inferior) take 'to' instead of 'than'. Never use 'very' directly before a comparative; use 'much', 'far', 'a little', or 'a bit'. Use 'by far the + superlative' for emphasis. 'Further' means both distance and 'additional/extra', whereas 'farther' is only for distance. Extreme adjectives (spotless, freezing, exhausted, furious) pair with 'absolutely/completely/extremely', not 'very'.",
+      "examples": [
+        "Commenting others is far easier than anything else.",
+        "The harder one works, the more successful he/she becomes.",
+        "We need further lessons to succeed in the exams. (Not: farther lessons)",
+        "This machine is three times dearer than the one you bought yesterday. (Half/twice only with 'as...as')"
+      ],
+      "importantNotes": [
+        "Use 'elder/eldest' only before nouns for family birth order, never with 'than'.",
+        "Use 'that of' (singular) and 'those of' (plural) to avoid repeating nouns in comparisons."
+      ],
+      "tags": ["comparatives", "superlatives", "extreme-adjectives"]
+    },
+    {
+      "id": "lesson_conditionals",
+      "category": "Conditionals",
+      "topicTitle": "Conditional Sentences & Making Wishes",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "pages": "39-49, 140-142",
+      "grammarRule": "Zero (present + present), First (present + will/modal), Second (past simple + would/could/might + V1), Third (past perfect + would/could have + V3), and Mixed Conditionals.",
+      "explanation": "Conditional clauses can be inverted by omitting 'if': 'Should you need...', 'Were I to be...', 'Had we known...'. 'Unless' means 'if...not'. 'But for' means 'if it were not for' (2nd) or 'if it hadn't been for' (3rd). Wishes follow the same backshift: 'wish + past simple (were)' for present/future unreal wishes, and 'wish + past perfect' for past regrets.",
+      "examples": [
+        "If you rest, you will feel better.",
+        "If I were you, I wouldn't trust him.",
+        "Had she not helped me, I would have been in bad trouble. (Never: Hadn't she helped...)",
+        "I wish I had studied harder at school."
+      ],
+      "importantNotes": [
+        "Do not use contractions in negative inverted conditionals ('Were I not...', not 'Weren't I...').",
+        "Do not use 'would' inside a standard third-conditional if-clause."
+      ],
+      "tags": ["conditionals", "inversion", "wishes", "unless"]
+    },
+    {
+      "id": "lesson_modals",
+      "category": "Modal Verbs",
+      "topicTitle": "Modal Verbs, Obligation & Deduction",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "pages": "49-60",
+      "grammarRule": "Modals express ability (can/could/be able to), obligation (must/have to/should/ought to/had better), absence of obligation (needn't/don't have to), and degrees of certainty (must/can't/may/might).",
+      "explanation": "Distinguish 'mustn't' (prohibition) from 'don't have to / needn't' (no obligation). In the past, 'didn't need to + V1' means an action was unnecessary and not done, whereas 'needn't have + V3' means it was unnecessary but still done. For past deduction: 'must have + V3' (nearly certain yes), 'can't/couldn't have + V3' (nearly certain no), 'may/might/could have + V3' (possible). Also note 'used to + V1' (past habit) vs. 'be used to + V-ing' (accustomed to).",
+      "examples": [
+        "You must not miss the meeting. (Prohibition) vs. You don't have to miss it. (No obligation)",
+        "He took an umbrella, but it didn't rain. He needn't have taken an umbrella.",
+        "You walked past me without speaking. You can't have seen me.",
+        "A teacher is used to answering questions."
+      ],
+      "importantNotes": [
+        "A negative answer to 'Must I...?' is 'No, you needn't' (not 'mustn't').",
+        "'Mustn't' is not used for negative deduction in the present; use 'can't / couldn't'."
+      ],
+      "tags": ["modals", "deduction", "obligation", "used-to"]
+    },
+    {
+      "id": "lesson_passive",
+      "category": "Passive Voice",
+      "topicTitle": "Passive Voice & Causative Structures",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "pages": "60-65",
+      "grammarRule": "Active object becomes passive subject + appropriate form of 'be' + past participle (V3). Causative: have/get + object + V3.",
+      "explanation": "Passive voice keeps the tense of the original sentence (e.g., is/am/are + V3, is/am/are + being + V3, has/have + been + V3, was/were + V3, will + be + V3). Imperatives use 'Let + object + be + V3'. News reports use 'It is reported/said that...' or 'He is said to...'. Causative 'have/get + object + V3' shows arranging for someone else to perform a service.",
+      "examples": [
+        "The heavy wind destroyed the houses. -> The houses were destroyed by the heavy wind.",
+        "Tell them to leave. -> Let them be told to leave.",
+        "She's going to the photographer's to have her photograph taken.",
+        "It is reported that a lot of people were injured by the accident."
+      ],
+      "importantNotes": [
+        "Only transitive verbs (verbs taking an object) can be made passive; intransitive verbs like 'collapse' or 'arrive' cannot be passive."
+      ],
+      "tags": ["passive-voice", "causative"]
+    },
+    {
+      "id": "lesson_quantifiers",
+      "category": "Quantifiers",
+      "topicTitle": "Quantifiers, Indefinite Pronouns & Too/Enough",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "pages": "65-73, 129-132, 136-139",
+      "grammarRule": "Match quantifiers to countable vs. uncountable nouns and positive vs. negative meaning.",
+      "explanation": "'A few' (countable) and 'a little' (uncountable) mean 'some' (positive); 'few' and 'little' mean 'hardly any' (negative). 'Many' goes with countable plural nouns; 'much' goes with uncountable nouns. 'Each' can be a pronoun ('Each of the soldiers is...') while 'every' is only an adjective before a singular noun. 'Too + adjective', 'too many + plural countable', 'too much + uncountable', 'enough + noun', and 'adjective + enough'. Indefinite pronouns (some-/any-/no-/every- + thing/one/body/where) avoid double negatives.",
+      "examples": [
+        "The question was very difficult, but a few students answered it.",
+        "There is much sugar in the food. / There are many oranges in the bag.",
+        "He ate all of the bananas. (Use 'of' before a determiner or pronoun)",
+        "My younger brother spends too much time watching TV and hasn't got enough time to study."
+      ],
+      "importantNotes": [
+        "Neither...nor and either...or take a verb agreeing with the closer subject when joining subjects.",
+        "Never write double negatives like 'not afraid of nobody'; write 'not afraid of anybody'."
+      ],
+      "tags": ["quantifiers", "indefinite-pronouns", "too-enough"]
+    },
+    {
+      "id": "lesson_cohesive",
+      "category": "Sentence Structure",
+      "topicTitle": "Cohesive Devices, Preferences & Question Types",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "pages": "73-90, 156-158, 160-185",
+      "grammarRule": "Choose connectors by relationship (addition, contrast, reason, result, purpose) and clause vs. noun-phrase grammar.",
+      "explanation": "Concession clauses use 'although / though / even though + clause', whereas 'despite / in spite of + noun phrase / V-ing'. Mid-sentence/new-sentence transitions use 'however / nevertheless / nonetheless / even so'. Purpose uses 'in order to / so as to + V1' or 'so that / in order that + clause'. Question tags reverse polarity ('Everything is ready, isn't it?', 'Nobody drinks, are they?', 'Let's go, shall we?'). Preferences use 'prefer + V-ing + to + V-ing', 'would rather + bare infinitive', and 'would rather + subject + past simple' for another person.",
+      "examples": [
+        "Despite the heavy rain, we went out. / Although it was raining, we went out.",
+        "However hard they worked, they didn't succeed.",
+        "She hardly speaks English, does she?",
+        "I'd rather you didn't turn on the radio."
+      ],
+      "importantNotes": [
+        "Negative words (hardly, seldom, never, nobody, nothing) take a positive question tag.",
+        "Negative yes/no questions are answered by truth value: 'No' for negative reality, 'Yes' for positive reality."
+      ],
+      "tags": ["cohesive-devices", "question-tags", "preferences"]
+    },
+    {
+      "id": "lesson_reported_speech",
+      "category": "Reported Speech",
+      "topicTitle": "Direct and Reported Speech",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "pages": "90-99",
+      "grammarRule": "When the reporting verb is past, backshift tenses, pronouns, and time/place adverbs, and use statement word order in reported questions.",
+      "explanation": "Simple present shifts to simple past; present continuous to past continuous; present perfect and simple past to past perfect; 'will' to 'would'. Universal truths, habitual actions, and reporting verbs in present/future/present perfect do NOT backshift tenses. Yes/no questions use 'if/whether'; wh-questions keep 'wh-word + subject + verb'. Imperatives use reporting verbs like 'told/ordered/asked/warned + object + (not) to + V1'.",
+      "examples": [
+        "He said, 'I will go to Bishoftu tomorrow.' -> He said that he would go to Bishoftu the following day.",
+        "He said to us, 'Water boils at 212°F.' -> He told us that water boils at 212°F.",
+        "The teacher asked me why I was late. (Not: why was I late)",
+        "The commander warned his soldiers not to swim in still water."
+      ],
+      "importantNotes": [
+        "Use 'not to + verb' (not 'to not + verb' or 'don't + verb') when reporting negative imperatives."
+      ],
+      "tags": ["reported-speech", "backshift", "indirect-questions"]
+    },
+    {
+      "id": "lesson_relative_clauses",
+      "category": "Relative Clauses",
+      "topicTitle": "Relative Clauses & Pronouns",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "pages": "99-105",
+      "grammarRule": "Use who/that for people, which/that for things, whose for possession, and where/when/why for place, time, and reason.",
+      "explanation": "Defining relative clauses identify the noun and use no commas (objective pronouns can be omitted as contact clauses). Non-defining relative clauses add extra information inside commas, cannot omit the relative pronoun, and cannot use 'that'. Prepositions placed before the relative pronoun require 'whom' or 'which' (never 'preposition + who/that'). Never repeat a personal pronoun referring to the antecedent inside the clause.",
+      "examples": [
+        "The ladder on which I was standing began to slip.",
+        "Mr. Gwangu, who was our school director, was arrested. (Non-defining: use 'who', not 'that')",
+        "Kuma is a boy whom she saw in the restaurant. (Not: saw him)"
+      ],
+      "importantNotes": [
+        "'Where' = 'in/at which'; 'when' = 'in/on which'; 'why' = 'for which'."
+      ],
+      "tags": ["relative-clauses", "pronouns"]
+    },
+    {
+      "id": "lesson_gerunds",
+      "category": "Gerunds and Infinitives",
+      "topicTitle": "Gerunds and Infinitives",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "pages": "105-113",
+      "grammarRule": "Certain verbs and all prepositions take gerunds (V-ing); other verbs take 'to + V1'; causative/perception verbs take bare infinitives.",
+      "explanation": "Verbs followed by gerund include enjoy, avoid, mind, suggest, finish, admit, deny, postpone, can't help, and phrases like 'it's no use', 'worth', 'look forward to', 'accustomed to', 'capable of'. Verbs followed by 'to + V1' include decide, promise, hope, agree, refuse, manage, afford, pretend. Verbs like stop, remember, forget, and regret change meaning depending on gerund (past action/memory) vs. infinitive (purpose/future duty). Verbs like make, let, and help take bare infinitives.",
+      "examples": [
+        "Would you mind passing me the sugar?",
+        "I'm looking forward to seeing you again soon.",
+        "I stopped smoking. (quit) vs. I stopped to smoke. (paused another activity to smoke)",
+        "The school lets the students go early."
+      ],
+      "importantNotes": [
+        "When 'to' is a preposition (look forward to, accustomed to, object to), it is followed by V-ing, not V1."
+      ],
+      "tags": ["gerunds", "infinitives", "verb-patterns"]
+    },
+    {
+      "id": "lesson_prepositions",
+      "category": "Prepositions",
+      "topicTitle": "Prepositions of Time, Place, Movement & Dependent Prepositions",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "pages": "113-129",
+      "grammarRule": "Select prepositions for time (at/on/in, by/until, for/since), place/movement (across/through, onto/into), and fixed verb/adjective pairings.",
+      "explanation": "'At' is used for clock times and 'night'; 'on' for days and dates; 'in' for months, years, seasons, and morning/afternoon/evening. 'By' marks a deadline before/at a point; 'until' marks continuous duration up to a point. 'During + noun' vs. 'while + clause/V-ing'. Common fixed pairings include: relevant to, directed at, agree with (person)/about (topic), interested in, pleased with, ashamed of, different from, prohibited from, consist of, specialize in, alert to.",
+      "examples": [
+        "Please send me the information by Monday. / He's staying until the 30th.",
+        "She cried during the movie. / She cried while watching the movie.",
+        "What they are doing is not relevant to the instructions.",
+        "The patient is prohibited from doing physical exercises."
+      ],
+      "importantNotes": [
+        "Never end a sentence with 'after' alone; use 'afterwards' or 'later'."
+      ],
+      "tags": ["prepositions", "collocations"]
+    },
+    {
+      "id": "lesson_articles",
+      "category": "Articles",
+      "topicTitle": "Indefinite (a/an), Definite (the) & Zero Article",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "pages": "142-149",
+      "grammarRule": "Use 'a/an' by initial sound for first singular countable mentions; use 'the' for specific, unique, or second-mention nouns; omit articles before general uncountable/plural nouns.",
+      "explanation": "Choose 'a' vs. 'an' by sound ('a union', 'a European man', 'an hour', 'an honest person'). Omit 'a/an' before uncountable nouns (advice, information, luggage) and regular meal names without adjectives. Use 'the' for second mention, superlatives, unique nouns (the sun, the moon), plural/descriptive country names, musical instruments, and 'the + adjective' for groups (the poor, the young + plural verb). Omit 'the' for general institutional purpose (in prison, at school, to church) and languages/subjects/sports.",
+      "examples": [
+        "Meron is an Eritrean girl, and she married a European man.",
+        "There is a policeman outside. The policeman is chasing the suspect.",
+        "The poor need help. (Plural verb)",
+        "Dawit goes to church every day. (Service) vs. Workers went to the church to repair the roof."
+      ],
+      "importantNotes": [
+        "Titles + names (Mr. Birhanu, President Guta) take no 'the', while a standalone title ('the doctor') takes 'the'."
+      ],
+      "tags": ["articles", "nouns"]
+    },
+    {
+      "id": "lesson_vocab_building",
+      "category": "Vocabulary",
+      "topicTitle": "Collocations, Affixes & Word Building",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "pages": "132-136, 150-154",
+      "grammarRule": "Learn natural word partnerships (make vs. do, take, have, come) and how prefixes/suffixes alter meaning and part of speech.",
+      "explanation": "Collocations pair words naturally: 'make a mistake/effort/decision/phone call/progress/difference' vs. 'do homework/housework/exercise/the shopping/your best', 'take a photo/taxi/care/notes'. Prefixes change meaning (un-, in-, im-, il-, dis-, over-, under-, re-, pre-). Suffixes change word class: verbs -> nouns (-ion, -ation, -ment, -er), adjectives -> nouns (-ness, -ity), nouns/verbs -> adjectives (-al, -ive, -ous, -ly).",
+      "examples": [
+        "He has made two mistakes in the first test.",
+        "Try to do regular exercise every morning.",
+        "Anyone with a criminal record is ineligible for election.",
+        "You should be industrious to be successful."
+      ],
+      "importantNotes": [
+        "Watch spelling shifts in word building (punctual -> punctuality; arrange -> arrangement; govern -> government/governor)."
+      ],
+      "tags": ["collocations", "affixes", "word-building", "vocabulary"]
+    },
+    {
+      "id": "lesson_concord",
+      "category": "Subject-Verb Agreement",
+      "topicTitle": "Subject-Verb Agreement (Concord)",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "pages": "185-190",
+      "grammarRule": "The finite verb must match the true grammatical subject in number.",
+      "explanation": "Take a singular verb after: 'one of + plural noun', 'a pair/collection of', compound units ('Bread and butter'), indefinite pronouns (everyone, nobody, each), amounts of money/weight/distance ('Thirty dollars is...'), plural-form singular subjects (physics, news, mathematics, the United States), and 'the number of'. Take a plural verb after: 'a number of', 'the + adjective' (the poor), and always-plural collective nouns (police, cattle, people, clergy). With 'with/as well as/together with', agree with the first subject; with 'either...or / neither...nor / not only...but also', agree with the nearer subject.",
+      "examples": [
+        "One of my brothers is a lecturer.",
+        "Almaz, with her friends, is going to the cinema.",
+        "Neither the boy nor the girls are interested in the lesson.",
+        "The number of students is increasing. vs. A number of experts are discussing the policy."
+      ],
+      "importantNotes": [
+        "'X is one of the girls who ARE...' vs. 'X is the only one of the girls who IS...'"
+      ],
+      "tags": ["subject-verb-agreement", "concord"]
+    },
+    {
+      "id": "lesson_spoken_sat",
+      "category": "Vocabulary",
+      "topicTitle": "SAT Verbal Analogies & Spoken English Expressions",
+      "source": "Debrebrehan_Self_Test_105_Questions.pdf",
+      "pages": "10-15",
+      "grammarRule": "Identify word-pair relationships in analogies and match polite, natural expressions to everyday social situations.",
+      "explanation": "SAT Verbal Analogies test 19+ relationship types: definition, class/member, antonyms, synonyms, degree of intensity, part-to-whole, function, manner, worker/tool, cause/effect, sex, age, and symbol. Spoken English covers polite requests ('Would you mind...'), accepting/declining invitations ('I'd love to' / 'I'm afraid I can't', avoiding 'I wouldn't like'), asking/giving directions, and telephone etiquette ('Speaking, this is...').",
+      "examples": [
+        "Horse : Mare :: Fox : Vixen (Sex / female counterpart relationship)",
+        "Skinflint : Sting :: Indigent : Wealth (Definition vs. Antonym)",
+        "Alex: Would you like a drink? -> I don't want anything, thanks. (Avoid 'I wouldn't like')",
+        "Telephone: 'Speaking, this is Abebe.' (Not 'I am Abebe')"
+      ],
+      "importantNotes": [
+        "In sentence completion, watch for key clue phrases and transition words indicating contrast or cause."
+      ],
+      "tags": ["analogies", "spoken-english", "communicative"]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Arena — Grammar Academy</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body class="app-page">
+  <div class="arena-shell">
+    <header id="app-topbar"></header>
+
+    <section class="page-header">
+      <div class="page-header-copy">
+        <span class="badge">Grade 9–12 Grammar Textbook</span>
+        <h1>Grammar Academy</h1>
+        <p>Master essential Grade 12 English grammar rules with structured textbook explanations, worked examples, spoken audio, and linked practice sets.</p>
+      </div>
+      <div class="hero-actions">
+        <div id="grammar-reading-size"></div>
+        <span id="grammar-progress-badge" class="badge badge-ok">0 / 16 Completed</span>
+      </div>
+    </section>
+
+    <section class="grammar-layout">
+      <aside class="surface-card grammar-sidebar">
+        <div class="section-header">
+          <h3>Topics</h3>
+        </div>
+        <div id="lesson-list" class="lesson-nav-list" role="tablist" aria-label="Grammar Topics"></div>
+      </aside>
+
+      <main id="lesson-detail" class="surface-card"></main>
+    </section>
+  </div>
+
+  <script src="../js/data-bundle.js" defer></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/storage.js" defer></script>
+  <script src="../js/sound.js" defer></script>
+  <script src="../js/nav.js" defer></script>
+  <script src="../js/grammar.js" defer></script>
+</body>
+</html>

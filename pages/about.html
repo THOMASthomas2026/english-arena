@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Arena — About, Settings &amp; Feedback</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body class="app-page">
+  <div class="arena-shell">
+    <header id="app-topbar"></header>
+
+    <section class="page-header">
+      <div class="page-header-copy">
+        <span class="badge">Platform Info &amp; Preferences</span>
+        <h1>About English Arena &amp; Feedback</h1>
+        <p>Learn English. Practice confidently. Improve every day. Customize appearance settings, view study credits, or report a question issue.</p>
+      </div>
+      <div class="hero-actions">
+        <a id="about-telegram-btn" href="https://t.me/saintgebrel" target="_blank" rel="noopener noreferrer" class="btn btn-primary telegram-link-btn">
+          <span>Contact Me on Telegram</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Accessibility & Theme Preferences -->
+    <section class="two-col-grid" aria-label="Appearance and Reading Preferences">
+      <div class="surface-card">
+        <div class="section-header">
+          <h3>Color Theme</h3>
+        </div>
+        <p class="section-sub">Switch between Bright Light Mode and Dark Mode. Saved automatically for future visits.</p>
+        <div id="settings-theme-controls" class="quiz-controls"></div>
+      </div>
+
+      <div class="surface-card">
+        <div class="section-header">
+          <h3>Reading Text Size</h3>
+        </div>
+        <p class="section-sub">Adjust reading size for Grammar lessons, Vocabulary, Reading passages, and Detailed explanations.</p>
+        <div id="settings-reading-size" class="quiz-controls"></div>
+      </div>
+    </section>
+
+    <!-- Educational Content Credits -->
+    <section class="surface-card" aria-label="Educational Content Credits">
+      <div class="section-header">
+        <div>
+          <h3>About English Arena</h3>
+          <p class="section-sub">Learn English. Practice confidently. Improve every day.</p>
+        </div>
+        <a id="credits-telegram-btn" href="https://t.me/saintgebrel" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm telegram-link-btn">
+          <span>Contact Me</span>
+        </a>
+      </div>
+
+      <div class="credits-grid">
+        <div class="credit-item credit-profile">
+          <img
+            src="../assets/teacher-derese.jpg"
+            alt="Portrait of Teacher Derese Getaneh"
+            class="credit-avatar credit-avatar-teacher"
+          >
+          <div class="credit-info">
+            <span class="credit-label">Educational Materials Prepared By</span>
+            <span class="credit-value">Teacher Derese Getaneh</span>
+            <span class="credit-role-note">Author of the Grade 12 grammar notes, reading passages, vocabulary sets, and exam questions.</span>
+            <div class="credit-actions">
+              <a
+                href="https://derese-getaneh-woldemariam-portfolio.estifanos821.workers.dev/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-xs credit-portfolio-btn"
+              >
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                <span>View Portfolio</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="credit-item credit-profile">
+          <img
+            src="../assets/thomas-tadege.jpg"
+            alt="Portrait of Thomas Tadege Eshibel"
+            class="credit-avatar credit-avatar-dev"
+          >
+          <div class="credit-info">
+            <span class="credit-label">Digital Platform Designed and Developed By</span>
+            <span class="credit-value">Thomas Tadege Eshibel</span>
+            <span class="credit-role-note">Creator of the English Arena web application, quiz engine, audio study tools, and progress tracker.</span>
+            <div class="credit-actions">
+              <a
+                href="https://thomi.pages.dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-xs credit-portfolio-btn"
+              >
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                <span>View Portfolio</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="credit-item">
+          <span class="credit-label">Platform</span>
+          <span class="credit-value">English Arena</span>
+        </div>
+        <div class="credit-item">
+          <span class="credit-label">Tagline</span>
+          <span class="credit-value">Learn English. Practice confidently. Improve every day.</span>
+        </div>
+      </div>
+
+      <div class="callout callout-explanation about-attribution-box">
+        <h4>About the Study Materials &amp; Platform Roles</h4>
+        <p class="lesson-prose">
+          The grammar lessons, reading passages, vocabulary items, and exam practice questions were prepared by <strong>Teacher Derese Getaneh</strong>. The English Arena digital learning platform was designed and developed for Grade 12 students by <strong>Thomas Tadege Eshibel</strong>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Feedback & Report Issue System -->
+    <section id="feedback" class="surface-card" aria-label="Feedback and Report Issue">
+      <div class="section-header">
+        <div>
+          <h3>Feedback &amp; Report an Issue</h3>
+          <p class="section-sub">Spot an unclear explanation, typo, or question you would like reviewed? Save your note below or message directly on Telegram.</p>
+        </div>
+      </div>
+
+      <form id="feedback-form" class="feedback-form">
+        <div class="feedback-row-grid">
+          <div class="form-field">
+            <label for="fb-category">Issue Category</label>
+            <select id="fb-category" class="app-select" required>
+              <option value="Incorrect answer or answer key">Incorrect answer or answer key</option>
+              <option value="Unclear explanation">Unclear explanation</option>
+              <option value="Typographical error">Typographical error</option>
+              <option value="Technical problem">Technical problem</option>
+              <option value="Other feedback">Other feedback</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="fb-question-id">Question Reference (Optional)</label>
+            <input id="fb-question-id" type="text" class="app-input" placeholder="e.g., Q15 or Grammar Tenses #1">
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="fb-question-text">Question Text (Optional)</label>
+          <input id="fb-question-text" type="text" class="app-input" placeholder="Paste the question wording if reporting a specific item">
+        </div>
+
+        <div class="form-field">
+          <label for="fb-message">Your Message</label>
+          <textarea id="fb-message" class="app-textarea" placeholder="Share what seemed unclear, incorrect, or helpful to improve for Grade 12 students..." required></textarea>
+        </div>
+
+        <div class="quiz-controls">
+          <span id="fb-datetime-preview" class="topic-meta">Date &amp; time recorded automatically</span>
+          <div class="quiz-controls-group">
+            <a id="feedback-telegram-btn" href="https://t.me/saintgebrel" target="_blank" rel="noopener noreferrer" class="btn btn-secondary telegram-link-btn">
+              <span>Contact Me on Telegram</span>
+            </a>
+            <button type="submit" class="btn btn-primary">Submit Feedback</button>
+          </div>
+        </div>
+      </form>
+
+      <div id="fb-success-banner" class="feedback-box is-correct" hidden>
+        <div class="feedback-title">✓ Feedback Saved to Your Log</div>
+        <div id="fb-success-text"></div>
+      </div>
+
+      <div class="section-header feedback-log-header">
+        <h3>Your Feedback Log</h3>
+        <button id="clear-feedback-btn" type="button" class="btn btn-ghost btn-sm">Clear Log</button>
+      </div>
+      <div id="feedback-history-list" class="stack-list"></div>
+    </section>
+  </div>
+
+  <script src="../js/data-bundle.js" defer></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/storage.js" defer></script>
+  <script src="../js/sound.js" defer></script>
+  <script src="../js/nav.js" defer></script>
+  <script src="../js/about.js" defer></script>
+</body>
+</html>

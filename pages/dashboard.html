@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Arena — Dashboard</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body class="app-page">
+  <div class="arena-shell">
+    <header id="app-topbar"></header>
+
+    <!-- 1. Welcome Header -->
+    <section class="page-header">
+      <div class="page-header-copy">
+        <span class="badge">Grade 12 Exam Readiness</span>
+        <h1 id="welcome-heading">Welcome back</h1>
+        <p id="welcome-subtitle">Prepare for your Grade 12 English National Exam with structured grammar lessons, vocabulary drills, reading passages, and timed practice tests.</p>
+      </div>
+      <div class="hero-actions">
+        <a href="quiz.html?preset=full_exam" class="btn btn-primary">105-Question Self-Test</a>
+        <a href="grammar.html" class="btn btn-secondary">Open Grammar Academy</a>
+      </div>
+    </section>
+
+    <!-- 2, 3, 4, 5. Daily Goal, Daily Streak, XP Points, Overall Progress -->
+    <section class="stats-grid" aria-label="Progress Summary">
+      <div class="surface-card stat-card">
+        <div class="stat-label">Daily Learning Goal</div>
+        <div id="stat-goal-text" class="stat-value">0 / 20</div>
+        <div class="progress-track">
+          <div id="stat-goal-fill" class="progress-fill"></div>
+        </div>
+        <div id="stat-goal-sub" class="stat-sub">Questions answered today</div>
+      </div>
+
+      <div class="surface-card stat-card">
+        <div class="stat-label">Daily Streak</div>
+        <div id="stat-streak" class="stat-value">0 days</div>
+        <div id="stat-streak-sub" class="stat-sub">Start studying today</div>
+      </div>
+
+      <div class="surface-card stat-card">
+        <div class="stat-label">XP Points</div>
+        <div id="stat-xp" class="stat-value">0 XP</div>
+        <div id="stat-xp-sub" class="stat-sub">Earned from lessons &amp; quizzes</div>
+      </div>
+
+      <div class="surface-card stat-card">
+        <div class="stat-label">Overall Accuracy</div>
+        <div id="stat-accuracy" class="stat-value">—</div>
+        <div id="stat-overall-sub" class="stat-sub">No quizzes completed yet</div>
+      </div>
+    </section>
+
+    <!-- 6–12. Primary Modules + Personal Study Track -->
+    <div class="dashboard-split">
+      <section class="dashboard-main" aria-label="Learning Modules">
+        <div class="section-header">
+          <div>
+            <h2>Study Modules</h2>
+            <p class="section-sub">Structured Grade 9–12 lessons and official exam practice sets</p>
+          </div>
+        </div>
+
+        <div class="modules-grid">
+          <article class="surface-card feature-card">
+            <div class="feature-card-body">
+              <span class="badge">Grade 9–12 Grammar</span>
+              <h3>Grammar Academy</h3>
+              <p>Master Tenses, Conditionals, Modal Verbs, Passive Voice, Relative Clauses, and Reported Speech with textbook rules and examples.</p>
+            </div>
+            <div class="feature-card-footer">
+              <div class="card-meta-row">
+                <span id="grammar-meta">0 / 16 lessons completed</span>
+              </div>
+              <a href="grammar.html" class="btn btn-primary btn-full">Explore Grammar Academy</a>
+            </div>
+          </article>
+
+          <article class="surface-card feature-card">
+            <div class="feature-card-body">
+              <span class="badge">Timed &amp; Untimed Practice</span>
+              <h3>Exam Arena</h3>
+              <p>Practice in untimed Learning Mode with instant feedback, or enter timed Exam Mode with flagging and score analysis.</p>
+            </div>
+            <div class="feature-card-footer">
+              <div class="card-meta-row">
+                <span id="exam-meta">Loading question bank...</span>
+              </div>
+              <a href="quiz.html" class="btn btn-primary btn-full">Enter Exam Arena</a>
+            </div>
+          </article>
+
+          <article class="surface-card feature-card">
+            <div class="feature-card-body">
+              <span class="badge">Words, Idioms &amp; Affixes</span>
+              <h3>Vocabulary Practice</h3>
+              <p>Build command of Vocabulary Completion, Substitution synonyms, Idioms &amp; Phrasal Verbs, Collocations, and Word Building.</p>
+            </div>
+            <div class="feature-card-footer">
+              <div class="card-meta-row">
+                <span id="vocab-meta">Loading vocabulary items...</span>
+              </div>
+              <a href="vocabulary.html" class="btn btn-primary btn-full">Practice Vocabulary</a>
+            </div>
+          </article>
+
+          <article class="surface-card feature-card">
+            <div class="feature-card-body">
+              <span class="badge">Passages &amp; Coherence</span>
+              <h3>Reading Comprehension</h3>
+              <p>Read the three source passages (Sociology, Swimming the Channel, IBM), study essay notes, and answer exam questions.</p>
+            </div>
+            <div class="feature-card-footer">
+              <div class="card-meta-row">
+                <span id="reading-meta">3 passages · Paragraph coherence</span>
+              </div>
+              <a href="reading.html" class="btn btn-primary btn-full">Open Reading Passages</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <aside class="dashboard-aside" aria-label="Study Activity and Recommendations">
+        <!-- 10. Continue Learning -->
+        <section class="surface-card">
+          <div class="section-header">
+            <h3>Continue Learning</h3>
+            <a href="progress.html" class="btn btn-ghost btn-sm">My Progress</a>
+          </div>
+          <div id="continue-learning-box"></div>
+        </section>
+
+        <!-- 11. Weak Topics -->
+        <section class="surface-card">
+          <div class="section-header">
+            <h3>Weak Topics</h3>
+            <a id="retry-mistakes-link" href="progress.html#mistakes" class="btn btn-ghost btn-sm">Mistake Review</a>
+          </div>
+          <div id="weak-topics-box"></div>
+        </section>
+
+        <!-- 12. Recent Quiz Results -->
+        <section class="surface-card">
+          <div class="section-header">
+            <h3>Recent Quiz Results</h3>
+            <a href="progress.html" class="btn btn-secondary btn-sm">View All</a>
+          </div>
+          <div id="recent-results-box"></div>
+        </section>
+      </aside>
+    </div>
+
+    <!-- About English Arena & Credits -->
+    <footer class="surface-card" aria-label="About English Arena">
+      <div class="section-header">
+        <div>
+          <h3>About English Arena</h3>
+          <p class="section-sub">Learn English. Practice confidently. Improve every day.</p>
+        </div>
+        <div class="hero-actions">
+          <a href="saved.html" class="btn btn-secondary btn-sm">Saved Questions</a>
+          <a href="about.html#feedback" class="btn btn-secondary btn-sm">Report Issue / Feedback</a>
+          <a id="dashboard-telegram-btn" href="https://t.me/saintgebrel" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm telegram-link-btn">Contact Me on Telegram</a>
+        </div>
+      </div>
+      <div class="credits-grid">
+        <div class="credit-item credit-profile">
+          <img
+            src="../assets/teacher-derese.jpg"
+            alt="Portrait of Teacher Derese Getaneh"
+            class="credit-avatar credit-avatar-teacher"
+          >
+          <div class="credit-info">
+            <span class="credit-label">Educational Materials Prepared By</span>
+            <span class="credit-value">Teacher Derese Getaneh</span>
+            <span class="credit-role-note">Grade 12 grammar lessons, reading passages, vocabulary &amp; exam questions.</span>
+            <div class="credit-actions">
+              <a
+                href="https://derese-getaneh-woldemariam-portfolio.estifanos821.workers.dev/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-xs credit-portfolio-btn"
+              >
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                <span>View Portfolio</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="credit-item credit-profile">
+          <img
+            src="../assets/thomas-tadege.jpg"
+            alt="Portrait of Thomas Tadege Eshibel"
+            class="credit-avatar credit-avatar-dev"
+          >
+          <div class="credit-info">
+            <span class="credit-label">Digital Platform Designed and Developed By</span>
+            <span class="credit-value">Thomas Tadege Eshibel</span>
+            <span class="credit-role-note">English Arena platform, interactive quiz engine &amp; study tools.</span>
+            <div class="credit-actions">
+              <a
+                href="https://thomi.pages.dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-xs credit-portfolio-btn"
+              >
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                <span>View Portfolio</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="../js/data-bundle.js" defer></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/storage.js" defer></script>
+  <script src="../js/sound.js" defer></script>
+  <script src="../js/nav.js" defer></script>
+  <script src="../js/dashboard.js" defer></script>
+</body>
+</html>

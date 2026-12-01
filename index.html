@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Arena — Grade 12 Exam Preparation</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="login-theme-corner" role="group" aria-label="Color Theme">
+    <button id="login-theme-light" type="button" class="login-theme-btn" data-login-theme="light" title="Light Mode">☀ Light</button>
+    <button id="login-theme-dark" type="button" class="login-theme-btn" data-login-theme="dark" title="Dark Mode">☾ Dark</button>
+  </div>
+
+  <main class="container">
+    <div class="card-header">
+      <div class="login-brand-mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+          <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+        </svg>
+      </div>
+      <h1>English Arena</h1>
+      <p>Grade 12 English Study &amp; Exam Preparation</p>
+    </div>
+
+    <form class="login-form" action="#" method="post">
+      <div class="input-group">
+        <label for="username">Student Full Name</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="Enter your full name"
+          autocomplete="name"
+          required
+        >
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Enter class password"
+          autocomplete="current-password"
+          required
+        >
+      </div>
+
+      <button type="submit" class="login-btn">Log In</button>
+      <p id="login-error" class="login-error" role="alert" hidden></p>
+    </form>
+  </main>
+
+  <script src="js/storage.js" defer></script>
+  <script src="js/login.js" defer></script>
+</body>
+</html>

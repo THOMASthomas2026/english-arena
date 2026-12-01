@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Arena — Reading Comprehension</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body class="app-page">
+  <div class="arena-shell">
+    <header id="app-topbar"></header>
+
+    <section class="page-header">
+      <div class="page-header-copy">
+        <span class="badge">Passages &amp; Essay Guide</span>
+        <h1>Reading Comprehension &amp; Essay Notes</h1>
+        <p>Read Grade 12 comprehension passages, listen to spoken audio, and practice answering passage questions side-by-side.</p>
+      </div>
+      <div class="hero-actions">
+        <a href="quiz.html?mode=category&quizMode=learning&category=Reading%20Comprehension" class="btn btn-primary">Quiz All Reading Items</a>
+        <a href="quiz.html?mode=category&quizMode=learning&category=Paragraph%20Coherence" class="btn btn-secondary">Quiz Paragraph Coherence</a>
+      </div>
+    </section>
+
+    <section class="surface-card">
+      <div class="section-header">
+        <div class="section-heading-stack">
+          <h3>Select a Passage</h3>
+          <div id="reading-reading-size"></div>
+        </div>
+        <div id="passage-tabs" class="filter-bar"></div>
+      </div>
+
+      <div id="reading-workspace" class="reading-layout"></div>
+    </section>
+
+    <section class="surface-card">
+      <div class="section-header">
+        <h3>Types of Essays (Grade 12 Writing Guide)</h3>
+      </div>
+      <div id="essay-notes-grid" class="two-col-grid"></div>
+    </section>
+  </div>
+
+  <script src="../js/data-bundle.js" defer></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/storage.js" defer></script>
+  <script src="../js/sound.js" defer></script>
+  <script src="../js/nav.js" defer></script>
+  <script src="../js/reading.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Arena — Exam Arena</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body class="app-page">
+  <div class="arena-shell">
+    <header id="app-topbar"></header>
+
+    <!-- Quiz Setup Panel -->
+    <section id="setup-panel" class="surface-card">
+      <div class="section-header">
+        <div>
+          <span class="badge">Exam &amp; Learning Arena</span>
+          <h1>Exam Arena Setup</h1>
+          <p class="list-row-sub">Choose your study mode, question source, or launch the full 105-question Self-Test Exam.</p>
+        </div>
+        <button id="launch-full-exam-btn" type="button" class="btn btn-primary">Launch Full 105-Question Exam (105m)</button>
+      </div>
+
+      <div class="quiz-setup-grid">
+        <div class="callout callout-setup">
+          <h4>1. Practice Mode</h4>
+          <select id="setup-quiz-mode" class="app-select">
+            <option value="learning">Learning Mode (No timer · Instant explanations)</option>
+            <option value="exam">Exam Mode (Countdown · Flagging · Auto-submit)</option>
+          </select>
+        </div>
+
+        <div class="callout callout-setup">
+          <h4>2. Question Selection</h4>
+          <select id="setup-scope" class="app-select">
+            <option value="topic">Topic-Specific Quiz</option>
+            <option value="category">Exam Section / Category</option>
+            <option value="random">Random Question Mix (20 Questions)</option>
+            <option value="saved">Saved / Bookmarked Questions</option>
+            <option value="full_exam">Full Self-Test Exam (105 Questions)</option>
+          </select>
+        </div>
+
+        <div class="callout callout-setup">
+          <h4 id="setup-filter-label">3. Select Topic</h4>
+          <select id="setup-filter-value" class="app-select"></select>
+        </div>
+      </div>
+
+      <div class="quiz-controls">
+        <span id="setup-availability" class="topic-meta">Checking matching questions...</span>
+        <button id="start-quiz-btn" type="button" class="btn btn-primary">Start Session</button>
+      </div>
+    </section>
+
+    <!-- Active Quiz Workspace -->
+    <section id="quiz-workspace" class="quiz-workspace" hidden>
+      <main class="surface-card">
+        <div class="quiz-meta-row">
+          <div class="badge-group">
+            <span id="quiz-mode-badge" class="badge">Learning Mode</span>
+            <span id="quiz-source-badge" class="badge">Grade 12 Prep</span>
+          </div>
+          <div class="quiz-status-group">
+            <button id="bookmark-btn" type="button" class="btn btn-secondary btn-sm bookmark-btn" aria-pressed="false" title="Save question to revisit later">Save</button>
+            <button id="quiz-speak-btn" type="button" class="btn btn-secondary btn-sm">Listen to Question</button>
+            <span id="quiz-counter" class="topic-meta">Question 1 of 10</span>
+            <span id="quiz-timer" class="timer-pill">00:00</span>
+          </div>
+        </div>
+
+        <div class="progress-track quiz-progress-track">
+          <div id="quiz-progress-fill" class="progress-fill"></div>
+        </div>
+
+        <div id="passage-context" class="callout callout-note" hidden>
+          <h4 id="passage-context-title">Reading Passage</h4>
+          <p id="passage-context-text" class="lesson-prose"></p>
+        </div>
+
+        <h2 id="quiz-prompt" class="quiz-prompt">Loading question...</h2>
+
+        <div id="options-list" class="options-list"></div>
+
+        <div id="feedback-box" class="feedback-box" hidden>
+          <div id="feedback-title" class="feedback-title"></div>
+          <div id="feedback-explanation"></div>
+          <div class="quiz-feedback-actions">
+            <div id="quiz-reading-size"></div>
+            <a id="report-question-link" href="about.html#feedback" class="btn btn-ghost btn-xs">Report Issue with Question</a>
+          </div>
+        </div>
+
+        <div class="quiz-controls">
+          <div class="quiz-controls-group">
+            <button id="prev-btn" type="button" class="btn btn-ghost">Previous</button>
+            <button id="next-btn" type="button" class="btn btn-secondary">Next</button>
+            <button id="flag-btn" type="button" class="btn btn-secondary" hidden>Flag Question</button>
+          </div>
+          <div class="quiz-controls-group">
+            <button id="submit-quiz-btn" type="button" class="btn btn-primary">Submit Quiz</button>
+          </div>
+        </div>
+      </main>
+
+      <aside class="surface-card">
+        <div class="section-header">
+          <h3>Questions</h3>
+          <span id="unanswered-count" class="topic-meta">0 left</span>
+        </div>
+        <p class="list-row-sub">Click any number to jump directly.</p>
+        <div class="qnav-legend" aria-label="Question status legend">
+          <span><i class="qnav-dot qnav-dot-current"></i> Current</span>
+          <span><i class="qnav-dot qnav-dot-answered"></i> Answered</span>
+          <span><i class="qnav-dot qnav-dot-flagged"></i> Flagged</span>
+        </div>
+        <div id="qnav-grid" class="qnav-grid"></div>
+        <div class="qnav-footer">
+          <button id="exit-setup-btn" type="button" class="btn btn-ghost btn-full">Change Quiz Setup</button>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Results Panel -->
+    <section id="results-panel" class="surface-card" hidden>
+      <div class="results-summary">
+        <span id="results-mode-badge" class="badge">Results</span>
+        <h2 id="results-heading">Quiz Complete</h2>
+        <div id="results-score" class="results-score">0 / 0 (0%)</div>
+        <p id="results-meta" class="results-meta"></p>
+      </div>
+
+      <div class="stats-grid results-stats-grid">
+        <div class="surface-card stat-card">
+          <div class="stat-label">Total</div>
+          <div id="res-total" class="stat-value">0</div>
+        </div>
+        <div class="surface-card stat-card">
+          <div class="stat-label">Correct</div>
+          <div id="res-correct" class="stat-value stat-value-ok">0</div>
+        </div>
+        <div class="surface-card stat-card">
+          <div class="stat-label">Incorrect</div>
+          <div id="res-incorrect" class="stat-value stat-value-danger">0</div>
+        </div>
+        <div class="surface-card stat-card">
+          <div class="stat-label">Unanswered</div>
+          <div id="res-unanswered" class="stat-value stat-value-warn">0</div>
+        </div>
+      </div>
+
+      <section class="results-topic-section" aria-label="Performance by Topic">
+        <div class="section-header">
+          <h3>Performance by Topic</h3>
+        </div>
+        <div id="topic-breakdown-list" class="topic-breakdown-list"></div>
+      </section>
+
+      <div class="section-header">
+        <h3>Detailed Question Review</h3>
+        <div class="hero-actions">
+          <button id="retry-same-btn" type="button" class="btn btn-secondary">Retry This Quiz</button>
+          <a href="progress.html#mistakes" class="btn btn-secondary">Mistake Review</a>
+          <a href="dashboard.html" class="btn btn-primary">Dashboard</a>
+        </div>
+      </div>
+
+      <div id="review-list" class="review-list"></div>
+    </section>
+  </div>
+
+  <script src="../js/data-bundle.js" defer></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/storage.js" defer></script>
+  <script src="../js/sound.js" defer></script>
+  <script src="../js/nav.js" defer></script>
+  <script src="../js/quiz.js" defer></script>
+</body>
+</html>

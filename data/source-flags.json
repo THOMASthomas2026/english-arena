@@ -1,0 +1,102 @@
+{
+  "flags": [
+    {
+      "id": "flag_pdf1_q15",
+      "source": "Debrebrehan_Self_Test_105_Questions.pdf",
+      "questionRef": "Section One: Grammar, Q15 (Page 1)",
+      "issueType": "questionable_answer",
+      "description": "Source states 'Answer: A) the cinema nor: Explanation: hardly is negative ..... (but see it again)'. Standard English uses 'either the cinema or' (Option C) or 'the cinema or' (Option D) after 'hardly ever', not 'nor' without 'neither'. Preserved source answer A with this flag."
+    },
+    {
+      "id": "flag_pdf1_q51",
+      "source": "Debrebrehan_Self_Test_105_Questions.pdf",
+      "questionRef": "Section Two: Vocabulary Completion, Q51 (Page 3)",
+      "issueType": "questionable_answer",
+      "description": "Prompt: 'That's absolute nonsense; you're talking out of the ___.' Source gives C) 'skin of your teeth', whereas the standard idiom for talking nonsense is 'talking out of the back of your head' (Option B). Preserved source key C with this flag."
+    },
+    {
+      "id": "flag_pdf1_q55_dup",
+      "source": "Debrebrehan_Self_Test_105_Questions.pdf",
+      "questionRef": "Section Three: Substitution, Q56 & Q55 (Page 4)",
+      "issueType": "numbering_duplicate",
+      "description": "Question 56 ('LETALONE') is followed by a second Question 55 ('IN ADVANCE'), and then Q57–Q104, making 105 actual questions despite ending at number 104."
+    },
+    {
+      "id": "flag_pdf1_q67",
+      "source": "Debrebrehan_Self_Test_105_Questions.pdf",
+      "questionRef": "Section Three: Substitution, Q67 (Page 5)",
+      "issueType": "option_letter_gap",
+      "description": "Options are labeled A, B, C, D (omitting letter E compared to surrounding items; C is correctly matched to 'Don't cross the bridge before you come to it')."
+    },
+    {
+      "id": "flag_pdf1_q76",
+      "source": "Debrebrehan_Self_Test_105_Questions.pdf",
+      "questionRef": "Section Four: Passages, Q76 (Page 6)",
+      "issueType": "key_letter_mismatch",
+      "description": "Source prints 'Answer: E. has been around since 1952', but in the printed options 'has been around since 1952' is Option D while Option E is 'is the only company to produce personal computers'. Also note the passage says IBM's name started in 1924 and computers in 1952. Mapped to Option D ('has been around since 1952') and flagged."
+    },
+    {
+      "id": "flag_pdf1_q77",
+      "source": "Debrebrehan_Self_Test_105_Questions.pdf",
+      "questionRef": "Section Four: Passages, Q77 (Page 6)",
+      "issueType": "section_placement",
+      "description": "Q77 ('I have already seen this film, and you?') is placed under Section Four (Passages) after Passage 3, though it is a standalone grammar/echo-agreement question."
+    },
+    {
+      "id": "flag_pdf1_q79",
+      "source": "Debrebrehan_Self_Test_105_Questions.pdf",
+      "questionRef": "Section Five: Paragraph Coherence, Q79 (Page 6)",
+      "issueType": "questionable_answer",
+      "description": "Source prints 'Answer: B 3,4,2,1,5', whereas Option B in the choices is '4,2,5,3,1' and logical chronological order of the picnic story is D ('2,4,3,5,1'). Preserved source choice B ('4,2,5,3,1') and flagged mismatch."
+    },
+    {
+      "id": "flag_pdf2_tense_2005_key",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "questionRef": "Chapter 1: Tense Questions 2005+, Q96-100 vs Answer Key (Pages 20-21)",
+      "issueType": "missing_or_short_key",
+      "description": "There are 95 questions printed in the first Tense set (numbered 1–95), and the key on page 21 lists 1–95. In the second set ('Related Tense Questions', Q1–100 on pp. 21-28), the answer key on p. 28 leaves item 68 blank ('68. 69. C')."
+    },
+    {
+      "id": "flag_pdf2_cohesive_q53",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "questionRef": "Chapter 8: Cohesive Devices, Q53 & Q75 (Pages 75, 82)",
+      "issueType": "author_uncertainty",
+      "description": "Option C ('But') is printed with '???' in the PDF itself ('C. But ???'). Also the PDF prints duplicate question sets across pages 80-89 with 102 questions in total."
+    },
+    {
+      "id": "flag_pdf2_prepositions_practical",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "questionRef": "Chapter 12: Prepositions — Related Practical Questions Q1-10 (Page 125)",
+      "issueType": "missing_answer_key",
+      "description": "The 10 Related Practical Questions on page 125 have no printed answer key in the PDF; only the 21 Exam Questions on pp. 127-129 have an answer key on p. 129."
+    },
+    {
+      "id": "flag_pdf2_participle_adj",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "questionRef": "Chapter 21: Participle Adjectives, Q3-5 (Pages 155-156)",
+      "issueType": "numbering_mismatch",
+      "description": "Related Exam Questions are numbered 3, 4, 5 while the Answer Key on page 156 is numbered 1. B, 2. B, 3. B (also option A in Q4 is mislabeled B)."
+    },
+    {
+      "id": "flag_pdf2_additions_no_key",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "questionRef": "Chapter 22: Additions to Remarks, Q1-6 (Pages 157-158)",
+      "issueType": "missing_answer_key",
+      "description": "The 6 Related Questions on pp. 157-158 do not have a printed Answer Key in the PDF."
+    },
+    {
+      "id": "flag_pdf2_extreme_adj_key",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "questionRef": "Chapter 23: Extreme Adjectives, Q1-7 (Pages 159-160)",
+      "issueType": "option_letter_typo_and_extra_key",
+      "description": "Several questions have duplicate option letters (e.g. Q1 has C/B/C/D, Q2 has B/B/C/D, Q3 has B/B/C/D, Q4 has B/B/C/D) and the key on p. 160 ends with an unnumbered '8' despite only 7 questions."
+    },
+    {
+      "id": "flag_pdf2_chapter_numbering",
+      "source": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "questionRef": "Chapters 24 & 25 (Pages 160, 180, 185)",
+      "issueType": "chapter_numbering_error",
+      "description": "The Table of Contents lists 26 chapters, but the body skips number 3 (jumping from 2. Participle Phrases to 4. Degrees of Comparison) and reuses number 24 for both 'Types of Questions' (p. 160) and 'Expressing Preferences' (p. 180), making 'Subject Verb Agreement' #25 in the body vs #26 in the TOC."
+    }
+  ]
+}

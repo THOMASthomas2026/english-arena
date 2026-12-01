@@ -1,0 +1,65 @@
+{
+  "source": "Debrebrehan_Self_Test_105_Questions.pdf",
+  "passages": [
+    {
+      "id": "passage_1",
+      "number": 1,
+      "title": "Sociology and Public Awareness",
+      "pages": "5",
+      "text": "Never before in history have people been so aware of what is going on in the world. Television, newspapers and radio keep us continually informed and stimulate our interest. The sociologist's interest in the world around him is intense, for society is his field of study. Indeed, he needs to know what is happening in society; he wants to know what makes the social world what it is, how it is organized, why it changes in the ways that it does. Such knowledge is valuable not only for those who make great decisions, but also for you, since this is the world in which you live and make your way.",
+      "questionIds": ["pdf1_068", "pdf1_069", "pdf1_070"]
+    },
+    {
+      "id": "passage_2",
+      "number": 2,
+      "title": "Swimming the English Channel",
+      "pages": "5",
+      "text": "Every summer many people, girls and women as well as boys and men, try to swim from England to France or from France to England. The distance at the nearest points is only about twenty miles, but because of the strong currents the distance that must be swum is usually twice as far. The first man to succeed in swimming across the Channel was Captain Webb, an Englishman. This was in August 1875. He landed in France 21 hours 45 minutes after entering the water at Dover. Since then there have been many successful swims and the time has been shortened. One French swimmer crossed in 11 hours and 5 minutes.",
+      "questionIds": ["pdf1_071", "pdf1_072", "pdf1_073"]
+    },
+    {
+      "id": "passage_3",
+      "number": 3,
+      "title": "IBM: Yesterday and Today",
+      "pages": "6",
+      "text": "In 1924 Thomas Watson Sr. changed the name of his company to International Business Machines. The company produced many types of electronic machines. In 1952, Watson's son, Thomas Jr. became the head of the company and proceeded to manufacture their first computers. This first computer was produced for scientists. Many other forms of the computer were produced and in 1981 this firm marketed its first personal computer. Unfortunately, this world known and respected company, better known as IBM, is now like many other companies: in financial difficulty.",
+      "questionIds": ["pdf1_074", "pdf1_075", "pdf1_076"]
+    }
+  ],
+  "essayNotes": {
+    "source": "Debrebrehan_Self_Test_105_Questions.pdf (Page 16)",
+    "title": "Types of Essays",
+    "types": [
+      {
+        "name": "Expository Writing",
+        "purpose": "To explain, instruct, express a process, or give direction. Answers 'Why?' or 'How do we know?' using definition, process explanation, cause-effect, classification, or compare/contrast.",
+        "examples": [
+          "How to make coffee",
+          "How to adjust a plasma TV",
+          "How to do a science experiment"
+        ]
+      },
+      {
+        "name": "Descriptive Writing",
+        "purpose": "Drawing an imaginary picture in the reader's mind about how something, someone, or a scene looks, using 'picture making' words or descriptive adjectives (does not focus on explaining facts).",
+        "examples": [
+          "Our director resembles a cartoon drawing."
+        ]
+      },
+      {
+        "name": "Narrative Writing",
+        "purpose": "Showing order of events or sequencing happenings (real or imaginary) in logical time order using transitional words like after, then, first, next, and finally.",
+        "examples": [
+          "Journal writing about a journey from Ankober to Debrebrehan"
+        ]
+      },
+      {
+        "name": "Argumentative Writing",
+        "purpose": "Convincing or persuading readers to accept the writer's opinion using facts, examples, evidence, and modal verbs like should, ought to, and must.",
+        "examples": [
+          "An advertisement is a good example of persuasive writing."
+        ]
+      }
+    ]
+  }
+}

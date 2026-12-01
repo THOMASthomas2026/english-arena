@@ -1,0 +1,112 @@
+{
+  "sources": [
+    {
+      "id": "pdf1",
+      "filename": "Debrebrehan_Self_Test_105_Questions.pdf",
+      "title": "Debrebrehan University Temporary Boarding School Self-Test English Questions for Grade 12 Students",
+      "author": "Derese Getaneh",
+      "year": "2017/2025",
+      "pages": 16,
+      "timeAllowedMinutes": 105,
+      "sections": [
+        {
+          "section": "Section One: Grammar",
+          "pages": "1-3",
+          "questionRange": "1-37",
+          "questionCount": 37,
+          "appCategory": "Grammar"
+        },
+        {
+          "section": "Section Two: Vocabulary Completion",
+          "pages": "3-4",
+          "questionRange": "38-55",
+          "questionCount": 18,
+          "appCategory": "Vocabulary Completion"
+        },
+        {
+          "section": "Section Three: Substitution",
+          "pages": "4-5",
+          "questionRange": "56, 55 (dup), 57-67",
+          "questionCount": 13,
+          "appCategory": "Substitution"
+        },
+        {
+          "section": "Section Four: Passages",
+          "pages": "5-6",
+          "questionRange": "68-77 (Note: Q77 is a grammar agreement item following Passage 3)",
+          "questionCount": 10,
+          "appCategory": "Reading Comprehension"
+        },
+        {
+          "section": "Section Five: Paragraph Coherence",
+          "pages": "6-7",
+          "questionRange": "78-82",
+          "questionCount": 5,
+          "appCategory": "Paragraph Coherence"
+        },
+        {
+          "section": "Section Six: Communicative Activities",
+          "pages": "7-8",
+          "questionRange": "83-92",
+          "questionCount": 10,
+          "appCategory": "Communicative Activities"
+        },
+        {
+          "section": "Section Seven: Writing Questions",
+          "pages": "8-9",
+          "questionRange": "93-104",
+          "questionCount": 12,
+          "appCategory": "Writing"
+        },
+        {
+          "section": "Special Note (Grammar, SAT & Spoken English Reference)",
+          "pages": "9-16",
+          "topics": [
+            "Words Denoting Gender",
+            "Extreme Adjectives",
+            "Participle Adjectives",
+            "SAT Verbal Analogies & Sentence Completion",
+            "Spoken English (Conversational Practices, Directions, Telephoning)",
+            "Types of Essays (Expository, Descriptive, Narrative, Argumentative)"
+          ],
+          "appCategory": "Learning Lessons"
+        }
+      ]
+    },
+    {
+      "id": "pdf2",
+      "filename": "Bright_Academy_Grammar_Module_Grade_9_12.pdf",
+      "title": "GRAMMAR: A Module for Grade 9-12 Students",
+      "author": "Zeleke Beyene (Bright Academy)",
+      "pages": 190,
+      "chapters": [
+        { "tocNumber": 1, "title": "Tense", "pages": "3-28", "mappedCategory": "Tenses" },
+        { "tocNumber": 2, "title": "Participle Phrases", "pages": "28-33", "mappedCategory": "Sentence Structure" },
+        { "tocNumber": 3, "title": "Degrees of Comparison", "pages": "33-39", "mappedCategory": "Degrees of Comparison" },
+        { "tocNumber": 4, "title": "Conditional Sentences", "pages": "39-49", "mappedCategory": "Conditionals" },
+        { "tocNumber": 5, "title": "Modal Verbs and Their Function", "pages": "49-60", "mappedCategory": "Modal Verbs" },
+        { "tocNumber": 6, "title": "Passive Voice", "pages": "60-65", "mappedCategory": "Passive Voice" },
+        { "tocNumber": 7, "title": "Quantifiers", "pages": "65-73", "mappedCategory": "Quantifiers" },
+        { "tocNumber": 8, "title": "Cohesive Devices", "pages": "73-90", "mappedCategory": "Sentence Structure" },
+        { "tocNumber": 9, "title": "Direct and Reported Speech", "pages": "90-99", "mappedCategory": "Reported Speech" },
+        { "tocNumber": 10, "title": "Relative Clauses", "pages": "99-105", "mappedCategory": "Relative Clauses" },
+        { "tocNumber": 11, "title": "Gerunds and Infinitives", "pages": "105-113", "mappedCategory": "Gerunds and Infinitives" },
+        { "tocNumber": 12, "title": "Prepositions", "pages": "113-129", "mappedCategory": "Prepositions" },
+        { "tocNumber": 13, "title": "Indefinite Pronouns", "pages": "129-132", "mappedCategory": "Quantifiers" },
+        { "tocNumber": 14, "title": "Collocations", "pages": "132-136", "mappedCategory": "Collocations" },
+        { "tocNumber": 15, "title": "Too, Too Much, Too Many and Enough", "pages": "136-139", "mappedCategory": "Quantifiers" },
+        { "tocNumber": 16, "title": "Making Wishes", "pages": "139-142", "mappedCategory": "Conditionals" },
+        { "tocNumber": 17, "title": "Articles", "pages": "142-149", "mappedCategory": "Articles" },
+        { "tocNumber": 18, "title": "State Verbs", "pages": "149-150", "mappedCategory": "Tenses" },
+        { "tocNumber": 19, "title": "Affixes", "pages": "150-153", "mappedCategory": "Vocabulary" },
+        { "tocNumber": 20, "title": "Word Building", "pages": "153-154", "mappedCategory": "Vocabulary" },
+        { "tocNumber": 21, "title": "Participle Adjectives", "pages": "155-156", "mappedCategory": "Vocabulary" },
+        { "tocNumber": 22, "title": "Additions to Remarks", "pages": "156-158", "mappedCategory": "Sentence Structure" },
+        { "tocNumber": 23, "title": "Extreme Adjectives", "pages": "158-160", "mappedCategory": "Vocabulary" },
+        { "tocNumber": 24, "title": "Types of Questions", "pages": "160-180", "mappedCategory": "Sentence Structure" },
+        { "tocNumber": 25, "title": "Expressing Preferences", "pages": "180-185", "mappedCategory": "Gerunds and Infinitives" },
+        { "tocNumber": 26, "title": "Subject Verb Agreement (Concord)", "pages": "185-190", "mappedCategory": "Subject-Verb Agreement" }
+      ]
+    }
+  ]
+}
