@@ -119,6 +119,8 @@ window.EnglishArena.sound = (() => {
   function pickEnglishVoice() {
     const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
     return (
+      voices.find((v) => v.lang && v.lang.startsWith("en-US") && v.name && /natural|neural|samantha|aria|jenny/i.test(v.name)) ||
+      voices.find((v) => v.lang && v.lang.startsWith("en-GB") && v.name && /natural|neural/i.test(v.name)) ||
       voices.find((v) => v.lang && v.lang.startsWith("en-") && v.localService) ||
       voices.find((v) => v.lang && v.lang.startsWith("en")) ||
       null
@@ -134,7 +136,8 @@ window.EnglishArena.sound = (() => {
     chunks.forEach((chunk) => {
       const utterance = new SpeechSynthesisUtterance(chunk);
       utterance.lang = "en-US";
-      utterance.rate = 0.95;
+      utterance.rate = 0.91;
+      utterance.pitch = 1.02;
       if (voice) utterance.voice = voice;
       window.speechSynthesis.speak(utterance);
     });

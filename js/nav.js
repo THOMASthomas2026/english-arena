@@ -24,6 +24,8 @@ window.EnglishArena.nav = (() => {
       '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 4.9-9 4.9L3 6.9 12 2Z"/><path d="m3 12 9 4.9 9-4.9"/><path d="m3 17.1 9 4.9 9-4.9"/></svg>',
     reading:
       '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>',
+    conversation:
+      '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/><path d="M8 9h8"/><path d="M8 13h5"/></svg>',
     saved:
       '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>',
     bookmarkOutline:
@@ -59,7 +61,8 @@ window.EnglishArena.nav = (() => {
         { id: "dashboard", label: "Dashboard", href: "dashboard.html", icon: ICONS.dashboard },
         { id: "grammar", label: "Grammar Academy", href: "grammar.html", icon: ICONS.grammar },
         { id: "vocabulary", label: "Vocabulary", href: "vocabulary.html", icon: ICONS.vocabulary },
-        { id: "reading", label: "Reading", href: "reading.html", icon: ICONS.reading }
+        { id: "reading", label: "Reading", href: "reading.html", icon: ICONS.reading },
+        { id: "conversation", label: "Conversation", href: "conversation.html", icon: ICONS.conversation }
       ]
     },
     {

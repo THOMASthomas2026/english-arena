@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Arena — Conversation Practice</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body class="app-page">
+  <div class="arena-shell">
+    <header id="app-topbar"></header>
+
+    <section class="page-header conversation-hero">
+      <div class="page-header-copy">
+        <span class="badge">Spoken English · 210 Dialogues</span>
+        <h1>Conversation Practice</h1>
+        <p>Build natural, confident responses across greetings, daily life, study, work, opinions, travel, and future plans.</p>
+      </div>
+      <div class="hero-actions">
+        <button id="conversation-random-btn" type="button" class="btn btn-primary">Surprise Me</button>
+        <button id="conversation-reset-btn" type="button" class="btn btn-secondary">Reset Session</button>
+      </div>
+    </section>
+
+    <section class="surface-card conversation-toolbar">
+      <div id="conversation-category-filters" class="filter-bar conversation-category-filters"></div>
+      <label class="conversation-search">
+        <span>Search dialogues</span>
+        <input id="conversation-search" class="app-input" type="search" placeholder="Try “job interview” or “bus”">
+      </label>
+    </section>
+
+    <section class="surface-card conversation-card-shell">
+      <div id="conversation-meta" class="quiz-meta-row"></div>
+      <div class="progress-track quiz-progress-track">
+        <div id="conversation-progress" class="progress-fill"></div>
+      </div>
+      <div id="conversation-card-area"></div>
+    </section>
+  </div>
+
+  <script src="../js/storage.js" defer></script>
+  <script src="../js/sound.js" defer></script>
+  <script src="../js/nav.js" defer></script>
+  <script src="../js/conversation.js" defer></script>
+</body>
+</html>

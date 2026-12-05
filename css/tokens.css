@@ -1,15 +1,14 @@
 /* Design System Tokens for English Arena (Bright Study Light & Dark Modes) */
 :root,
 [data-theme="light"] {
-  /* Light Canvas & Surfaces (clean, encouraging, distraction-free study hierarchy) */
-  --bg-canvas: #f3f6fc;
-  --bg-canvas-deep: #eaf0fb;
-  --bg-sidebar: rgba(255, 255, 255, 0.96);
+  --bg-canvas: #f7f9fc;
+  --bg-canvas-deep: #eef3f8;
+  --bg-sidebar: #111a35;
   --bg-surface: #ffffff;
-  --surface-glass: rgba(255, 255, 255, 0.94);
-  --bg-surface-2: #f8fafc;
-  --bg-elevated: #eef3fa;
-  --bg-hover: #e5edf8;
+  --surface-glass: rgba(255, 255, 255, 0.88);
+  --bg-surface-2: #f7f9fc;
+  --bg-elevated: #eef3f8;
+  --bg-hover: #e8eef7;
 
   /* Hover Tint Surfaces */
   --hover-blue-bg: rgba(239, 246, 255, 0.96);
@@ -20,14 +19,20 @@
   --badge-unlocked-hover: #dbeafe;
 
   /* Brand & Accent Colors (Bright Study Royal Blue & Sky Identity) */
-  --primary: #2563eb;
-  --primary-hover: #1d4ed8;
-  --accent: #0284c7;
-  --accent-sky: #0ea5e9;
-  --accent-indigo: #4f46e5;
-  --accent-soft: rgba(14, 165, 233, 0.12);
-  --primary-soft: rgba(37, 99, 235, 0.1);
-  --primary-text: #1d4ed8;
+  --primary: #3659d9;
+  --primary-hover: #2947bd;
+  --accent: #087fa7;
+  --accent-sky: #10a8ce;
+  --accent-indigo: #6554c0;
+  --accent-soft: rgba(16, 168, 206, 0.11);
+  --primary-soft: rgba(49, 87, 213, 0.09);
+  --primary-text: #2447b8;
+  --color-blue: #3b63e6;
+  --color-violet: #7956d8;
+  --color-teal: #0f9f92;
+  --color-amber: #dc8b22;
+  --color-rose: #d95778;
+  --color-cyan: #10a8ce;
 
   /* Semantic Feedback Colors (WCAG AA+ on white/slate light surfaces) */
   --success: #16a34a;
@@ -52,17 +57,17 @@
   --text-muted: #64748b;
 
   /* Borders & Shadows */
-  --border-subtle: #e2e8f0;
-  --border-strong: #cbd5e1;
-  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
-  --shadow-card: 0 10px 26px rgba(15, 23, 42, 0.06), 0 2px 6px rgba(37, 99, 235, 0.04);
-  --shadow-card-hover: 0 16px 34px rgba(15, 23, 42, 0.1), 0 0 0 1px rgba(37, 99, 235, 0.24);
-  --shadow-modal: 0 24px 60px rgba(15, 23, 42, 0.24);
+  --border-subtle: #e7ecf3;
+  --border-strong: #d4dde8;
+  --shadow-sm: 0 2px 10px rgba(30, 55, 90, 0.055);
+  --shadow-card: 0 14px 38px rgba(30, 55, 90, 0.065), 0 2px 8px rgba(49, 87, 213, 0.03);
+  --shadow-card-hover: 0 20px 44px rgba(30, 55, 90, 0.12), 0 0 0 1px rgba(49, 87, 213, 0.18);
+  --shadow-modal: 0 28px 70px rgba(30, 55, 90, 0.22);
 
   /* Radii */
-  --radius-sm: 8px;
-  --radius-md: 12px;
-  --radius-lg: 16px;
+  --radius-sm: 9px;
+  --radius-md: 13px;
+  --radius-lg: 18px;
   --radius-pill: 999px;
 
   /* Spacing Scale */
@@ -75,7 +80,7 @@
   --space-8: 32px;
 
   /* Typography Scale */
-  --font-sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   --text-xs: 0.78rem;
   --text-sm: 0.875rem;
   --text-base: 1rem;
@@ -97,7 +102,7 @@
 [data-theme="dark"] {
   --bg-canvas: #0f1320;
   --bg-canvas-deep: #090d16;
-  --bg-sidebar: rgba(18, 24, 39, 0.94);
+  --bg-sidebar: #0b1228;
   --bg-surface: #161d2f;
   --surface-glass: rgba(22, 29, 47, 0.92);
   --bg-surface-2: #1d263d;
@@ -121,6 +126,12 @@
   --accent-soft: rgba(56, 189, 248, 0.16);
   --primary-soft: rgba(59, 130, 246, 0.18);
   --primary-text: #93c5fd;
+  --color-blue: #5d82ff;
+  --color-violet: #a287ff;
+  --color-teal: #43d5c1;
+  --color-amber: #ffc66d;
+  --color-rose: #ff829e;
+  --color-cyan: #5bd8f3;
 
   /* Semantic Feedback Colors (WCAG AA+ on dark navy/slate) */
   --success: #22c55e;

@@ -1,0 +1,2358 @@
+{
+  "title": "English Conversation Practice",
+  "source": "Pasted text #1",
+  "categories": [
+    {
+      "number": 1,
+      "name": "Essential Greetings, Introductions & Social Interactions",
+      "count": 40
+    },
+    {
+      "number": 2,
+      "name": "Daily Life, Personal Information & Routines",
+      "count": 30
+    },
+    {
+      "number": 3,
+      "name": "Practical Needs, Shopping & Navigation",
+      "count": 30
+    },
+    {
+      "number": 4,
+      "name": "Education & Classroom Interactions",
+      "count": 25
+    },
+    {
+      "number": 5,
+      "name": "Asking for Help, Clarification & Permission",
+      "count": 25
+    },
+    {
+      "number": 6,
+      "name": "Expressing Opinions, Emotions & Preferences",
+      "count": 15
+    },
+    {
+      "number": 7,
+      "name": "Professional & Job Interview Questions",
+      "count": 20
+    },
+    {
+      "number": 8,
+      "name": "Complex Conversations, Hypotheticals & Future Plans",
+      "count": 25
+    }
+  ],
+  "items": [
+    {
+      "id": "conversation_1_1",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 1,
+      "question": "What is your name?",
+      "answers": [
+        "My name is Bekalu",
+        "I am called Dagi."
+      ]
+    },
+    {
+      "id": "conversation_1_2",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 2,
+      "question": "How are you?",
+      "answers": [
+        "I am quite well, thank you",
+        "I am doing splendidly."
+      ]
+    },
+    {
+      "id": "conversation_1_3",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 3,
+      "question": "Where are you from?",
+      "answers": [
+        "I hail from Addis Ababa",
+        "I am originally from Bahir Dar."
+      ]
+    },
+    {
+      "id": "conversation_1_4",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 4,
+      "question": "How old are you?",
+      "answers": [
+        "I am twenty years of age",
+        "I am twenty-two years old."
+      ]
+    },
+    {
+      "id": "conversation_1_5",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 5,
+      "question": "What do you do?",
+      "answers": [
+        "I am a student",
+        "I am an educator."
+      ]
+    },
+    {
+      "id": "conversation_1_6",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 6,
+      "question": "Are you a student?",
+      "answers": [
+        "Yes, I am currently enrolled as a student",
+        "No, I am employed as a worker."
+      ]
+    },
+    {
+      "id": "conversation_1_7",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 7,
+      "question": "Can you speak English?",
+      "answers": [
+        "Yes, I am capable of speaking English",
+        "Yes, I speak it fluently."
+      ]
+    },
+    {
+      "id": "conversation_1_8",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 8,
+      "question": "How are you doing?",
+      "answers": [
+        "I am managing well",
+        "I am excelling."
+      ]
+    },
+    {
+      "id": "conversation_1_9",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 9,
+      "question": "How is everything going?",
+      "answers": [
+        "Everything is proceeding smoothly",
+        "All is going according to plan."
+      ]
+    },
+    {
+      "id": "conversation_1_10",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 10,
+      "question": "How was your day?",
+      "answers": [
+        "My day was rather hectic",
+        "My day was quite pleasant."
+      ]
+    },
+    {
+      "id": "conversation_1_11",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 11,
+      "question": "What's up?",
+      "answers": [
+        "Not much, simply unwinding",
+        "Nothing significant, just focusing on my studies."
+      ]
+    },
+    {
+      "id": "conversation_1_12",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 12,
+      "question": "What's new?",
+      "answers": [
+        "I have secured a new position",
+        "I recently purchased a new device."
+      ]
+    },
+    {
+      "id": "conversation_1_13",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 13,
+      "question": "How is your family?",
+      "answers": [
+        "My family is in good health",
+        "My family is doing exceptionally well."
+      ]
+    },
+    {
+      "id": "conversation_1_14",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 14,
+      "question": "Are you close to your family?",
+      "answers": [
+        "Yes, we share a very tight bond",
+        "Yes, we maintain a close relationship."
+      ]
+    },
+    {
+      "id": "conversation_1_15",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 15,
+      "question": "Do you trust your friends?",
+      "answers": [
+        "Yes, I have complete faith in them",
+        "Yes, my trust in them is absolute."
+      ]
+    },
+    {
+      "id": "conversation_1_16",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 16,
+      "question": "Who is your best friend?",
+      "answers": [
+        "Dagi holds the title of my best friend",
+        "Selam is my closest companion."
+      ]
+    },
+    {
+      "id": "conversation_1_17",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 17,
+      "question": "What is your favourite colour?",
+      "answers": [
+        "My preferred colour is blue",
+        "I am particularly fond of green."
+      ]
+    },
+    {
+      "id": "conversation_1_18",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 18,
+      "question": "What is your favourite food?",
+      "answers": [
+        "I have a strong preference for injera",
+        "Pasta is my dish of choice."
+      ]
+    },
+    {
+      "id": "conversation_1_19",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 19,
+      "question": "What is your hobby?",
+      "answers": [
+        "My primary hobby is reading",
+        "I derive great pleasure from singing."
+      ]
+    },
+    {
+      "id": "conversation_1_20",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 20,
+      "question": "Do you have any brothers?",
+      "answers": [
+        "Yes, I have one brother",
+        "No, I do not have any brothers."
+      ]
+    },
+    {
+      "id": "conversation_1_21",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 21,
+      "question": "Do you have any sisters?",
+      "answers": [
+        "Yes, I have two sisters",
+        "Yes, I have one sister."
+      ]
+    },
+    {
+      "id": "conversation_1_22",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 22,
+      "question": "What is your father's name?",
+      "answers": [
+        "His name is Tesfaye",
+        "His name is Alemu."
+      ]
+    },
+    {
+      "id": "conversation_1_23",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 23,
+      "question": "What is your mother's name?",
+      "answers": [
+        "Her name is Almaz",
+        "Her name is Tigist."
+      ]
+    },
+    {
+      "id": "conversation_1_24",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 24,
+      "question": "How many members are there in your family?",
+      "answers": [
+        "Our family consists of five members",
+        "There are four members in my family."
+      ]
+    },
+    {
+      "id": "conversation_1_25",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 25,
+      "question": "What do you want to eat?",
+      "answers": [
+        "I would like to have shiro",
+        "I am craving tibs."
+      ]
+    },
+    {
+      "id": "conversation_1_26",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 26,
+      "question": "What do you want to buy?",
+      "answers": [
+        "I intend to purchase a phone",
+        "I am looking to buy a book."
+      ]
+    },
+    {
+      "id": "conversation_1_27",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 27,
+      "question": "What do you think about it?",
+      "answers": [
+        "I believe it is a sound idea",
+        "I have reservations about it."
+      ]
+    },
+    {
+      "id": "conversation_1_28",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 28,
+      "question": "Do you want to come with me?",
+      "answers": [
+        "I would be delighted to accompany you",
+        "Unfortunately, I am otherwise engaged."
+      ]
+    },
+    {
+      "id": "conversation_1_29",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 29,
+      "question": "Would you like to join us?",
+      "answers": [
+        "I would be honored to join you",
+        "I must respectfully decline."
+      ]
+    },
+    {
+      "id": "conversation_1_30",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 30,
+      "question": "Would you like to have some tea?",
+      "answers": [
+        "Tea would be lovely",
+        "I would prefer coffee, if possible."
+      ]
+    },
+    {
+      "id": "conversation_1_31",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 31,
+      "question": "Would you like something to eat?",
+      "answers": [
+        "I am not particularly hungry, thank you",
+        "Yes, that would be appreciated."
+      ]
+    },
+    {
+      "id": "conversation_1_32",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 32,
+      "question": "Would you like to sit down?",
+      "answers": [
+        "Yes, thank you for the offer",
+        "I am comfortable standing, but thank you."
+      ]
+    },
+    {
+      "id": "conversation_1_33",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 33,
+      "question": "Are you free today?",
+      "answers": [
+        "I have some availability today",
+        "My schedule is quite full today."
+      ]
+    },
+    {
+      "id": "conversation_1_34",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 34,
+      "question": "Are you busy right now?",
+      "answers": [
+        "I am somewhat occupied at the moment",
+        "I am currently at leisure."
+      ]
+    },
+    {
+      "id": "conversation_1_35",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 35,
+      "question": "Do you have a minute?",
+      "answers": [
+        "I can spare a moment",
+        "I am in a bit of a rush right now."
+      ]
+    },
+    {
+      "id": "conversation_1_36",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 36,
+      "question": "Do you have any plans?",
+      "answers": [
+        "I have no fixed plans",
+        "I have several commitments."
+      ]
+    },
+    {
+      "id": "conversation_1_37",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 37,
+      "question": "Have you heard the news?",
+      "answers": [
+        "I was informed this morning",
+        "I have not yet been briefed."
+      ]
+    },
+    {
+      "id": "conversation_1_38",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 38,
+      "question": "Do you understand what I mean?",
+      "answers": [
+        "I comprehend your point entirely",
+        "I require further clarification."
+      ]
+    },
+    {
+      "id": "conversation_1_39",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 39,
+      "question": "Do you agree with me?",
+      "answers": [
+        "I am in complete agreement",
+        "I must respectfully disagree."
+      ]
+    },
+    {
+      "id": "conversation_1_40",
+      "categoryNum": 1,
+      "category": "Essential Greetings, Introductions & Social Interactions",
+      "number": 40,
+      "question": "How do you feel?",
+      "answers": [
+        "I am in high spirits",
+        "I am feeling somewhat fatigued."
+      ]
+    },
+    {
+      "id": "conversation_2_1",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 1,
+      "question": "Where do you study?",
+      "answers": [
+        "I am enrolled at Addis Ababa University",
+        "I attend a local college."
+      ]
+    },
+    {
+      "id": "conversation_2_2",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 2,
+      "question": "What is your favourite subject?",
+      "answers": [
+        "English is my preferred subject",
+        "Mathematics is my favourite."
+      ]
+    },
+    {
+      "id": "conversation_2_3",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 3,
+      "question": "Why do you like English?",
+      "answers": [
+        "I find it highly practical",
+        "I appreciate its simplicity."
+      ]
+    },
+    {
+      "id": "conversation_2_4",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 4,
+      "question": "What is your favourite fruit?",
+      "answers": [
+        "Mangoes are my favourite",
+        "I am fond of bananas."
+      ]
+    },
+    {
+      "id": "conversation_2_5",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 5,
+      "question": "What is your favourite animal?",
+      "answers": [
+        "I admire horses",
+        "Cats are my preferred animal."
+      ]
+    },
+    {
+      "id": "conversation_2_6",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 6,
+      "question": "What is your favourite game?",
+      "answers": [
+        "Football is my favourite game",
+        "I enjoy playing chess."
+      ]
+    },
+    {
+      "id": "conversation_2_7",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 7,
+      "question": "What is your favourite sport?",
+      "answers": [
+        "Running is my sport of choice",
+        "I prefer swimming."
+      ]
+    },
+    {
+      "id": "conversation_2_8",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 8,
+      "question": "What do you like to do?",
+      "answers": [
+        "I enjoy listening to music",
+        "I like to watch films."
+      ]
+    },
+    {
+      "id": "conversation_2_9",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 9,
+      "question": "What do you dislike?",
+      "answers": [
+        "I have a strong aversion to tardiness",
+        "I dislike excessive noise."
+      ]
+    },
+    {
+      "id": "conversation_2_10",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 10,
+      "question": "What makes you happy?",
+      "answers": [
+        "Time with my family brings me joy",
+        "A good meal makes me happy."
+      ]
+    },
+    {
+      "id": "conversation_2_11",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 11,
+      "question": "What makes you sad?",
+      "answers": [
+        "Negative news disheartens me",
+        "Gloomy weather makes me sad."
+      ]
+    },
+    {
+      "id": "conversation_2_12",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 12,
+      "question": "What time do you wake up?",
+      "answers": [
+        "I rise at 6 AM",
+        "I wake up at 7 AM."
+      ]
+    },
+    {
+      "id": "conversation_2_13",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 13,
+      "question": "What time do you go to bed?",
+      "answers": [
+        "I retire at 10 PM",
+        "I go to bed at 11 PM."
+      ]
+    },
+    {
+      "id": "conversation_2_14",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 14,
+      "question": "When do you take breakfast?",
+      "answers": [
+        "I have breakfast at 7 AM",
+        "I eat breakfast at 8 AM."
+      ]
+    },
+    {
+      "id": "conversation_2_15",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 15,
+      "question": "When do you take lunch?",
+      "answers": [
+        "I dine at noon",
+        "I take lunch at 1 PM."
+      ]
+    },
+    {
+      "id": "conversation_2_16",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 16,
+      "question": "When do you take dinner?",
+      "answers": [
+        "I have dinner at 7 PM",
+        "I eat dinner at 8 PM."
+      ]
+    },
+    {
+      "id": "conversation_2_17",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 17,
+      "question": "How do you spend your day?",
+      "answers": [
+        "I divide my time between studies and work",
+        "I work and then relax."
+      ]
+    },
+    {
+      "id": "conversation_2_18",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 18,
+      "question": "What do you do in your free time?",
+      "answers": [
+        "I engage in reading",
+        "I play games."
+      ]
+    },
+    {
+      "id": "conversation_2_19",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 19,
+      "question": "Where do you live?",
+      "answers": [
+        "I reside in Bole",
+        "I live in Piassa."
+      ]
+    },
+    {
+      "id": "conversation_2_20",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 20,
+      "question": "What is your address?",
+      "answers": [
+        "My address is 123 Main Street",
+        "I reside at 45 Church Road."
+      ]
+    },
+    {
+      "id": "conversation_2_21",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 21,
+      "question": "How many languages do you speak?",
+      "answers": [
+        "I am fluent in three languages",
+        "I speak two languages."
+      ]
+    },
+    {
+      "id": "conversation_2_22",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 22,
+      "question": "What do you want to become?",
+      "answers": [
+        "I aspire to become a doctor",
+        "I aim to be a pilot."
+      ]
+    },
+    {
+      "id": "conversation_2_23",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 23,
+      "question": "What do you want to learn?",
+      "answers": [
+        "I wish to learn French",
+        "I am interested in learning coding."
+      ]
+    },
+    {
+      "id": "conversation_2_24",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 24,
+      "question": "Where are you going?",
+      "answers": [
+        "I am heading to the market",
+        "I am on my way to the library."
+      ]
+    },
+    {
+      "id": "conversation_2_25",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 25,
+      "question": "Where are you coming from?",
+      "answers": [
+        "I am returning from school",
+        "I am coming from work."
+      ]
+    },
+    {
+      "id": "conversation_2_26",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 26,
+      "question": "When will you come?",
+      "answers": [
+        "I will arrive tomorrow",
+        "I will be there at 5 PM."
+      ]
+    },
+    {
+      "id": "conversation_2_27",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 27,
+      "question": "When will you leave?",
+      "answers": [
+        "I will depart at 6 PM",
+        "I will leave on Friday."
+      ]
+    },
+    {
+      "id": "conversation_2_28",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 28,
+      "question": "When is your birthday?",
+      "answers": [
+        "My birthday is in May",
+        "It falls in January."
+      ]
+    },
+    {
+      "id": "conversation_2_29",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 29,
+      "question": "What are your plans for today?",
+      "answers": [
+        "I intend to go to the market",
+        "I plan to remain at home."
+      ]
+    },
+    {
+      "id": "conversation_2_30",
+      "categoryNum": 2,
+      "category": "Daily Life, Personal Information & Routines",
+      "number": 30,
+      "question": "What are your plans for tomorrow?",
+      "answers": [
+        "I plan to study for the entire day",
+        "I intend to visit my family."
+      ]
+    },
+    {
+      "id": "conversation_3_1",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 1,
+      "question": "How much does it cost?",
+      "answers": [
+        "The price is 100 birr",
+        "It costs 50 birr."
+      ]
+    },
+    {
+      "id": "conversation_3_2",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 2,
+      "question": "How much is this?",
+      "answers": [
+        "This item is 50 birr",
+        "It is priced at 100 birr."
+      ]
+    },
+    {
+      "id": "conversation_3_3",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 3,
+      "question": "How much is that shirt?",
+      "answers": [
+        "That shirt is 300 birr",
+        "It is priced at 450 birr."
+      ]
+    },
+    {
+      "id": "conversation_3_4",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 4,
+      "question": "What is the price of this bag?",
+      "answers": [
+        "The bag costs 400 birr",
+        "The price is 800 birr."
+      ]
+    },
+    {
+      "id": "conversation_3_5",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 5,
+      "question": "Do you have a cheaper one?",
+      "answers": [
+        "We have a more affordable option",
+        "That is our most economical item."
+      ]
+    },
+    {
+      "id": "conversation_3_6",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 6,
+      "question": "Do you have another colour?",
+      "answers": [
+        "We have it in blue",
+        "Only this colour is in stock."
+      ]
+    },
+    {
+      "id": "conversation_3_7",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 7,
+      "question": "Do you have a larger size?",
+      "answers": [
+        "A larger size is available",
+        "That is the largest size we carry."
+      ]
+    },
+    {
+      "id": "conversation_3_8",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 8,
+      "question": "Can I try this on?",
+      "answers": [
+        "The fitting room is available",
+        "We do not permit trying on items."
+      ]
+    },
+    {
+      "id": "conversation_3_9",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 9,
+      "question": "Can I pay by card?",
+      "answers": [
+        "We accept card payments",
+        "We only accept cash."
+      ]
+    },
+    {
+      "id": "conversation_3_10",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 10,
+      "question": "Can I get a discount?",
+      "answers": [
+        "We can offer a 10% reduction",
+        "The price is fixed."
+      ]
+    },
+    {
+      "id": "conversation_3_11",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 11,
+      "question": "Is this on sale?",
+      "answers": [
+        "Yes, it is discounted",
+        "No, it is sold at full price."
+      ]
+    },
+    {
+      "id": "conversation_3_12",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 12,
+      "question": "Where can I find a taxi?",
+      "answers": [
+        "Taxis are available outside",
+        "You can find one at the taxi stand."
+      ]
+    },
+    {
+      "id": "conversation_3_13",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 13,
+      "question": "Which bus goes to the city centre?",
+      "answers": [
+        "The number 5 bus goes there",
+        "You should take the number 10 bus."
+      ]
+    },
+    {
+      "id": "conversation_3_14",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 14,
+      "question": "What time does the bus leave?",
+      "answers": [
+        "It departs at 3 PM",
+        "It leaves at 4 PM."
+      ]
+    },
+    {
+      "id": "conversation_3_15",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 15,
+      "question": "How much is the ticket?",
+      "answers": [
+        "The fare is 200 birr",
+        "The ticket costs 100 birr."
+      ]
+    },
+    {
+      "id": "conversation_3_16",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 16,
+      "question": "Where is the nearest hospital?",
+      "answers": [
+        "It is down this street",
+        "You will find it on the left."
+      ]
+    },
+    {
+      "id": "conversation_3_17",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 17,
+      "question": "Where is the bus stop?",
+      "answers": [
+        "The bus stop is over there",
+        "It is located near the school."
+      ]
+    },
+    {
+      "id": "conversation_3_18",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 18,
+      "question": "How can I get to the station?",
+      "answers": [
+        "Proceed straight and turn left",
+        "Take the number 5 bus."
+      ]
+    },
+    {
+      "id": "conversation_3_19",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 19,
+      "question": "How far is the airport?",
+      "answers": [
+        "It is 15 kilometers away",
+        "It is approximately 30 kilometers from here."
+      ]
+    },
+    {
+      "id": "conversation_3_20",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 20,
+      "question": "Is there a hotel nearby?",
+      "answers": [
+        "There is one around the corner",
+        "The nearest hotel is quite far."
+      ]
+    },
+    {
+      "id": "conversation_3_21",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 21,
+      "question": "What is the weather like today?",
+      "answers": [
+        "It is sunny today",
+        "The weather is cloudy."
+      ]
+    },
+    {
+      "id": "conversation_3_22",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 22,
+      "question": "Is it going to rain today?",
+      "answers": [
+        "The forecast predicts rain",
+        "It is expected to remain dry."
+      ]
+    },
+    {
+      "id": "conversation_3_23",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 23,
+      "question": "What should I wear today?",
+      "answers": [
+        "Light clothing is advisable",
+        "You should wear warm clothes."
+      ]
+    },
+    {
+      "id": "conversation_3_24",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 24,
+      "question": "Do I need an umbrella?",
+      "answers": [
+        "Yes, you should take one",
+        "An umbrella is unnecessary."
+      ]
+    },
+    {
+      "id": "conversation_3_25",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 25,
+      "question": "How can I reach there?",
+      "answers": [
+        "Taking a taxi is the best option",
+        "You can walk there."
+      ]
+    },
+    {
+      "id": "conversation_3_26",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 26,
+      "question": "Where can I get it?",
+      "answers": [
+        "You can purchase it at the shop",
+        "It is available at the market."
+      ]
+    },
+    {
+      "id": "conversation_3_27",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 27,
+      "question": "What is the problem?",
+      "answers": [
+        "The issue is the traffic",
+        "The problem is a lack of funds."
+      ]
+    },
+    {
+      "id": "conversation_3_28",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 28,
+      "question": "How much money do you have?",
+      "answers": [
+        "I have 50 birr",
+        "I have 200 birr."
+      ]
+    },
+    {
+      "id": "conversation_3_29",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 29,
+      "question": "How much time do we have?",
+      "answers": [
+        "We have one hour",
+        "We only have ten minutes."
+      ]
+    },
+    {
+      "id": "conversation_3_30",
+      "categoryNum": 3,
+      "category": "Practical Needs, Shopping & Navigation",
+      "number": 30,
+      "question": "What is the fastest way to get there?",
+      "answers": [
+        "A taxi is the fastest option",
+        "The train is the quickest route."
+      ]
+    },
+    {
+      "id": "conversation_4_1",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 1,
+      "question": "May I ask you a question?",
+      "answers": [
+        "Please, go ahead",
+        "Yes, what is your query?"
+      ]
+    },
+    {
+      "id": "conversation_4_2",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 2,
+      "question": "May I sit here?",
+      "answers": [
+        "The seat is unoccupied",
+        "Yes, please take a seat."
+      ]
+    },
+    {
+      "id": "conversation_4_3",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 3,
+      "question": "Can you explain this lesson?",
+      "answers": [
+        "I will clarify it for you",
+        "Yes, please pay close attention."
+      ]
+    },
+    {
+      "id": "conversation_4_4",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 4,
+      "question": "Can you repeat the question?",
+      "answers": [
+        "I will reiterate the question",
+        "Yes, here it is once more."
+      ]
+    },
+    {
+      "id": "conversation_4_5",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 5,
+      "question": "Can you speak more slowly?",
+      "answers": [
+        "I will moderate my pace",
+        "Yes, my apologies for speaking quickly."
+      ]
+    },
+    {
+      "id": "conversation_4_6",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 6,
+      "question": "Can you write it on the board?",
+      "answers": [
+        "I will write it on the board",
+        "Yes, please provide a marker."
+      ]
+    },
+    {
+      "id": "conversation_4_7",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 7,
+      "question": "Can you help me with this exercise?",
+      "answers": [
+        "I am happy to assist you",
+        "Yes, let me review it."
+      ]
+    },
+    {
+      "id": "conversation_4_8",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 8,
+      "question": "Can you check my answer?",
+      "answers": [
+        "Your answer is indeed correct",
+        "Yes, it appears to be correct."
+      ]
+    },
+    {
+      "id": "conversation_4_9",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 9,
+      "question": "What is the meaning of this word?",
+      "answers": [
+        "It signifies \"love\"",
+        "It is defined as \"peace.\""
+      ]
+    },
+    {
+      "id": "conversation_4_10",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 10,
+      "question": "What is the opposite of this word?",
+      "answers": [
+        "The antonym is \"hate\"",
+        "Its opposite is \"sad.\""
+      ]
+    },
+    {
+      "id": "conversation_4_11",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 11,
+      "question": "How do you pronounce this word?",
+      "answers": [
+        "It is pronounced \"beautiful\"",
+        "It is pronounced \"comfortable.\""
+      ]
+    },
+    {
+      "id": "conversation_4_12",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 12,
+      "question": "Which chapter are we studying today?",
+      "answers": [
+        "We are covering chapter five",
+        "We are studying chapter two."
+      ]
+    },
+    {
+      "id": "conversation_4_13",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 13,
+      "question": "Which page should I read?",
+      "answers": [
+        "Please read page 20",
+        "You should read page 15."
+      ]
+    },
+    {
+      "id": "conversation_4_14",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 14,
+      "question": "Is this answer correct?",
+      "answers": [
+        "Yes, that is correct",
+        "No, it is incorrect."
+      ]
+    },
+    {
+      "id": "conversation_4_15",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 15,
+      "question": "Have you completed your homework?",
+      "answers": [
+        "I have finished it",
+        "No, I have not completed it yet."
+      ]
+    },
+    {
+      "id": "conversation_4_16",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 16,
+      "question": "When will the exam begin?",
+      "answers": [
+        "The exam starts at 9 AM",
+        "It will commence at 10 AM."
+      ]
+    },
+    {
+      "id": "conversation_4_17",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 17,
+      "question": "When should I submit my assignment?",
+      "answers": [
+        "Submission is due on Friday",
+        "You should submit it tomorrow."
+      ]
+    },
+    {
+      "id": "conversation_4_18",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 18,
+      "question": "What is today's homework?",
+      "answers": [
+        "The assignment is to read page 10",
+        "You must write an essay."
+      ]
+    },
+    {
+      "id": "conversation_4_19",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 19,
+      "question": "Why is this answer wrong?",
+      "answers": [
+        "It is incorrect due to a calculation error",
+        "It is grammatically flawed."
+      ]
+    },
+    {
+      "id": "conversation_4_20",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 20,
+      "question": "Who will answer this question?",
+      "answers": [
+        "Dagi will provide the answer",
+        "I will answer it."
+      ]
+    },
+    {
+      "id": "conversation_4_21",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 21,
+      "question": "What did the teacher explain?",
+      "answers": [
+        "The teacher clarified the new lesson",
+        "The teacher explained the homework."
+      ]
+    },
+    {
+      "id": "conversation_4_22",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 22,
+      "question": "Can I answer this question?",
+      "answers": [
+        "Please proceed with your answer",
+        "Allow someone else to attempt it."
+      ]
+    },
+    {
+      "id": "conversation_4_23",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 23,
+      "question": "Did I understand the lesson?",
+      "answers": [
+        "You have grasped it well",
+        "You need to review the material."
+      ]
+    },
+    {
+      "id": "conversation_4_24",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 24,
+      "question": "Have you learned this lesson?",
+      "answers": [
+        "I learned it yesterday",
+        "No, I have not yet mastered it."
+      ]
+    },
+    {
+      "id": "conversation_4_25",
+      "categoryNum": 4,
+      "category": "Education & Classroom Interactions",
+      "number": 25,
+      "question": "How can I improve my English?",
+      "answers": [
+        "Daily practice is essential",
+        "You should read more books."
+      ]
+    },
+    {
+      "id": "conversation_5_1",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 1,
+      "question": "How can I help you?",
+      "answers": [
+        "You could help me carry this",
+        "You can assist me with cleaning."
+      ]
+    },
+    {
+      "id": "conversation_5_2",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 2,
+      "question": "May I come in?",
+      "answers": [
+        "You may enter",
+        "Yes, please come in."
+      ]
+    },
+    {
+      "id": "conversation_5_3",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 3,
+      "question": "May I go out?",
+      "answers": [
+        "You may, but return promptly",
+        "Yes, you are excused."
+      ]
+    },
+    {
+      "id": "conversation_5_4",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 4,
+      "question": "May I drink some water?",
+      "answers": [
+        "Water is in the refrigerator",
+        "Please help yourself."
+      ]
+    },
+    {
+      "id": "conversation_5_5",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 5,
+      "question": "May I borrow your pen?",
+      "answers": [
+        "Here is a pen",
+        "Yes, but please return it."
+      ]
+    },
+    {
+      "id": "conversation_5_6",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 6,
+      "question": "May I use your notebook?",
+      "answers": [
+        "Yes, but please return it",
+        "It is on the desk."
+      ]
+    },
+    {
+      "id": "conversation_5_7",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 7,
+      "question": "May I open the window?",
+      "answers": [
+        "It is quite warm in here",
+        "Yes, go ahead."
+      ]
+    },
+    {
+      "id": "conversation_5_8",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 8,
+      "question": "May I close the door?",
+      "answers": [
+        "Please do",
+        "Yes, it is rather cold."
+      ]
+    },
+    {
+      "id": "conversation_5_9",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 9,
+      "question": "May I go to the washroom?",
+      "answers": [
+        "It is down the hall",
+        "Yes, you may."
+      ]
+    },
+    {
+      "id": "conversation_5_10",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 10,
+      "question": "Could you please help me?",
+      "answers": [
+        "I would be glad to help",
+        "I apologize, but I am unable right now."
+      ]
+    },
+    {
+      "id": "conversation_5_11",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 11,
+      "question": "Could you please tell me the way?",
+      "answers": [
+        "Proceed straight ahead",
+        "I am sorry, I do not know."
+      ]
+    },
+    {
+      "id": "conversation_5_12",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 12,
+      "question": "Could you please repeat that?",
+      "answers": [
+        "I will repeat it",
+        "Please listen more carefully."
+      ]
+    },
+    {
+      "id": "conversation_5_13",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 13,
+      "question": "Could you please speak louder?",
+      "answers": [
+        "I will raise my voice",
+        "This is my normal speaking volume."
+      ]
+    },
+    {
+      "id": "conversation_5_14",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 14,
+      "question": "Can we talk for a while?",
+      "answers": [
+        "We can converse briefly",
+        "I am afraid I am busy."
+      ]
+    },
+    {
+      "id": "conversation_5_15",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 15,
+      "question": "Can I talk to you privately?",
+      "answers": [
+        "Let us step outside",
+        "We can speak here."
+      ]
+    },
+    {
+      "id": "conversation_5_16",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 16,
+      "question": "Can I ask you something?",
+      "answers": [
+        "What is your question?",
+        "Not at this moment, please."
+      ]
+    },
+    {
+      "id": "conversation_5_17",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 17,
+      "question": "Can I share my opinion?",
+      "answers": [
+        "Please share your thoughts",
+        "We do not have time for that."
+      ]
+    },
+    {
+      "id": "conversation_5_18",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 18,
+      "question": "What is your point?",
+      "answers": [
+        "My argument is that we need more time",
+        "My point is that we should halt."
+      ]
+    },
+    {
+      "id": "conversation_5_19",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 19,
+      "question": "What do you mean by that?",
+      "answers": [
+        "I mean we should attempt it again",
+        "I mean we should abandon the plan."
+      ]
+    },
+    {
+      "id": "conversation_5_20",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 20,
+      "question": "What are you trying to say?",
+      "answers": [
+        "I am expressing my disagreement",
+        "I am expressing my agreement."
+      ]
+    },
+    {
+      "id": "conversation_5_21",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 21,
+      "question": "Could you clarify your point?",
+      "answers": [
+        "My point concerns the deadline",
+        "I am referring to the budget."
+      ]
+    },
+    {
+      "id": "conversation_5_22",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 22,
+      "question": "Could you elaborate on that?",
+      "answers": [
+        "I will explain in detail",
+        "Let me provide an example."
+      ]
+    },
+    {
+      "id": "conversation_5_23",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 23,
+      "question": "Could you provide more details?",
+      "answers": [
+        "I will send you a report",
+        "I can provide the figures."
+      ]
+    },
+    {
+      "id": "conversation_5_24",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 24,
+      "question": "Can you show me on the map?",
+      "answers": [
+        "Let me indicate it for you",
+        "I do not have a map."
+      ]
+    },
+    {
+      "id": "conversation_5_25",
+      "categoryNum": 5,
+      "category": "Asking for Help, Clarification & Permission",
+      "number": 25,
+      "question": "Could you drop me here?",
+      "answers": [
+        "I will stop here",
+        "I am unable to stop here."
+      ]
+    },
+    {
+      "id": "conversation_6_1",
+      "categoryNum": 6,
+      "category": "Expressing Opinions, Emotions & Preferences",
+      "number": 1,
+      "question": "What do you think about this idea?",
+      "answers": [
+        "I believe it is a viable plan",
+        "I think it is unlikely to succeed."
+      ]
+    },
+    {
+      "id": "conversation_6_2",
+      "categoryNum": 6,
+      "category": "Expressing Opinions, Emotions & Preferences",
+      "number": 2,
+      "question": "What do you think of me?",
+      "answers": [
+        "I regard you highly",
+        "I find you quite amusing."
+      ]
+    },
+    {
+      "id": "conversation_6_3",
+      "categoryNum": 6,
+      "category": "Expressing Opinions, Emotions & Preferences",
+      "number": 3,
+      "question": "What is your opinion?",
+      "answers": [
+        "I advocate for waiting",
+        "I believe we should proceed."
+      ]
+    },
+    {
+      "id": "conversation_6_4",
+      "categoryNum": 6,
+      "category": "Expressing Opinions, Emotions & Preferences",
+      "number": 4,
+      "question": "What are you worried about?",
+      "answers": [
+        "I am concerned about my grades",
+        "I am anxious about the weather."
+      ]
+    },
+    {
+      "id": "conversation_6_5",
+      "categoryNum": 6,
+      "category": "Expressing Opinions, Emotions & Preferences",
+      "number": 5,
+      "question": "What are you afraid of?",
+      "answers": [
+        "I have a fear of heights",
+        "I am afraid of snakes."
+      ]
+    },
+    {
+      "id": "conversation_6_6",
+      "categoryNum": 6,
+      "category": "Expressing Opinions, Emotions & Preferences",
+      "number": 6,
+      "question": "What are you interested in?",
+      "answers": [
+        "I am fascinated by history",
+        "I have an interest in art."
+      ]
+    },
+    {
+      "id": "conversation_6_7",
+      "categoryNum": 6,
+      "category": "Expressing Opinions, Emotions & Preferences",
+      "number": 7,
+      "question": "Why are you crying?",
+      "answers": [
+        "I am upset because I lost my wallet",
+        "I am feeling sad."
+      ]
+    },
+    {
+      "id": "conversation_6_8",
+      "categoryNum": 6,
+      "category": "Expressing Opinions, Emotions & Preferences",
+      "number": 8,
+      "question": "Why are you laughing?",
+      "answers": [
+        "I am amused by a joke",
+        "I find this video hilarious."
+      ]
+    },
+    {
+      "id": "conversation_6_9",
+      "categoryNum": 6,
+      "category": "Expressing Opinions, Emotions & Preferences",
+      "number": 9,
+      "question": "Why are you so quiet?",
+      "answers": [
+        "I am exhausted",
+        "I am deep in thought."
+      ]
+    },
+    {
+      "id": "conversation_6_10",
+      "categoryNum": 6,
+      "category": "Expressing Opinions, Emotions & Preferences",
+      "number": 10,
+      "question": "What do you want to drink?",
+      "answers": [
+        "I would like water",
+        "I would prefer tea."
+      ]
+    },
+    {
+      "id": "conversation_6_11",
+      "categoryNum": 6,
+      "category": "Expressing Opinions, Emotions & Preferences",
+      "number": 11,
+      "question": "Have you ever been there?",
+      "answers": [
+        "I have visited once",
+        "I have never been there."
+      ]
+    },
+    {
+      "id": "conversation_6_12",
+      "categoryNum": 6,
+      "category": "Expressing Opinions, Emotions & Preferences",
+      "number": 12,
+      "question": "Have you ever tried this?",
+      "answers": [
+        "I have never tried it",
+        "I have tried it before."
+      ]
+    },
+    {
+      "id": "conversation_6_13",
+      "categoryNum": 6,
+      "category": "Expressing Opinions, Emotions & Preferences",
+      "number": 13,
+      "question": "Have you ever travelled abroad?",
+      "answers": [
+        "I have travelled to Kenya",
+        "I have never travelled internationally."
+      ]
+    },
+    {
+      "id": "conversation_6_14",
+      "categoryNum": 6,
+      "category": "Expressing Opinions, Emotions & Preferences",
+      "number": 14,
+      "question": "What would you do in this situation?",
+      "answers": [
+        "I would seek assistance",
+        "I would manage it independently."
+      ]
+    },
+    {
+      "id": "conversation_6_15",
+      "categoryNum": 6,
+      "category": "Expressing Opinions, Emotions & Preferences",
+      "number": 15,
+      "question": "What would happen if we failed?",
+      "answers": [
+        "We would learn from the experience",
+        "We would need to change our strategy."
+      ]
+    },
+    {
+      "id": "conversation_7_1",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 1,
+      "question": "Can you introduce yourself?",
+      "answers": [
+        "I am Bekalu, a student",
+        "I am Bekalu, an educator."
+      ]
+    },
+    {
+      "id": "conversation_7_2",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 2,
+      "question": "Could you tell me about yourself?",
+      "answers": [
+        "I am Bekalu, currently employed at a company",
+        "I am a student here."
+      ]
+    },
+    {
+      "id": "conversation_7_3",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 3,
+      "question": "What are your qualifications?",
+      "answers": [
+        "I hold a degree in accounting",
+        "I possess a diploma in IT."
+      ]
+    },
+    {
+      "id": "conversation_7_4",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 4,
+      "question": "What is your educational background?",
+      "answers": [
+        "I graduated from Addis Ababa University",
+        "I completed my high school education."
+      ]
+    },
+    {
+      "id": "conversation_7_5",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 5,
+      "question": "What is your work experience?",
+      "answers": [
+        "I have three years of sales experience",
+        "I bring five years of experience."
+      ]
+    },
+    {
+      "id": "conversation_7_6",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 6,
+      "question": "Why are you looking for a job?",
+      "answers": [
+        "I am seeking a new challenge",
+        "I need to support my family."
+      ]
+    },
+    {
+      "id": "conversation_7_7",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 7,
+      "question": "Why do you want to join our company?",
+      "answers": [
+        "I admire your company's work",
+        "I see opportunities for growth here."
+      ]
+    },
+    {
+      "id": "conversation_7_8",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 8,
+      "question": "What are your strengths?",
+      "answers": [
+        "I am diligent and dependable",
+        "I collaborate well with others."
+      ]
+    },
+    {
+      "id": "conversation_7_9",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 9,
+      "question": "What are your weaknesses?",
+      "answers": [
+        "I sometimes overcommit",
+        "I am improving my time management."
+      ]
+    },
+    {
+      "id": "conversation_7_10",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 10,
+      "question": "What are your career goals?",
+      "answers": [
+        "I aspire to a management role",
+        "I aim to launch my own business."
+      ]
+    },
+    {
+      "id": "conversation_7_11",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 11,
+      "question": "What is your biggest achievement?",
+      "answers": [
+        "Earning my degree is my greatest achievement",
+        "Securing this position is my proudest moment."
+      ]
+    },
+    {
+      "id": "conversation_7_12",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 12,
+      "question": "What motivates you?",
+      "answers": [
+        "My family is my motivation",
+        "I am driven by success."
+      ]
+    },
+    {
+      "id": "conversation_7_13",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 13,
+      "question": "How do you handle pressure?",
+      "answers": [
+        "I remain calm and prioritize",
+        "I focus and breathe deeply."
+      ]
+    },
+    {
+      "id": "conversation_7_14",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 14,
+      "question": "How do you work in a team?",
+      "answers": [
+        "I communicate effectively",
+        "I value everyone's input."
+      ]
+    },
+    {
+      "id": "conversation_7_15",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 15,
+      "question": "What salary do you expect?",
+      "answers": [
+        "I expect a salary commensurate with my skills",
+        "I am open to negotiation."
+      ]
+    },
+    {
+      "id": "conversation_7_16",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 16,
+      "question": "When can you join?",
+      "answers": [
+        "I can start next Monday",
+        "I am available immediately."
+      ]
+    },
+    {
+      "id": "conversation_7_17",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 17,
+      "question": "Are you willing to work overtime?",
+      "answers": [
+        "I am willing when necessary",
+        "I prefer standard hours."
+      ]
+    },
+    {
+      "id": "conversation_7_18",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 18,
+      "question": "What are the working hours?",
+      "answers": [
+        "The hours are 9 to 5",
+        "The schedule is flexible."
+      ]
+    },
+    {
+      "id": "conversation_7_19",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 19,
+      "question": "What skills are required for this position?",
+      "answers": [
+        "Strong communication skills are essential",
+        "Computer proficiency is required."
+      ]
+    },
+    {
+      "id": "conversation_7_20",
+      "categoryNum": 7,
+      "category": "Professional & Job Interview Questions",
+      "number": 20,
+      "question": "Do you have any questions for us?",
+      "answers": [
+        "Yes, what are the working hours?",
+        "No, I have no further questions."
+      ]
+    },
+    {
+      "id": "conversation_8_1",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 1,
+      "question": "What are you looking for?",
+      "answers": [
+        "I am searching for my keys",
+        "I am looking for my phone."
+      ]
+    },
+    {
+      "id": "conversation_8_2",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 2,
+      "question": "What are you searching for?",
+      "answers": [
+        "I am looking for a book",
+        "I am seeking employment."
+      ]
+    },
+    {
+      "id": "conversation_8_3",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 3,
+      "question": "What are you talking about?",
+      "answers": [
+        "We are discussing the exam",
+        "We are talking about the film."
+      ]
+    },
+    {
+      "id": "conversation_8_4",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 4,
+      "question": "What are you listening to?",
+      "answers": [
+        "I am listening to music",
+        "I am tuned into the radio."
+      ]
+    },
+    {
+      "id": "conversation_8_5",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 5,
+      "question": "What happened to you?",
+      "answers": [
+        "I have caught a cold",
+        "I lost my wallet."
+      ]
+    },
+    {
+      "id": "conversation_8_6",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 6,
+      "question": "What is going on here?",
+      "answers": [
+        "We are holding a meeting",
+        "We are preparing for the exam."
+      ]
+    },
+    {
+      "id": "conversation_8_7",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 7,
+      "question": "What is the matter?",
+      "answers": [
+        "Nothing is wrong",
+        "I have a headache."
+      ]
+    },
+    {
+      "id": "conversation_8_8",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 8,
+      "question": "What did you say?",
+      "answers": [
+        "I said it is time to depart",
+        "I said I am fatigued."
+      ]
+    },
+    {
+      "id": "conversation_8_9",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 9,
+      "question": "What did you do yesterday?",
+      "answers": [
+        "I visited the market",
+        "I remained at home."
+      ]
+    },
+    {
+      "id": "conversation_8_10",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 10,
+      "question": "Why are you late?",
+      "answers": [
+        "I was delayed by traffic",
+        "I overslept this morning."
+      ]
+    },
+    {
+      "id": "conversation_8_11",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 11,
+      "question": "Why did you come here?",
+      "answers": [
+        "I came to study",
+        "I came to meet you."
+      ]
+    },
+    {
+      "id": "conversation_8_12",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 12,
+      "question": "Why did you call me?",
+      "answers": [
+        "I called to ask a question",
+        "I called to greet you."
+      ]
+    },
+    {
+      "id": "conversation_8_13",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 13,
+      "question": "Why don't you try again?",
+      "answers": [
+        "I will attempt it again tomorrow",
+        "I am too exhausted to try."
+      ]
+    },
+    {
+      "id": "conversation_8_14",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 14,
+      "question": "Why are you learning English?",
+      "answers": [
+        "I am learning it for professional reasons",
+        "I am learning it for travel."
+      ]
+    },
+    {
+      "id": "conversation_8_15",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 15,
+      "question": "Why do you want this?",
+      "answers": [
+        "I want it to support my family",
+        "I want it for my education."
+      ]
+    },
+    {
+      "id": "conversation_8_16",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 16,
+      "question": "Why did you leave early?",
+      "answers": [
+        "I left because I felt unwell",
+        "I left to catch the bus."
+      ]
+    },
+    {
+      "id": "conversation_8_17",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 17,
+      "question": "What are you doing now?",
+      "answers": [
+        "I am currently studying",
+        "I am eating at the moment."
+      ]
+    },
+    {
+      "id": "conversation_8_18",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 18,
+      "question": "What are you up to?",
+      "answers": [
+        "I am reading a book",
+        "I am watching television."
+      ]
+    },
+    {
+      "id": "conversation_8_19",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 19,
+      "question": "What are you doing this weekend?",
+      "answers": [
+        "I am visiting my family",
+        "I am taking a trip."
+      ]
+    },
+    {
+      "id": "conversation_8_20",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 20,
+      "question": "Are you available tomorrow?",
+      "answers": [
+        "I am available",
+        "I am unavailable tomorrow."
+      ]
+    },
+    {
+      "id": "conversation_8_21",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 21,
+      "question": "Have you ever learned another language?",
+      "answers": [
+        "I have learned French",
+        "I only speak English."
+      ]
+    },
+    {
+      "id": "conversation_8_22",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 22,
+      "question": "Have you ever made such a mistake?",
+      "answers": [
+        "I made that mistake once",
+        "I have never made that error."
+      ]
+    },
+    {
+      "id": "conversation_8_23",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 23,
+      "question": "Have you ever thought about it?",
+      "answers": [
+        "I considered it yesterday",
+        "I have not given it thought."
+      ]
+    },
+    {
+      "id": "conversation_8_24",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 24,
+      "question": "What do you think will happen in the future?",
+      "answers": [
+        "I believe circumstances will improve",
+        "I expect things to remain unchanged."
+      ]
+    },
+    {
+      "id": "conversation_8_25",
+      "categoryNum": 8,
+      "category": "Complex Conversations, Hypotheticals & Future Plans",
+      "number": 25,
+      "question": "How can we make our lives better?",
+      "answers": [
+        "We can support one another",
+        "We can work diligently."
+      ]
+    }
+  ]
+}

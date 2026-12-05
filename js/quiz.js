@@ -13,6 +13,9 @@ document.addEventListener("DOMContentLoaded", async () => {
   const setupScope = document.getElementById("setup-scope");
   const setupFilterLabel = document.getElementById("setup-filter-label");
   const setupFilterValue = document.getElementById("setup-filter-value");
+  const setupRandomCountControl = document.getElementById("setup-random-count-control");
+  const setupRandomCount = document.getElementById("setup-random-count");
+  const setupRandomCountHelp = document.getElementById("setup-random-count-help");
   const setupAvailability = document.getElementById("setup-availability");
   const startQuizBtn = document.getElementById("start-quiz-btn");
   const launchFullExamBtn = document.getElementById("launch-full-exam-btn");
@@ -92,6 +95,9 @@ document.addEventListener("DOMContentLoaded", async () => {
   function populateFilterDropdown() {
     const scope = setupScope.value;
     setupFilterValue.innerHTML = "";
+    const usesRandomCount = scope === "random";
+    setupFilterValue.hidden = usesRandomCount;
+    setupRandomCountControl.hidden = !usesRandomCount;
 
     if (scope === "topic") {
       setupFilterLabel.textContent = "3. Select Topic";
@@ -112,15 +118,11 @@ document.addEventListener("DOMContentLoaded", async () => {
         setupFilterValue.appendChild(opt);
       });
     } else if (scope === "random") {
-      setupFilterLabel.textContent = "3. Question Count";
-      setupFilterValue.disabled = false;
-      [10, 20, 30].forEach((count) => {
-        const opt = document.createElement("option");
-        opt.value = String(count);
-        opt.textContent = `${count} Random Questions`;
-        setupFilterValue.appendChild(opt);
-      });
-      setupFilterValue.value = "20";
+      setupFilterLabel.textContent = "3. Random Question Count";
+      setupFilterValue.disabled = true;
+      setupRandomCount.max = String(dataset.allQuestions.length);
+      setupRandomCountHelp.textContent =
+        `Enter a whole number from 1 to ${dataset.allQuestions.length}. Questions are selected randomly without repeats.`;
     } else if (scope === "saved") {
       setupFilterLabel.textContent = "3. Saved Scope";
       setupFilterValue.disabled = true;
@@ -139,6 +141,18 @@ document.addEventListener("DOMContentLoaded", async () => {
     updateAvailabilityPreview();
   }
 
+  function getRequestedRandomCount() {
+    const count = Number(setupRandomCount.value);
+    if (
+      !Number.isSafeInteger(count) ||
+      count < 1 ||
+      count > dataset.allQuestions.length
+    ) {
+      return null;
+    }
+    return count;
+  }
+
   function buildQuestionPool(scope, filterValue) {
     if (scope === "topic") {
       return dataset.allQuestions.filter((q) => q.topic === filterValue || q.category === filterValue);
@@ -147,8 +161,8 @@ document.addEventListener("DOMContentLoaded", async () => {
       return dataset.allQuestions.filter((q) => q.category === filterValue);
     }
     if (scope === "random") {
-      const count = Math.min(dataset.allQuestions.length, Number(filterValue) || 20);
-      return shuffle(dataset.allQuestions).slice(0, count);
+      const count = getRequestedRandomCount();
+      return count === null ? [] : shuffle(dataset.allQuestions).slice(0, count);
     }
     if (scope === "full_exam") {
       return [...dataset.examPdf1];
@@ -170,16 +184,24 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
 
   function updateAvailabilityPreview() {
+    if (setupScope.value === "random" && getRequestedRandomCount() === null) {
+      setupAvailability.textContent =
+        `Enter a whole number from 1 to ${dataset.allQuestions.length}.`;
+      startQuizBtn.disabled = true;
+      return;
+    }
+
     const pool = buildQuestionPool(setupScope.value, setupFilterValue.value);
     if (pool.length === 0) {
       setupAvailability.textContent = "No questions match this selection.";
       startQuizBtn.disabled = true;
     } else {
       const mins = setupScope.value === "full_exam" ? 105 : Math.max(5, pool.length);
+      const questionLabel = pool.length === 1 ? "question" : "questions";
       setupAvailability.textContent =
         setupQuizMode.value === "exam"
-          ? `${pool.length} questions ready · Exam countdown: ${mins} min`
-          : `${pool.length} questions ready · Untimed Learning Mode`;
+          ? `${pool.length} ${questionLabel} ready · Exam countdown: ${mins} min`
+          : `${pool.length} ${questionLabel} ready · Untimed Learning Mode`;
       startQuizBtn.disabled = false;
     }
   }
@@ -607,6 +629,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   setupScope.addEventListener("change", populateFilterDropdown);
   setupQuizMode.addEventListener("change", updateAvailabilityPreview);
   setupFilterValue.addEventListener("change", updateAvailabilityPreview);
+  setupRandomCount.addEventListener("input", updateAvailabilityPreview);
 
   startQuizBtn.addEventListener("click", () => {
     const scope = setupScope.value;

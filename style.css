@@ -285,3 +285,135 @@ body::before {
   border-color: #38bdf8;
   box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
 }
+
+/* Modern login presentation */
+body:not(.app-page) {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(49, 87, 213, 0.22), transparent 32%),
+    radial-gradient(circle at 88% 82%, rgba(16, 168, 206, 0.18), transparent 34%),
+    #090d18;
+}
+
+body:not(.app-page)::before {
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+  background-size: 52px 52px;
+  filter: none;
+  opacity: 0.45;
+}
+
+body:not(.app-page) .container {
+  max-width: 430px;
+  border-radius: 22px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-top: 3px solid #38bdf8;
+  background: linear-gradient(155deg, rgba(16, 20, 33, 0.96), rgba(8, 11, 20, 0.98));
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.46), 0 0 60px rgba(49, 87, 213, 0.11);
+  backdrop-filter: blur(22px) saturate(130%);
+}
+
+body:not(.app-page) .login-brand-mark {
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #3157d5, #10a8ce);
+  box-shadow: 0 12px 28px rgba(49, 87, 213, 0.34);
+}
+
+body:not(.app-page) .input-group input,
+body:not(.app-page) .login-btn {
+  border-radius: 12px;
+}
+
+body:not(.app-page) .login-btn {
+  background: linear-gradient(135deg, #3157d5, #087fb5);
+  box-shadow: 0 10px 24px rgba(49, 87, 213, 0.30);
+}
+
+body:not(.app-page) {
+  background:
+    radial-gradient(circle at 18% 20%, rgba(49, 87, 213, 0.28), transparent 34%),
+    radial-gradient(circle at 82% 78%, rgba(16, 168, 206, 0.22), transparent 36%),
+    linear-gradient(145deg, #080b14, #111827 58%, #09111f);
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+body:not(.app-page)::before {
+  inset: -10%;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.022) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.022) 1px, transparent 1px),
+    radial-gradient(circle at 50% 50%, rgba(56, 189, 248, 0.08), transparent 38%);
+  background-size: 48px 48px, 48px 48px, cover;
+  filter: none;
+  opacity: 0.7;
+}
+
+body:not(.app-page) .container {
+  max-width: 436px;
+  border-radius: 24px;
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  border-top: 3px solid #38bdf8;
+  background:
+    linear-gradient(155deg, rgba(18, 23, 38, 0.96), rgba(8, 12, 21, 0.98));
+  box-shadow:
+    0 36px 90px rgba(0, 0, 0, 0.52),
+    0 0 64px rgba(49, 87, 213, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(24px) saturate(135%);
+}
+
+body:not(.app-page) .login-brand-mark {
+  width: 60px;
+  height: 60px;
+  border-radius: 17px;
+  background: linear-gradient(135deg, #3659d9, #087fa7);
+  box-shadow: 0 14px 32px rgba(49, 87, 213, 0.38);
+}
+
+body:not(.app-page) .card-header h1 {
+  letter-spacing: -0.035em;
+}
+
+body:not(.app-page) .input-group input {
+  min-height: 48px;
+  border-radius: 12px;
+  background: rgba(22, 24, 34, 0.92);
+  transition: border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+body:not(.app-page) .input-group input:focus {
+  background: rgba(28, 32, 46, 0.98);
+  box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.16);
+}
+
+body:not(.app-page) .login-btn {
+  min-height: 50px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #3659d9, #087fa7);
+  box-shadow: 0 12px 26px rgba(49, 87, 213, 0.34);
+}
+
+body:not(.app-page) .container {
+  border-top-color: #70e1e9;
+  box-shadow:
+    0 36px 90px rgba(0, 0, 0, 0.52),
+    0 0 62px rgba(80, 99, 220, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.07);
+}
+
+body:not(.app-page) .login-brand-mark {
+  background: linear-gradient(140deg, #5b70ef, #16b8c3);
+  box-shadow: 0 14px 32px rgba(25, 183, 197, 0.24);
+}
+
+body:not(.app-page) .login-btn {
+  background: linear-gradient(115deg, #536ce9, #187fb9 58%, #0eaaa9);
+  box-shadow: 0 12px 26px rgba(42, 116, 203, 0.32);
+}
+
+body:not(.app-page) .login-theme-btn.is-active {
+  background: linear-gradient(120deg, #536ce9, #148daf);
+}

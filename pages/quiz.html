@@ -37,7 +37,7 @@
           <select id="setup-scope" class="app-select">
             <option value="topic">Topic-Specific Quiz</option>
             <option value="category">Exam Section / Category</option>
-            <option value="random">Random Question Mix (20 Questions)</option>
+            <option value="random">Random Question Mix (Custom Count)</option>
             <option value="saved">Saved / Bookmarked Questions</option>
             <option value="full_exam">Full Self-Test Exam (105 Questions)</option>
           </select>
@@ -46,6 +46,23 @@
         <div class="callout callout-setup">
           <h4 id="setup-filter-label">3. Select Topic</h4>
           <select id="setup-filter-value" class="app-select"></select>
+          <div id="setup-random-count-control" class="random-count-control" hidden>
+            <label for="setup-random-count">Questions in your random set</label>
+            <div class="random-count-input-wrap">
+              <input
+                id="setup-random-count"
+                class="app-input"
+                type="number"
+                min="1"
+                step="1"
+                value="20"
+                inputmode="numeric"
+                aria-describedby="setup-random-count-help"
+              >
+              <span>questions</span>
+            </div>
+            <p id="setup-random-count-help" class="setup-help">Choose how many questions to practice.</p>
+          </div>
         </div>
       </div>
 
