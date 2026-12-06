@@ -1,6 +1,6 @@
 // Student name + shared class password login for English Arena
 (() => {
-  const CLASS_PASSWORD = "thomas123";
+  const CLASS_PASSWORD = "thom@123";
 
   const form = document.querySelector(".login-form");
   const usernameInput = document.getElementById("username");
