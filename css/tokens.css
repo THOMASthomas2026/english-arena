@@ -1,6 +1,6 @@
-/* Design System Tokens for English Arena (Bright Study Light & Dark Modes) */
-:root,
+/* Design System Tokens for English Arena (Dark-first Light & Dark Modes) */
 [data-theme="light"] {
+  color-scheme: light;
   --bg-canvas: #F8FAFC;
   --bg-canvas-deep: #eef3f8;
   --bg-sidebar: #111a35;
@@ -99,7 +99,9 @@
   --ease-base: 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
+:root:not([data-theme]),
 [data-theme="dark"] {
+  color-scheme: dark;
   --bg-canvas: #0B1120;
   --bg-canvas-deep: #090E1A;
   --bg-sidebar: #111827;

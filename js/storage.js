@@ -385,9 +385,9 @@ window.EnglishArena.storage = (() => {
   function getTheme() {
     try {
       const saved = localStorage.getItem(KEYS.THEME);
-      return saved === "dark" ? "dark" : "light";
+      return saved === "light" ? "light" : "dark";
     } catch (e) {
-      return "light";
+      return "dark";
     }
   }
 
