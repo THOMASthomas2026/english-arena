@@ -56,13 +56,25 @@ window.EnglishArena.nav = (() => {
 
   const NAV_GROUPS = [
     {
-      label: "Study",
+      label: "English",
       items: [
         { id: "dashboard", label: "Dashboard", href: "dashboard.html", icon: ICONS.dashboard },
         { id: "grammar", label: "Grammar Academy", href: "grammar.html", icon: ICONS.grammar },
         { id: "vocabulary", label: "Vocabulary", href: "vocabulary.html", icon: ICONS.vocabulary },
         { id: "reading", label: "Reading", href: "reading.html", icon: ICONS.reading },
         { id: "conversation", label: "Conversation", href: "conversation.html", icon: ICONS.conversation }
+      ]
+    },
+    {
+      label: "Aptitude",
+      items: [
+        { id: "aptitude", label: "Aptitude Academy", href: "aptitude.html", icon: ICONS.quiz }
+      ]
+    },
+    {
+      label: "Study Resources",
+      items: [
+        { id: "notes", label: "Grade 12 Notes", href: "notes.html", icon: ICONS.reading }
       ]
     },
     {

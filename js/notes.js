@@ -262,6 +262,19 @@ document.addEventListener("DOMContentLoaded", async () => {
     items: [],
     practice: verbalAnalogies
   });
+  const sentenceCompletionGuide = guidesById.get("sentence-completion");
+  if (!sentenceCompletionGuide) {
+    article.innerHTML = '<div class="empty-state">The sentence-completion lesson guide is unavailable.</div>';
+    progress.textContent = "Unavailable";
+    return;
+  }
+  sections.push({
+    ...sentenceCompletionGuide,
+    id: "sentence-completion",
+    title: "Sentence completion",
+    pages: "3–7",
+    items: []
+  });
 
   function formatItem(item) {
     const options = item.split(/\s+(?=[A-E][).]\s)/);
@@ -343,6 +356,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       section.selfCheck.question,
       section.selfCheck.answer,
       section.items.join(" "),
+      (section.analogyTypes || []).map((item) => `${item.type} ${item.example} ${item.explanation}`).join(" "),
       (section.practice || []).map((item) => `${item.question} ${item.type} ${item.explanation}`).join(" ")
     ].join(" ").toLowerCase();
   }
@@ -368,6 +382,28 @@ document.addEventListener("DOMContentLoaded", async () => {
         <ol class="notes-solution-steps">${example.steps.map((step) => `<li>${nav.escapeHtml(step)}</li>`).join("")}</ol>
         <p class="notes-answer"><strong>Answer:</strong> ${nav.escapeHtml(example.answer)}</p>
         <p class="notes-takeaway"><strong>Key lesson:</strong> ${nav.escapeHtml(example.lesson)}</p>
+        ${example.listen ? `
+          <div class="notes-example-audio">
+            <button type="button" class="btn btn-secondary btn-sm" data-worked-question-listen ${sound && sound.canSpeak() ? "" : "disabled"}>Listen to question</button>
+            <button type="button" class="btn btn-ghost btn-sm" data-worked-answer-listen ${sound && sound.canSpeak() ? "" : "disabled"}>Listen to answer</button>
+          </div>
+        ` : ""}
+      </section>
+    `;
+  }
+
+  function renderAnalogyTypes(types) {
+    return `
+      <section id="notes-analogy-types" class="notes-card notes-analogy-types">
+        <h3>Twenty common analogy relationships</h3>
+        <dl>
+          ${types.map((item, index) => `
+            <div class="notes-analogy-type">
+              <dt><span>${String(index + 1).padStart(2, "0")}</span>${nav.escapeHtml(item.type)}</dt>
+              <dd><strong>${nav.escapeHtml(item.example)}</strong> — ${nav.escapeHtml(item.explanation)}</dd>
+            </div>
+          `).join("")}
+        </dl>
       </section>
     `;
   }
@@ -386,7 +422,7 @@ document.addEventListener("DOMContentLoaded", async () => {
             <span class="notes-card-eyebrow">Interactive practice · ${nav.escapeHtml(question.type)}</span>
             <h3>Question ${question.number} of ${questions.length}</h3>
           </div>
-          <button type="button" class="btn btn-secondary btn-sm" data-analogy-listen ${sound && sound.canSpeak() ? "" : "disabled"}>Listen</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-analogy-listen aria-label="Listen to question ${question.number} and its choices" ${sound && sound.canSpeak() ? "" : "disabled"}>Listen to question</button>
         </div>
         <p class="notes-analogy-prompt">${nav.escapeHtml(question.question)}</p>
         <div class="notes-analogy-options" role="group" aria-label="Answer choices">
@@ -403,11 +439,14 @@ document.addEventListener("DOMContentLoaded", async () => {
               }
             }
             return `
-              <button type="button" class="notes-analogy-option ${stateClass}" data-analogy-answer="${letter}" aria-pressed="${chosen === letter}">
-                <span class="notes-analogy-key">${letter}</span>
-                <span>${nav.escapeHtml(text)}</span>
-                ${stateText ? `<span class="notes-analogy-state">${stateText}</span>` : ""}
-              </button>
+              <div class="notes-analogy-option-row">
+                <button type="button" class="notes-analogy-option ${stateClass}" data-analogy-answer="${letter}" aria-pressed="${chosen === letter}">
+                  <span class="notes-analogy-key">${letter}</span>
+                  <span>${nav.escapeHtml(text)}</span>
+                  ${stateText ? `<span class="notes-analogy-state">${stateText}</span>` : ""}
+                </button>
+                <button type="button" class="btn btn-ghost btn-sm" data-analogy-option-listen="${letter}" aria-label="Listen to option ${letter}: ${nav.escapeHtml(text)}" ${sound && sound.canSpeak() ? "" : "disabled"}>Listen</button>
+              </div>
             `;
           }).join("")}
         </div>
@@ -415,7 +454,7 @@ document.addEventListener("DOMContentLoaded", async () => {
           <div class="notes-analogy-feedback ${correct ? "is-correct" : "is-wrong"}">
             <strong>${correct ? "Correct!" : `Not quite — the answer is ${question.answer}.`}</strong>
             <p>${nav.escapeHtml(question.explanation)}</p>
-            <button type="button" class="btn btn-ghost btn-sm" data-analogy-explanation-listen ${sound && sound.canSpeak() ? "" : "disabled"}>Listen to explanation</button>
+            <button type="button" class="btn btn-ghost btn-sm" data-analogy-explanation-listen aria-label="Listen to the correct answer and explanation" ${sound && sound.canSpeak() ? "" : "disabled"}>Listen to correct answer</button>
           </div>
         ` : ""}
         <div class="notes-analogy-navigation">
@@ -439,6 +478,9 @@ document.addEventListener("DOMContentLoaded", async () => {
       section.examTips.join(" "),
       section.summary,
       section.selfCheck.question,
+      section.selfCheck.answer,
+      section.selfCheck.explanation,
+      (section.analogyTypes || []).map((item) => `${item.type}. ${item.example}. ${item.explanation}`).join(". "),
       section.items.join(" "),
       (section.practice || []).map((item) => `${item.question} ${item.explanation}`).join(" ")
     ].join(" ");
@@ -481,12 +523,31 @@ document.addEventListener("DOMContentLoaded", async () => {
       `Self check: ${section.selfCheck.question}`,
       `Answer: ${section.selfCheck.answer}.`,
       ...section.items,
+      ...(section.analogyTypes || []).flatMap((item) => [
+        `${item.type}. ${item.example}.`,
+        item.explanation
+      ]),
       ...(section.practice || []).flatMap((item) => [
         `Question ${item.number}: ${item.question}.`,
         Object.entries(item.options).map(([letter, text]) => `Option ${letter}: ${text}.`).join(" "),
         `Correct answer: ${item.answer}. ${item.explanation}`
       ])
     ].join(". "));
+  }
+
+  function toggleReadAloud(text, readingMessage) {
+    if (!sound) return;
+    if (window.speechSynthesis && window.speechSynthesis.speaking) {
+      sound.stopSpeaking();
+      statusMessage.textContent = "Read-aloud stopped.";
+      return;
+    }
+    const started = sound.speak(text, () => {
+      statusMessage.textContent = "Read-aloud finished.";
+    });
+    statusMessage.textContent = started
+      ? readingMessage
+      : "Read-aloud is not available in this browser.";
   }
 
   function renderSection(index) {
@@ -527,6 +588,7 @@ document.addEventListener("DOMContentLoaded", async () => {
           <strong>On this topic</strong>
           <a href="#notes-objectives">Objectives</a>
           <a href="#notes-explanation">Explanation</a>
+          ${section.analogyTypes ? '<a href="#notes-analogy-types">Analogy types</a>' : ""}
           <a href="#notes-example">Worked example</a>
           ${section.practice ? '<a href="#notes-analogy-practice">Practice 1–50</a>' : ""}
           <a href="#notes-practice">Self-check</a>
@@ -551,6 +613,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         </div>
 
         <div id="notes-example">${renderWorkedExample(section.workedExample)}</div>
+        ${section.analogyTypes ? renderAnalogyTypes(section.analogyTypes) : ""}
         ${section.practice ? renderAnalogyPractice(section.practice) : ""}
         <div class="notes-guidance-grid">
           ${listCard("Common mistakes", section.commonMistakes, "notes-mistakes-card")}
@@ -604,6 +667,26 @@ document.addEventListener("DOMContentLoaded", async () => {
       statusMessage.textContent = `Reading ${section.title} aloud.`;
     });
 
+    const workedQuestionListen = article.querySelector("[data-worked-question-listen]");
+    if (workedQuestionListen) {
+      workedQuestionListen.addEventListener("click", () => {
+        toggleReadAloud(
+          `${section.workedExample.question}. Answer choices: ${section.workedExample.given}`,
+          "Reading the worked-example question aloud."
+        );
+      });
+    }
+
+    const workedAnswerListen = article.querySelector("[data-worked-answer-listen]");
+    if (workedAnswerListen) {
+      workedAnswerListen.addEventListener("click", () => {
+        toggleReadAloud(
+          `The answer is ${section.workedExample.answer}. ${section.workedExample.lesson}`,
+          "Reading the worked-example answer aloud."
+        );
+      });
+    }
+
     if (section.practice) {
       article.querySelectorAll("[data-analogy-answer]").forEach((button) => {
         button.addEventListener("click", () => {
@@ -623,21 +706,27 @@ document.addEventListener("DOMContentLoaded", async () => {
         analogyListen.addEventListener("click", () => {
           const question = section.practice[analogyIndex];
           const speechText = `${question.question}. ${Object.entries(question.options).map(([letter, text]) => `Option ${letter}: ${text}`).join(". ")}`;
-          if (window.speechSynthesis && window.speechSynthesis.speaking) {
-            sound.stopSpeaking();
-            statusMessage.textContent = "Read-aloud stopped.";
-          } else {
-            sound.speak(speechText);
-            statusMessage.textContent = `Reading question ${question.number} aloud.`;
-          }
+          toggleReadAloud(`Question ${question.number}. ${speechText}`, `Reading question ${question.number} aloud.`);
         });
       }
+
+      article.querySelectorAll("[data-analogy-option-listen]").forEach((button) => {
+        button.addEventListener("click", () => {
+          const question = section.practice[analogyIndex];
+          const letter = button.dataset.analogyOptionListen;
+          toggleReadAloud(`Option ${letter}: ${question.options[letter]}`, `Reading option ${letter} aloud.`);
+        });
+      });
 
       const explanationListen = article.querySelector("[data-analogy-explanation-listen]");
       if (explanationListen) {
         explanationListen.addEventListener("click", () => {
           const question = section.practice[analogyIndex];
-          sound.speak(`Correct answer: ${question.answer}. ${question.explanation}`);
+          const answerText = question.options[question.answer];
+          toggleReadAloud(
+            `The correct answer is ${question.answer}: ${answerText}. ${question.explanation}`,
+            `Reading the answer to question ${question.number} aloud.`
+          );
         });
       }
 

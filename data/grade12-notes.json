@@ -247,19 +247,59 @@
     {
       "id": "verbal-analogies",
       "unit": "Unit 4 - Scholastic Aptitude Test",
-      "intro": "Verbal analogies test relationships among words and ideas. Identify the relationship in the first pair, express it in a short sentence, and apply that same relationship to each option.",
-      "objectives": ["Identify common analogy relationships.", "Test every option against the original pair.", "Explain why the correct pair matches the relationship."],
+      "intro": "The supplied SAT English material identifies verbal analogies, sentence completion, and critical reading as three question types. This lesson focuses on verbal analogies: judge how the first pair is related, not just what the words mean, then apply that same relationship to the choices.",
+      "objectives": ["Recognize twenty common analogy relationships.", "Test every option against the original pair.", "Explain why the correct pair matches the relationship."],
       "prerequisites": "Know basic word meanings, antonyms, synonyms, parts of speech, and word classes.",
       "sections": [
         {"title": "1. State the relationship", "text": "Turn the first pair into a short, complete relationship. Poverty is the opposite of prosperity, for example, or a stage is a place where a theatre activity occurs."},
         {"title": "2. Test the choices", "text": "Apply the same relationship to each option. A related meaning is not enough; the order, word form, and type of relationship must match too."},
-        {"title": "3. Name the analogy type", "text": "Practice recognizing antonyms, synonyms, degree, class/member, part/whole, function, cause/effect, age, sex, time, place, worker/tool, and symbol relationships."}
+        {"title": "3. Name the analogy type", "text": "Classifying the relationship helps you reject choices that are merely associated with the original pair. Review the relationship guide below, then practise applying one exact pattern at a time."},
+        {"title": "4. Match the exact relationship", "text": "Horse : mare connects an animal with its female name. Cat : kitten shows age, sheep : bleat connects an animal with its sound, and rabbit : hutch connects an animal with its home; fox : vixen matches the sex relationship. A blush can signal discomfiture (embarrassment), while a stage is a place for a theatre performance."}
+      ],
+      "analogyTypes": [
+        {"type": "Definition", "example": "Skinflint : a person who dislikes spending money", "explanation": "The second part defines the first word."},
+        {"type": "Class and member", "example": "Vegetable : cabbage", "explanation": "A cabbage is one member of the vegetable class."},
+        {"type": "Antonyms", "example": "Indigent : wealthy", "explanation": "Indigent means poor; wealthy is an opposite in meaning."},
+        {"type": "Synonyms", "example": "Indolent : lazy", "explanation": "Both words describe someone unwilling to work or act."},
+        {"type": "Degree of intensity", "example": "Credulous : trusting", "explanation": "Credulous suggests an unusually strong willingness to believe."},
+        {"type": "Part and whole", "example": "Paragraph : essay", "explanation": "A paragraph is one part of an essay."},
+        {"type": "Function", "example": "Incubator : premature infant", "explanation": "An incubator helps protect and support a premature infant."},
+        {"type": "Manner", "example": "Scribble : write", "explanation": "To scribble is to write in a hurried or unskilled manner."},
+        {"type": "Action and associated work", "example": "Author : book", "explanation": "An author writes a book; the pair connects a person with the work associated with their action."},
+        {"type": "Worker and created item", "example": "Architect : blueprint", "explanation": "An architect creates or prepares a blueprint."},
+        {"type": "Worker and tool", "example": "Carpenter : auger", "explanation": "A carpenter may use an auger as a tool."},
+        {"type": "Performer and action", "example": "Acrobat : cartwheel", "explanation": "An acrobat may perform a cartwheel."},
+        {"type": "Worker and workplace", "example": "Judge : courthouse", "explanation": "A courthouse is a workplace for a judge."},
+        {"type": "Tool and action", "example": "Brush : painting", "explanation": "A brush is a tool used for painting."},
+        {"type": "Cause and effect", "example": "Fire : ash", "explanation": "Fire can produce ash."},
+        {"type": "Sex", "example": "Female duck : drake", "explanation": "A drake is a male duck; the pair contrasts the female and male terms."},
+        {"type": "Age", "example": "Dog : puppy", "explanation": "A puppy is a young dog."},
+        {"type": "Time sequence", "example": "Foundation : walls : roof", "explanation": "These parts are built in a typical order. Roof and foundation alone show relative height, not time sequence."},
+        {"type": "Symbol and represented idea", "example": "Torch : liberty", "explanation": "A torch can symbolize liberty."},
+        {"type": "Material and product", "example": "Pulp : paper", "explanation": "Paper can be made from pulp."}
       ],
       "workedExample": {"question": "Poverty : Prosperity :: ?", "given": "The two words in the first pair are opposites.", "approach": "Find an option pair that is also an antonym pair.", "steps": ["State the relationship: poverty means the opposite of prosperity.", "Check the options for an opposite meaning pair.", "Choose Intelligence : Stupidity."], "answer": "D. Intelligence : Stupidity", "lesson": "Both pairs show an antonym relationship."},
       "commonMistakes": ["Choosing a familiar word association instead of the exact relationship.", "Ignoring the order of the pair.", "Matching one word only instead of matching the whole relationship."],
       "examTips": ["Express the relationship in a sentence before looking at options.", "Keep direction and word type the same.", "Eliminate choices that are only loosely associated."],
       "summary": "A verbal analogy requires one exact, consistently applied relationship. Use the first pair as a sentence pattern and test each answer.",
       "selfCheck": {"question": "Which relationship is used in Duck : Drake?", "answer": "Sex.", "explanation": "Duck is feminine and drake is masculine."}
+    },
+    {
+      "id": "sentence-completion",
+      "unit": "Unit 4 - Scholastic Aptitude Test",
+      "intro": "Sentence-completion questions test vocabulary and whether you can follow a sentence's logic, style, and tone. Look for clues in the surrounding words before choosing the words that fill each blank.",
+      "objectives": ["Use key words and phrases as context clues.", "Notice transitions and the relationship between clauses.", "Choose words that fit both the grammar and meaning of the whole sentence."],
+      "prerequisites": "Know basic sentence structure, common transition words, and how context can narrow a word's meaning.",
+      "sections": [
+        {"title": "1. Find the key words", "text": "Read the whole sentence and identify words or phrases that constrain the missing information. In the example, held up only by suggests the chairlift depends on one supporting cable."},
+        {"title": "2. Follow transitions and logic", "text": "Words such as although, because, however, and therefore signal how ideas relate. Use that relationship to decide whether the blanks need a contrast, cause, result, or supporting detail."},
+        {"title": "3. Check tone and grammar", "text": "Try each pair of choices in the complete sentence. Both words must fit the grammar, make sense together, and match the sentence's style and tone."}
+      ],
+      "workedExample": {"question": "Held up only by a _____ steel cable, the chairlift was _____ to carry only two people.", "given": "A. massive / designed; B. sturdy / obliged; C. narrow / appointed; D. single / intended.", "approach": "Use the clue held up only by, then check which second word fits naturally before to carry.", "steps": ["The phrase held up only by points to one supporting cable.", "Single fits the first blank.", "Intended fits the phrase was intended to carry."], "answer": "D. single / intended", "lesson": "Use the clue and the sentence's grammar together; do not select a word based on only one blank.", "listen": true},
+      "commonMistakes": ["Choosing a word that fits one blank but makes the full sentence illogical.", "Ignoring transitions or contrast words.", "Selecting a familiar word without checking its grammar and tone."],
+      "examTips": ["Read the complete sentence before and after considering the choices.", "Predict the kind of word or relationship needed in each blank.", "Substitute the choice pair and reread the sentence for meaning and natural grammar."],
+      "summary": "Key phrases, transitions, logic, grammar, and tone work together to reveal the best completion.",
+      "selfCheck": {"question": "In the example, what does held up only by suggest about the steel cable?", "answer": "It is the chairlift's sole supporting cable.", "explanation": "The phrase only by indicates that no other support is mentioned."}
     }
   ]
 }

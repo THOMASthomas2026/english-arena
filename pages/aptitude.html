@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Arena — Aptitude Academy</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body class="app-page">
+  <div class="arena-shell">
+    <header id="app-topbar"></header>
+
+    <section id="setup-panel" class="surface-card">
+      <div class="section-header">
+        <div>
+          <span class="badge badge-violet">Independent Aptitude Section</span>
+          <h1>Aptitude Academy</h1>
+          <p class="list-row-sub">Practice quantitative reasoning, logic, reading comprehension, and Grade 12 English questions.</p>
+        </div>
+      </div>
+      <div class="quiz-setup-grid">
+        <div class="callout callout-setup">
+          <h4>1. Practice Mode</h4>
+          <select id="setup-quiz-mode" class="app-select">
+            <option value="learning">Learning Mode (Instant explanations)</option>
+            <option value="exam">Exam Mode (Countdown)</option>
+          </select>
+        </div>
+        <div class="callout callout-setup">
+          <h4>2. Aptitude Topic</h4>
+          <select id="setup-topic" class="app-select"></select>
+        </div>
+        <div class="callout callout-setup">
+          <h4>3. Question Set</h4>
+          <select id="setup-set" class="app-select">
+            <option value="topic">Selected Topic</option>
+            <option value="mixed">Mixed Practice · Random order</option>
+            <option value="all">All Questions · Complete bank</option>
+            <option value="random">Custom Random Count</option>
+            <option value="exam100">100-Question Random Exam</option>
+          </select>
+        </div>
+        <div id="setup-random-count-control" class="callout callout-setup" hidden>
+          <label class="topic-meta" for="setup-random-count">4. Number of Questions</label>
+          <input id="setup-random-count" class="app-input" type="number" min="1" step="1" value="100" inputmode="numeric">
+          <p id="setup-random-count-help" class="topic-meta"></p>
+        </div>
+      </div>
+      <div class="quiz-controls">
+        <span id="setup-availability" class="topic-meta">Checking questions...</span>
+        <div class="hero-actions">
+          <button id="start-quiz-btn" type="button" class="btn btn-primary">Start Aptitude Practice</button>
+          <button id="start-100-exam-btn" type="button" class="btn btn-secondary">Start 100-Question Exam</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="quiz-workspace" class="quiz-workspace" hidden>
+      <main class="surface-card">
+        <div class="quiz-meta-row">
+          <div class="badge-group">
+            <span id="quiz-mode-badge" class="badge badge-violet">Learning Mode</span>
+            <span id="quiz-source-badge" class="badge">Aptitude Source</span>
+          </div>
+          <div class="quiz-status-group">
+            <button id="quiz-speak-btn" type="button" class="btn btn-secondary btn-sm">Listen</button>
+            <span id="quiz-counter" class="topic-meta">Question 1 of 10</span>
+            <span id="quiz-timer" class="timer-pill">00:00</span>
+          </div>
+        </div>
+        <div class="progress-track quiz-progress-track"><div id="quiz-progress-fill" class="progress-fill"></div></div>
+        <h2 id="quiz-prompt" class="quiz-prompt">Loading question...</h2>
+        <div id="options-list" class="options-list"></div>
+        <div id="feedback-box" class="feedback-box" hidden>
+          <div id="feedback-title" class="feedback-title"></div>
+          <div id="feedback-explanation"></div>
+          <div id="feedback-source" class="feedback-source"></div>
+        </div>
+        <div class="quiz-controls">
+          <div class="quiz-controls-group">
+            <button id="prev-btn" type="button" class="btn btn-ghost">Previous</button>
+            <button id="next-btn" type="button" class="btn btn-secondary">Next</button>
+            <button id="flag-btn" type="button" class="btn btn-secondary" hidden>Flag Question</button>
+          </div>
+          <button id="submit-quiz-btn" type="button" class="btn btn-primary">Submit Quiz</button>
+        </div>
+      </main>
+      <aside class="surface-card">
+        <div class="section-header"><h3>Questions</h3><span id="unanswered-count" class="topic-meta">0 left</span></div>
+        <p class="list-row-sub">Click any number to jump directly.</p>
+        <div class="qnav-legend">
+          <span><i class="qnav-dot qnav-dot-current"></i> Current</span>
+          <span><i class="qnav-dot qnav-dot-answered"></i> Answered</span>
+          <span><i class="qnav-dot qnav-dot-flagged"></i> Flagged</span>
+        </div>
+        <div id="qnav-grid" class="qnav-grid"></div>
+        <button id="exit-setup-btn" type="button" class="btn btn-ghost btn-full">Change Aptitude Setup</button>
+      </aside>
+    </section>
+
+    <section id="results-panel" class="surface-card" hidden>
+      <div class="results-summary">
+        <span class="badge badge-violet">Aptitude Results</span>
+        <h2 id="results-heading">Aptitude Complete</h2>
+        <div id="results-score" class="results-score">0 / 0 (0%)</div>
+        <p id="results-meta" class="results-meta"></p>
+      </div>
+      <div class="stats-grid results-stats-grid">
+        <div class="surface-card stat-card"><div class="stat-label">Total</div><div id="res-total" class="stat-value">0</div></div>
+        <div class="surface-card stat-card"><div class="stat-label">Correct</div><div id="res-correct" class="stat-value stat-value-ok">0</div></div>
+        <div class="surface-card stat-card"><div class="stat-label">Incorrect</div><div id="res-incorrect" class="stat-value stat-value-danger">0</div></div>
+        <div class="surface-card stat-card"><div class="stat-label">Unanswered</div><div id="res-unanswered" class="stat-value stat-value-warn">0</div></div>
+        <div class="surface-card stat-card"><div class="stat-label">Not scored</div><div id="res-unscored" class="stat-value">0</div></div>
+      </div>
+      <div class="section-header"><h3>Detailed Question Review</h3></div>
+      <div id="review-list" class="review-list"></div>
+      <div class="quiz-controls">
+        <button id="retry-same-btn" type="button" class="btn btn-secondary">Retry This Set</button>
+        <a href="dashboard.html" class="btn btn-primary">Dashboard</a>
+      </div>
+    </section>
+  </div>
+
+  <script src="../js/storage.js" defer></script>
+  <script src="../js/sound.js" defer></script>
+  <script src="../js/nav.js" defer></script>
+  <script src="../js/aptitude.js" defer></script>
+</body>
+</html>

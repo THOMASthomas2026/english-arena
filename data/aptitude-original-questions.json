@@ -1,0 +1,1604 @@
+{
+  "questions": [
+    {
+      "id": "orig-quant-01",
+      "category": "Quantitative Reasoning",
+      "topic": "Quantitative Reasoning",
+      "question": "Evaluate (3/4)(48 - 2^3) + 7^2.",
+      "options": {
+        "A": "86",
+        "B": "70",
+        "C": "79",
+        "D": "158"
+      },
+      "correctAnswer": "C",
+      "explanation": "Evaluate the exponent first: 2^3 = 8 and 7^2 = 49. Then (3/4)(40) + 49 = 30 + 49 = 79.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-quant-02",
+      "category": "Quantitative Reasoning",
+      "topic": "Quantitative Reasoning",
+      "question": "Evaluate [(5^2 - 3^2)/(5 - 3)] x 4 - 7.",
+      "options": {
+        "A": "32",
+        "B": "50",
+        "C": "25",
+        "D": "16"
+      },
+      "correctAnswer": "C",
+      "explanation": "Use the difference of squares: (25 - 9)/(5 - 3) = 16/2 = 8. Then 8 x 4 - 7 = 25.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-quant-03",
+      "category": "Quantitative Reasoning",
+      "topic": "Quantitative Reasoning",
+      "question": "Evaluate sqrt(144) + 3(5^2 - 4^2).",
+      "options": {
+        "A": "30",
+        "B": "78",
+        "C": "39",
+        "D": "46"
+      },
+      "correctAnswer": "C",
+      "explanation": "sqrt(144) = 12 and 5^2 - 4^2 = 25 - 16 = 9. Therefore 12 + 3 x 9 = 39.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-quant-04",
+      "category": "Quantitative Reasoning",
+      "topic": "Quantitative Reasoning",
+      "question": "Evaluate (2/3 of 180) - (15% of 240).",
+      "options": {
+        "A": "91",
+        "B": "75",
+        "C": "168",
+        "D": "84"
+      },
+      "correctAnswer": "D",
+      "explanation": "Two-thirds of 180 is 120; 15% of 240 is 36. Subtract: 120 - 36 = 84.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-quant-05",
+      "category": "Quantitative Reasoning",
+      "topic": "Quantitative Reasoning",
+      "question": "Evaluate [(7 + 5)^2 - 4^2] / 8.",
+      "options": {
+        "A": "23",
+        "B": "7",
+        "C": "16",
+        "D": "32"
+      },
+      "correctAnswer": "C",
+      "explanation": "Calculate inside the brackets: 12^2 - 16 = 144 - 16 = 128. Divide by 8 to get 16.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-quant-06",
+      "category": "Quantitative Reasoning",
+      "topic": "Quantitative Reasoning",
+      "question": "Evaluate 2.5 x 36 - (3/4) x 48.",
+      "options": {
+        "A": "108",
+        "B": "61",
+        "C": "54",
+        "D": "45"
+      },
+      "correctAnswer": "C",
+      "explanation": "2.5 x 36 = 90 and three-quarters of 48 is 36. The difference is 90 - 36 = 54.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-quant-07",
+      "category": "Quantitative Reasoning",
+      "topic": "Quantitative Reasoning",
+      "question": "Evaluate [(11^2 - 7^2)/(11 - 7)] + 2^3.",
+      "options": {
+        "A": "17",
+        "B": "52",
+        "C": "26",
+        "D": "33"
+      },
+      "correctAnswer": "C",
+      "explanation": "Factor the difference of squares: (11^2 - 7^2)/(11 - 7) = 11 + 7 = 18. Add 2^3 = 8 to get 26.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-quant-08",
+      "category": "Quantitative Reasoning",
+      "topic": "Quantitative Reasoning",
+      "question": "Evaluate (5/6) x 144 + 18^2 / 9.",
+      "options": {
+        "A": "163",
+        "B": "147",
+        "C": "312",
+        "D": "156"
+      },
+      "correctAnswer": "D",
+      "explanation": "Five-sixths of 144 is 120. Also 18^2 / 9 = 324 / 9 = 36. The total is 156.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-quant-09",
+      "category": "Quantitative Reasoning",
+      "topic": "Quantitative Reasoning",
+      "question": "Evaluate 2^3(15 - 9) - 5^2.",
+      "options": {
+        "A": "14",
+        "B": "30",
+        "C": "23",
+        "D": "46"
+      },
+      "correctAnswer": "C",
+      "explanation": "Evaluate powers and brackets first: 8 x 6 - 25 = 48 - 25 = 23.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-quant-10",
+      "category": "Quantitative Reasoning",
+      "topic": "Quantitative Reasoning",
+      "question": "Evaluate 40% of 375 + (3/5) of 250 - 125.",
+      "options": {
+        "A": "350",
+        "B": "182",
+        "C": "175",
+        "D": "166"
+      },
+      "correctAnswer": "C",
+      "explanation": "40% of 375 is 150 and three-fifths of 250 is 150. Then 150 + 150 - 125 = 175.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-percent-01",
+      "category": "Percentages",
+      "topic": "Percentages",
+      "question": "A device costs $1200. A 15% discount is applied, then 8% sales tax is added to the discounted price. What is the final price?",
+      "options": {
+        "A": "$924",
+        "B": "$1028",
+        "C": "$1101.6",
+        "D": "$1116"
+      },
+      "correctAnswer": "C",
+      "explanation": "Apply the discount first: $1200 x (1 - 15/100) = $1020. Then apply tax to that amount: $1020 x (1 + 8/100) = $1101.6. The percentage changes are successive, not additive.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-percent-02",
+      "category": "Percentages",
+      "topic": "Percentages",
+      "question": "A device costs $1450. A 12% discount is applied, then 6% sales tax is added to the discounted price. What is the final price?",
+      "options": {
+        "A": "$1363",
+        "B": "$1189",
+        "C": "$1282",
+        "D": "$1352.56"
+      },
+      "correctAnswer": "D",
+      "explanation": "Apply the discount first: $1450 x (1 - 12/100) = $1276. Then apply tax to that amount: $1276 x (1 + 6/100) = $1352.56. The percentage changes are successive, not additive.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-percent-03",
+      "category": "Percentages",
+      "topic": "Percentages",
+      "question": "A device costs $960. A 25% discount is applied, then 10% sales tax is added to the discounted price. What is the final price?",
+      "options": {
+        "A": "$792",
+        "B": "$816",
+        "C": "$730",
+        "D": "$624"
+      },
+      "correctAnswer": "A",
+      "explanation": "Apply the discount first: $960 x (1 - 25/100) = $720. Then apply tax to that amount: $720 x (1 + 10/100) = $792. The percentage changes are successive, not additive.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-percent-04",
+      "category": "Percentages",
+      "topic": "Percentages",
+      "question": "A device costs $1750. A 18% discount is applied, then 5% sales tax is added to the discounted price. What is the final price?",
+      "options": {
+        "A": "$1522.5",
+        "B": "$1506.75",
+        "C": "$1347.5",
+        "D": "$1440"
+      },
+      "correctAnswer": "B",
+      "explanation": "Apply the discount first: $1750 x (1 - 18/100) = $1435. Then apply tax to that amount: $1435 x (1 + 5/100) = $1506.75. The percentage changes are successive, not additive.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-percent-05",
+      "category": "Percentages",
+      "topic": "Percentages",
+      "question": "A device costs $2400. A 22% discount is applied, then 7% sales tax is added to the discounted price. What is the final price?",
+      "options": {
+        "A": "$1704",
+        "B": "$2003.04",
+        "C": "$1879",
+        "D": "$2040"
+      },
+      "correctAnswer": "B",
+      "explanation": "Apply the discount first: $2400 x (1 - 22/100) = $1872. Then apply tax to that amount: $1872 x (1 + 7/100) = $2003.04. The percentage changes are successive, not additive.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-percent-06",
+      "category": "Percentages",
+      "topic": "Percentages",
+      "question": "A device costs $1320. A 16% discount is applied, then 9% sales tax is added to the discounted price. What is the final price?",
+      "options": {
+        "A": "$990",
+        "B": "$1227.6",
+        "C": "$1117.8",
+        "D": "$1208.59"
+      },
+      "correctAnswer": "D",
+      "explanation": "Apply the discount first: $1320 x (1 - 16/100) = $1108.8. Then apply tax to that amount: $1108.8 x (1 + 9/100) = $1208.59. The percentage changes are successive, not additive.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-percent-07",
+      "category": "Percentages",
+      "topic": "Percentages",
+      "question": "A device costs $2800. A 30% discount is applied, then 5% sales tax is added to the discounted price. What is the final price?",
+      "options": {
+        "A": "$2058",
+        "B": "$2100",
+        "C": "$1965",
+        "D": "$1820"
+      },
+      "correctAnswer": "A",
+      "explanation": "Apply the discount first: $2800 x (1 - 30/100) = $1960. Then apply tax to that amount: $1960 x (1 + 5/100) = $2058. The percentage changes are successive, not additive.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-percent-08",
+      "category": "Percentages",
+      "topic": "Percentages",
+      "question": "A device costs $1850. A 14% discount is applied, then 12% sales tax is added to the discounted price. What is the final price?",
+      "options": {
+        "A": "$1813",
+        "B": "$1781.92",
+        "C": "$1369",
+        "D": "$1603"
+      },
+      "correctAnswer": "B",
+      "explanation": "Apply the discount first: $1850 x (1 - 14/100) = $1591. Then apply tax to that amount: $1591 x (1 + 12/100) = $1781.92. The percentage changes are successive, not additive.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-percent-09",
+      "category": "Percentages",
+      "topic": "Percentages",
+      "question": "A device costs $3200. A 27% discount is applied, then 8% sales tax is added to the discounted price. What is the final price?",
+      "options": {
+        "A": "$2522.88",
+        "B": "$2080",
+        "C": "$2344",
+        "D": "$2592"
+      },
+      "correctAnswer": "A",
+      "explanation": "Apply the discount first: $3200 x (1 - 27/100) = $2336. Then apply tax to that amount: $2336 x (1 + 8/100) = $2522.88. The percentage changes are successive, not additive.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-percent-10",
+      "category": "Percentages",
+      "topic": "Percentages",
+      "question": "A device costs $2250. A 20% discount is applied, then 6% sales tax is added to the discounted price. What is the final price?",
+      "options": {
+        "A": "$1665",
+        "B": "$1935",
+        "C": "$1806",
+        "D": "$1908"
+      },
+      "correctAnswer": "D",
+      "explanation": "Apply the discount first: $2250 x (1 - 20/100) = $1800. Then apply tax to that amount: $1800 x (1 + 6/100) = $1908. The percentage changes are successive, not additive.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-ratio-01",
+      "category": "Ratio and Proportion",
+      "topic": "Ratio and Proportion",
+      "question": "Three quantities A, B, and C satisfy A:B = 3:5 and B:C = 2:7. If A + B + C = 1020, what is B?",
+      "options": {
+        "A": "120",
+        "B": "200",
+        "C": "700",
+        "D": "820"
+      },
+      "correctAnswer": "B",
+      "explanation": "Make the two B parts equal. Multiplying A:B = 3:5 by 2 gives 6:10; multiplying B:C = 2:7 by 5 gives 10:35. Thus A:B:C = 6:10:35, or 51 total parts. Each part is 20, so B = 10 x 20 = 200.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-ratio-02",
+      "category": "Ratio and Proportion",
+      "topic": "Ratio and Proportion",
+      "question": "Three quantities A, B, and C satisfy A:B = 2:7 and B:C = 3:5. If A + B + C = 1116, what is B?",
+      "options": {
+        "A": "108",
+        "B": "378",
+        "C": "738",
+        "D": "630"
+      },
+      "correctAnswer": "B",
+      "explanation": "Make the two B parts equal. Multiplying A:B = 2:7 by 3 gives 6:21; multiplying B:C = 3:5 by 7 gives 21:35. Thus A:B:C = 6:21:35, or 62 total parts. Each part is 18, so B = 21 x 18 = 378.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-ratio-03",
+      "category": "Ratio and Proportion",
+      "topic": "Ratio and Proportion",
+      "question": "Three quantities A, B, and C satisfy A:B = 4:9 and B:C = 3:8. If A + B + C = 1332, what is B?",
+      "options": {
+        "A": "324",
+        "B": "864",
+        "C": "1008",
+        "D": "144"
+      },
+      "correctAnswer": "A",
+      "explanation": "Make the two B parts equal. Multiplying A:B = 4:9 by 3 gives 12:27; multiplying B:C = 3:8 by 9 gives 27:72. Thus A:B:C = 12:27:72, or 111 total parts. Each part is 12, so B = 27 x 12 = 324.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-ratio-04",
+      "category": "Ratio and Proportion",
+      "topic": "Ratio and Proportion",
+      "question": "Three quantities A, B, and C satisfy A:B = 5:8 and B:C = 4:7. If A + B + C = 1620, what is B?",
+      "options": {
+        "A": "840",
+        "B": "1140",
+        "C": "300",
+        "D": "480"
+      },
+      "correctAnswer": "D",
+      "explanation": "Make the two B parts equal. Multiplying A:B = 5:8 by 4 gives 20:32; multiplying B:C = 4:7 by 8 gives 32:56. Thus A:B:C = 20:32:56, or 108 total parts. Each part is 15, so B = 32 x 15 = 480.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-ratio-05",
+      "category": "Ratio and Proportion",
+      "topic": "Ratio and Proportion",
+      "question": "Three quantities A, B, and C satisfy A:B = 3:4 and B:C = 5:6. If A + B + C = 826, what is B?",
+      "options": {
+        "A": "336",
+        "B": "280",
+        "C": "210",
+        "D": "546"
+      },
+      "correctAnswer": "B",
+      "explanation": "Make the two B parts equal. Multiplying A:B = 3:4 by 5 gives 15:20; multiplying B:C = 5:6 by 4 gives 20:24. Thus A:B:C = 15:20:24, or 59 total parts. Each part is 14, so B = 20 x 14 = 280.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-ratio-06",
+      "category": "Ratio and Proportion",
+      "topic": "Ratio and Proportion",
+      "question": "Three quantities A, B, and C satisfy A:B = 7:9 and B:C = 3:8. If A + B + C = 1200, what is B?",
+      "options": {
+        "A": "270",
+        "B": "930",
+        "C": "210",
+        "D": "720"
+      },
+      "correctAnswer": "A",
+      "explanation": "Make the two B parts equal. Multiplying A:B = 7:9 by 3 gives 21:27; multiplying B:C = 3:8 by 9 gives 27:72. Thus A:B:C = 21:27:72, or 120 total parts. Each part is 10, so B = 27 x 10 = 270.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-ratio-07",
+      "category": "Ratio and Proportion",
+      "topic": "Ratio and Proportion",
+      "question": "Three quantities A, B, and C satisfy A:B = 5:6 and B:C = 4:9. If A + B + C = 1078, what is B?",
+      "options": {
+        "A": "264",
+        "B": "594",
+        "C": "814",
+        "D": "220"
+      },
+      "correctAnswer": "A",
+      "explanation": "Make the two B parts equal. Multiplying A:B = 5:6 by 4 gives 20:24; multiplying B:C = 4:9 by 6 gives 24:54. Thus A:B:C = 20:24:54, or 98 total parts. Each part is 11, so B = 24 x 11 = 264.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-ratio-08",
+      "category": "Ratio and Proportion",
+      "topic": "Ratio and Proportion",
+      "question": "Three quantities A, B, and C satisfy A:B = 2:5 and B:C = 4:7. If A + B + C = 1008, what is B?",
+      "options": {
+        "A": "560",
+        "B": "688",
+        "C": "128",
+        "D": "320"
+      },
+      "correctAnswer": "D",
+      "explanation": "Make the two B parts equal. Multiplying A:B = 2:5 by 4 gives 8:20; multiplying B:C = 4:7 by 5 gives 20:35. Thus A:B:C = 8:20:35, or 63 total parts. Each part is 16, so B = 20 x 16 = 320.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-ratio-09",
+      "category": "Ratio and Proportion",
+      "topic": "Ratio and Proportion",
+      "question": "Three quantities A, B, and C satisfy A:B = 6:7 and B:C = 5:8. If A + B + C = 1089, what is B?",
+      "options": {
+        "A": "315",
+        "B": "504",
+        "C": "270",
+        "D": "774"
+      },
+      "correctAnswer": "A",
+      "explanation": "Make the two B parts equal. Multiplying A:B = 6:7 by 5 gives 30:35; multiplying B:C = 5:8 by 7 gives 35:56. Thus A:B:C = 30:35:56, or 121 total parts. Each part is 9, so B = 35 x 9 = 315.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-ratio-10",
+      "category": "Ratio and Proportion",
+      "topic": "Ratio and Proportion",
+      "question": "Three quantities A, B, and C satisfy A:B = 4:11 and B:C = 3:7. If A + B + C = 1586, what is B?",
+      "options": {
+        "A": "429",
+        "B": "1157",
+        "C": "156",
+        "D": "1001"
+      },
+      "correctAnswer": "A",
+      "explanation": "Make the two B parts equal. Multiplying A:B = 4:11 by 3 gives 12:33; multiplying B:C = 3:7 by 11 gives 33:77. Thus A:B:C = 12:33:77, or 122 total parts. Each part is 13, so B = 33 x 13 = 429.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-algebra-01",
+      "category": "Algebra",
+      "topic": "Algebra",
+      "question": "Solve for x: 4(3x + 2) - 6 = 3(2x - 5) + 59.",
+      "options": {
+        "A": "8",
+        "B": "7",
+        "C": "11",
+        "D": "5"
+      },
+      "correctAnswer": "B",
+      "explanation": "Expand both sides: 12x + 2 = 6x + 44. Collect x terms: (6)x = 42. Divide by 6: x = 7.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-algebra-02",
+      "category": "Algebra",
+      "topic": "Algebra",
+      "question": "Solve for x: 5(3x + 3) - 4 = 4(2x - 2) + -2.",
+      "options": {
+        "A": "-2",
+        "B": "1",
+        "C": "-5",
+        "D": "-3"
+      },
+      "correctAnswer": "D",
+      "explanation": "Expand both sides: 15x + 11 = 8x + -10. Collect x terms: (7)x = -21. Divide by 7: x = -3.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-algebra-03",
+      "category": "Algebra",
+      "topic": "Algebra",
+      "question": "Solve for x: 3(3x + 7) - 8 = 2(2x - 4) + 76.",
+      "options": {
+        "A": "11",
+        "B": "12",
+        "C": "9",
+        "D": "15"
+      },
+      "correctAnswer": "A",
+      "explanation": "Expand both sides: 9x + 13 = 4x + 68. Collect x terms: (5)x = 55. Divide by 5: x = 11.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-algebra-04",
+      "category": "Algebra",
+      "topic": "Algebra",
+      "question": "Solve for x: 6(3x + 1) - 5 = 5(2x - 3) + 80.",
+      "options": {
+        "A": "12",
+        "B": "8",
+        "C": "6",
+        "D": "9"
+      },
+      "correctAnswer": "B",
+      "explanation": "Expand both sides: 18x + 1 = 10x + 65. Collect x terms: (8)x = 64. Divide by 8: x = 8.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-algebra-05",
+      "category": "Algebra",
+      "topic": "Algebra",
+      "question": "Solve for x: 7(3x + 4) - 9 = 4(2x - 6) + -22.",
+      "options": {
+        "A": "-1",
+        "B": "-4",
+        "C": "-5",
+        "D": "-7"
+      },
+      "correctAnswer": "C",
+      "explanation": "Expand both sides: 21x + 19 = 8x + -46. Collect x terms: (13)x = -65. Divide by 13: x = -5.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-algebra-06",
+      "category": "Algebra",
+      "topic": "Algebra",
+      "question": "Solve for x: 5(3x + 8) - 3 = 3(2x - 7) + 166.",
+      "options": {
+        "A": "13",
+        "B": "10",
+        "C": "16",
+        "D": "12"
+      },
+      "correctAnswer": "D",
+      "explanation": "Expand both sides: 15x + 37 = 6x + 145. Collect x terms: (9)x = 108. Divide by 9: x = 12.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-algebra-07",
+      "category": "Algebra",
+      "topic": "Algebra",
+      "question": "Solve for x: 8(3x + 2) - 11 = 5(2x - 9) + 134.",
+      "options": {
+        "A": "7",
+        "B": "4",
+        "C": "6",
+        "D": "10"
+      },
+      "correctAnswer": "C",
+      "explanation": "Expand both sides: 24x + 5 = 10x + 89. Collect x terms: (14)x = 84. Divide by 14: x = 6.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-algebra-08",
+      "category": "Algebra",
+      "topic": "Algebra",
+      "question": "Solve for x: 4(3x + 9) - 7 = 3(2x - 2) + -13.",
+      "options": {
+        "A": "-10",
+        "B": "-4",
+        "C": "-8",
+        "D": "-7"
+      },
+      "correctAnswer": "C",
+      "explanation": "Expand both sides: 12x + 29 = 6x + -19. Collect x terms: (6)x = -48. Divide by 6: x = -8.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-algebra-09",
+      "category": "Algebra",
+      "topic": "Algebra",
+      "question": "Solve for x: 9(3x + 5) - 12 = 6(2x - 4) + 282.",
+      "options": {
+        "A": "16",
+        "B": "19",
+        "C": "15",
+        "D": "13"
+      },
+      "correctAnswer": "C",
+      "explanation": "Expand both sides: 27x + 33 = 12x + 258. Collect x terms: (15)x = 225. Divide by 15: x = 15.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-algebra-10",
+      "category": "Algebra",
+      "topic": "Algebra",
+      "question": "Solve for x: 7(3x + 3) - 10 = 4(2x - 8) + 69.",
+      "options": {
+        "A": "3",
+        "B": "0",
+        "C": "6",
+        "D": "2"
+      },
+      "correctAnswer": "D",
+      "explanation": "Expand both sides: 21x + 11 = 8x + 37. Collect x terms: (13)x = 26. Divide by 13: x = 2.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-pattern-01",
+      "category": "Number Patterns",
+      "topic": "Number Patterns",
+      "question": "What is the next term? 2, 6, 12, 20, 30, ...",
+      "options": {
+        "A": "30",
+        "B": "53",
+        "C": "42",
+        "D": "36"
+      },
+      "correctAnswer": "C",
+      "explanation": "The terms are n(n + 1): 1 x 2, 2 x 3, 3 x 4, 4 x 5, 5 x 6. The next is 6 x 7 = 42.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-pattern-02",
+      "category": "Number Patterns",
+      "topic": "Number Patterns",
+      "question": "What is the next term? 1, 4, 13, 40, 121, ...",
+      "options": {
+        "A": "121",
+        "B": "358",
+        "C": "364",
+        "D": "375"
+      },
+      "correctAnswer": "C",
+      "explanation": "Each term is multiplied by 3 and then 1 is added: 121 x 3 + 1 = 364.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-pattern-03",
+      "category": "Number Patterns",
+      "topic": "Number Patterns",
+      "question": "What is the next term? 5, 9, 17, 33, 65, ...",
+      "options": {
+        "A": "140",
+        "B": "123",
+        "C": "129",
+        "D": "65"
+      },
+      "correctAnswer": "C",
+      "explanation": "The differences are 4, 8, 16, and 32; each doubles. The next difference is 64, so 65 + 64 = 129.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-pattern-04",
+      "category": "Number Patterns",
+      "topic": "Number Patterns",
+      "question": "What is the next term? 2, 3, 5, 9, 17, ...",
+      "options": {
+        "A": "17",
+        "B": "44",
+        "C": "27",
+        "D": "33"
+      },
+      "correctAnswer": "D",
+      "explanation": "The differences are 1, 2, 4, and 8. Double the difference again: 16; then 17 + 16 = 33.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-pattern-05",
+      "category": "Number Patterns",
+      "topic": "Number Patterns",
+      "question": "What is the next term? 1, 2, 6, 24, 120, ...",
+      "options": {
+        "A": "120",
+        "B": "731",
+        "C": "720",
+        "D": "714"
+      },
+      "correctAnswer": "C",
+      "explanation": "These are factorials: 1!, 2!, 3!, 4!, and 5!. The next term is 6! = 720.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-pattern-06",
+      "category": "Number Patterns",
+      "topic": "Number Patterns",
+      "question": "What is the next term? 4, 9, 19, 39, 79, ...",
+      "options": {
+        "A": "153",
+        "B": "79",
+        "C": "159",
+        "D": "170"
+      },
+      "correctAnswer": "C",
+      "explanation": "Each term is doubled and then 1 is added: 79 x 2 + 1 = 159.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-pattern-07",
+      "category": "Number Patterns",
+      "topic": "Number Patterns",
+      "question": "What is the next term? 1, 8, 27, 64, ...",
+      "options": {
+        "A": "125",
+        "B": "119",
+        "C": "136",
+        "D": "64"
+      },
+      "correctAnswer": "A",
+      "explanation": "The terms are consecutive cubes: 1^3, 2^3, 3^3, and 4^3. The next is 5^3 = 125.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-pattern-08",
+      "category": "Number Patterns",
+      "topic": "Number Patterns",
+      "question": "What is the next term? 7, 10, 16, 28, 52, ...",
+      "options": {
+        "A": "52",
+        "B": "94",
+        "C": "111",
+        "D": "100"
+      },
+      "correctAnswer": "D",
+      "explanation": "The differences are 3, 6, 12, and 24. The next difference is 48, giving 52 + 48 = 100.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-pattern-09",
+      "category": "Number Patterns",
+      "topic": "Number Patterns",
+      "question": "What is the next term? 3, 8, 15, 24, 35, ...",
+      "options": {
+        "A": "48",
+        "B": "35",
+        "C": "59",
+        "D": "42"
+      },
+      "correctAnswer": "A",
+      "explanation": "The terms follow n^2 - 1: 2^2 - 1 through 6^2 - 1. The next is 7^2 - 1 = 48.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-pattern-10",
+      "category": "Number Patterns",
+      "topic": "Number Patterns",
+      "question": "What is the next term? 2, 5, 11, 23, 47, ...",
+      "options": {
+        "A": "95",
+        "B": "47",
+        "C": "89",
+        "D": "106"
+      },
+      "correctAnswer": "A",
+      "explanation": "Each term is doubled and then 1 is added: 47 x 2 + 1 = 95.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-data-01",
+      "category": "Data Interpretation",
+      "topic": "Data Interpretation",
+      "question": "Class A has 18 students with a mean score of 64. Class B has 22 students with a mean score of 82. What is the mean score for all students combined?",
+      "options": {
+        "A": "73",
+        "B": "73.9",
+        "C": "82",
+        "D": "64"
+      },
+      "correctAnswer": "B",
+      "explanation": "A combined mean must be weighted by the number of students: (18 x 64 + 22 x 82) / (18 + 22) = 73.9.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-data-02",
+      "category": "Data Interpretation",
+      "topic": "Data Interpretation",
+      "question": "Class A has 24 students with a mean score of 71. Class B has 16 students with a mean score of 86. What is the mean score for all students combined?",
+      "options": {
+        "A": "71",
+        "B": "78.5",
+        "C": "86",
+        "D": "77"
+      },
+      "correctAnswer": "D",
+      "explanation": "A combined mean must be weighted by the number of students: (24 x 71 + 16 x 86) / (24 + 16) = 77.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-data-03",
+      "category": "Data Interpretation",
+      "topic": "Data Interpretation",
+      "question": "Class A has 35 students with a mean score of 68. Class B has 25 students with a mean score of 84. What is the mean score for all students combined?",
+      "options": {
+        "A": "74.67",
+        "B": "68",
+        "C": "84",
+        "D": "76"
+      },
+      "correctAnswer": "A",
+      "explanation": "A combined mean must be weighted by the number of students: (35 x 68 + 25 x 84) / (35 + 25) = 74.67.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-data-04",
+      "category": "Data Interpretation",
+      "topic": "Data Interpretation",
+      "question": "Class A has 28 students with a mean score of 73. Class B has 32 students with a mean score of 88. What is the mean score for all students combined?",
+      "options": {
+        "A": "73",
+        "B": "81",
+        "C": "80.5",
+        "D": "88"
+      },
+      "correctAnswer": "B",
+      "explanation": "A combined mean must be weighted by the number of students: (28 x 73 + 32 x 88) / (28 + 32) = 81.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-data-05",
+      "category": "Data Interpretation",
+      "topic": "Data Interpretation",
+      "question": "Class A has 45 students with a mean score of 62. Class B has 15 students with a mean score of 92. What is the mean score for all students combined?",
+      "options": {
+        "A": "77",
+        "B": "69.5",
+        "C": "92",
+        "D": "62"
+      },
+      "correctAnswer": "B",
+      "explanation": "A combined mean must be weighted by the number of students: (45 x 62 + 15 x 92) / (45 + 15) = 69.5.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-data-06",
+      "category": "Data Interpretation",
+      "topic": "Data Interpretation",
+      "question": "Class A has 27 students with a mean score of 76. Class B has 33 students with a mean score of 85. What is the mean score for all students combined?",
+      "options": {
+        "A": "80.5",
+        "B": "76",
+        "C": "85",
+        "D": "80.95"
+      },
+      "correctAnswer": "D",
+      "explanation": "A combined mean must be weighted by the number of students: (27 x 76 + 33 x 85) / (27 + 33) = 80.95.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-data-07",
+      "category": "Data Interpretation",
+      "topic": "Data Interpretation",
+      "question": "Class A has 16 students with a mean score of 69. Class B has 24 students with a mean score of 89. What is the mean score for all students combined?",
+      "options": {
+        "A": "81",
+        "B": "69",
+        "C": "89",
+        "D": "79"
+      },
+      "correctAnswer": "A",
+      "explanation": "A combined mean must be weighted by the number of students: (16 x 69 + 24 x 89) / (16 + 24) = 81.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-data-08",
+      "category": "Data Interpretation",
+      "topic": "Data Interpretation",
+      "question": "Class A has 42 students with a mean score of 74. Class B has 18 students with a mean score of 91. What is the mean score for all students combined?",
+      "options": {
+        "A": "74",
+        "B": "79.1",
+        "C": "82.5",
+        "D": "91"
+      },
+      "correctAnswer": "B",
+      "explanation": "A combined mean must be weighted by the number of students: (42 x 74 + 18 x 91) / (42 + 18) = 79.1.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-data-09",
+      "category": "Data Interpretation",
+      "topic": "Data Interpretation",
+      "question": "Class A has 30 students with a mean score of 67. Class B has 20 students with a mean score of 87. What is the mean score for all students combined?",
+      "options": {
+        "A": "75",
+        "B": "87",
+        "C": "77",
+        "D": "67"
+      },
+      "correctAnswer": "A",
+      "explanation": "A combined mean must be weighted by the number of students: (30 x 67 + 20 x 87) / (30 + 20) = 75.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-data-10",
+      "category": "Data Interpretation",
+      "topic": "Data Interpretation",
+      "question": "Class A has 55 students with a mean score of 72. Class B has 25 students with a mean score of 96. What is the mean score for all students combined?",
+      "options": {
+        "A": "84",
+        "B": "96",
+        "C": "72",
+        "D": "79.5"
+      },
+      "correctAnswer": "D",
+      "explanation": "A combined mean must be weighted by the number of students: (55 x 72 + 25 x 96) / (55 + 25) = 79.5.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-rate-01",
+      "category": "Speed, Time and Distance",
+      "topic": "Speed, Time and Distance",
+      "question": "Two cyclists travel in the same direction. The faster cyclist rides at 72 km/h and is 24 km behind a cyclist riding at 48 km/h. How many minutes will it take to catch up?",
+      "options": {
+        "A": "30 minutes",
+        "B": "60 minutes",
+        "C": "80 minutes",
+        "D": "120 minutes"
+      },
+      "correctAnswer": "B",
+      "explanation": "Use relative speed, not the sum of the speeds: 72 - 48 = 24 km/h. Catch-up time = gap / relative speed = 24 / 24 = 1 hours = 60 minutes.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-rate-02",
+      "category": "Speed, Time and Distance",
+      "topic": "Speed, Time and Distance",
+      "question": "Two cyclists travel in the same direction. The faster cyclist rides at 80 km/h and is 35 km behind a cyclist riding at 66 km/h. How many minutes will it take to catch up?",
+      "options": {
+        "A": "210 minutes",
+        "B": "150 minutes",
+        "C": "170 minutes",
+        "D": "75 minutes"
+      },
+      "correctAnswer": "B",
+      "explanation": "Use relative speed, not the sum of the speeds: 80 - 66 = 14 km/h. Catch-up time = gap / relative speed = 35 / 14 = 2.5 hours = 150 minutes.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-rate-03",
+      "category": "Speed, Time and Distance",
+      "topic": "Speed, Time and Distance",
+      "question": "Two cyclists travel in the same direction. The faster cyclist rides at 90 km/h and is 42 km behind a cyclist riding at 69 km/h. How many minutes will it take to catch up?",
+      "options": {
+        "A": "120 minutes",
+        "B": "60 minutes",
+        "C": "180 minutes",
+        "D": "140 minutes"
+      },
+      "correctAnswer": "A",
+      "explanation": "Use relative speed, not the sum of the speeds: 90 - 69 = 21 km/h. Catch-up time = gap / relative speed = 42 / 21 = 2 hours = 120 minutes.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-rate-04",
+      "category": "Speed, Time and Distance",
+      "topic": "Speed, Time and Distance",
+      "question": "Two cyclists travel in the same direction. The faster cyclist rides at 96 km/h and is 54 km behind a cyclist riding at 72 km/h. How many minutes will it take to catch up?",
+      "options": {
+        "A": "67.5 minutes",
+        "B": "195 minutes",
+        "C": "155 minutes",
+        "D": "135 minutes"
+      },
+      "correctAnswer": "D",
+      "explanation": "Use relative speed, not the sum of the speeds: 96 - 72 = 24 km/h. Catch-up time = gap / relative speed = 54 / 24 = 2.25 hours = 135 minutes.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-rate-05",
+      "category": "Speed, Time and Distance",
+      "topic": "Speed, Time and Distance",
+      "question": "Two cyclists travel in the same direction. The faster cyclist rides at 84 km/h and is 48 km behind a cyclist riding at 60 km/h. How many minutes will it take to catch up?",
+      "options": {
+        "A": "60 minutes",
+        "B": "120 minutes",
+        "C": "140 minutes",
+        "D": "180 minutes"
+      },
+      "correctAnswer": "B",
+      "explanation": "Use relative speed, not the sum of the speeds: 84 - 60 = 24 km/h. Catch-up time = gap / relative speed = 48 / 24 = 2 hours = 120 minutes.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-rate-06",
+      "category": "Speed, Time and Distance",
+      "topic": "Speed, Time and Distance",
+      "question": "Two cyclists travel in the same direction. The faster cyclist rides at 75 km/h and is 45 km behind a cyclist riding at 60 km/h. How many minutes will it take to catch up?",
+      "options": {
+        "A": "180 minutes",
+        "B": "240 minutes",
+        "C": "200 minutes",
+        "D": "90 minutes"
+      },
+      "correctAnswer": "A",
+      "explanation": "Use relative speed, not the sum of the speeds: 75 - 60 = 15 km/h. Catch-up time = gap / relative speed = 45 / 15 = 3 hours = 180 minutes.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-rate-07",
+      "category": "Speed, Time and Distance",
+      "topic": "Speed, Time and Distance",
+      "question": "Two cyclists travel in the same direction. The faster cyclist rides at 105 km/h and is 63 km behind a cyclist riding at 84 km/h. How many minutes will it take to catch up?",
+      "options": {
+        "A": "180 minutes",
+        "B": "90 minutes",
+        "C": "240 minutes",
+        "D": "200 minutes"
+      },
+      "correctAnswer": "A",
+      "explanation": "Use relative speed, not the sum of the speeds: 105 - 84 = 21 km/h. Catch-up time = gap / relative speed = 63 / 21 = 3 hours = 180 minutes.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-rate-08",
+      "category": "Speed, Time and Distance",
+      "topic": "Speed, Time and Distance",
+      "question": "Two cyclists travel in the same direction. The faster cyclist rides at 88 km/h and is 56 km behind a cyclist riding at 60 km/h. How many minutes will it take to catch up?",
+      "options": {
+        "A": "60 minutes",
+        "B": "180 minutes",
+        "C": "140 minutes",
+        "D": "120 minutes"
+      },
+      "correctAnswer": "D",
+      "explanation": "Use relative speed, not the sum of the speeds: 88 - 60 = 28 km/h. Catch-up time = gap / relative speed = 56 / 28 = 2 hours = 120 minutes.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-rate-09",
+      "category": "Speed, Time and Distance",
+      "topic": "Speed, Time and Distance",
+      "question": "Two cyclists travel in the same direction. The faster cyclist rides at 102 km/h and is 36 km behind a cyclist riding at 78 km/h. How many minutes will it take to catch up?",
+      "options": {
+        "A": "90 minutes",
+        "B": "45 minutes",
+        "C": "110 minutes",
+        "D": "150 minutes"
+      },
+      "correctAnswer": "A",
+      "explanation": "Use relative speed, not the sum of the speeds: 102 - 78 = 24 km/h. Catch-up time = gap / relative speed = 36 / 24 = 1.5 hours = 90 minutes.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-rate-10",
+      "category": "Speed, Time and Distance",
+      "topic": "Speed, Time and Distance",
+      "question": "Two cyclists travel in the same direction. The faster cyclist rides at 100 km/h and is 70 km behind a cyclist riding at 72 km/h. How many minutes will it take to catch up?",
+      "options": {
+        "A": "210 minutes",
+        "B": "170 minutes",
+        "C": "150 minutes",
+        "D": "75 minutes"
+      },
+      "correctAnswer": "C",
+      "explanation": "Use relative speed, not the sum of the speeds: 100 - 72 = 28 km/h. Catch-up time = gap / relative speed = 70 / 28 = 2.5 hours = 150 minutes.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-geometry-01",
+      "category": "Geometry and Measurement",
+      "topic": "Geometry and Measurement",
+      "question": "A right triangle has legs of 9 cm and 40 cm. Find the hypotenuse.",
+      "options": {
+        "A": "49 cm",
+        "B": "39 cm",
+        "C": "41 cm",
+        "D": "31 cm"
+      },
+      "correctAnswer": "C",
+      "explanation": "By Pythagoras, c^2 = 9^2 + 40^2 = 81 + 1600 = 1681. Therefore c = 41 cm.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-geometry-02",
+      "category": "Geometry and Measurement",
+      "topic": "Geometry and Measurement",
+      "question": "A right triangle has hypotenuse 25 cm and one leg 7 cm. Find the other leg.",
+      "options": {
+        "A": "18 cm",
+        "B": "26 cm",
+        "C": "32 cm",
+        "D": "24 cm"
+      },
+      "correctAnswer": "D",
+      "explanation": "The missing leg squared is 25^2 - 7^2 = 625 - 49 = 576. Its length is sqrt(576) = 24 cm.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-geometry-03",
+      "category": "Geometry and Measurement",
+      "topic": "Geometry and Measurement",
+      "question": "A triangle has base 18 cm and perpendicular height 13 cm. Find its area.",
+      "options": {
+        "A": "62 cm2",
+        "B": "234 cm2",
+        "C": "117 cm2",
+        "D": "108 cm2"
+      },
+      "correctAnswer": "C",
+      "explanation": "Area = (1/2) x base x height = (1/2) x 18 x 13 = 117 cm2.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-geometry-04",
+      "category": "Geometry and Measurement",
+      "topic": "Geometry and Measurement",
+      "question": "A square has diagonal 10sqrt(2) cm. Find its area.",
+      "options": {
+        "A": "50 cm2",
+        "B": "25 cm2",
+        "C": "100 cm2",
+        "D": "200 cm2"
+      },
+      "correctAnswer": "C",
+      "explanation": "For a square, diagonal squared = 2 x side squared. Thus area = side squared = diagonal squared / 2 = (200)/2 = 100 cm2.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-geometry-05",
+      "category": "Geometry and Measurement",
+      "topic": "Geometry and Measurement",
+      "question": "A rectangle has diagonal 25 cm and width 7 cm. Find its area.",
+      "options": {
+        "A": "336 cm2",
+        "B": "84 cm2",
+        "C": "168 cm2",
+        "D": "175 cm2"
+      },
+      "correctAnswer": "C",
+      "explanation": "By Pythagoras, length squared = 25^2 - 7^2 = 576, so length = 24 cm. Area = 24 x 7 = 168 cm2.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-geometry-06",
+      "category": "Geometry and Measurement",
+      "topic": "Geometry and Measurement",
+      "question": "A cylinder has radius 7 cm and height 10 cm. Find its volume in terms of pi.",
+      "options": {
+        "A": "98pi cm3",
+        "B": "140pi cm3",
+        "C": "700pi cm3",
+        "D": "490pi cm3"
+      },
+      "correctAnswer": "D",
+      "explanation": "Volume = pi r^2 h = pi x 7^2 x 10 = 490pi cm3.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-geometry-07",
+      "category": "Geometry and Measurement",
+      "topic": "Geometry and Measurement",
+      "question": "What is the sum of the interior angles of a 12-sided polygon?",
+      "options": {
+        "A": "1980 degrees",
+        "B": "1620 degrees",
+        "C": "1800 degrees",
+        "D": "2160 degrees"
+      },
+      "correctAnswer": "C",
+      "explanation": "The interior angle sum is (n - 2) x 180 degrees. For n = 12: 10 x 180 = 1800 degrees.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-geometry-08",
+      "category": "Geometry and Measurement",
+      "topic": "Geometry and Measurement",
+      "question": "A trapezoid has parallel sides 12 cm and 21 cm, and height 8 cm. Find its area.",
+      "options": {
+        "A": "264 cm2",
+        "B": "96 cm2",
+        "C": "132 cm2",
+        "D": "120 cm2"
+      },
+      "correctAnswer": "C",
+      "explanation": "Area = (1/2)(sum of parallel sides)(height) = (1/2)(12 + 21)(8) = 132 cm2.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-geometry-09",
+      "category": "Geometry and Measurement",
+      "topic": "Geometry and Measurement",
+      "question": "A circle has radius 10 cm. What is its circumference in terms of pi?",
+      "options": {
+        "A": "10pi cm",
+        "B": "40pi cm",
+        "C": "20pi cm",
+        "D": "100pi cm"
+      },
+      "correctAnswer": "C",
+      "explanation": "Circumference = 2pi r = 2pi x 10 = 20pi cm.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-geometry-10",
+      "category": "Geometry and Measurement",
+      "topic": "Geometry and Measurement",
+      "question": "Two similar triangles have side lengths in the ratio 3:5. The smaller triangle has area 54 cm2. Find the larger area.",
+      "options": {
+        "A": "270 cm2",
+        "B": "90 cm2",
+        "C": "250 cm2",
+        "D": "150 cm2"
+      },
+      "correctAnswer": "D",
+      "explanation": "Areas of similar figures scale by the square of the side ratio. The area scale is (5/3)^2 = 25/9, so 54 x 25/9 = 150 cm2.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-probability-01",
+      "category": "Probability",
+      "topic": "Probability",
+      "question": "A bag contains 5 red and 7 blue counters. Two counters are drawn without replacement. What is the probability that both counters are red?",
+      "options": {
+        "A": "5/12",
+        "B": "7/12",
+        "C": "5/33",
+        "D": "25/144"
+      },
+      "correctAnswer": "C",
+      "explanation": "Because there is no replacement, the probabilities change: P = (5/12) x (4/11) = 20/132 = 5/33.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-probability-02",
+      "category": "Probability",
+      "topic": "Probability",
+      "question": "A bag contains 6 red and 9 blue counters. Two counters are drawn without replacement. What is the probability that one counter is red and the other is blue?",
+      "options": {
+        "A": "2/5",
+        "B": "18/35",
+        "C": "4/25",
+        "D": "3/5"
+      },
+      "correctAnswer": "B",
+      "explanation": "There are two possible orders (red then blue, or blue then red): P = 2 x (6/15) x (9/14) = 108/210 = 18/35.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-probability-03",
+      "category": "Probability",
+      "topic": "Probability",
+      "question": "A bag contains 8 red and 5 blue counters. Two counters are drawn without replacement. What is the probability that at least one counter is red?",
+      "options": {
+        "A": "34/39",
+        "B": "64/169",
+        "C": "5/13",
+        "D": "8/13"
+      },
+      "correctAnswer": "A",
+      "explanation": "Use the complement. P(at least one red) = 1 - P(both blue) = 1 - (5/13) x (4/12) = 136/156 = 34/39.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-probability-04",
+      "category": "Probability",
+      "topic": "Probability",
+      "question": "A bag contains 4 red and 8 blue counters. Two counters are drawn without replacement. What is the probability that both counters are red?",
+      "options": {
+        "A": "1/3",
+        "B": "1/9",
+        "C": "2/3",
+        "D": "1/11"
+      },
+      "correctAnswer": "D",
+      "explanation": "Because there is no replacement, the probabilities change: P = (4/12) x (3/11) = 12/132 = 1/11.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-probability-05",
+      "category": "Probability",
+      "topic": "Probability",
+      "question": "A bag contains 7 red and 6 blue counters. Two counters are drawn without replacement. What is the probability that one counter is red and the other is blue?",
+      "options": {
+        "A": "6/13",
+        "B": "7/13",
+        "C": "49/169",
+        "D": "1/2"
+      },
+      "correctAnswer": "B",
+      "explanation": "There are two possible orders (red then blue, or blue then red): P = 2 x (7/13) x (6/12) = 84/156 = 7/13.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-probability-06",
+      "category": "Probability",
+      "topic": "Probability",
+      "question": "A bag contains 9 red and 4 blue counters. Two counters are drawn without replacement. What is the probability that at least one counter is red?",
+      "options": {
+        "A": "12/13",
+        "B": "9/13",
+        "C": "81/169",
+        "D": "4/13"
+      },
+      "correctAnswer": "A",
+      "explanation": "Use the complement. P(at least one red) = 1 - P(both blue) = 1 - (4/13) x (3/12) = 144/156 = 12/13.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-probability-07",
+      "category": "Probability",
+      "topic": "Probability",
+      "question": "A bag contains 5 red and 10 blue counters. Two counters are drawn without replacement. What is the probability that both counters are red?",
+      "options": {
+        "A": "2/21",
+        "B": "1/9",
+        "C": "2/3",
+        "D": "1/3"
+      },
+      "correctAnswer": "A",
+      "explanation": "Because there is no replacement, the probabilities change: P = (5/15) x (4/14) = 20/210 = 2/21.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-probability-08",
+      "category": "Probability",
+      "topic": "Probability",
+      "question": "A bag contains 8 red and 7 blue counters. Two counters are drawn without replacement. What is the probability that one counter is red and the other is blue?",
+      "options": {
+        "A": "7/15",
+        "B": "1/2",
+        "C": "64/225",
+        "D": "8/15"
+      },
+      "correctAnswer": "D",
+      "explanation": "There are two possible orders (red then blue, or blue then red): P = 2 x (8/15) x (7/14) = 112/210 = 8/15.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-probability-09",
+      "category": "Probability",
+      "topic": "Probability",
+      "question": "A bag contains 6 red and 5 blue counters. Two counters are drawn without replacement. What is the probability that at least one counter is red?",
+      "options": {
+        "A": "9/11",
+        "B": "6/11",
+        "C": "5/11",
+        "D": "36/121"
+      },
+      "correctAnswer": "A",
+      "explanation": "Use the complement. P(at least one red) = 1 - P(both blue) = 1 - (5/11) x (4/10) = 90/110 = 9/11.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-probability-10",
+      "category": "Probability",
+      "topic": "Probability",
+      "question": "A bag contains 10 red and 8 blue counters. Two counters are drawn without replacement. What is the probability that both counters are red?",
+      "options": {
+        "A": "5/17",
+        "B": "5/9",
+        "C": "25/81",
+        "D": "4/9"
+      },
+      "correctAnswer": "A",
+      "explanation": "Because there is no replacement, the probabilities change: P = (10/18) x (9/17) = 90/306 = 5/17.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-logic-01",
+      "category": "Logical Reasoning",
+      "topic": "Logical Reasoning",
+      "question": "Desta, Bekele, Eden, Ava, and Chala sit in a row. Desta is left of Bekele; Bekele is left of Eden; Eden is left of Ava; and Ava is left of Chala. Who is at the far left?",
+      "options": {
+        "A": "Chala",
+        "B": "Desta",
+        "C": "Eden",
+        "D": "Ava"
+      },
+      "correctAnswer": "B",
+      "explanation": "The clues form the order Desta < Bekele < Eden < Ava < Chala from left to right. Therefore Desta is at the far left.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-logic-02",
+      "category": "Logical Reasoning",
+      "topic": "Logical Reasoning",
+      "question": "Eden, Chala, Fikru, Bekele, and Desta sit in a row. Eden is left of Chala; Chala is left of Fikru; Fikru is left of Bekele; and Bekele is left of Desta. Who is at the far left?",
+      "options": {
+        "A": "Chala",
+        "B": "Bekele",
+        "C": "Desta",
+        "D": "Eden"
+      },
+      "correctAnswer": "D",
+      "explanation": "The clues form the order Eden < Chala < Fikru < Bekele < Desta from left to right. Therefore Eden is at the far left.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-logic-03",
+      "category": "Logical Reasoning",
+      "topic": "Logical Reasoning",
+      "question": "Fikru, Desta, Genet, Chala, and Eden sit in a row. Fikru is left of Desta; Desta is left of Genet; Genet is left of Chala; and Chala is left of Eden. Who is at the far left?",
+      "options": {
+        "A": "Fikru",
+        "B": "Eden",
+        "C": "Genet",
+        "D": "Desta"
+      },
+      "correctAnswer": "A",
+      "explanation": "The clues form the order Fikru < Desta < Genet < Chala < Eden from left to right. Therefore Fikru is at the far left.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-logic-04",
+      "category": "Logical Reasoning",
+      "topic": "Logical Reasoning",
+      "question": "Genet, Eden, Hana, Desta, and Fikru sit in a row. Genet is left of Eden; Eden is left of Hana; Hana is left of Desta; and Desta is left of Fikru. Who is at the far left?",
+      "options": {
+        "A": "Desta",
+        "B": "Genet",
+        "C": "Hana",
+        "D": "Eden"
+      },
+      "correctAnswer": "B",
+      "explanation": "The clues form the order Genet < Eden < Hana < Desta < Fikru from left to right. Therefore Genet is at the far left.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-logic-05",
+      "category": "Logical Reasoning",
+      "topic": "Logical Reasoning",
+      "question": "Hana, Fikru, Isaac, Eden, and Genet sit in a row. Hana is left of Fikru; Fikru is left of Isaac; Isaac is left of Eden; and Eden is left of Genet. Who is at the far left?",
+      "options": {
+        "A": "Fikru",
+        "B": "Hana",
+        "C": "Genet",
+        "D": "Eden"
+      },
+      "correctAnswer": "B",
+      "explanation": "The clues form the order Hana < Fikru < Isaac < Eden < Genet from left to right. Therefore Hana is at the far left.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-logic-06",
+      "category": "Logical Reasoning",
+      "topic": "Logical Reasoning",
+      "question": "Isaac, Genet, Jemal, Fikru, and Hana sit in a row. Isaac is left of Genet; Genet is left of Jemal; Jemal is left of Fikru; and Fikru is left of Hana. Who is at the far left?",
+      "options": {
+        "A": "Fikru",
+        "B": "Hana",
+        "C": "Jemal",
+        "D": "Isaac"
+      },
+      "correctAnswer": "D",
+      "explanation": "The clues form the order Isaac < Genet < Jemal < Fikru < Hana from left to right. Therefore Isaac is at the far left.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-logic-07",
+      "category": "Logical Reasoning",
+      "topic": "Logical Reasoning",
+      "question": "Jemal, Hana, Ava, Genet, and Isaac sit in a row. Jemal is left of Hana; Hana is left of Ava; Ava is left of Genet; and Genet is left of Isaac. Who is at the far left?",
+      "options": {
+        "A": "Jemal",
+        "B": "Genet",
+        "C": "Hana",
+        "D": "Isaac"
+      },
+      "correctAnswer": "A",
+      "explanation": "The clues form the order Jemal < Hana < Ava < Genet < Isaac from left to right. Therefore Jemal is at the far left.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-logic-08",
+      "category": "Logical Reasoning",
+      "topic": "Logical Reasoning",
+      "question": "Ava, Isaac, Bekele, Hana, and Jemal sit in a row. Ava is left of Isaac; Isaac is left of Bekele; Bekele is left of Hana; and Hana is left of Jemal. Who is at the far left?",
+      "options": {
+        "A": "Bekele",
+        "B": "Ava",
+        "C": "Jemal",
+        "D": "Isaac"
+      },
+      "correctAnswer": "B",
+      "explanation": "The clues form the order Ava < Isaac < Bekele < Hana < Jemal from left to right. Therefore Ava is at the far left.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-logic-09",
+      "category": "Logical Reasoning",
+      "topic": "Logical Reasoning",
+      "question": "Bekele, Jemal, Chala, Isaac, and Ava sit in a row. Bekele is left of Jemal; Jemal is left of Chala; Chala is left of Isaac; and Isaac is left of Ava. Who is at the far left?",
+      "options": {
+        "A": "Bekele",
+        "B": "Jemal",
+        "C": "Chala",
+        "D": "Isaac"
+      },
+      "correctAnswer": "A",
+      "explanation": "The clues form the order Bekele < Jemal < Chala < Isaac < Ava from left to right. Therefore Bekele is at the far left.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    },
+    {
+      "id": "orig-logic-10",
+      "category": "Logical Reasoning",
+      "topic": "Logical Reasoning",
+      "question": "Chala, Ava, Desta, Jemal, and Bekele sit in a row. Chala is left of Ava; Ava is left of Desta; Desta is left of Jemal; and Jemal is left of Bekele. Who is at the far left?",
+      "options": {
+        "A": "Jemal",
+        "B": "Ava",
+        "C": "Desta",
+        "D": "Chala"
+      },
+      "correctAnswer": "D",
+      "explanation": "The clues form the order Chala < Ava < Desta < Jemal < Bekele from left to right. Therefore Chala is at the far left.",
+      "source": "English Arena original practice set",
+      "page": "Original"
+    }
+  ]
+}

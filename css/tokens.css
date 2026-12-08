@@ -1,7 +1,7 @@
 /* Design System Tokens for English Arena (Bright Study Light & Dark Modes) */
 :root,
 [data-theme="light"] {
-  --bg-canvas: #f7f9fc;
+  --bg-canvas: #F8FAFC;
   --bg-canvas-deep: #eef3f8;
   --bg-sidebar: #111a35;
   --bg-surface: #ffffff;
@@ -19,16 +19,16 @@
   --badge-unlocked-hover: #dbeafe;
 
   /* Brand & Accent Colors (Bright Study Royal Blue & Sky Identity) */
-  --primary: #3659d9;
+  --primary: #2563EB;
   --primary-hover: #2947bd;
-  --accent: #087fa7;
+  --accent: #06B6D4;
   --accent-sky: #10a8ce;
   --accent-indigo: #6554c0;
   --accent-soft: rgba(16, 168, 206, 0.11);
   --primary-soft: rgba(49, 87, 213, 0.09);
   --primary-text: #2447b8;
   --color-blue: #3b63e6;
-  --color-violet: #7956d8;
+  --color-violet: #7C3AED;
   --color-teal: #0f9f92;
   --color-amber: #dc8b22;
   --color-rose: #d95778;
@@ -100,10 +100,10 @@
 }
 
 [data-theme="dark"] {
-  --bg-canvas: #0f1320;
-  --bg-canvas-deep: #090d16;
-  --bg-sidebar: #0b1228;
-  --bg-surface: #161d2f;
+  --bg-canvas: #0B1120;
+  --bg-canvas-deep: #090E1A;
+  --bg-sidebar: #111827;
+  --bg-surface: #111827;
   --surface-glass: rgba(22, 29, 47, 0.92);
   --bg-surface-2: #1d263d;
   --bg-elevated: #25304c;

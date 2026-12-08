@@ -127,18 +127,21 @@ window.EnglishArena.sound = (() => {
     );
   }
 
-  function speak(text) {
+  function speak(text, onComplete = null) {
     if (!canSpeak() || !text) return false;
     window.speechSynthesis.cancel();
     const chunks = splitSpeechChunks(text);
     const voice = pickEnglishVoice();
 
-    chunks.forEach((chunk) => {
+    chunks.forEach((chunk, index) => {
       const utterance = new SpeechSynthesisUtterance(chunk);
       utterance.lang = "en-US";
       utterance.rate = 0.91;
       utterance.pitch = 1.02;
       if (voice) utterance.voice = voice;
+      if (index === chunks.length - 1 && typeof onComplete === "function") {
+        utterance.onend = onComplete;
+      }
       window.speechSynthesis.speak(utterance);
     });
     return true;
