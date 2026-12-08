@@ -1,0 +1,265 @@
+{
+  "topics": [
+    {
+      "id": "gender",
+      "unit": "Unit 1 - Grammar Foundations",
+      "intro": "English sometimes uses different nouns for people or animals by gender. Learn the established pairs, while recognizing that many job titles are now used for every gender.",
+      "objectives": ["Recognize common masculine and feminine noun pairs.", "Use the words widow and widower correctly.", "Choose gender-neutral job titles when the person's gender is unknown or irrelevant."],
+      "prerequisites": "Know that a noun can name a person, animal, place, or thing.",
+      "sections": [
+        {"title": "1. Match meaning before form", "text": "A pair is useful only when both words name the intended people or animals. For example, a widower is a man whose spouse has died; a widow is a woman whose spouse has died."},
+        {"title": "2. Use current, inclusive language", "text": "Words such as manager, poet, and conductor are normally gender-neutral. Older feminine endings such as manageress and poetess are uncommon in modern general English; use the person's role rather than assuming a gender."}
+      ],
+      "workedExample": {"question": "Choose the correct word: The man whose spouse has died is a ___.", "given": "The person is a man, and the spouse has died.", "approach": "Recall the established pair widow / widower.", "steps": ["Widow refers to a woman whose spouse has died.", "Widower refers to a man whose spouse has died."], "answer": "widower", "lesson": "Check the meaning of the whole word pair; do not memorize a reversed list without checking it."},
+      "commonMistakes": ["Reversing widow and widower.", "Using an uncommon job-title ending when the neutral form is clearer."],
+      "examTips": ["Read the sentence context before selecting a gendered noun.", "When gender is not specified, prefer a widely accepted neutral job title."],
+      "summary": "Some nouns have traditional gender pairs, but many occupations are gender-neutral. Widow is feminine; widower is masculine.",
+      "selfCheck": {"question": "Which word is the usual gender-neutral job title: poet or poetess?", "answer": "Poet.", "explanation": "Poet is standard for a person of any gender; poetess is uncommon."}
+    },
+    {
+      "id": "extreme-adjectives",
+      "unit": "Unit 1 - Grammar Foundations",
+      "intro": "Adjectives describe nouns. Some adjectives express an ordinary, gradable quality; others already express an extreme degree.",
+      "objectives": ["Distinguish gradable adjectives from extreme adjectives.", "Choose an intensifier that fits the adjective.", "Avoid unnecessary double marking of degree."],
+      "prerequisites": "Know that adjectives describe people, places, things, or situations.",
+      "sections": [
+        {"title": "1. Gradable adjectives", "text": "A gradable adjective can describe more or less of a quality: cold, tired, and interesting. Very cold and quite tired are natural combinations."},
+        {"title": "2. Extreme adjectives", "text": "An extreme adjective already means a very high degree, such as freezing, exhausted, or fascinating. Absolutely freezing and completely exhausted are common; very freezing is usually unnatural in standard usage."}
+      ],
+      "workedExample": {"question": "Improve the phrase: very freezing water.", "given": "Freezing already expresses an extreme degree of cold.", "approach": "Replace very with an intensifier commonly used with extreme adjectives.", "steps": ["Identify freezing as the extreme adjective.", "Use absolutely or really for emphasis."], "answer": "absolutely freezing water", "lesson": "Match the intensifier to the adjective's degree and intended tone."},
+      "commonMistakes": ["Adding very to an adjective that already expresses an extreme.", "Assuming every adjective follows the same intensifier pattern."],
+      "examTips": ["Ask whether the adjective allows a scale such as slightly / very / extremely.", "Check natural collocation, not only dictionary meaning."],
+      "summary": "Use very with many gradable adjectives; use absolutely or completely with many extreme adjectives.",
+      "selfCheck": {"question": "Choose the more natural phrase: very tired or very exhausted.", "answer": "Very tired.", "explanation": "Tired is gradable; exhausted is already extreme and commonly takes completely or absolutely."}
+    },
+    {
+      "id": "participle-adjectives",
+      "unit": "Unit 1 - Grammar Foundations",
+      "intro": "Participial adjectives often end in -ing or -ed. The ending helps distinguish the cause of a feeling from the person or thing experiencing it.",
+      "objectives": ["Explain the difference between -ing and -ed adjectives.", "Choose the form that matches the subject.", "Use participial adjectives in clear sentences."],
+      "prerequisites": "Recognize the subject of a sentence and identify who experiences a feeling.",
+      "sections": [
+        {"title": "1. The -ing form describes the cause", "text": "A confusing lesson causes confusion. An interesting book creates interest. The noun described is the source of the reaction."},
+        {"title": "2. The -ed form describes the experiencer", "text": "A student is confused by the lesson. A reader is interested in the book. The person or animal experiences the feeling."}
+      ],
+      "workedExample": {"question": "Complete: The instructions were ___, so the students felt ___. (confuse)", "given": "The instructions cause the feeling; the students experience it.", "approach": "Use -ing for the cause and -ed for the experiencer.", "steps": ["Instructions are the source: confusing.", "Students experience the feeling: confused."], "answer": "confusing; confused", "lesson": "Identify who or what causes the feeling before choosing the ending."},
+      "commonMistakes": ["Saying a person is confusing when you mean the person feels confused.", "Choosing an ending based only on the nearest noun."],
+      "examTips": ["Underline the subject and ask: does it cause the feeling or experience it?", "Check the complete sentence after filling the blank."],
+      "summary": "-ing usually describes the cause; -ed usually describes the experiencer.",
+      "selfCheck": {"question": "A movie causes boredom. Is it boring or bored?", "answer": "Boring.", "explanation": "The movie causes the feeling, so the -ing form is used."}
+    },
+    {
+      "id": "spoken-english",
+      "unit": "Unit 2 - Spoken English",
+      "intro": "Introductions, requests, and instructions help speakers manage everyday conversations politely and clearly.",
+      "objectives": ["Introduce yourself and another person.", "Make and respond to polite requests.", "Give instructions in a clear sequence."],
+      "prerequisites": "Know basic present-tense forms and common polite expressions.",
+      "sections": [
+        {"title": "1. Introducing people", "text": "A short introduction can name each person and explain how they know one another. Use a greeting, say the names clearly, and give the other speaker space to respond."},
+        {"title": "2. Making requests", "text": "Could you..., Would you mind..., and Could I ask you to... are common polite forms. Would you mind is followed by a noun or an -ing form: Would you mind opening the window?"},
+        {"title": "3. Giving instructions", "text": "Use the base form of a verb for a direct instruction: Turn left at the clinic. Add please, a reason, or a sequence word when a softer tone or extra clarity is needed."}
+      ],
+      "workedExample": {"question": "Make this request more polite: Open the window.", "given": "The speaker wants another person to open a window.", "approach": "Use a modal request rather than an unsoftened imperative.", "steps": ["Choose Could you...?", "Use the base verb open after could.", "Add please if appropriate."], "answer": "Could you open the window, please?", "lesson": "A modal question can turn a direct command into a polite request."},
+      "commonMistakes": ["Using would you mind with an infinitive instead of an -ing form.", "Giving several directions without sequence words."],
+      "examTips": ["Identify the speaker's purpose: introduction, request, response, or instruction.", "Choose language that fits the relationship and situation."],
+      "summary": "Use clear introductions, modal questions for polite requests, and ordered imperatives for instructions.",
+      "selfCheck": {"question": "Complete politely: Would you mind ___ the door? (close)", "answer": "closing", "explanation": "Would you mind is followed by a noun or gerund (-ing form)."}
+    },
+    {
+      "id": "opinions-advice",
+      "unit": "Unit 2 - Spoken English",
+      "intro": "Speakers use different expressions to ask for opinions, share a view, express uncertainty, and give advice.",
+      "objectives": ["Ask someone for an opinion.", "State a view and signal uncertainty.", "Give advice with should, ought to, and had better."],
+      "prerequisites": "Know modal verbs and the difference between a question and a statement.",
+      "sections": [
+        {"title": "1. Asking for and giving opinions", "text": "What do you think about...? invites a view. In my opinion... and I believe... introduce a speaker's own position."},
+        {"title": "2. Showing uncertainty", "text": "I am not sure, perhaps, and it might... signal that a statement is not certain. Choose a phrase that matches the speaker's confidence."},
+        {"title": "3. Giving advice", "text": "Should and had better are followed by the base verb. Ought is followed by to plus the base verb: You ought to review the instructions."}
+      ],
+      "workedExample": {"question": "Give advice using ought: You ___ check the directions before leaving.", "given": "The sentence gives advice about a useful action.", "approach": "Use ought to followed by the base verb.", "steps": ["Insert ought to.", "Keep check in its base form."], "answer": "You ought to check the directions before leaving.", "lesson": "Modal patterns determine the verb form that follows."},
+      "commonMistakes": ["Using to after should: should to study.", "Presenting an uncertain guess as a fact."],
+      "examTips": ["Notice whether the prompt asks for an opinion, a degree of certainty, or advice.", "After should and had better, use the base verb."],
+      "summary": "Use clear opinion phrases, uncertainty markers, and the correct verb pattern for each advice expression.",
+      "selfCheck": {"question": "Choose: You should (to rest / rest) before the trip.", "answer": "rest", "explanation": "Should is followed directly by the base verb."}
+    },
+    {
+      "id": "social-expressions",
+      "unit": "Unit 2 - Spoken English",
+      "intro": "Wishes, sympathy, and celebration expressions communicate care. The best response matches the event and the listener's situation.",
+      "objectives": ["Choose an appropriate wish for an occasion.", "Respond sensitively to illness or loss.", "Distinguish congratulations from sympathy."],
+      "prerequisites": "Recognize the relationship between speakers and the event being discussed.",
+      "sections": [
+        {"title": "1. Wishes and celebrations", "text": "Good luck, Congratulations, and Best wishes suit different positive events. Congratulate someone on an achievement; wish someone success before an event."},
+        {"title": "2. Sympathy", "text": "For illness, a simple I hope you feel better soon is appropriate. For bereavement, acknowledge the loss and offer sympathy without changing the subject or making unsupported promises."}
+      ],
+      "workedExample": {"question": "A classmate is about to sit an examination. Choose a suitable response.", "given": "The event is upcoming, and the intended message is support.", "approach": "Use a wish for future success rather than congratulations for a result that has not happened.", "steps": ["Identify that the examination is in the future.", "Choose a supportive wish."], "answer": "Good luck with your examination.", "lesson": "Match the expression to whether an event is upcoming or completed."},
+      "commonMistakes": ["Congratulating someone before an achievement has happened.", "Responding to grief with advice or unrelated conversation."],
+      "examTips": ["Identify the event first, then choose a response with the right emotional tone.", "Keep sympathy concise, respectful, and focused on the listener."],
+      "summary": "The occasion and relationship guide the choice of wish, congratulations, or sympathy.",
+      "selfCheck": {"question": "Someone has just passed an important examination. Which expression fits: Good luck or Congratulations?", "answer": "Congratulations.", "explanation": "The achievement has already happened."}
+    },
+    {
+      "id": "invitations",
+      "unit": "Unit 2 - Spoken English",
+      "intro": "Invitations offer someone a choice to join an activity. A response should acknowledge the invitation and communicate acceptance or refusal politely.",
+      "objectives": ["Recognize common invitation forms.", "Accept an invitation naturally.", "Decline respectfully when necessary."],
+      "prerequisites": "Know common modal questions and polite response expressions.",
+      "sections": [
+        {"title": "1. Making an invitation", "text": "Would you like to...? and Would you care to...? are common ways to invite someone. Include the activity or occasion so the invitation is clear."},
+        {"title": "2. Responding", "text": "Accept with thanks and a clear yes. To decline, thank the speaker, say that you cannot attend, and optionally give a brief reason."}
+      ],
+      "workedExample": {"question": "Decline an invitation politely because you already have a commitment.", "given": "The speaker appreciates the invitation but cannot attend.", "approach": "Thank the person, decline clearly, and give a brief reason.", "steps": ["Start with thanks.", "State that you cannot come.", "Give the reason without overexplaining."], "answer": "Thank you for inviting me, but I already have a commitment that evening.", "lesson": "Politeness does not require an unclear answer."},
+      "commonMistakes": ["Accepting or refusing without acknowledging the invitation.", "Using a blunt refusal when a polite response is expected."],
+      "examTips": ["Check whether the dialogue expects acceptance, refusal, or a follow-up question.", "Keep the response consistent with the invitation's time and activity."],
+      "summary": "A natural invitation response thanks the speaker and clearly accepts or declines.",
+      "selfCheck": {"question": "Complete: Would you like ___ us for lunch? (join)", "answer": "to join", "explanation": "Would you like is followed by a to-infinitive."}
+    },
+    {
+      "id": "plans-agreement",
+      "unit": "Unit 2 - Spoken English",
+      "intro": "English has several ways to discuss plans, certainty, agreement, and disagreement. The choice depends on meaning and context.",
+      "objectives": ["Express an intention or plan.", "Signal different levels of certainty.", "Agree or disagree respectfully."],
+      "prerequisites": "Know basic future forms and modal verbs.",
+      "sections": [
+        {"title": "1. Plans and intentions", "text": "Be going to and intend to commonly express plans. Present continuous can express an arrangement: We are meeting the teacher at noon."},
+        {"title": "2. Certainty", "text": "May, might, perhaps, and I think indicate uncertainty. Use stronger wording only when the speaker has enough confidence."},
+        {"title": "3. Agreement and disagreement", "text": "I agree and That is a good point show agreement. I see your point, but... can introduce a respectful disagreement and a reason."}
+      ],
+      "workedExample": {"question": "Respond to a proposal with a respectful disagreement and a reason.", "given": "The speaker disagrees but wants to continue the discussion politely.", "approach": "Acknowledge the idea, state a different view, and give a reason.", "steps": ["Recognize the proposal.", "Use a softening phrase.", "Explain the concern."], "answer": "I see your point, but I think we should check the cost first.", "lesson": "A reason makes disagreement constructive and clear."},
+      "commonMistakes": ["Confusing a plan with a prediction based on evidence.", "Using a blunt disagreement without responding to the other view."],
+      "examTips": ["Use context clues to identify whether the speaker is certain, planning, or reacting to evidence.", "Match the tone of the response to the conversation."],
+      "summary": "Choose future forms and agreement expressions according to the speaker's intention and confidence.",
+      "selfCheck": {"question": "Which phrase clearly signals uncertainty: definitely or might?", "answer": "Might.", "explanation": "Might presents a possibility rather than a certainty."}
+    },
+    {
+      "id": "directions",
+      "unit": "Unit 2 - Spoken English",
+      "intro": "Clear directions help a listener reach a place. Polite requests, landmarks, and ordered steps make directions easier to follow.",
+      "objectives": ["Ask for directions politely.", "Give a sequence of route instructions.", "Use landmarks and position words."],
+      "prerequisites": "Know common imperative verbs and basic place prepositions.",
+      "sections": [
+        {"title": "1. Asking politely", "text": "Begin with Excuse me or Could you tell me how to get to...? State the destination clearly and listen for a landmark or route."},
+        {"title": "2. Giving a route", "text": "Use ordered steps such as Go straight, Turn left at the clinic, and It is opposite the library. Say one action at a time and identify the landmark that signals a turn."}
+      ],
+      "workedExample": {"question": "Give two clear steps from the school to a clinic one block east.", "given": "The listener starts at the school; the clinic is one block east.", "approach": "Use a starting point, a direction, and a distance landmark.", "steps": ["Tell the listener to leave the school gate.", "Give the direction and distance.", "Name the destination."], "answer": "Leave the school gate and walk one block east. The clinic is on your right.", "lesson": "A route is easier to follow when actions are ordered and landmarks are specific."},
+      "commonMistakes": ["Giving several turns in one long sentence.", "Using a landmark without saying where it is in relation to the route."],
+      "examTips": ["Listen for the destination and any location clues in the dialogue.", "Use imperatives for direct route steps and a polite opener when asking."],
+      "summary": "Polite openings, ordered actions, and clear landmarks make directions useful.",
+      "selfCheck": {"question": "Which phrase is a direct direction: Turn left at the bridge or I turned left yesterday?", "answer": "Turn left at the bridge.", "explanation": "An imperative gives the listener an action to follow."}
+    },
+    {
+      "id": "telephone",
+      "unit": "Unit 2 - Spoken English",
+      "intro": "Telephone conversations rely on brief identification, turn-taking, and clear requests because speakers cannot use visual cues.",
+      "objectives": ["Identify yourself when answering or calling.", "Ask who is calling politely.", "Take and deliver a message accurately."],
+      "prerequisites": "Know polite question forms and common greetings.",
+      "sections": [
+        {"title": "1. Opening a call", "text": "A caller can say This is Hana speaking. A person answering can identify the home or organization and invite the caller to speak."},
+        {"title": "2. Asking and passing on a message", "text": "May I ask who is calling? is a polite identification question. If the person is unavailable, offer to take a message and repeat important names, times, or numbers to check accuracy."}
+      ],
+      "workedExample": {"question": "Ask politely who is calling.", "given": "The person answering does not recognize the caller.", "approach": "Use a courteous indirect question.", "steps": ["Begin with May I ask...?", "Use who is calling as the embedded question.", "Keep the request concise."], "answer": "May I ask who is calling, please?", "lesson": "Indirect questions use statement word order after the question phrase."},
+      "commonMistakes": ["Using direct, abrupt wording when asking for a caller's identity.", "Changing names or numbers while taking a message."],
+      "examTips": ["Use the other speaker's wording to identify whether the call needs an introduction, message, or transfer.", "Repeat important details to confirm them."],
+      "summary": "Telephone English is concise, polite, and careful with names and details.",
+      "selfCheck": {"question": "Complete politely: May I ask who ___ calling?", "answer": "is", "explanation": "An embedded question uses subject-before-verb order: who is calling."}
+    },
+    {
+      "id": "essay-overview",
+      "unit": "Unit 3 - Writing",
+      "intro": "An essay's purpose determines how its ideas should be selected and organized. The supplied note distinguishes four broad purposes.",
+      "objectives": ["Name the four essay purposes in the source note.", "Match a topic to its likely purpose.", "Explain how a thesis guides an essay."],
+      "prerequisites": "Know that a paragraph develops one main idea with supporting details.",
+      "sections": [
+        {"title": "1. Identify the purpose", "text": "Expository writing explains; descriptive writing creates a focused picture; narrative writing presents events; argumentative writing aims to persuade with reasons and evidence."},
+        {"title": "2. Plan the structure", "text": "A clear introduction establishes the subject and central purpose. Body paragraphs develop organized points. A conclusion brings the discussion to a close. A thesis statement communicates and controls the essay's central direction."}
+      ],
+      "workedExample": {"question": "A prompt asks you to explain how coffee is prepared. Which essay purpose fits best?", "given": "The task is to explain a process.", "approach": "Match the prompt's main purpose to one of the four types.", "steps": ["Look for the verb explain.", "Choose the type that presents information or a process clearly."], "answer": "Expository writing.", "lesson": "Choose a structure based on the task, not only on the topic."},
+      "commonMistakes": ["Choosing a type by subject instead of purpose.", "Writing body paragraphs that do not support the thesis."],
+      "examTips": ["Underline the command verb in a writing prompt.", "Check that each body paragraph supports the essay's central purpose."],
+      "summary": "Purpose guides structure: explain, describe, narrate, or persuade. A thesis keeps the essay focused.",
+      "selfCheck": {"question": "Which essay type aims to persuade readers with reasons and evidence?", "answer": "Argumentative writing.", "explanation": "Persuasion is the central purpose of argumentative writing."}
+    },
+    {
+      "id": "expository",
+      "unit": "Unit 3 - Writing",
+      "intro": "Expository writing explains a subject or process clearly. It aims to help a reader understand rather than to create a fictional scene or argue for a position.",
+      "objectives": ["Recognize an expository purpose.", "Organize an explanation in a logical order.", "Use definitions, examples, comparison, or cause and effect where relevant."],
+      "prerequisites": "Know how to identify a main idea and supporting details.",
+      "sections": [
+        {"title": "1. Select an organizing method", "text": "A process can be explained in steps; a concept can be defined; two items can be compared; and a result can be connected to its causes. Choose the method that best fits the subject."},
+        {"title": "2. Explain for the reader", "text": "Introduce the subject, define unfamiliar terms, and use relevant details. Transitions such as first, next, because, and for example make the relationship between ideas clear."}
+      ],
+      "workedExample": {"question": "Outline a short explanation of how to prepare tea.", "given": "The subject is a process with actions in order.", "approach": "Use chronological steps and include only details needed to understand the process.", "steps": ["State the process and materials.", "Order the actions from first to last.", "Use sequence words and explain any necessary safety step."], "answer": "An expository process explanation organized in steps.", "lesson": "The organization should make the process easy to follow."},
+      "commonMistakes": ["Mixing unrelated details into the explanation.", "Skipping a step that the reader needs."],
+      "examTips": ["Choose one clear organizing method.", "Use examples that explain the point rather than distract from it."],
+      "summary": "Expository writing explains with an appropriate structure, precise details, and clear transitions.",
+      "selfCheck": {"question": "Would a step-by-step explanation of a science experiment be expository or narrative?", "answer": "Expository.", "explanation": "Its purpose is to explain a process."}
+    },
+    {
+      "id": "descriptive",
+      "unit": "Unit 3 - Writing",
+      "intro": "Descriptive writing helps readers form a clear impression of a person, place, object, or scene through specific details.",
+      "objectives": ["Use precise details to create a focused picture.", "Select sensory language that supports the scene.", "Distinguish description from factual explanation."],
+      "prerequisites": "Know how adjectives and specific nouns add detail.",
+      "sections": [
+        {"title": "1. Choose details deliberately", "text": "Use details that help the reader imagine the subject. Sight, sound, texture, smell, and movement can contribute when they are relevant."},
+        {"title": "2. Keep the image focused", "text": "A description is not a list of unrelated adjectives. Arrange details so the reader can follow a consistent viewpoint, place, or impression."}
+      ],
+      "workedExample": {"question": "Improve: The road was nice.", "given": "The sentence gives a general evaluation but no image.", "approach": "Replace the vague adjective with a specific, relevant observation.", "steps": ["Choose a visible or sensory detail.", "Keep the detail connected to the road.", "Avoid adding unsupported events."], "answer": "The narrow road curved between dark green hills.", "lesson": "Specific details create a clearer picture than broad evaluation words."},
+      "commonMistakes": ["Using many adjectives that do not add information.", "Switching from description to unrelated explanation."],
+      "examTips": ["Use details that support one impression.", "Prefer precise nouns and verbs to repeated intensifiers."],
+      "summary": "Focused, precise details help readers imagine a subject without losing the main image.",
+      "selfCheck": {"question": "Which detail is more specific: a beautiful place or a quiet courtyard shaded by tall trees?", "answer": "A quiet courtyard shaded by tall trees.", "explanation": "It gives concrete details that help the reader form an image."}
+    },
+    {
+      "id": "narrative",
+      "unit": "Unit 3 - Writing",
+      "intro": "Narrative writing presents events in a meaningful sequence. The events may be real or imagined, but readers need enough context to follow what happens.",
+      "objectives": ["Establish who, where, and when.", "Order events so the sequence is clear.", "Use transitions to connect events."],
+      "prerequisites": "Know basic past-tense forms and sequence words.",
+      "sections": [
+        {"title": "1. Establish the situation", "text": "Introduce the people, place, and time needed to understand the events. Do not overload the opening with details that do not affect the story."},
+        {"title": "2. Sequence and connect events", "text": "Use transitions such as first, later, after that, and finally. Keep verb tense consistent unless there is a clear reason to shift it."}
+      ],
+      "workedExample": {"question": "Put these events in a clear order: arrive at the station; board the bus; reach the town.", "given": "The events describe one journey.", "approach": "Arrange them by time and use transitions.", "steps": ["Start with arriving at the station.", "Next, board the bus.", "End with reaching the town."], "answer": "First we arrived at the station. Next we boarded the bus. Finally we reached the town.", "lesson": "Chronological transitions help readers understand event order."},
+      "commonMistakes": ["Changing tense without a reason.", "Leaving out an event needed to understand the next one."],
+      "examTips": ["Check the order of events and the consistency of verb tense.", "Use transitions to show time, not as decoration."],
+      "summary": "A narrative guides readers through a situation and an understandable sequence of events.",
+      "selfCheck": {"question": "Which word most clearly signals the final event: first, meanwhile, or finally?", "answer": "Finally.", "explanation": "Finally marks the end of a sequence."}
+    },
+    {
+      "id": "argumentative",
+      "unit": "Unit 3 - Writing",
+      "intro": "Argumentative writing presents a position and supports it with relevant reasons and evidence. The supplied note emphasizes facts, examples, and a controlling thesis.",
+      "objectives": ["State a focused claim.", "Support the claim with relevant reasons and evidence.", "Keep paragraphs connected to the thesis."],
+      "prerequisites": "Know how to distinguish a claim from a supporting example.",
+      "sections": [
+        {"title": "1. Make the position clear", "text": "A thesis statement communicates the central position or purpose. It should be specific enough to guide the essay."},
+        {"title": "2. Support the position", "text": "Use relevant facts, examples, and explanations. A reason explains why the claim should be accepted; evidence gives the reader support for that reason."},
+        {"title": "3. Organize the essay", "text": "Use an introduction, focused body paragraphs, and a conclusion. Linking words show how each reason contributes to the central claim."}
+      ],
+      "workedExample": {"question": "Turn the opinion 'School libraries are useful' into a more focused claim with one reason.", "given": "The topic is the value of school libraries.", "approach": "State a position and name a reason that can be supported.", "steps": ["Keep the position about libraries.", "Add a specific reason.", "Make the sentence arguable rather than merely descriptive."], "answer": "School libraries should remain open after lessons because students need a quiet place to use learning resources.", "lesson": "A focused claim gives the essay a direction and a reason to develop."},
+      "commonMistakes": ["Repeating an opinion without supporting it.", "Using examples that do not connect to the claim.", "Treating an advertisement as evidence that a claim is true."],
+      "examTips": ["Check that each paragraph supports the thesis.", "Use evidence that is relevant and explain how it supports the reason."],
+      "summary": "A clear thesis, relevant reasons, and supporting evidence form the core of an argumentative essay.",
+      "selfCheck": {"question": "What should a body paragraph do in an argumentative essay?", "answer": "Develop a reason that supports the thesis, using relevant evidence or examples.", "explanation": "The paragraph should contribute directly to the essay's central claim."}
+    },
+    {
+      "id": "verbal-analogies",
+      "unit": "Unit 4 - Scholastic Aptitude Test",
+      "intro": "Verbal analogies test relationships among words and ideas. Identify the relationship in the first pair, express it in a short sentence, and apply that same relationship to each option.",
+      "objectives": ["Identify common analogy relationships.", "Test every option against the original pair.", "Explain why the correct pair matches the relationship."],
+      "prerequisites": "Know basic word meanings, antonyms, synonyms, parts of speech, and word classes.",
+      "sections": [
+        {"title": "1. State the relationship", "text": "Turn the first pair into a short, complete relationship. Poverty is the opposite of prosperity, for example, or a stage is a place where a theatre activity occurs."},
+        {"title": "2. Test the choices", "text": "Apply the same relationship to each option. A related meaning is not enough; the order, word form, and type of relationship must match too."},
+        {"title": "3. Name the analogy type", "text": "Practice recognizing antonyms, synonyms, degree, class/member, part/whole, function, cause/effect, age, sex, time, place, worker/tool, and symbol relationships."}
+      ],
+      "workedExample": {"question": "Poverty : Prosperity :: ?", "given": "The two words in the first pair are opposites.", "approach": "Find an option pair that is also an antonym pair.", "steps": ["State the relationship: poverty means the opposite of prosperity.", "Check the options for an opposite meaning pair.", "Choose Intelligence : Stupidity."], "answer": "D. Intelligence : Stupidity", "lesson": "Both pairs show an antonym relationship."},
+      "commonMistakes": ["Choosing a familiar word association instead of the exact relationship.", "Ignoring the order of the pair.", "Matching one word only instead of matching the whole relationship."],
+      "examTips": ["Express the relationship in a sentence before looking at options.", "Keep direction and word type the same.", "Eliminate choices that are only loosely associated."],
+      "summary": "A verbal analogy requires one exact, consistently applied relationship. Use the first pair as a sentence pattern and test each answer.",
+      "selfCheck": {"question": "Which relationship is used in Duck : Drake?", "answer": "Sex.", "explanation": "Duck is feminine and drake is masculine."}
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Arena - Grade 12 Notes</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/app.css">
+  <link rel="stylesheet" href="../css/analogy-practice.css">
+</head>
+<body class="app-page">
+  <div class="arena-shell">
+    <header id="app-topbar"></header>
+
+    <section class="page-header">
+      <div class="page-header-copy">
+        <span class="badge">Grade 12 · English Reference</span>
+        <h1>Grade 12 English Notes</h1>
+        <p>A guided digital textbook for grammar, spoken English, and writing, built around the supplied Grade 12 class note.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-ghost" href="aptitude.html">Aptitude Academy</a>
+        <a class="btn btn-secondary" href="../data/For-grade-12-Note.docx" download>Download Original Note</a>
+      </div>
+    </section>
+
+    <section class="surface-card notes-toolbar">
+      <label class="notes-topic-picker">
+        <span>Choose a lesson</span>
+        <select id="notes-topic-select" class="app-select" aria-label="Choose a Grade 12 English lesson">
+          <option value="">Loading lessons...</option>
+        </select>
+      </label>
+      <label class="notes-search">
+        <span>Search lessons</span>
+        <input id="notes-search" class="app-input" type="search" placeholder="Search lesson titles or content">
+      </label>
+      <div class="notes-toolbar-status">
+        <span id="notes-reading-time" class="notes-source-hint">Source pages and reading time appear with each lesson.</span>
+        <div id="notes-progress" class="badge badge-ok">Loading lessons...</div>
+      </div>
+    </section>
+
+    <section class="notes-layout">
+      <main class="surface-card notes-content">
+        <div class="notes-reading-meter" aria-label="Reading progress">
+          <div id="notes-reading-progress-fill" class="notes-reading-meter-fill" role="progressbar" aria-label="Progress through this topic" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+        </div>
+        <div class="notes-context-row">
+          <nav id="notes-breadcrumb" class="notes-breadcrumb" aria-label="Breadcrumb">English / Grade 12</nav>
+          <span id="notes-reading-progress-text" class="notes-reading-percent">0% read</span>
+        </div>
+        <div id="notes-search-summary" class="notes-search-summary" hidden></div>
+        <p id="notes-status" class="notes-status" role="status" aria-live="polite"></p>
+        <article id="notes-article"></article>
+      </main>
+    </section>
+
+    <p class="notes-separation-note">
+      Grade 12 English practice questions are available separately in
+      <a href="aptitude.html">Aptitude Academy</a> so the two learning sections stay separate.
+    </p>
+  </div>
+
+  <script src="../js/storage.js" defer></script>
+  <script src="../js/sound.js" defer></script>
+  <script src="../js/nav.js" defer></script>
+  <script src="../js/notes.js" defer></script>
+</body>
+</html>
