@@ -3853,56 +3853,89 @@ body.app-page {
 [data-theme="dark"] .page-header,
 [data-theme="dark"] .hero-banner,
 [data-theme="dark"] .conversation-hero {
-  background: var(--bg-surface);
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--color-violet) 8%, var(--bg-surface)),
+    var(--bg-surface) 70%
+  );
   border: 1px solid var(--border-subtle);
-  border-left: 3px solid var(--primary);
+  border-left: 4px solid var(--color-violet);
   box-shadow: var(--shadow-sm);
 }
 
 [data-theme="dark"] .stats-grid .stat-card {
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-surface);
+  border: 1px solid color-mix(in srgb, var(--stat-tint) 22%, var(--border-subtle));
+  border-top: 3px solid var(--stat-tint);
+  background: linear-gradient(
+    145deg,
+    color-mix(in srgb, var(--stat-tint) 9%, var(--bg-surface)),
+    var(--bg-surface) 78%
+  );
 }
 
 [data-theme="dark"] .stats-grid .stat-card::after {
-  display: none;
+  background: color-mix(in srgb, var(--stat-tint) 12%, transparent);
 }
 
 [data-theme="dark"] .stats-grid .stat-value {
-  color: var(--text-primary);
+  color: color-mix(in srgb, var(--stat-tint) 72%, var(--text-primary));
 }
 
 [data-theme="dark"] .stats-grid .stat-card:hover {
-  border-color: var(--border-strong);
-  background: var(--bg-surface-2);
+  border-color: color-mix(in srgb, var(--stat-tint) 42%, var(--border-strong));
+  border-top-color: var(--stat-tint);
+  background: linear-gradient(
+    145deg,
+    color-mix(in srgb, var(--stat-tint) 13%, var(--bg-surface-2)),
+    var(--bg-surface-2) 78%
+  );
   box-shadow: var(--shadow-sm);
   transform: translateY(-2px);
 }
 
 [data-theme="dark"] .modules-grid .feature-card {
-  --module-tint: var(--primary);
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-surface);
-  box-shadow: var(--shadow-sm);
+  border: 1px solid color-mix(in srgb, var(--module-tint) 25%, var(--border-subtle));
+  border-top: 4px solid var(--module-tint);
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      color-mix(in srgb, var(--module-tint) 12%, transparent),
+      transparent 44%
+    ),
+    linear-gradient(
+      145deg,
+      color-mix(in srgb, var(--module-tint) 8%, var(--bg-surface)),
+      var(--bg-surface) 72%
+    );
+  box-shadow: 0 12px 28px color-mix(in srgb, var(--module-tint) 8%, transparent);
 }
 
 [data-theme="dark"] .modules-grid .feature-card:hover {
-  border-color: var(--border-strong);
-  background: var(--bg-surface-2);
+  border-color: color-mix(in srgb, var(--module-tint) 46%, var(--border-strong));
+  border-top-color: var(--module-tint);
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      color-mix(in srgb, var(--module-tint) 16%, transparent),
+      transparent 46%
+    ),
+    linear-gradient(
+      145deg,
+      color-mix(in srgb, var(--module-tint) 11%, var(--bg-surface-2)),
+      var(--bg-surface-2) 76%
+    );
   box-shadow: var(--shadow-sm);
   transform: translateY(-2px);
 }
 
-[data-theme="dark"] .modules-grid .feature-card .badge,
-[data-theme="dark"] .badge-violet,
-[data-theme="dark"] .badge.badge-violet {
-  color: var(--text-secondary);
-  background: var(--bg-elevated);
-  border-color: var(--border-subtle);
+[data-theme="dark"] .modules-grid .feature-card .badge {
+  color: color-mix(in srgb, var(--module-tint) 76%, var(--text-primary));
+  background: color-mix(in srgb, var(--module-tint) 13%, var(--bg-surface));
+  border-color: color-mix(in srgb, var(--module-tint) 25%, var(--border-subtle));
 }
 
 [data-theme="dark"] .modules-grid .feature-card .feature-card-footer {
-  border-top-color: var(--border-subtle);
+  border-top-color: color-mix(in srgb, var(--module-tint) 22%, var(--border-subtle));
 }
 
 [data-theme="dark"] .modules-grid .feature-card .feature-card-footer .btn-primary,
@@ -3921,8 +3954,12 @@ body.app-page {
 }
 
 [data-theme="dark"] .dashboard-aside > .surface-card {
-  border-left: 1px solid var(--border-subtle);
-  background: var(--bg-surface);
+  border-left: 3px solid var(--aside-tint);
+  background: linear-gradient(
+    145deg,
+    color-mix(in srgb, var(--aside-tint) 8%, var(--bg-surface)),
+    var(--bg-surface) 62%
+  );
 }
 
 [data-theme="dark"] .dashboard-aside > .surface-card:hover,
