@@ -2,6 +2,8 @@
 Thumbs.db
 desktop.ini
 node_modules/
+.env
+.env.*
 .netlify/
 .agents/
 *.log

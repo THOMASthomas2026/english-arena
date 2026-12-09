@@ -1,6 +1,5 @@
 // Student name + shared class password login for English Arena
 (() => {
-  const CLASS_PASSWORD = "thom@123";
 
   const form = document.querySelector(".login-form");
   const usernameInput = document.getElementById("username");
@@ -42,7 +41,7 @@
   usernameInput.addEventListener("input", clearError);
   passwordInput.addEventListener("input", clearError);
 
-  form.addEventListener("submit", (event) => {
+  form.addEventListener("submit", async (event) => {
     event.preventDefault();
 
     const cleanedName = usernameInput.value.trim().replace(/\s+/g, " ");
@@ -66,13 +65,71 @@
       return;
     }
 
-    if (enteredPassword !== CLASS_PASSWORD) {
-      showError("Incorrect password. Please check your class password and try again.");
-      passwordInput.focus();
-      return;
-    }
+    const submitButton = form.querySelector('button[type="submit"]');
+    if (submitButton && submitButton.disabled) return;
+    if (submitButton) submitButton.disabled = true;
+    form.setAttribute("aria-busy", "true");
 
-    window.EnglishArena.storage.setUser(cleanedName);
-    window.location.href = "pages/dashboard.html";
+    try {
+      let response;
+      try {
+        response = await fetch("/api/validate-class-password", {
+          method: "POST",
+          headers: {
+            Accept: "application/json",
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({ password: enteredPassword }),
+          cache: "no-store",
+          credentials: "omit"
+        });
+      } catch (error) {
+        showError("Unable to reach the class login service. Check your connection and try again.");
+        passwordInput.focus();
+        return;
+      }
+
+      if (response.status === 401) {
+        showError("Incorrect password. Please check your class password and try again.");
+        passwordInput.focus();
+        return;
+      }
+      if (response.status === 429) {
+        showError("Too many failed attempts. Please wait before trying again.");
+        passwordInput.focus();
+        return;
+      }
+      if (response.status === 503) {
+        showError("Class login is temporarily unavailable. Please contact your teacher.");
+        passwordInput.focus();
+        return;
+      }
+      if (!response.ok) {
+        showError("Unable to verify your class password right now. Please try again.");
+        passwordInput.focus();
+        return;
+      }
+
+      let result;
+      try {
+        result = await response.json();
+      } catch (error) {
+        showError("Unable to verify your class password right now. Please try again.");
+        passwordInput.focus();
+        return;
+      }
+
+      if (!result || result.success !== true) {
+        showError("Unable to verify your class password right now. Please try again.");
+        passwordInput.focus();
+        return;
+      }
+
+      window.EnglishArena.storage.setUser(cleanedName);
+      window.location.href = "pages/dashboard.html";
+    } finally {
+      if (submitButton) submitButton.disabled = false;
+      form.removeAttribute("aria-busy");
+    }
   });
 })();
