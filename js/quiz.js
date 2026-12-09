@@ -64,7 +64,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     quizName: "",
     subject: "",
     quizMode: "learning", // "learning" | "exam"
-    scopeMode: "topic",   // "topic" | "category" | "random" | "full_exam" | "mistakes"
+    scopeMode: "topic",   // "topic" | "category" | "random" | "full_selective" | "full_exam" | "mistakes"
     questions: [],
     currentIndex: 0,
     answers: {},
@@ -130,6 +130,13 @@ document.addEventListener("DOMContentLoaded", async () => {
       opt.value = "all_saved";
       opt.textContent = "All Bookmarked Questions";
       setupFilterValue.appendChild(opt);
+    } else if (scope === "full_selective") {
+      setupFilterLabel.textContent = "3. Practice Set";
+      setupFilterValue.disabled = true;
+      const opt = document.createElement("option");
+      opt.value = "all_selective";
+      opt.textContent = "All 108 Selective English Questions";
+      setupFilterValue.appendChild(opt);
     } else {
       setupFilterLabel.textContent = "3. Exam Scope";
       setupFilterValue.disabled = true;
@@ -166,6 +173,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
     if (scope === "full_exam") {
       return [...dataset.examPdf1];
+    }
+    if (scope === "full_selective") {
+      return [...dataset.selectiveEnglish];
     }
     if (scope === "saved") {
       const ids = storage.getBookmarks();
@@ -654,6 +664,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     } else if (scope === "full_exam") {
       quizName = "Full 105-Question Self-Test";
       subject = "Full 105-Question Self-Test";
+    } else if (scope === "full_selective") {
+      quizName = "Selective English Practice (108 Questions)";
+      subject = "Selective English Practice";
     }
 
     beginSession({
@@ -761,6 +774,15 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   if (preset === "full_exam") {
     launchFullExamBtn.click();
+  } else if (preset === "selective_english") {
+    beginSession({
+      quizName: "Selective English Practice (108 Questions)",
+      subject: "Selective English Practice",
+      quizMode: "learning",
+      scopeMode: "full_selective",
+      questions: [...dataset.selectiveEnglish],
+      resumeHref: "quiz.html?preset=selective_english"
+    });
   } else if (preset === "learning_tenses") {
     beginSession({
       quizName: "Tenses Practice",

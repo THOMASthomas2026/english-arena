@@ -101,6 +101,7 @@ window.EnglishArena.nav = (() => {
     if (!source) return "Grade 12 Prep";
     if (source.includes("Debrebrehan")) return "Grade 12 Self-Test";
     if (source.includes("Bright_Academy")) return "Bright Academy Grammar";
+    if (source.includes("Selective English Questions")) return "Selective English Practice";
     return source;
   }
 

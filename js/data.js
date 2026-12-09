@@ -22,14 +22,15 @@ window.EnglishArena.data = (() => {
         if (window.location.protocol === "file:") {
           throw new Error("Local file protocol uses fallback bundle");
         }
-        const [contentMap, flagsDoc, lessonsDoc, readingDoc, pdf1Doc, pdf2Doc] =
+        const [contentMap, flagsDoc, lessonsDoc, readingDoc, pdf1Doc, pdf2Doc, selectiveEnglishDoc] =
           await Promise.all([
             fetchJSON(`${basePath}/data/content-map.json`),
             fetchJSON(`${basePath}/data/source-flags.json`),
             fetchJSON(`${basePath}/data/grammar-lessons.json`),
             fetchJSON(`${basePath}/data/reading-passages.json`),
             fetchJSON(`${basePath}/data/questions-exam-pdf1.json`),
-            fetchJSON(`${basePath}/data/questions-grammar-pdf2.json`)
+            fetchJSON(`${basePath}/data/questions-grammar-pdf2.json`),
+            fetchJSON(`${basePath}/data/questions-selective-english.json`)
           ]);
 
         cache = normalize({
@@ -38,7 +39,8 @@ window.EnglishArena.data = (() => {
           lessons: lessonsDoc.lessons || [],
           reading: readingDoc,
           examPdf1: pdf1Doc.questions || [],
-          grammarPdf2: pdf2Doc.questions || []
+          grammarPdf2: pdf2Doc.questions || [],
+          selectiveEnglish: selectiveEnglishDoc.questions || []
         });
       } catch (err) {
         const bundle = window.EnglishArena.DATA_BUNDLE;
@@ -54,7 +56,11 @@ window.EnglishArena.data = (() => {
   }
 
   function normalize(raw) {
-    const allQuestions = [...(raw.examPdf1 || []), ...(raw.grammarPdf2 || [])];
+    const allQuestions = [
+      ...(raw.examPdf1 || []),
+      ...(raw.grammarPdf2 || []),
+      ...(raw.selectiveEnglish || [])
+    ];
     const questionsById = new Map();
     allQuestions.forEach((q) => questionsById.set(q.id, q));
 
@@ -74,6 +80,7 @@ window.EnglishArena.data = (() => {
       passagesById,
       examPdf1: raw.examPdf1 || [],
       grammarPdf2: raw.grammarPdf2 || [],
+      selectiveEnglish: raw.selectiveEnglish || [],
       allQuestions,
       questionsById,
       categories,

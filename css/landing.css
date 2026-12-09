@@ -23,6 +23,7 @@ body.public-home {
   --landing-shadow: 0 18px 50px rgba(24, 47, 86, 0.1);
   display: block;
   min-height: 100vh;
+  margin: 0;
   padding: 0;
   overflow-x: hidden;
   color: var(--landing-text);
@@ -1712,5 +1713,230 @@ body.public-home a {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+.site-header {
+  margin-bottom: -76px;
+  border-bottom-color: rgba(224, 236, 255, 0.18);
+  background: rgba(7, 17, 39, 0.45);
+  backdrop-filter: blur(14px);
+}
+
+.site-header .brand,
+.site-header .primary-navigation a,
+.site-header .theme-toggle {
+  color: #fff !important;
+}
+
+.site-header .brand-name strong {
+  color: #ffd454;
+}
+
+.site-header .primary-navigation a:hover {
+  color: #ffd454 !important;
+}
+
+.site-header .theme-toggle,
+.site-header .mobile-menu-toggle {
+  border-color: rgba(224, 236, 255, 0.32);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.site-header .mobile-menu-toggle {
+  color: #fff;
+}
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  min-height: 740px;
+  min-height: min(840px, 100vh);
+  min-height: min(840px, 100svh);
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+  overflow: hidden;
+  padding: 0;
+  background-color: #10203d;
+  background-image:
+    linear-gradient(90deg, rgba(5, 15, 35, 0.77) 0%, rgba(5, 15, 35, 0.53) 43%, rgba(5, 15, 35, 0.12) 100%),
+    linear-gradient(180deg, rgba(4, 12, 28, 0.98) 0%, rgba(4, 12, 28, 0.98) 15%, rgba(4, 12, 28, 0.78) 21%, transparent 31%, transparent 68%, rgba(4, 12, 28, 0.84) 82%, rgba(4, 12, 28, 0.98) 100%),
+    url("../assets/images/north-shewa-hero.png");
+  background-position: center, center, center 53%;
+  background-size: cover;
+  color: #fff;
+}
+
+.hero::after {
+  position: absolute;
+  z-index: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 150px;
+  background: linear-gradient(180deg, transparent, var(--landing-bg));
+  content: "";
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  align-items: center;
+  padding-block: 145px 105px;
+}
+
+.hero-copy {
+  max-width: 650px;
+  padding: 20px 0;
+}
+
+.hero .eyebrow {
+  color: #ffe189;
+}
+
+.hero .eyebrow-line {
+  background: #ffd454;
+}
+
+.hero h1 {
+  color: #fff;
+  font-size: clamp(3.2rem, 7vw, 5.35rem);
+  text-shadow: 0 3px 20px rgba(0, 0, 0, 0.3);
+}
+
+.hero-supporting {
+  max-width: 17ch;
+  margin: 15px 0 0;
+  color: #fff;
+  font-size: clamp(1.65rem, 3.4vw, 2.45rem);
+  font-weight: 650;
+  letter-spacing: -0.035em;
+  line-height: 1.17;
+  text-wrap: balance;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.32);
+}
+
+.hero-description {
+  max-width: 48ch;
+  margin: 20px 0 26px;
+  color: rgba(255, 255, 255, 0.94);
+  font-size: 1.08rem;
+  text-shadow: 0 1px 9px rgba(0, 0, 0, 0.4);
+}
+
+.hero .button-outline {
+  border-color: rgba(255, 255, 255, 0.82);
+  color: #fff !important;
+  background: rgba(7, 17, 39, 0.36);
+  backdrop-filter: blur(6px);
+}
+
+.hero .button-outline:hover {
+  border-color: #fff;
+  background: rgba(7, 17, 39, 0.62);
+}
+
+.hero-note {
+  margin-top: 24px;
+  color: rgba(255, 255, 255, 0.93);
+  font-size: 0.88rem;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 980px) {
+  .hero {
+    background-position: center, center, 56% center;
+  }
+
+  .hero-content {
+    padding-block: 130px 95px;
+  }
+}
+
+@media (max-width: 740px) {
+  .site-header {
+    margin-bottom: -68px;
+  }
+
+  .site-header .primary-navigation {
+    border-bottom-color: rgba(224, 236, 255, 0.18);
+    background: rgba(7, 17, 39, 0.96);
+  }
+
+  .site-header .primary-navigation a {
+    color: #fff !important;
+  }
+
+  .hero {
+    min-height: max(700px, 100svh);
+    background-image:
+      linear-gradient(90deg, rgba(5, 15, 35, 0.74) 0%, rgba(5, 15, 35, 0.48) 72%, rgba(5, 15, 35, 0.3) 100%),
+      linear-gradient(180deg, rgba(4, 12, 28, 0.98) 0%, rgba(4, 12, 28, 0.98) 15%, rgba(4, 12, 28, 0.78) 21%, transparent 31%, transparent 68%, rgba(4, 12, 28, 0.84) 82%, rgba(4, 12, 28, 0.98) 100%),
+      url("../assets/images/north-shewa-hero.png");
+    background-position: center, center, 40% center;
+  }
+
+  .hero-content {
+    padding-block: 132px 110px;
+  }
+
+  .hero-copy {
+    max-width: 570px;
+  }
+
+  .hero h1 {
+    font-size: clamp(3rem, 11vw, 4.5rem);
+  }
+
+  .hero-supporting {
+    max-width: 19ch;
+    font-size: clamp(1.65rem, 6vw, 2.25rem);
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    min-height: max(690px, 100svh);
+    background-position: center, center, 36% center;
+  }
+
+  .hero-content {
+    padding-block: 125px 105px;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+
+  .hero-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 360px) {
+  .header-login-label {
+    display: none;
+  }
+
+  .site-header .header-login {
+    min-width: 48px;
+    justify-content: center;
+  }
+
+  .site-header .header-login::before {
+    content: "Log in";
+    font-size: 0.62rem;
+  }
+
+  .site-header .header-login span[aria-hidden="true"] {
+    display: none;
   }
 }

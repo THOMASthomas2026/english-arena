@@ -10,7 +10,8 @@ const bundle = {
   lessons: JSON.parse(fs.readFileSync(path.join(dataDir, "grammar-lessons.json"), "utf8")).lessons,
   reading: JSON.parse(fs.readFileSync(path.join(dataDir, "reading-passages.json"), "utf8")),
   examPdf1: JSON.parse(fs.readFileSync(path.join(dataDir, "questions-exam-pdf1.json"), "utf8")).questions,
-  grammarPdf2: JSON.parse(fs.readFileSync(path.join(dataDir, "questions-grammar-pdf2.json"), "utf8")).questions
+  grammarPdf2: JSON.parse(fs.readFileSync(path.join(dataDir, "questions-grammar-pdf2.json"), "utf8")).questions,
+  selectiveEnglish: JSON.parse(fs.readFileSync(path.join(dataDir, "questions-selective-english.json"), "utf8")).questions
 };
 
 const output =
@@ -22,5 +23,5 @@ const output =
 
 fs.writeFileSync(outPath, output, "utf8");
 console.log(
-  `Built data-bundle.js: ${bundle.examPdf1.length} PDF1 + ${bundle.grammarPdf2.length} PDF2 questions, ${bundle.lessons.length} lessons, ${bundle.reading.passages.length} passages.`
+  `Built data-bundle.js: ${bundle.examPdf1.length} PDF1 + ${bundle.grammarPdf2.length} PDF2 + ${bundle.selectiveEnglish.length} selective English questions, ${bundle.lessons.length} lessons, ${bundle.reading.passages.length} passages.`
 );
