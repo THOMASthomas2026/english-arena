@@ -1846,13 +1846,55 @@ body.public-home a {
   text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
 }
 
+.hero-message {
+  position: relative;
+  z-index: 1;
+  width: min(calc(100% - 48px), 1080px);
+  justify-self: center;
+  margin: 0 24px 34px;
+  padding: clamp(20px, 3vw, 30px) clamp(18px, 4vw, 48px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  background: rgba(4, 12, 28, 0.76);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.28);
+  text-align: center;
+  backdrop-filter: blur(8px);
+}
+
+.hero-message-title {
+  margin: 0;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.65rem, 3.8vw, 2.85rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.16;
+  text-wrap: balance;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.62);
+}
+
+.hero-message-title span {
+  color: #ffd65a;
+}
+
+.hero-message-support {
+  margin: 12px 0 0;
+  color: rgba(255, 255, 255, 0.96);
+  font-size: clamp(0.96rem, 1.5vw, 1.15rem);
+  font-weight: 600;
+  letter-spacing: 0.045em;
+  line-height: 1.5;
+  text-shadow: 0 1px 9px rgba(0, 0, 0, 0.65);
+  text-wrap: balance;
+}
+
 @media (max-width: 980px) {
   .hero {
     background-position: center, center, 56% center;
   }
 
   .hero-content {
-    padding-block: 130px 95px;
+    padding-block: 130px 35px;
   }
 }
 
@@ -1880,7 +1922,7 @@ body.public-home a {
   }
 
   .hero-content {
-    padding-block: 132px 110px;
+    padding-block: 80px 36px;
   }
 
   .hero-copy {
@@ -1895,6 +1937,12 @@ body.public-home a {
     max-width: 19ch;
     font-size: clamp(1.65rem, 6vw, 2.25rem);
   }
+
+  .hero-message {
+    width: calc(100% - 40px);
+    margin: 0 20px 28px;
+    padding: 22px 24px;
+  }
 }
 
 @media (max-width: 480px) {
@@ -1904,7 +1952,7 @@ body.public-home a {
   }
 
   .hero-content {
-    padding-block: 125px 105px;
+    padding-block: 80px 36px;
   }
 
   .hero-description {
@@ -1918,6 +1966,24 @@ body.public-home a {
 
   .hero-actions .button {
     width: 100%;
+  }
+
+  .hero-message {
+    width: calc(100% - 32px);
+    margin: 0 16px 22px;
+    padding: 18px 16px;
+    border-radius: 12px;
+  }
+
+  .hero-message-title {
+    font-size: clamp(1.45rem, 7vw, 1.9rem);
+    line-height: 1.2;
+  }
+
+  .hero-message-support {
+    margin-top: 9px;
+    font-size: 0.94rem;
+    letter-spacing: 0.015em;
   }
 }
 
