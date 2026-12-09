@@ -64,7 +64,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     quizName: "",
     subject: "",
     quizMode: "learning", // "learning" | "exam"
-    scopeMode: "topic",   // "topic" | "category" | "random" | "full_selective" | "full_exam" | "mistakes"
+    scopeMode: "topic",   // "topic" | "category" | "random" | "full_all" | "full_selective" | "full_exam" | "mistakes"
     questions: [],
     currentIndex: 0,
     answers: {},
@@ -137,6 +137,13 @@ document.addEventListener("DOMContentLoaded", async () => {
       opt.value = "all_selective";
       opt.textContent = "All 108 Selective English Questions";
       setupFilterValue.appendChild(opt);
+    } else if (scope === "full_all") {
+      setupFilterLabel.textContent = "3. Question Set";
+      setupFilterValue.disabled = true;
+      const opt = document.createElement("option");
+      opt.value = "all_english";
+      opt.textContent = `All ${dataset.allQuestions.length} English Questions`;
+      setupFilterValue.appendChild(opt);
     } else {
       setupFilterLabel.textContent = "3. Exam Scope";
       setupFilterValue.disabled = true;
@@ -176,6 +183,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
     if (scope === "full_selective") {
       return [...dataset.selectiveEnglish];
+    }
+    if (scope === "full_all") {
+      return [...dataset.allQuestions];
     }
     if (scope === "saved") {
       const ids = storage.getBookmarks();
@@ -667,6 +677,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     } else if (scope === "full_selective") {
       quizName = "Selective English Practice (108 Questions)";
       subject = "Selective English Practice";
+    } else if (scope === "full_all") {
+      quizName = `All English Questions (${pool.length})`;
+      subject = "All English Questions";
     }
 
     beginSession({
