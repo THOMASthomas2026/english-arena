@@ -2165,3 +2165,509 @@ body.public-home a {
     display: none;
   }
 }
+
+.contribution-section {
+  padding-block: clamp(76px, 9vw, 116px);
+  background: linear-gradient(180deg, var(--landing-bg), var(--landing-surface-soft));
+}
+
+.contribution-intro {
+  max-width: 790px;
+  margin: 0 auto clamp(34px, 5vw, 58px);
+  text-align: center;
+}
+
+.contribution-intro .eyebrow {
+  margin: 0 0 12px;
+  color: var(--landing-blue);
+  font-size: 0.76rem;
+  font-weight: 750;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.contribution-intro h2 {
+  margin: 0;
+  color: var(--landing-text);
+  font-size: clamp(2rem, 4.2vw, 3.25rem);
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.contribution-intro > p:last-child {
+  max-width: 68ch;
+  margin: 18px auto 0;
+  color: var(--landing-body);
+  font-size: clamp(1rem, 1.5vw, 1.1rem);
+  line-height: 1.75;
+}
+
+.contribution-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(16px, 2.2vw, 28px);
+}
+
+.contribution-card {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  padding: clamp(22px, 2.6vw, 34px) clamp(18px, 2.2vw, 30px) 28px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 22px;
+  color: #fffaf0;
+  box-shadow: 0 20px 46px rgba(11, 24, 43, 0.16);
+  text-align: center;
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+
+.contribution-card::before {
+  position: absolute;
+  z-index: 0;
+  top: -110px;
+  right: -80px;
+  width: 250px;
+  height: 250px;
+  border: 1px solid rgba(255, 226, 151, 0.12);
+  border-radius: 50%;
+  box-shadow: 0 0 0 24px rgba(255, 226, 151, 0.025), 0 0 0 50px rgba(255, 226, 151, 0.02);
+  content: "";
+  pointer-events: none;
+}
+
+.contribution-card-developer {
+  border-color: rgba(222, 190, 113, 0.3);
+  background:
+    radial-gradient(ellipse at 90% 0%, rgba(80, 119, 190, 0.27), transparent 42%),
+    linear-gradient(148deg, #0d1930, #142747 100%);
+}
+
+.contribution-card-educator {
+  border-color: rgba(189, 221, 163, 0.3);
+  background:
+    radial-gradient(ellipse at 90% 0%, rgba(69, 143, 94, 0.3), transparent 42%),
+    linear-gradient(148deg, #103b2e, #18543d 100%);
+}
+
+.contribution-card-community {
+  border-color: rgba(229, 199, 130, 0.32);
+  background:
+    radial-gradient(ellipse at 90% 0%, rgba(181, 148, 77, 0.26), transparent 42%),
+    linear-gradient(148deg, #263d36, #3e4433 100%);
+}
+
+.contribution-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 26px 52px rgba(11, 24, 43, 0.23);
+}
+
+.contribution-card-developer:hover {
+  border-color: rgba(239, 207, 129, 0.72);
+}
+
+.contribution-card-educator:hover {
+  border-color: rgba(189, 221, 163, 0.68);
+}
+
+.contribution-card-community:hover {
+  border-color: rgba(239, 207, 129, 0.7);
+}
+
+.contribution-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.contribution-card-topline {
+  display: flex;
+  min-height: 24px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.contribution-label {
+  color: #f0d58f;
+  font-size: 0.7rem;
+  font-weight: 750;
+  letter-spacing: 0.15em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.contribution-card-educator .contribution-label {
+  color: #d3e8b9;
+}
+
+.contribution-portrait {
+  display: block;
+  width: clamp(136px, 14vw, 156px);
+  height: auto;
+  flex: 0 0 auto;
+  aspect-ratio: 1;
+  margin: 0 auto 18px;
+  border: 3px solid rgba(255, 250, 240, 0.92);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 0 5px rgba(235, 201, 123, 0.18), 0 10px 24px rgba(0, 0, 0, 0.24);
+  object-fit: cover;
+}
+
+.contribution-portrait-thomas {
+  object-position: center 25%;
+}
+
+.contribution-portrait-derese {
+  object-position: center top;
+}
+
+.contribution-portrait-eliyas {
+  object-position: center top;
+}
+
+.contribution-card h3 {
+  margin: 0;
+  color: #fffdf7;
+  font-size: clamp(1.24rem, 1.6vw, 1.58rem);
+  font-weight: 720;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.contribution-role {
+  min-height: 2.8em;
+  margin: 8px 0 0;
+  color: rgba(255, 250, 240, 0.76);
+  font-size: 0.82rem;
+  font-weight: 550;
+  line-height: 1.45;
+}
+
+.contribution-card h4 {
+  margin: 20px 0 0;
+  color: #f1d58f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.08rem, 1.4vw, 1.3rem);
+  font-weight: 600;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+
+.contribution-card-educator h4 {
+  color: #d9e8bc;
+}
+
+.contribution-description {
+  margin: 12px 0 24px;
+  color: rgba(255, 250, 240, 0.83);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.contribution-button {
+  display: inline-flex;
+  width: 100%;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: auto;
+  padding: 11px 16px;
+  border: 1px solid rgba(240, 213, 143, 0.6);
+  border-radius: 11px;
+  color: #fff5d8;
+  background: rgba(255, 255, 255, 0.07);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 680;
+  cursor: pointer;
+  transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+.contribution-button:hover {
+  transform: translateY(-1px);
+  border-color: #f0d58f;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.contribution-button span {
+  color: #f0d58f;
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+.contribution-card-educator .contribution-button {
+  border-color: rgba(211, 232, 185, 0.62);
+}
+
+.contribution-card-educator .contribution-button span {
+  color: #d3e8b9;
+}
+
+.contribution-purpose {
+  margin: 34px 0 0;
+  color: var(--landing-muted);
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  text-align: center;
+}
+
+.contribution-modal-open {
+  position: fixed;
+  top: var(--contribution-modal-scroll-top, 0);
+  right: 0;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+.contribution-dialog {
+  width: min(820px, calc(100vw - 32px));
+  height: min(780px, calc(100vh - 32px));
+  height: min(780px, calc(100dvh - 32px));
+  max-width: none;
+  max-height: none;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 22px;
+  opacity: 0;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.4);
+  transform: translateY(14px) scale(0.99);
+  transition: opacity 220ms ease, transform 220ms ease, display 220ms allow-discrete;
+  transition-behavior: allow-discrete;
+}
+
+.contribution-dialog[open] {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.contribution-dialog.is-closing {
+  opacity: 0;
+  transform: translateY(10px) scale(0.99);
+}
+
+.contribution-dialog::backdrop {
+  background: rgba(4, 10, 20, 0.7);
+  backdrop-filter: blur(5px);
+  transition: background-color 220ms ease, backdrop-filter 220ms ease;
+}
+
+.contribution-dialog.is-closing::backdrop {
+  background: rgba(4, 10, 20, 0);
+  backdrop-filter: blur(0);
+}
+
+.contribution-dialog-developer {
+  border-color: rgba(222, 190, 113, 0.38);
+  color: #f8f5ed;
+  background: #101d34;
+}
+
+.contribution-dialog-educator {
+  border-color: rgba(189, 221, 163, 0.38);
+  color: #f8f5ed;
+  background: #123d2f;
+}
+
+.contribution-dialog-community {
+  border-color: rgba(229, 199, 130, 0.42);
+  color: #fbf5e8;
+  background: #293d35;
+}
+
+.contribution-dialog-panel {
+  display: grid;
+  height: 100%;
+  min-height: 0;
+  grid-template-rows: auto minmax(0, 1fr);
+}
+
+.contribution-dialog-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  padding: clamp(22px, 4vw, 36px) clamp(22px, 5vw, 48px) 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.contribution-dialog-label {
+  margin: 0 0 8px;
+  color: #f0d58f;
+  font-size: 0.68rem;
+  font-weight: 750;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.contribution-dialog-educator .contribution-dialog-label {
+  color: #d3e8b9;
+}
+
+.contribution-dialog-header h2 {
+  max-width: 31ch;
+  margin: 0;
+  color: inherit;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.45rem, 3.4vw, 2.15rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.contribution-dialog-close {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  font: inherit;
+  font-size: 1.55rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.contribution-dialog-close:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.contribution-dialog-body {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 24px clamp(22px, 5vw, 48px) 34px;
+  color: rgba(255, 250, 240, 0.88);
+  font-size: 0.98rem;
+  line-height: 1.8;
+  scrollbar-color: rgba(240, 213, 143, 0.55) transparent;
+  scrollbar-width: thin;
+}
+
+.contribution-dialog-body p {
+  margin: 0 0 16px;
+}
+
+.contribution-dialog-body p:first-child {
+  color: #fffaf0;
+  font-weight: 650;
+}
+
+.contribution-dialog-body .contribution-message-emphasis {
+  margin-block: 22px;
+  color: #f0d58f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.2rem;
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+.contribution-dialog-educator .contribution-message-emphasis {
+  color: #d3e8b9;
+}
+
+.contribution-signature {
+  display: grid;
+  gap: 2px;
+  margin-top: 20px;
+  color: #fffaf0;
+  line-height: 1.5;
+}
+
+.contribution-signature span {
+  color: rgba(255, 250, 240, 0.72);
+  font-size: 0.9rem;
+}
+
+@starting-style {
+  .contribution-dialog[open] {
+    opacity: 0;
+    transform: translateY(14px) scale(0.99);
+  }
+}
+
+@media (max-width: 860px) {
+  .contribution-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contribution-card-community {
+    width: min(100%, 500px);
+    grid-column: 1 / -1;
+    justify-self: center;
+  }
+}
+
+@media (max-width: 560px) {
+  .contribution-section {
+    padding-block: 72px;
+  }
+
+  .contribution-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .contribution-card,
+  .contribution-card-community {
+    width: 100%;
+    grid-column: auto;
+    padding: 24px 24px 26px;
+  }
+
+  .contribution-card h3 {
+    font-size: 1.45rem;
+  }
+
+  .contribution-portrait {
+    width: 148px;
+  }
+
+  .contribution-purpose {
+    margin-top: 26px;
+  }
+
+  .contribution-dialog {
+    width: calc(100vw - 20px);
+    height: calc(100vh - 20px);
+    height: calc(100dvh - 20px);
+    border-radius: 16px;
+  }
+
+  .contribution-dialog-header {
+    gap: 14px;
+    padding: 20px 18px 16px;
+  }
+
+  .contribution-dialog-close {
+    width: 38px;
+    height: 38px;
+  }
+
+  .contribution-dialog-body {
+    padding: 20px 20px 28px;
+    font-size: 0.94rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contribution-card,
+  .contribution-button,
+  .contribution-dialog,
+  .contribution-dialog::backdrop {
+    transition-duration: 0.01ms;
+  }
+}

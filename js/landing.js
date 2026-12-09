@@ -38,6 +38,79 @@ document.addEventListener("DOMContentLoaded", () => {
     if (event.target === loginDialog) loginDialog.close();
   });
 
+  const openContributionDialogs = new Set();
+  const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let savedScrollY = 0;
+
+  function lockPageScroll(dialog) {
+    if (openContributionDialogs.size === 0) {
+      savedScrollY = window.scrollY;
+      document.body.style.setProperty("--contribution-modal-scroll-top", `${-savedScrollY}px`);
+      document.body.classList.add("contribution-modal-open");
+    }
+    openContributionDialogs.add(dialog);
+  }
+
+  function restorePageScroll(dialog) {
+    if (!openContributionDialogs.delete(dialog) || openContributionDialogs.size > 0) return;
+
+    document.body.classList.remove("contribution-modal-open");
+    document.body.style.removeProperty("--contribution-modal-scroll-top");
+    const previousScrollBehavior = document.documentElement.style.scrollBehavior;
+    document.documentElement.style.scrollBehavior = "auto";
+    window.scrollTo(0, savedScrollY);
+    document.documentElement.style.scrollBehavior = previousScrollBehavior;
+  }
+
+  function closeContributionDialog(dialog) {
+    if (!dialog.open || dialog.classList.contains("is-closing")) return;
+    dialog.classList.add("is-closing");
+    window.setTimeout(() => {
+      if (dialog.open) dialog.close();
+    }, reducedMotionQuery.matches ? 0 : 220);
+  }
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    const activeDialogs = Array.from(openContributionDialogs);
+    const dialog = activeDialogs[activeDialogs.length - 1];
+    if (!dialog) return;
+    event.preventDefault();
+    closeContributionDialog(dialog);
+  }, true);
+
+  document.querySelectorAll(".contribution-section [aria-haspopup='dialog'][aria-controls]").forEach((button) => {
+    const dialogId = button.getAttribute("aria-controls");
+    const dialog = document.getElementById(dialogId);
+    if (!(dialog instanceof HTMLDialogElement)) {
+      throw new Error(`Contribution dialog "${dialogId}" was not found.`);
+    }
+
+    button.addEventListener("click", () => {
+      if (dialog.open) return;
+      dialog.classList.remove("is-closing");
+      dialog.showModal();
+      lockPageScroll(dialog);
+    });
+  });
+
+  document.querySelectorAll(".contribution-dialog").forEach((dialog) => {
+    dialog.querySelectorAll("[data-close-contribution]").forEach((button) => {
+      button.addEventListener("click", () => closeContributionDialog(dialog));
+    });
+    dialog.addEventListener("cancel", (event) => {
+      event.preventDefault();
+      closeContributionDialog(dialog);
+    });
+    dialog.addEventListener("click", (event) => {
+      if (event.target === dialog) closeContributionDialog(dialog);
+    });
+    dialog.addEventListener("close", () => {
+      dialog.classList.remove("is-closing");
+      restorePageScroll(dialog);
+    });
+  });
+
   menuToggle.addEventListener("click", () => {
     const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
     menuToggle.setAttribute("aria-expanded", String(!isOpen));
