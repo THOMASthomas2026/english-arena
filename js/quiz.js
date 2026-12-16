@@ -80,6 +80,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     remainingSeconds: 0,
     resumeHref: "quiz.html"
   };
+  let quizSpeaking = false;
   const draftKey = `english_arena_exam_draft_${user.studentId}_english`;
 
   function saveDraft() {
@@ -366,13 +367,26 @@ document.addEventListener("DOMContentLoaded", async () => {
   function updateSpeakButtonLabel(q, chosen) {
     if (!quizSpeakBtn || !sound) return;
     quizSpeakBtn.hidden = !sound.canSpeak();
+    quizSpeakBtn.setAttribute("aria-pressed", quizSpeaking ? "true" : "false");
+    if (quizSpeaking) {
+      quizSpeakBtn.textContent = "Stop Listening";
+      return;
+    }
     const showExplanation = session.quizMode === "learning" && Boolean(chosen) && Boolean(q);
     quizSpeakBtn.textContent = showExplanation ? "Listen to Explanation" : "Listen to Question";
+  }
+
+  function setQuizSpeaking(value) {
+    quizSpeaking = Boolean(value);
+    const q = session.questions[session.currentIndex];
+    updateSpeakButtonLabel(q, q && session.answers[q.id]);
+    quizSpeakBtn?.classList.toggle("is-speaking", quizSpeaking);
   }
 
   function goToQuestion(index) {
     if (index < 0 || index >= session.questions.length) return;
     if (sound) sound.stopSpeaking();
+    setQuizSpeaking(false);
     session.currentIndex = index;
     renderQuestion();
   }
@@ -383,6 +397,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     const chosen = session.answers[q.id];
     const isLearning = session.quizMode === "learning";
     updateExamChrome();
+    setQuizSpeaking(false);
 
     sourceBadge.textContent = `${nav.formatSourceName(q.source)} · #${q.originalQuestionNumber}`;
     updateBookmarkButton(q);
@@ -541,18 +556,34 @@ document.addEventListener("DOMContentLoaded", async () => {
     quizSpeakBtn.addEventListener("click", () => {
       const q = session.questions[session.currentIndex];
       if (!q) return;
+      if (quizSpeaking) {
+        sound.stopSpeaking();
+        setQuizSpeaking(false);
+        return;
+      }
       const chosen = session.answers[q.id];
       const shouldExplain = !session.submitted && session.quizMode === "learning" && Boolean(chosen);
 
-      if (shouldExplain) {
-        sound.speak(nav.buildExplanationSpeechText(q));
-      } else {
-        const optionsSpeech = Object.entries(q.options || {})
-          .map(([letter, text]) => `Option ${letter}: ${nav.cleanSpeechText(text)}.`)
-          .join(" ");
-        const cleanQuestion = nav.cleanSpeechText(q.question);
-        sound.speak(`${cleanQuestion}. ${optionsSpeech}`);
-      }
+      const optionsSpeech = Object.entries(q.options || {})
+        .map(([letter, text]) => `Option ${letter}: ${nav.cleanSpeechText(text)}.`)
+        .join(" ");
+      const speechText = shouldExplain
+        ? nav.buildExplanationSpeechText(q)
+        : `${nav.cleanSpeechText(q.question)}. ${optionsSpeech}`;
+
+      const started = sound.speak(
+        speechText,
+        () => setQuizSpeaking(false),
+        () => {
+          setQuizSpeaking(false);
+          quizSpeakBtn.title = "Speech could not be started in this browser";
+        },
+        () => {
+          quizSpeakBtn.title = "Stop reading this question";
+          setQuizSpeaking(true);
+        }
+      );
+      if (!started) setQuizSpeaking(false);
     });
   }
 

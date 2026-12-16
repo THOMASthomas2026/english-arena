@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="../css/tokens.css">
   <link rel="stylesheet" href="../css/app.css">
+  <link rel="stylesheet" href="../css/design-system.css">
 </head>
 <body class="app-page grammar-page">
   <div class="arena-shell">
@@ -24,13 +25,19 @@
       </div>
     </section>
 
-    <section class="grammar-layout">
-      <aside class="surface-card grammar-sidebar">
-        <div class="section-header">
-          <h3>Topics</h3>
+    <section class="surface-card grammar-topic-picker" aria-labelledby="grammar-topic-heading">
+      <div class="section-header">
+        <div>
+          <span class="badge">Grammar syllabus</span>
+          <h2 id="grammar-topic-heading">Choose a topic</h2>
         </div>
-        <div id="lesson-list" class="lesson-nav-list" role="tablist" aria-label="Grammar Topics"></div>
-      </aside>
+        <label class="grammar-topic-select-label" for="grammar-topic-select">Topic</label>
+      </div>
+      <select id="grammar-topic-select" class="app-select" aria-label="Choose a grammar topic"></select>
+      <div id="lesson-list" class="lesson-nav-list" role="tablist" aria-label="Grammar Topics" hidden></div>
+    </section>
+
+    <section class="grammar-layout">
 
       <main id="lesson-detail" class="surface-card"></main>
     </section>

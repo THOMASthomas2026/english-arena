@@ -1,0 +1,441 @@
+/*
+ * English Arena — Academic Emerald shared component system
+ *
+ * This file is the final shared layer loaded by every page. It contains the
+ * canonical primitives and component variants; page styles only arrange those
+ * primitives into their own layouts.
+ */
+
+:root {
+  --ds-page: #101713;
+  --ds-surface: #19231D;
+  --ds-surface-2: #202D24;
+  --ds-hover: #24352A;
+  --ds-text: #EAF2EC;
+  --ds-text-2: #A5B5AA;
+  --ds-muted: #819287;
+  --ds-border: #304037;
+  --ds-border-strong: #405648;
+  --ds-brand: #55C58B;
+  --ds-brand-hover: #70D69E;
+  --ds-brand-soft: #1E3829;
+  --ds-success: #16A36A;
+  --ds-error: #D84B4B;
+  --ds-warning: #D99A2B;
+  --ds-radius-page: 12px;
+  --ds-radius-card: 10px;
+  --ds-radius-control: 7px;
+  --ds-radius-modal: 14px;
+  --ds-shadow-card: var(--shadow-card);
+  --ds-shadow-hover: var(--shadow-card-hover);
+  --ds-focus: color-mix(in srgb, var(--primary) 48%, transparent);
+  --ds-transition: 180ms ease;
+}
+
+[data-theme="light"] {
+  --ds-page: #F5F8F5;
+  --ds-surface: #FFFFFF;
+  --ds-surface-2: #EFF4F0;
+  --ds-hover: #EAF3ED;
+  --ds-text: #17231D;
+  --ds-text-2: #65766B;
+  --ds-muted: #89968D;
+  --ds-border: #DFE8E0;
+  --ds-border-strong: #C9D8CD;
+  --ds-brand: #176B4A;
+  --ds-brand-hover: #12583D;
+  --ds-brand-soft: #E7F3EB;
+  --ds-success: #16A36A;
+  --ds-error: #D84B4B;
+  --ds-warning: #D99A2B;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body.app-page,
+body.public-home {
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.app-page {
+  display: block;
+  min-height: 100vh;
+  padding: 0;
+  background: var(--ds-page) !important;
+  color: var(--ds-text) !important;
+}
+
+body.app-page :is(h1, h2, h3, h4, h5, h6, p, ul, ol, dl) {
+  margin-top: 0;
+}
+
+body.app-page :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--ds-text);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+body.app-page :is(p, li, dd, dt) { color: var(--ds-text-2); }
+body.app-page a { color: var(--ds-brand); }
+
+/* Shell and navigation */
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--ds-page);
+}
+
+.app-sidebar {
+  flex: 0 0 240px;
+  width: 240px;
+  min-height: 100vh;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 18px 14px;
+  overflow: hidden;
+  background: var(--bg-sidebar) !important;
+  color: var(--ds-text) !important;
+  border-right: 1px solid var(--ds-border) !important;
+  box-shadow: none !important;
+}
+
+.sidebar-header,
+.sidebar-footer {
+  flex: 0 0 auto;
+  background: transparent !important;
+  border-color: var(--ds-border) !important;
+}
+
+.sidebar-nav {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+
+.sidebar-group { margin: 0 0 18px; }
+.sidebar-group-label {
+  margin: 0 10px 6px;
+  color: var(--ds-muted) !important;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.sidebar-link {
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 2px 0;
+  padding: 0 10px;
+  border: 1px solid transparent;
+  border-radius: var(--ds-radius-control);
+  color: var(--ds-text-2) !important;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color var(--ds-transition), border-color var(--ds-transition), color var(--ds-transition);
+}
+
+.sidebar-link:hover,
+.sidebar-link:focus-visible {
+  background: var(--ds-hover) !important;
+  border-color: var(--ds-border-strong) !important;
+  color: var(--ds-text) !important;
+}
+
+.sidebar-link.is-active {
+  background: var(--ds-brand-soft) !important;
+  border-color: color-mix(in srgb, var(--ds-brand) 30%, var(--ds-border));
+  color: var(--ds-brand) !important;
+}
+
+.arena-shell {
+  width: min(100% - 56px, 1500px);
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 28px 0 64px;
+}
+
+.app-layout > .arena-shell {
+  flex: 1 1 auto;
+  width: auto;
+  max-width: none;
+  margin: 0;
+  min-width: 0;
+  padding-inline: clamp(24px, 3vw, 40px);
+}
+
+.desktop-top-actions { top: 20px; right: clamp(24px, 3vw, 40px); }
+.mobile-topbar { background: var(--ds-surface) !important; border-color: var(--ds-border) !important; }
+
+/* Content surfaces */
+body.app-page :is(.surface-card, .glass-card, .page-header, .hero-banner,
+  .feature-card, .stat-card, .module-card, .badge-card, .list-row,
+  .review-item, .callout, .notes-card, .reading-question-card,
+  .conversation-card-shell, .aptitude-feature-card, .results-summary,
+  .quiz-setup, .practice-setup, .quiz-workspace > main,
+  .quiz-workspace > aside, .vocab-library-panel, .vocab-practice-panel,
+  .vocabulary-exam, .vocabulary-exam-results, .vocab-card, .empty-state,
+  .dashboard-aside > section, .arena-modal) {
+  background: var(--ds-surface) !important;
+  color: var(--ds-text) !important;
+  border-color: var(--ds-border) !important;
+  box-shadow: var(--ds-shadow-card);
+}
+
+body.app-page :is(.surface-card, .glass-card, .page-header, .hero-banner,
+  .feature-card, .stat-card, .module-card, .badge-card, .list-row,
+  .review-item, .callout, .notes-card, .reading-question-card,
+  .conversation-card-shell, .aptitude-feature-card, .results-summary,
+  .quiz-setup, .practice-setup, .vocabulary-exam, .vocabulary-exam-results,
+  .vocab-card, .empty-state, .dashboard-aside > section) {
+  border-radius: var(--ds-radius-card);
+}
+
+body.app-page :is(.feature-card, .module-card, .badge-card, .list-row,
+  .review-item, .vocab-card, .lesson-nav-btn, .qnav-btn, .option-btn,
+  .filter-pill, .conversation-answer-option) {
+  transition: background-color var(--ds-transition), border-color var(--ds-transition), box-shadow var(--ds-transition), transform var(--ds-transition);
+}
+
+body.app-page :is(.feature-card, .module-card, .badge-card, .list-row,
+  .review-item, .vocab-card, .lesson-nav-btn, .qnav-btn, .option-btn,
+  .filter-pill, .conversation-answer-option):hover:not(:disabled) {
+  background: var(--ds-hover) !important;
+  border-color: var(--ds-border-strong) !important;
+  box-shadow: var(--ds-shadow-hover);
+}
+
+body.app-page :is(.feature-card, .module-card, .badge-card, .vocab-card,
+  .lesson-nav-btn, .qnav-btn, .option-btn, .filter-pill,
+  .conversation-answer-option):hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+body.app-page :is(.feature-card, .module-card, .badge-card, .vocab-card,
+  .lesson-nav-btn, .qnav-btn, .option-btn, .filter-pill,
+  .conversation-answer-option):focus-visible,
+body.app-page :is(.feature-card, .module-card, .badge-card, .vocab-card,
+  .lesson-nav-btn, .qnav-btn, .option-btn, .filter-pill,
+  .conversation-answer-option):focus-within {
+  outline: 3px solid var(--ds-focus);
+  outline-offset: 2px;
+}
+
+.page-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 24px;
+  align-items: end;
+  min-height: 150px;
+  margin-bottom: 24px;
+  padding: 24px;
+  border: 1px solid var(--ds-border) !important;
+  border-left: 4px solid var(--ds-brand) !important;
+}
+
+.page-header h1 { max-width: none; font-size: clamp(1.85rem, 3vw, 2.5rem) !important; }
+.page-header p { max-width: 70ch; font-size: 1rem; line-height: 1.65; }
+.section-header { border-color: var(--ds-border) !important; }
+
+/* Buttons and form controls */
+body.app-page :is(button, .btn, a.btn) {
+  min-height: 40px;
+  border-radius: var(--ds-radius-control);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: background-color var(--ds-transition), border-color var(--ds-transition), color var(--ds-transition), transform var(--ds-transition), box-shadow var(--ds-transition);
+}
+
+body.app-page .btn-primary,
+body.app-page .button-primary {
+  background: var(--ds-brand) !important;
+  border-color: var(--ds-brand) !important;
+  color: #FFFFFF !important;
+}
+
+body.app-page .btn-primary:hover,
+body.app-page .button-primary:hover { background: var(--ds-brand-hover) !important; border-color: var(--ds-brand-hover) !important; }
+
+body.app-page .btn-secondary,
+body.app-page .btn-ghost {
+  background: transparent !important;
+  border-color: var(--ds-border-strong) !important;
+  color: var(--ds-text) !important;
+}
+
+body.app-page .btn-secondary:hover,
+body.app-page .btn-ghost:hover { background: var(--ds-hover) !important; }
+
+body.app-page :is(button, a, input, select, textarea):focus-visible {
+  outline: 3px solid var(--ds-focus);
+  outline-offset: 2px;
+}
+
+body.app-page :is(input, select, textarea) {
+  min-height: 42px;
+  border: 1px solid var(--ds-border-strong) !important;
+  border-radius: var(--ds-radius-control);
+  background: var(--ds-surface) !important;
+  color: var(--ds-text) !important;
+  font: inherit;
+  font-size: 0.875rem;
+}
+
+body.app-page textarea { padding: 12px; line-height: 1.6; }
+body.app-page ::placeholder { color: var(--ds-muted) !important; opacity: 1; }
+body.app-page option { color: var(--ds-text); background: var(--ds-surface); }
+
+/* Exam, vocabulary, notes, and feedback-specific hierarchy */
+body.app-page :is(.quiz-prompt, .question-text, .passage-text, .option-main) {
+  color: var(--ds-text) !important;
+  font-size: clamp(1.0625rem, 1.3vw, 1.1875rem);
+  line-height: 1.65;
+}
+
+body.app-page .option-btn {
+  min-height: 54px;
+  border: 1px solid var(--ds-border) !important;
+  background: var(--ds-surface) !important;
+  color: var(--ds-text) !important;
+}
+
+body.app-page .option-btn:hover:not(:disabled) { background: var(--ds-hover) !important; }
+body.app-page .option-btn.is-selected:not(.is-correct):not(.is-wrong) {
+  background: var(--ds-brand-soft) !important;
+  border-color: var(--ds-brand) !important;
+}
+body.app-page .option-btn.is-correct,
+body.app-page .qnav-btn.is-answered {
+  background: color-mix(in srgb, var(--ds-success) 16%, var(--ds-surface)) !important;
+  border-color: var(--ds-success) !important;
+}
+body.app-page .option-btn.is-wrong {
+  background: color-mix(in srgb, var(--ds-error) 14%, var(--ds-surface)) !important;
+  border-color: var(--ds-error) !important;
+}
+body.app-page .qnav-btn.is-flagged {
+  background: color-mix(in srgb, var(--ds-warning) 16%, var(--ds-surface)) !important;
+  border-color: var(--ds-warning) !important;
+}
+body.app-page .qnav-btn.is-current {
+  background: var(--ds-brand-soft) !important;
+  border-color: var(--ds-brand) !important;
+}
+body.app-page .vocab-card { padding: 18px; }
+body.app-page .vocab-card h3 { font-size: clamp(1.25rem, 2vw, 1.5rem) !important; }
+body.app-page .vocab-card p { color: var(--ds-text-2) !important; font-size: 0.9375rem; }
+body.app-page .notes-topic-article { max-width: min(900px, 100%); }
+body.app-page .notes-topic-article p,
+body.app-page .notes-topic-article li { font-size: 1rem; line-height: 1.75; }
+body.app-page .feedback-box { border-radius: var(--ds-radius-card); }
+body.app-page .arena-modal { border-radius: var(--ds-radius-modal); }
+
+/* Grammar Academy uses a top topic control so the lesson remains the primary
+   reading surface instead of competing with a tall side navigation column. */
+.grammar-page .grammar-topic-picker {
+  display: block;
+  margin-bottom: 20px;
+  padding: 20px;
+}
+
+.grammar-page .grammar-topic-picker .section-header {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.grammar-page .grammar-topic-picker h2 {
+  margin: 6px 0 0;
+  color: var(--ds-text) !important;
+  font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+  font-weight: 800;
+}
+
+.grammar-page .grammar-topic-select-label {
+  color: var(--ds-text-2) !important;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.grammar-page #grammar-topic-select {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 14px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.grammar-page .grammar-layout {
+  display: block !important;
+}
+
+.grammar-page #lesson-detail {
+  width: 100%;
+  padding: clamp(20px, 3vw, 34px);
+}
+
+.grammar-page .lesson-title {
+  color: var(--ds-text) !important;
+  font-size: clamp(1.75rem, 3vw, 2.5rem) !important;
+  font-weight: 800 !important;
+}
+
+.grammar-page :is(.lesson-intro, .lesson-prose, .callout p,
+  .callout li, .list-row-title, .list-row-sub) {
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.72;
+}
+
+.grammar-page :is(.callout h4, .section-header h3,
+  .lesson-nav-btn, .btn, label, select) {
+  font-weight: 700;
+}
+
+.grammar-page .badge,
+.grammar-page .topic-meta {
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+  .app-sidebar { flex-basis: 224px; width: 224px; }
+  .arena-shell { width: min(100% - 40px, 1500px); }
+  .app-layout > .arena-shell { padding-inline: 24px; }
+}
+
+@media (max-width: 760px) {
+  .app-sidebar { width: min(300px, 86vw); flex-basis: min(300px, 86vw); }
+  .app-layout > .arena-shell,
+  .arena-shell { width: 100%; padding-inline: 16px; }
+  .page-header { grid-template-columns: 1fr; align-items: start; padding: 18px; }
+  .hero-actions { justify-content: flex-start; flex-wrap: wrap; }
+  body.app-page :is(.feature-card, .stat-card, .module-card, .vocab-card) { min-width: 0; }
+  body.app-page :is(.quiz-workspace > main, .quiz-workspace > aside) { padding: 16px; }
+  .grammar-page .grammar-topic-picker { padding: 16px; }
+  .grammar-page .grammar-topic-picker .section-header { align-items: start; flex-direction: column; }
+}
+
+@media (max-width: 390px) {
+  .app-layout > .arena-shell,
+  .arena-shell { padding-inline: 12px; }
+  .page-header h1 { font-size: 1.75rem !important; }
+  body.app-page .hero-actions :is(.btn, a.btn) { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; }
+  body.app-page :is(.feature-card, .module-card, .badge-card, .vocab-card,
+    .lesson-nav-btn, .qnav-btn, .option-btn, .filter-pill,
+    .conversation-answer-option) { transition: none; }
+}

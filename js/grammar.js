@@ -6,6 +6,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   const escapeHtml = nav.escapeHtml;
   const lessonListEl = document.getElementById("lesson-list");
+  const topicSelectEl = document.getElementById("grammar-topic-select");
   const lessonDetailEl = document.getElementById("lesson-detail");
   const progressBadge = document.getElementById("grammar-progress-badge");
   const readingSizeEl = document.getElementById("grammar-reading-size");
@@ -23,6 +24,13 @@ document.addEventListener("DOMContentLoaded", async () => {
   function renderSidebar() {
     const progress = storage.getProgress();
     progressBadge.textContent = `${progress.lessonsCompleted.length} / ${lessons.length} Completed`;
+
+    if (topicSelectEl) {
+      topicSelectEl.innerHTML = lessons
+        .map((lesson, index) => `<option value="${escapeHtml(lesson.id)}">${index + 1}. ${escapeHtml(lesson.topicTitle)}</option>`)
+        .join("");
+      topicSelectEl.value = activeLessonId;
+    }
 
     lessonListEl.innerHTML = "";
     lessons.forEach((lesson) => {
@@ -43,6 +51,14 @@ document.addEventListener("DOMContentLoaded", async () => {
       lessonListEl.appendChild(btn);
     });
   }
+
+  topicSelectEl?.addEventListener("change", () => {
+    if (!topicSelectEl.value || topicSelectEl.value === activeLessonId) return;
+    if (sound) sound.stopSpeaking();
+    activeLessonId = topicSelectEl.value;
+    renderSidebar();
+    renderDetail();
+  });
 
   function formatExplanationParagraphs(text) {
     const raw = String(text || "").trim();
