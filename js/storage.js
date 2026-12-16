@@ -22,6 +22,7 @@ window.EnglishArena.storage = (() => {
     masteredMistakesCount: 0,
     lessonsCompleted: [],
     bookmarks: [],
+    vocabularyStats: {},
     lastActivity: null
   };
 
@@ -125,6 +126,10 @@ window.EnglishArena.storage = (() => {
     base.bookmarks = Array.isArray(raw.bookmarks)
       ? Array.from(new Set(raw.bookmarks.filter((id) => typeof id === "string")))
       : [];
+    base.vocabularyStats =
+      raw.vocabularyStats && typeof raw.vocabularyStats === "object" && !Array.isArray(raw.vocabularyStats)
+        ? raw.vocabularyStats
+        : {};
     base.lastActivity =
       raw.lastActivity && typeof raw.lastActivity === "object" ? raw.lastActivity : null;
     base.masteredMistakesCount = Number.isFinite(Number(raw.masteredMistakesCount))
@@ -298,6 +303,32 @@ window.EnglishArena.storage = (() => {
     saveProgress(progress);
   }
 
+  function recordVocabularyReview(entryId, correct) {
+    if (!entryId) return getProgress();
+    const progress = getProgress();
+    const existing = progress.vocabularyStats[entryId] || { studied: 0, correct: 0, incorrect: 0 };
+    existing.studied += 1;
+    if (correct) existing.correct += 1;
+    else existing.incorrect += 1;
+    existing.lastStudiedAt = new Date().toISOString();
+    progress.vocabularyStats[entryId] = existing;
+    progress.xp += correct ? 10 : 2;
+    touchStreak(progress, 1);
+    progress.lastActivity = {
+      type: "vocabulary",
+      id: entryId,
+      label: "Vocabulary Learning Center",
+      href: "vocabulary.html",
+      at: new Date().toISOString()
+    };
+    saveProgress(progress);
+    return progress;
+  }
+
+  function getVocabularyStats() {
+    return getProgress().vocabularyStats || {};
+  }
+
   // Save completed quiz + update mistakes with repeat-practice mastery (requires 2 correct retries)
   function recordQuizAttempt(attempt) {
     const progress = getProgress();
@@ -385,9 +416,9 @@ window.EnglishArena.storage = (() => {
   function getTheme() {
     try {
       const saved = localStorage.getItem(KEYS.THEME);
-      return saved === "light" ? "light" : "dark";
+      return saved === "dark" ? "dark" : "light";
     } catch (e) {
-      return "dark";
+      return "light";
     }
   }
 
@@ -605,6 +636,8 @@ window.EnglishArena.storage = (() => {
     setDailyGoal,
     toggleLessonCompleted,
     setLastActivity,
+    recordVocabularyReview,
+    getVocabularyStats,
     recordQuizAttempt,
     removeMistakeManually,
     resetAllProgress,

@@ -11,7 +11,8 @@ const bundle = {
   reading: JSON.parse(fs.readFileSync(path.join(dataDir, "reading-passages.json"), "utf8")),
   examPdf1: JSON.parse(fs.readFileSync(path.join(dataDir, "questions-exam-pdf1.json"), "utf8")).questions,
   grammarPdf2: JSON.parse(fs.readFileSync(path.join(dataDir, "questions-grammar-pdf2.json"), "utf8")).questions,
-  selectiveEnglish: JSON.parse(fs.readFileSync(path.join(dataDir, "questions-selective-english.json"), "utf8")).questions
+  selectiveEnglish: JSON.parse(fs.readFileSync(path.join(dataDir, "questions-selective-english.json"), "utf8")).questions,
+  vocabulary: JSON.parse(fs.readFileSync(path.join(dataDir, "vocabulary.json"), "utf8"))
 };
 
 const output =

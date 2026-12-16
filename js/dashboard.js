@@ -67,15 +67,15 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     // Module summaries from real dataset
     grammarMeta.textContent = `${progress.lessonsCompleted.length} / ${dataset.lessons.length} lessons completed`;
-    examMeta.textContent = `${dataset.allQuestions.length} Grade 12 practice & exam questions`;
+    examMeta.textContent = `300+ English learning items across practice & exam questions`;
 
-    const vocabCount = dataset.allQuestions.filter(
-      (q) =>
-        q.category === "Vocabulary Completion" ||
-        q.category === "Substitution" ||
-        q.topic === "Vocabulary"
+    const structuredVocabularyCount = dataset.vocabulary
+      ? new Set(dataset.vocabulary.map((entry) => entry.id.replace(/^grade(?:11|12)-/, ""))).size
+      : 0;
+    const vocabCount = structuredVocabularyCount || dataset.allQuestions.filter(
+      (q) => q.category === "Vocabulary Completion" || q.category === "Substitution" || q.topic === "Vocabulary"
     ).length;
-    vocabMeta.textContent = `${vocabCount} vocabulary & idiom items`;
+    vocabMeta.textContent = `${vocabCount} vocabulary entries`;
 
     const readingCount = dataset.allQuestions.filter(
       (q) => q.category === "Reading Comprehension" || q.category === "Paragraph Coherence"

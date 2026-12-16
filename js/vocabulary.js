@@ -1,170 +1,446 @@
-// Vocabulary Practice controller
+// Grade-separated Vocabulary Learning Center controller.
 document.addEventListener("DOMContentLoaded", async () => {
   const { nav, data, storage, sound } = window.EnglishArena;
-  const user = nav.init("vocabulary", "Vocabulary · Completion, Synonyms & Idioms");
+  const user = nav.init("vocabulary", "Vocabulary Learning Center · Grade 11 & 12");
   if (!user) return;
 
-  const escapeHtml = nav.escapeHtml;
-  const filterBar = document.getElementById("vocab-filters");
-  const cardArea = document.getElementById("vocab-card-area");
-  const readingSizeEl = document.getElementById("vocab-reading-size");
-  if (readingSizeEl) nav.renderReadingControls(readingSizeEl);
+  const esc = nav.escapeHtml;
+  const gradeButtons = [...document.querySelectorAll("[data-grade]")];
+  const searchEl = document.getElementById("vocab-search");
+  const unitEl = document.getElementById("vocab-unit");
+  const reviewEl = document.getElementById("vocab-review-only");
+  const summaryEl = document.getElementById("vocab-summary");
+  const quizBankStatusEl = document.getElementById("vocab-quiz-bank-status");
+  const dayEl = document.getElementById("vocab-word-of-day");
+  const cardsEl = document.getElementById("vocab-card-area");
+  const detailsEl = document.getElementById("vocab-details");
+  const practiceEl = document.getElementById("vocab-practice");
+  const practiceButtons = [...document.querySelectorAll("[data-practice-mode]")];
+  const changeModeButton = document.getElementById("vocab-change-mode");
+  const examStartLink = document.getElementById("vocabulary-exam-start-link");
+  const examSetup = document.getElementById("vocabulary-exam-setup");
+  const examMode = document.getElementById("vocabulary-exam-mode");
+  const examGrade = document.getElementById("vocabulary-exam-grade");
+  const examCount = document.getElementById("vocabulary-exam-count");
+  const examAvailability = document.getElementById("vocabulary-exam-availability");
+  const examWorkspace = document.getElementById("vocabulary-exam-workspace");
+  const examCounter = document.getElementById("vocabulary-exam-counter");
+  const examTimer = document.getElementById("vocabulary-exam-timer");
+  const examFlag = document.getElementById("vocabulary-exam-flag");
+  const examListen = document.getElementById("vocabulary-exam-listen");
+  const examProgress = document.getElementById("vocabulary-exam-progress");
+  const examType = document.getElementById("vocabulary-exam-type");
+  const examQuestion = document.getElementById("vocabulary-exam-question");
+  const examOptions = document.getElementById("vocabulary-exam-options");
+  const examFeedback = document.getElementById("vocabulary-exam-feedback");
+  const examPrevious = document.getElementById("vocabulary-exam-previous");
+  const examNext = document.getElementById("vocabulary-exam-next");
+  const examSubmit = document.getElementById("vocabulary-exam-submit");
+  const examUnanswered = document.getElementById("vocabulary-exam-unanswered");
+  const examQnav = document.getElementById("vocabulary-exam-qnav");
+  const examResults = document.getElementById("vocabulary-exam-results");
+  const examResultsScore = document.getElementById("vocabulary-exam-results-score");
+  const examResultsSummary = document.getElementById("vocabulary-exam-results-summary");
+  const examReview = document.getElementById("vocabulary-exam-review");
+  const examRetry = document.getElementById("vocabulary-exam-retry");
+
+  // Keep the assessment prominent: place the existing exam immediately after
+  // the page header, before the library, without duplicating its markup.
+  const examSection = document.querySelector(".vocabulary-exam");
+  const librarySection = document.querySelector(".vocab-library-panel");
+  if (examSection && librarySection && librarySection.parentElement) {
+    librarySection.parentElement.insertBefore(examSection, librarySection);
+  }
 
   const dataset = await data.load("..");
-  const allVocab = dataset.allQuestions.filter(
-    (q) =>
-      q.category === "Vocabulary Completion" ||
-      q.category === "Substitution" ||
-      q.topic === "Vocabulary"
-  );
+  const vocabularyByGrade = dataset.vocabularyByGrade || { "11": [], "12": [] };
+  const vocabularyQuiz = dataset.vocabularyQuiz || [];
+  let selectedGrade = "all";
+  let selectedPracticeMode = "meaning";
+  let practiceEntry = null;
+  let examSession = { questions: [], currentIndex: 0, answers: {}, flagged: {}, submitted: false, mode: "learning", remainingSeconds: 0 };
+  let examTimerId = null;
+  const todayKey = new Date().toISOString().slice(0, 10);
 
-  let currentFilter = "all";
-  let filteredItems = [...allVocab];
-  let currentIndex = 0;
-  let answerRevealed = false;
+  if (document.getElementById("vocab-reading-size")) nav.renderReadingControls(document.getElementById("vocab-reading-size"));
 
-  function applyFilter(filterKey) {
-    currentFilter = filterKey;
-    if (filterKey === "all") {
-      filteredItems = [...allVocab];
-    } else if (filterKey === "collocations") {
-      filteredItems = allVocab.filter(
-        (q) =>
-          q.tags &&
-          (q.tags.includes("collocations") ||
-            q.tags.includes("affixes") ||
-            q.tags.includes("word-building"))
-      );
-    } else {
-      filteredItems = allVocab.filter((q) => q.category === filterKey);
-    }
-    currentIndex = 0;
-    answerRevealed = false;
-    renderCard();
+  const gradeEntries = () => {
+    if (selectedGrade !== "all") return vocabularyByGrade[selectedGrade] || [];
+    return [
+      ...(vocabularyByGrade["11"] || []),
+      ...(vocabularyByGrade["12"] || [])
+    ].sort((a, b) => a.word.localeCompare(b.word) || Number(a.grade) - Number(b.grade));
+  };
+  const getStats = () => storage.getVocabularyStats();
+
+  function renderUnitOptions() {
+    const oldValue = unitEl.value;
+    const units = [...new Set(gradeEntries().map((entry) => entry.unit).filter(Boolean))].sort();
+    unitEl.innerHTML = `<option value="all">General vocabulary</option>${units.map((unit) => `<option value="${esc(unit)}">${esc(unit)}</option>`).join("")}`;
+    if (units.includes(oldValue)) unitEl.value = oldValue;
   }
 
-  function renderCard() {
-    if (filteredItems.length === 0) {
-      cardArea.innerHTML = `<div class="empty-state">No vocabulary cards match this filter.</div>`;
+  function filteredEntries() {
+    const query = searchEl.value.trim().toLowerCase();
+    const unit = unitEl.value;
+    const stats = getStats();
+    return gradeEntries().filter((entry) => {
+      const searchable = [entry.word, entry.meaning, ...(entry.synonyms || []), ...(entry.antonyms || [])].join(" ").toLowerCase();
+      return (!query || searchable.includes(query)) &&
+        (unit === "all" || entry.unit === unit) &&
+        (!reviewEl.checked || stats[entry.id]);
+    });
+  }
+
+  function renderWordOfDay() {
+    const entries = gradeEntries();
+    if (!entries.length) {
+      dayEl.innerHTML = `<strong>${selectedGrade === "all" ? "Vocabulary" : `Grade ${selectedGrade} vocabulary`} is not available yet.</strong>`;
       return;
     }
-
-    const item = filteredItems[currentIndex];
-    const isSaved = storage.isBookmarked(item.id);
-
-    const optionsPreview = Object.entries(item.options)
-      .map(([letter, text]) => `<div class="list-row"><span><strong>${letter})</strong> ${escapeHtml(text)}</span></div>`)
-      .join("");
-
-    cardArea.innerHTML = `
-      <div class="quiz-meta-row">
-        <div class="badge-group">
-          <span class="badge">${escapeHtml(item.category)}</span>
-          <span class="badge">${escapeHtml(nav.formatSourceName(item.source))} · #${item.originalQuestionNumber}</span>
-        </div>
-        <div class="quiz-controls-group">
-          <button id="bookmark-vocab-btn" type="button" class="btn btn-secondary btn-xs bookmark-btn ${isSaved ? "is-bookmarked" : ""}" aria-pressed="${isSaved ? "true" : "false"}">
-            ${isSaved ? nav.ICONS.bookmarkFilled : nav.ICONS.bookmarkOutline}
-            <span>${isSaved ? "Saved" : "Save"}</span>
-          </button>
-          <span class="topic-meta">Card ${currentIndex + 1} of ${filteredItems.length}</span>
-        </div>
-      </div>
-
-      <div class="progress-track quiz-progress-track">
-        <div class="progress-fill" style="width: ${((currentIndex + 1) / filteredItems.length) * 100}%"></div>
-      </div>
-
-      <div class="study-front">
-        <p class="quiz-prompt">${escapeHtml(item.question)}</p>
-        <div class="stack-list">${optionsPreview}</div>
-      </div>
-
-      <div id="vocab-answer-box" class="callout callout-explanation" ${answerRevealed ? "" : "hidden"}>
-        <h4>Answer &amp; Detailed Explanation</h4>
-        ${nav.renderExplanationHtml(item)}
-      </div>
-
-      <div class="quiz-controls">
-        <div class="quiz-controls-group">
-          <button id="reveal-vocab-btn" type="button" class="btn btn-primary">
-            ${answerRevealed ? "Hide Answer" : "Show Answer & Explanation"}
-          </button>
-          ${
-            sound && sound.canSpeak()
-              ? `<button id="speak-vocab-btn" type="button" class="btn btn-secondary">${answerRevealed ? "Listen to Explanation" : "Listen to Question"}</button>`
-              : ""
-          }
-          <a href="about.html?qid=${encodeURIComponent(item.id)}#feedback" class="btn btn-ghost btn-sm">Report Issue</a>
-        </div>
-        <div class="quiz-controls-group">
-          <button id="prev-vocab-btn" type="button" class="btn btn-ghost" ${currentIndex === 0 ? "disabled" : ""}>Previous</button>
-          <button id="next-vocab-btn" type="button" class="btn btn-ghost" ${currentIndex === filteredItems.length - 1 ? "disabled" : ""}>Next</button>
-        </div>
-      </div>
-    `;
-
-    storage.setLastActivity({
-      type: "vocabulary",
-      label: `Vocabulary Practice (${currentFilter === "all" ? "All" : currentFilter})`,
-      href: "vocabulary.html"
-    });
-
-    const bookmarkVocabBtn = document.getElementById("bookmark-vocab-btn");
-    if (bookmarkVocabBtn) {
-      bookmarkVocabBtn.addEventListener("click", () => {
-        const res = storage.toggleBookmark(item.id);
-        if (sound && res.bookmarked) sound.playSelect();
-        renderCard();
-      });
+    const index = [...todayKey].reduce((sum, char) => sum + char.charCodeAt(0), Number(selectedGrade) * 17) % entries.length;
+    const entry = entries[index];
+    if (!entry) {
+      dayEl.innerHTML = "";
+      return;
     }
+    dayEl.innerHTML = `<strong>Word of the Day · ${selectedGrade === "all" ? "All grades" : `Grade ${selectedGrade}`}</strong><h3>${esc(entry.word)}</h3><p>${esc(entry.meaning)}</p>`;
+  }
 
-    document.getElementById("reveal-vocab-btn").addEventListener("click", () => {
-      if (sound) sound.stopSpeaking();
-      answerRevealed = !answerRevealed;
-      if (sound && answerRevealed) sound.playSelect();
-      renderCard();
-    });
+  function field(label, value) {
+    if (!value || (Array.isArray(value) && value.length === 0)) return "";
+    const content = Array.isArray(value) ? `<ul>${value.map((item) => `<li>${esc(item)}</li>`).join("")}</ul>` : `<p>${esc(value)}</p>`;
+    return `<div class="list-row"><strong>${label}</strong>${content}</div>`;
+  }
 
-    const speakBtn = document.getElementById("speak-vocab-btn");
-    if (speakBtn && sound) {
-      speakBtn.addEventListener("click", () => {
-        if (answerRevealed) {
-          sound.speak(nav.buildExplanationSpeechText(item));
-        } else {
-          const opts = Object.entries(item.options || {})
-            .map(([l, t]) => `Option ${l}: ${nav.cleanSpeechText(t)}.`)
-            .join(" ");
-          sound.speak(`${nav.cleanSpeechText(item.question)}. ${opts}`);
-        }
-      });
+  function speakEntry(entry, button) {
+    if (!entry || !button || !sound || !sound.canSpeak()) {
+      if (button) button.title = "Speech is not supported in this browser";
+      return;
     }
-
-    document.getElementById("prev-vocab-btn").addEventListener("click", () => {
-      if (currentIndex > 0) {
-        if (sound) sound.stopSpeaking();
-        currentIndex -= 1;
-        answerRevealed = false;
-        renderCard();
-      }
-    });
-
-    document.getElementById("next-vocab-btn").addEventListener("click", () => {
-      if (currentIndex < filteredItems.length - 1) {
-        if (sound) sound.stopSpeaking();
-        currentIndex += 1;
-        answerRevealed = false;
-        renderCard();
-      }
+    const wasSpeaking = button.classList.contains("is-speaking");
+    document.querySelectorAll(".vocab-listen-btn.is-speaking").forEach((item) => item.classList.remove("is-speaking"));
+    sound.stopSpeaking();
+    if (wasSpeaking) return;
+    button.classList.add("is-speaking");
+    button.setAttribute("aria-label", `Stop listening to ${entry.word}`);
+    sound.speak(entry.word, () => {
+      button.classList.remove("is-speaking");
+      button.setAttribute("aria-label", `Listen to ${entry.word}`);
     });
   }
 
-  filterBar.addEventListener("click", (event) => {
-    const btn = event.target.closest(".filter-pill");
-    if (!btn) return;
-    filterBar.querySelectorAll(".filter-pill").forEach((p) => p.classList.toggle("is-active", p === btn));
-    applyFilter(btn.dataset.filter || "all");
-  });
+  function speakExamQuestion() {
+    if (!examListen || !examQuestion || !sound || !sound.canSpeak()) {
+      if (examListen) examListen.title = "Speech is not supported in this browser";
+      return;
+    }
+    const wasSpeaking = examListen.classList.contains("is-speaking");
+    sound.stopSpeaking();
+    examListen.classList.remove("is-speaking");
+    examListen.textContent = "Listen";
+    examListen.setAttribute("aria-label", "Read the exact exam question aloud");
+    if (wasSpeaking) return;
+    examListen.classList.add("is-speaking");
+    examListen.textContent = "Stop listening";
+    examListen.setAttribute("aria-label", "Stop reading the exam question");
+    sound.speak(examQuestion.textContent, () => {
+      examListen.classList.remove("is-speaking");
+      examListen.textContent = "Listen";
+      examListen.setAttribute("aria-label", "Read the exact exam question aloud");
+    });
+  }
 
-  renderCard();
+  function showDetails(entry, anchor = null) {
+    if (!entry) return;
+    if (anchor && anchor.parentElement) {
+      anchor.parentElement.insertBefore(detailsEl, anchor.nextSibling);
+    }
+    detailsEl.hidden = false;
+    detailsEl.innerHTML = `<div class="section-header"><div class="vocab-detail-title"><h3>${esc(entry.word)}</h3><button type="button" class="icon-btn vocab-listen-btn" id="vocab-detail-listen" aria-label="Listen to ${esc(entry.word)}" title="Listen">${nav.ICONS.soundOn}</button></div><button type="button" class="btn btn-ghost btn-sm" id="close-vocab-details">Close</button></div>${field("Part of Speech", entry.partOfSpeech)}${field("Meaning", entry.meaning)}${field("Synonyms", entry.synonyms)}${field("Antonyms", entry.antonyms)}${field("Example", entry.example)}${field("Amharic Meaning", entry.amharicMeaning)}<button type="button" class="btn btn-primary btn-sm" id="practice-detail-entry">Practice this entry</button>`;
+    detailsEl.classList.toggle("is-inline", Boolean(anchor));
+    document.getElementById("close-vocab-details").addEventListener("click", () => {
+      detailsEl.hidden = true;
+      detailsEl.classList.remove("is-inline");
+      cardsEl.parentElement.appendChild(detailsEl);
+    });
+    document.getElementById("practice-detail-entry").addEventListener("click", () => { practiceEntry = entry; renderPractice(); });
+    document.getElementById("vocab-detail-listen").addEventListener("click", (event) => speakEntry(entry, event.currentTarget));
+  }
+
+  function renderCards() {
+    detailsEl.hidden = true;
+    detailsEl.classList.remove("is-inline");
+    const list = filteredEntries();
+    summaryEl.textContent = `${list.length} of ${gradeEntries().length} ${selectedGrade === "all" ? "vocabulary" : `Grade ${selectedGrade}`} entries · ${Object.keys(getStats()).length} studied`;
+    if (!list.length) {
+      cardsEl.innerHTML = `<div class="empty-state">No vocabulary entries match these filters.</div>`;
+      return;
+    }
+    cardsEl.innerHTML = list.map((entry) => {
+      const stats = getStats()[entry.id];
+      const synonyms = entry.synonyms || [];
+      const antonyms = entry.antonyms || [];
+      const meaning = entry.meaning;
+      const gradeLabel = `<span class="vocab-meta-grade">${selectedGrade === "all" ? `Grade ${esc(entry.grade || "11 & 12")}` : `Grade ${selectedGrade}`}</span>`;
+      const pos = entry.partOfSpeech ? `<span class="vocab-pos">${esc(entry.partOfSpeech)}</span>` : "";
+      return `<article class="vocab-card"><div class="vocab-card-top">${gradeLabel}<button type="button" class="icon-btn vocab-listen-btn" data-entry-id="${esc(entry.id)}" aria-label="Listen to ${esc(entry.word)}" title="Listen">${nav.ICONS.soundOn}</button>${stats ? `<span class="topic-meta">Reviewed ${stats.studied}×</span>` : ""}</div><h3>${esc(entry.word)}</h3>${pos}<p>${esc(meaning)}</p>${synonyms.length ? `<p class="vocab-related"><strong>Synonyms:</strong> ${synonyms.slice(0, 2).map(esc).join(", ")}</p>` : ""}${antonyms.length ? `<p class="vocab-related"><strong>Antonyms:</strong> ${antonyms.slice(0, 2).map(esc).join(", ")}</p>` : ""}<button type="button" class="btn btn-secondary btn-sm vocab-details-btn" data-entry-id="${esc(entry.id)}">Open complete entry</button></article>`;
+    }).join("");
+    cardsEl.parentElement.appendChild(detailsEl);
+    cardsEl.querySelectorAll(".vocab-listen-btn").forEach((button) => button.addEventListener("click", () => {
+      const entry = gradeEntries().find((item) => item.id === button.dataset.entryId);
+      speakEntry(entry, button);
+    }));
+    cardsEl.querySelectorAll(".vocab-details-btn").forEach((button) => button.addEventListener("click", () => {
+      const card = button.closest(".vocab-card");
+      showDetails(gradeEntries().find((entry) => entry.id === button.dataset.entryId), card);
+    }));
+  }
+
+  function availablePracticeEntries(mode) {
+    const entries = gradeEntries();
+    if (mode === "review") return entries.filter((entry) => getStats()[entry.id]);
+    if (mode === "incorrect") return entries.filter((entry) => (getStats()[entry.id] || {}).incorrect > 0);
+    if (mode === "synonym") return entries.filter((entry) => entry.synonyms && entry.synonyms.length);
+    if (mode === "antonym") return entries.filter((entry) => entry.antonyms && entry.antonyms.length);
+    if (mode === "sentence") return entries.filter((entry) => entry.example);
+    return entries.filter((entry) => entry.meaning);
+  }
+
+  function renderUnavailable(mode) {
+    const names = { synonym: "synonym", antonym: "antonym", sentence: "example sentence", review: "studied" };
+      practiceEl.innerHTML = `<p><strong>${mode === "review" ? "No studied vocabulary yet." : `This activity is not available for ${selectedGrade === "all" ? "the current collection" : `Grade ${selectedGrade}`} yet.`}</strong></p><p>Try Meaning Challenge or Vocabulary Matching to continue practising the available vocabulary.</p><button type="button" class="btn btn-secondary" id="use-meaning-practice">Open Meaning Challenge</button>`;
+    const fallback = document.getElementById("use-meaning-practice");
+    if (fallback) fallback.addEventListener("click", () => { selectedPracticeMode = "meaning"; practiceButtons.forEach((item) => item.classList.toggle("is-active", item.dataset.practiceMode === "meaning")); renderPractice(); });
+  }
+
+  function renderPractice() {
+    const mode = selectedPracticeMode === "mixed"
+      ? ["meaning", "synonym", "antonym"][Math.floor(Math.random() * 3)]
+      : selectedPracticeMode;
+    const pool = availablePracticeEntries(mode);
+    if (!pool.length) { renderUnavailable(mode); return; }
+    const entry = practiceEntry && pool.some((item) => item.id === practiceEntry.id) ? practiceEntry : pool[Math.floor(Math.random() * pool.length)];
+    practiceEntry = entry;
+    if (mode === "review") {
+      practiceEl.innerHTML = `<p><strong>Review previously studied vocabulary</strong></p><div class="stack-list">${pool.slice(0, 12).map((item) => `<button type="button" class="btn btn-secondary review-entry-btn" data-entry-id="${esc(item.id)}">${esc(item.word)}</button>`).join("")}</div>`;
+      practiceEl.querySelectorAll(".review-entry-btn").forEach((button) => button.addEventListener("click", () => showDetails(pool.find((item) => item.id === button.dataset.entryId))));
+      return;
+    }
+    let options;
+    let prompt;
+    let relationshipAnswer = null;
+    if (mode === "synonym" || mode === "antonym") {
+      const answers = mode === "synonym" ? entry.synonyms : entry.antonyms;
+      relationshipAnswer = answers && answers[0];
+      const distractors = [...new Set(gradeEntries().flatMap((item) => mode === "synonym" ? (item.synonyms || []) : (item.antonyms || [])).filter((item) => !answers.includes(item)))].sort(() => 0.5 - Math.random()).slice(0, 3);
+      options = [relationshipAnswer, ...distractors].sort(() => 0.5 - Math.random());
+      prompt = `Choose a ${mode} for “${entry.word}”.`;
+    } else {
+      const distractors = pool.filter((item) => item.id !== entry.id).sort(() => 0.5 - Math.random()).slice(0, 3);
+      options = [entry, ...distractors].sort(() => 0.5 - Math.random());
+      prompt = `${mode === "matching" ? "Match" : "Choose the meaning of"} “${entry.word}”.`;
+    }
+    practiceEl.innerHTML = `<p><strong>${esc(prompt)}</strong></p><div class="stack-list">${options.map((option, index) => `<button type="button" class="btn btn-secondary vocab-answer-option" data-correct="${mode === "synonym" || mode === "antonym" ? option === relationshipAnswer : option.id === entry.id}" data-index="${index}">${esc(mode === "synonym" || mode === "antonym" ? option : option.meaning)}</button>`).join("")}</div><div id="vocab-feedback" class="callout callout-explanation" hidden></div>`;
+    if (mode === "synonym" || mode === "antonym") {
+      practiceEl.querySelectorAll(".vocab-answer-option").forEach((button) => button.addEventListener("click", () => answerPractice(button.dataset.correct === "true", entry, button)));
+    } else {
+      practiceEl.querySelectorAll(".vocab-answer-option").forEach((button) => button.addEventListener("click", () => answerPractice(button.dataset.correct === "true", entry, button)));
+    }
+  }
+
+  function answerPractice(correct, entry, button) {
+    practiceEl.querySelectorAll(".vocab-answer-option").forEach((option) => { option.disabled = true; if (option.dataset.correct === "true") option.classList.add("is-correct"); });
+    if (!correct) button.classList.add("is-incorrect");
+    const feedback = document.getElementById("vocab-feedback");
+    feedback.hidden = false;
+    feedback.innerHTML = `<strong>${correct ? "Correct." : "Incorrect."}</strong> ${esc(entry.meaning || "Review this entry.")}`;
+    storage.recordVocabularyReview(entry.id, correct);
+    renderCards();
+  }
+
+  function shuffleItems(items) {
+    const copy = [...items];
+    for (let index = copy.length - 1; index > 0; index -= 1) {
+      const next = Math.floor(Math.random() * (index + 1));
+      [copy[index], copy[next]] = [copy[next], copy[index]];
+    }
+    return copy;
+  }
+
+  function examPool() {
+    return vocabularyQuiz.filter((question) => examGrade.value === "all" || String(question.grade) === examGrade.value);
+  }
+
+  function stopExamTimer() {
+    if (examTimerId) window.clearInterval(examTimerId);
+    examTimerId = null;
+  }
+
+  function formatExamTime(seconds) {
+    const minutes = Math.floor(seconds / 60).toString().padStart(2, "0");
+    const remainder = (seconds % 60).toString().padStart(2, "0");
+    return `${minutes}:${remainder}`;
+  }
+
+  function startExamTimer() {
+    stopExamTimer();
+    if (examSession.mode !== "exam") {
+      if (examTimer) { examTimer.hidden = false; examTimer.textContent = "Untimed Learning Mode"; }
+      return;
+    }
+    examSession.remainingSeconds = Math.max(5, examSession.questions.length) * 60;
+    const tick = () => {
+      if (!examTimer) return;
+      examTimer.hidden = false;
+      examTimer.textContent = `Time ${formatExamTime(examSession.remainingSeconds)}`;
+      if (examSession.remainingSeconds <= 0) {
+        stopExamTimer();
+        submitVocabularyExam(true);
+        return;
+      }
+      examSession.remainingSeconds -= 1;
+    };
+    tick();
+    examTimerId = window.setInterval(tick, 1000);
+  }
+
+  function updateExamAvailability() {
+    if (!examAvailability) return;
+    const available = examPool().length;
+    const modeText = examMode && examMode.value === "exam" ? "Exam Mode · Countdown and flagging" : "Untimed Learning Mode";
+    examAvailability.textContent = `${available} questions ready · ${modeText}.`;
+    [...examCount.options].forEach((option) => {
+      option.disabled = Number(option.value) > available;
+    });
+  }
+
+  function renderExamNavigation() {
+    examQnav.innerHTML = examSession.questions.map((question, index) => {
+      const answered = Object.prototype.hasOwnProperty.call(examSession.answers, question.id);
+      const active = index === examSession.currentIndex ? "is-current" : "";
+      const status = answered ? "is-answered" : "";
+      const flagged = examSession.flagged[question.id] ? "is-flagged" : "";
+      return `<button type="button" class="qnav-btn ${active} ${status} ${flagged}" data-exam-index="${index}" aria-label="Go to question ${index + 1}">${index + 1}</button>`;
+    }).join("");
+    examQnav.querySelectorAll("[data-exam-index]").forEach((button) => button.addEventListener("click", () => {
+      examSession.currentIndex = Number(button.dataset.examIndex);
+      renderExamQuestion();
+    }));
+    examUnanswered.textContent = `${examSession.questions.length - Object.keys(examSession.answers).length} unanswered`;
+  }
+
+  function renderExamQuestion() {
+    const question = examSession.questions[examSession.currentIndex];
+    if (!question) return;
+    const selected = examSession.answers[question.id];
+    examCounter.textContent = `Question ${examSession.currentIndex + 1} of ${examSession.questions.length}`;
+    examProgress.style.width = `${((examSession.currentIndex + 1) / examSession.questions.length) * 100}%`;
+    examType.textContent = `${question.grade === 11 ? "Grade 11" : "Grade 12"} · ${question.type} challenge`;
+    examQuestion.textContent = question.question;
+    if (examFlag) {
+      examFlag.hidden = examSession.mode !== "exam";
+      examFlag.textContent = examSession.flagged[question.id] ? "Unflag question" : "Flag question";
+    }
+    examOptions.innerHTML = question.options.map((option, index) => {
+      const selectedClass = selected === option ? "is-selected" : "";
+      const correctClass = examSession.submitted && option === question.correctAnswer ? "is-correct" : "";
+      const wrongClass = examSession.submitted && selected === option && option !== question.correctAnswer ? "is-incorrect" : "";
+      return `<button type="button" class="option-btn ${selectedClass} ${correctClass} ${wrongClass}" data-exam-answer="${esc(option)}"><span class="option-key">${String.fromCharCode(65 + index)}</span><span>${esc(option)}</span></button>`;
+    }).join("");
+    examOptions.querySelectorAll("[data-exam-answer]").forEach((button) => button.addEventListener("click", () => {
+      if (examSession.submitted) return;
+      examSession.answers[question.id] = button.dataset.examAnswer;
+      renderExamQuestion();
+    }));
+    if (examSession.submitted || (examSession.mode === "learning" && selected)) {
+      examFeedback.hidden = false;
+      examFeedback.innerHTML = `<strong>${selected === question.correctAnswer ? "Correct" : "Review this answer"}</strong><p>${esc(question.explanation)}</p>`;
+    } else {
+      examFeedback.hidden = true;
+      examFeedback.innerHTML = "";
+    }
+    examPrevious.disabled = examSession.currentIndex === 0;
+    examNext.disabled = examSession.currentIndex === examSession.questions.length - 1;
+    renderExamNavigation();
+  }
+
+  function startVocabularyExam() {
+    const available = examPool();
+    const requested = Math.min(Number(examCount.value), available.length);
+    if (requested < 50) {
+      examAvailability.textContent = "At least 50 verified vocabulary questions are required for an exam.";
+      return;
+    }
+    examSession = { questions: shuffleItems(available).slice(0, requested).map((question) => ({ ...question, options: shuffleItems(question.options) })), currentIndex: 0, answers: {}, flagged: {}, submitted: false, mode: examMode ? examMode.value : "learning", remainingSeconds: 0 };
+    examSetup.hidden = true;
+    examResults.hidden = true;
+    examWorkspace.hidden = false;
+    startExamTimer();
+    renderExamQuestion();
+    examWorkspace.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function submitVocabularyExam(autoSubmitted = false) {
+    stopExamTimer();
+    examSession.submitted = true;
+    const correct = examSession.questions.filter((question) => examSession.answers[question.id] === question.correctAnswer).length;
+    const answered = Object.keys(examSession.answers).length;
+    const percentage = Math.round((correct / examSession.questions.length) * 100);
+    examSession.questions.forEach((question) => storage.recordVocabularyReview(question.vocabularyId, examSession.answers[question.id] === question.correctAnswer));
+    examResultsScore.textContent = `${correct} / ${examSession.questions.length} · ${percentage}%`;
+    examResultsSummary.textContent = `${answered} answered · ${examSession.questions.length - answered} unanswered · ${autoSubmitted ? "Time expired and the exam was submitted automatically. " : ""}Review each item to strengthen your vocabulary.`;
+    examReview.innerHTML = examSession.questions.filter((question) => examSession.answers[question.id] !== question.correctAnswer).slice(0, 12).map((question) => `<div class="list-row"><strong>${esc(question.question)}</strong><p>Correct answer: ${esc(question.correctAnswer)}</p></div>`).join("") || `<p class="topic-meta">Excellent work. Every answer was correct.</p>`;
+    renderExamQuestion();
+    examResults.hidden = false;
+    examResults.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  [examMode, examGrade, examCount].forEach((element) => element && element.addEventListener("change", updateExamAvailability));
+  if (examStartLink) examStartLink.addEventListener("click", startVocabularyExam);
+  if (examRetry) examRetry.addEventListener("click", () => { examSession.submitted = false; startVocabularyExam(); });
+  if (examPrevious) examPrevious.addEventListener("click", () => { if (examSession.currentIndex > 0) { examSession.currentIndex -= 1; renderExamQuestion(); } });
+  if (examNext) examNext.addEventListener("click", () => { if (examSession.currentIndex < examSession.questions.length - 1) { examSession.currentIndex += 1; renderExamQuestion(); } });
+  if (examSubmit) examSubmit.addEventListener("click", submitVocabularyExam);
+  if (examFlag) examFlag.addEventListener("click", () => {
+    const question = examSession.questions[examSession.currentIndex];
+    if (!question || examSession.mode !== "exam" || examSession.submitted) return;
+    examSession.flagged[question.id] = !examSession.flagged[question.id];
+    renderExamQuestion();
+  });
+  if (examListen) {
+    examListen.setAttribute("aria-label", "Read the exact exam question aloud");
+    examListen.addEventListener("click", speakExamQuestion);
+  }
+
+  function refresh() { renderUnitOptions(); renderWordOfDay(); renderCards(); renderPractice(); }
+
+  gradeButtons.forEach((button) => button.addEventListener("click", () => {
+    selectedGrade = button.dataset.grade;
+    gradeButtons.forEach((item) => item.classList.toggle("is-active", item === button));
+    practiceEntry = null;
+    refresh();
+  }));
+  [searchEl, unitEl, reviewEl].forEach((element) => element.addEventListener(element === searchEl ? "input" : "change", renderCards));
+  practiceButtons.forEach((button) => button.addEventListener("click", () => {
+    selectedPracticeMode = button.dataset.practiceMode;
+    practiceButtons.forEach((item) => item.classList.toggle("is-active", item === button));
+    practiceEntry = null;
+    renderPractice();
+  }));
+  if (changeModeButton) {
+    changeModeButton.addEventListener("click", () => {
+      const examHeading = document.getElementById("vocabulary-exam-heading");
+      if (examHeading) {
+        examHeading.scrollIntoView({ behavior: "smooth", block: "start" });
+        if (examStartLink) examStartLink.focus({ preventScroll: true });
+      }
+    });
+  }
+  storage.setLastActivity({ type: "vocabulary", label: "Vocabulary Learning Center", href: "vocabulary.html" });
+  if (quizBankStatusEl) {
+    quizBankStatusEl.textContent = `${vocabularyQuiz.length} validated vocabulary questions available across Grade 11 and Grade 12.`;
+  }
+  updateExamAvailability();
+  refresh();
 });

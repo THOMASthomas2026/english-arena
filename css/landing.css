@@ -8,19 +8,19 @@ html {
 }
 
 body.public-home {
-  --landing-bg: #f7f9fc;
+  --landing-bg: #FAF9F6;
   --landing-surface: #ffffff;
-  --landing-surface-soft: #eef3f8;
-  --landing-text: #11213b;
-  --landing-body: #485a73;
-  --landing-muted: #74839a;
-  --landing-border: #dfe6ef;
-  --landing-blue: #2453c6;
-  --landing-blue-dark: #193d9a;
-  --landing-blue-soft: #e8efff;
-  --landing-cyan: #10a8ce;
-  --landing-violet: #6954bc;
-  --landing-shadow: 0 18px 50px rgba(24, 47, 86, 0.1);
+  --landing-surface-soft: #E5F1EA;
+  --landing-text: #202C32;
+  --landing-body: #52616A;
+  --landing-muted: #687780;
+  --landing-border: #E2E7E3;
+  --landing-blue: #176B50;
+  --landing-blue-dark: #12583F;
+  --landing-blue-soft: #EAF2F9;
+  --landing-cyan: #25A879;
+  --landing-violet: #5B9BD5;
+  --landing-shadow: 0 18px 50px rgba(32, 44, 50, 0.1);
   display: block;
   min-height: 100vh;
   margin: 0;
@@ -34,18 +34,18 @@ body.public-home {
 }
 
 [data-theme="dark"] body.public-home {
-  --landing-bg: #0b1120;
-  --landing-surface: #111827;
-  --landing-surface-soft: #172238;
-  --landing-text: #f1f5f9;
-  --landing-body: #bdc9da;
-  --landing-muted: #91a1b7;
-  --landing-border: rgba(148, 163, 184, 0.2);
-  --landing-blue: #79a6ff;
-  --landing-blue-dark: #a7c3ff;
-  --landing-blue-soft: rgba(59, 130, 246, 0.14);
-  --landing-cyan: #5bd8f3;
-  --landing-violet: #b6a6ff;
+  --landing-bg: #111820;
+  --landing-surface: #1B252D;
+  --landing-surface-soft: #25323B;
+  --landing-text: #F4F1E8;
+  --landing-body: #C7D0D4;
+  --landing-muted: #9AA7B2;
+  --landing-border: rgba(154, 167, 178, 0.28);
+  --landing-blue: #5B9BD5;
+  --landing-blue-dark: #8BB8E3;
+  --landing-blue-soft: rgba(91, 155, 213, 0.16);
+  --landing-cyan: #10B981;
+  --landing-violet: #8BB8E3;
   --landing-shadow: 0 22px 56px rgba(0, 0, 0, 0.32);
 }
 
@@ -1408,7 +1408,7 @@ body.public-home a {
   border: 0;
   border-radius: 7px;
   color: #fff;
-  background: #2453c6;
+  background: var(--landing-blue);
   font: inherit;
   font-size: 0.88rem;
   font-weight: 750;
@@ -1416,7 +1416,7 @@ body.public-home a {
 }
 
 .login-btn:hover {
-  background: #193d9a;
+  background: var(--landing-blue-dark);
 }
 
 .login-error {
@@ -1860,6 +1860,88 @@ body.public-home a {
   }
 }
 
+/* Final image and theme correction: keep the photography bright in both themes
+   while using a readable, theme-specific text scrim. */
+html[data-theme="light"] body.public-home {
+  background: #FAF9F6 !important;
+  color: #202C32 !important;
+}
+
+html[data-theme="light"] body.public-home .site-header {
+  background: rgba(255, 255, 255, 0.94) !important;
+  border-bottom-color: #E2E7E3 !important;
+}
+
+html[data-theme="light"] body.public-home .site-header .brand,
+html[data-theme="light"] body.public-home .site-header .primary-navigation a,
+html[data-theme="light"] body.public-home .site-header .theme-toggle {
+  color: #202C32 !important;
+}
+
+html[data-theme="light"] body.public-home .hero {
+  background-color: #E5F1EA !important;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.06)), url("../assets/images/north-shewa-hero.png") !important;
+  background-position: center 52% !important;
+  background-size: cover !important;
+  filter: none !important;
+}
+
+html[data-theme="light"] body.public-home .hero::before {
+  background: linear-gradient(90deg, rgba(250, 249, 246, 0.98) 0%, rgba(250, 249, 246, 0.88) 35%, rgba(250, 249, 246, 0.18) 72%, rgba(250, 249, 246, 0.02) 100%) !important;
+}
+
+html[data-theme="light"] body.public-home .hero::after {
+  background: linear-gradient(180deg, transparent 0%, rgba(250, 249, 246, 0.92) 100%) !important;
+}
+
+html[data-theme="light"] body.public-home .hero h1,
+html[data-theme="light"] body.public-home .hero-supporting,
+html[data-theme="light"] body.public-home .hero-message-title {
+  color: #202C32 !important;
+  text-shadow: none !important;
+}
+
+html[data-theme="light"] body.public-home .hero-description,
+html[data-theme="light"] body.public-home .hero-note,
+html[data-theme="light"] body.public-home .hero-message-support {
+  color: #52616A !important;
+  text-shadow: none !important;
+}
+
+html[data-theme="light"] body.public-home .hero .button-outline {
+  color: #176B50 !important;
+  border-color: #176B50 !important;
+  background: rgba(255, 255, 255, 0.86) !important;
+}
+
+html[data-theme="dark"] body.public-home .hero {
+  background-color: #111820 !important;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.06)), url("../assets/images/north-shewa-hero.png") !important;
+  background-position: center 52% !important;
+  background-size: cover !important;
+  filter: none !important;
+}
+
+html[data-theme="dark"] body.public-home .hero::before {
+  background: linear-gradient(90deg, rgba(17, 24, 32, 0.9) 0%, rgba(17, 24, 32, 0.72) 34%, rgba(17, 24, 32, 0.2) 75%, rgba(17, 24, 32, 0.08) 100%) !important;
+}
+
+html[data-theme="dark"] body.public-home .hero::after {
+  background: linear-gradient(180deg, transparent 0%, rgba(17, 24, 32, 0.92) 100%) !important;
+}
+
+body.public-home .contribution-portrait {
+  filter: none !important;
+  object-fit: cover;
+  image-rendering: auto;
+}
+
+body.public-home .hero img,
+body.public-home .contribution-portrait {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -1873,6 +1955,151 @@ body.public-home a {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/* Final cascade: the editorial layout intentionally wins over the legacy landing rules above. */
+body.public-home { background: #111820 !important; color: #f4f1e8; }
+.site-header { margin-bottom: 0 !important; background: rgba(17,24,32,.94) !important; border-bottom-color: rgba(244,241,232,.14) !important; }
+.site-header .brand, .site-header .primary-navigation a, .site-header .theme-toggle { color: #f4f1e8 !important; }
+.site-header .brand-name strong, .site-header .primary-navigation a:hover { color: #10b981 !important; }
+.hero { min-height: 720px !important; display: grid !important; grid-template-columns: minmax(0,1fr) minmax(320px,.72fr) !important; background: #111820 url("../assets/images/north-shewa-hero.png") right center / 56% 100% no-repeat !important; }
+.hero::before { content: "" !important; position: absolute !important; inset: 0 !important; background: linear-gradient(90deg,#111820 0%,rgba(17,24,32,.97) 38%,rgba(17,24,32,.25) 100%) !important; }
+.hero::after { display: none !important; }
+.hero-content { width: min(1280px,calc(100% - 64px)) !important; padding: 0 !important; margin: 0 auto !important; }
+.hero-copy { max-width: 700px !important; padding: 90px 0 !important; }
+.hero .eyebrow { color: #10b981 !important; }
+.hero .eyebrow-line { background: #10b981 !important; }
+.hero h1 { max-width: 8ch !important; color: #f4f1e8 !important; font-family: Georgia,"Times New Roman",serif !important; font-size: clamp(4.8rem,11vw,9.5rem) !important; font-weight: 400 !important; letter-spacing: -.08em !important; line-height: .83 !important; text-shadow: none !important; }
+.hero-supporting { max-width: 12ch !important; margin-top: 28px !important; color: #f4f1e8 !important; font-family: Georgia,"Times New Roman",serif !important; font-size: clamp(2rem,4vw,3.6rem) !important; font-weight: 400 !important; line-height: .98 !important; }
+.hero-description { max-width: 43ch !important; margin-top: 28px !important; color: #9aa7b2 !important; text-shadow: none !important; }
+.hero-note { margin-top: 72px !important; color: #9aa7b2 !important; border-left: 2px solid #5b9bd5 !important; text-shadow: none !important; }
+.hero-message { position: relative !important; z-index: 1 !important; align-self: end !important; max-width: 300px !important; width: auto !important; margin: 0 8vw 75px 0 !important; padding: 26px 0 0 20px !important; border: 0 !important; border-left: 1px solid #10b981 !important; border-radius: 0 !important; background: transparent !important; box-shadow: none !important; text-align: left !important; }
+.hero-message-title { color: #f4f1e8 !important; font-family: Georgia,"Times New Roman",serif !important; font-size: 1.5rem !important; text-shadow: none !important; }
+.hero-message-title span { color: #10b981 !important; }
+.hero-message-support { color: #9aa7b2 !important; text-shadow: none !important; }
+.contribution-section, .about-section, .learning-section, .features-section { background: #111820 !important; }
+.contribution-section { padding: 120px 0 105px !important; border-top: 1px solid rgba(244,241,232,.14) !important; }
+.contribution-grid { grid-template-columns: 1.15fr .85fr .85fr !important; gap: 0 !important; border-top: 1px solid rgba(244,241,232,.16) !important; }
+.contribution-card { min-height: 370px !important; padding: 28px 28px 30px 0 !important; border: 0 !important; border-right: 1px solid rgba(244,241,232,.16) !important; border-radius: 0 !important; background: transparent !important; }
+.contribution-card + .contribution-card { padding-left: 28px !important; }
+.contribution-card h3, .contribution-card h4, .contribution-intro h2, .about-section h2, .learning-section h2, .features-section h2, .closing-section h2 { color: #f4f1e8 !important; font-family: Georgia,"Times New Roman",serif !important; font-weight: 400 !important; }
+.contribution-label, .eyebrow { color: #10b981 !important; }
+.contribution-role, .contribution-description, .about-copy, .section-heading-note, .resource-stat-copy p, .pathway-card p, .pathway-feature-list { color: #9aa7b2 !important; }
+.trust-strip, .closing-section { background: #1b252d !important; border-color: rgba(244,241,232,.14) !important; }
+.resource-stat-card, .pathway-card { background: transparent !important; border-radius: 0 !important; }
+.resource-stat-value { color: #10b981 !important; font-family: Georgia,"Times New Roman",serif !important; font-weight: 400 !important; }
+.pathway-card { border-top: 3px solid #10b981 !important; }
+.pathway-card + .pathway-card { border-top-color: #5b9bd5 !important; border-left: 1px solid rgba(244,241,232,.16) !important; }
+.feature-preview { border-radius: 0 !important; background: #1b252d !important; box-shadow: 18px 18px 0 rgba(16,185,129,.12) !important; }
+@media (max-width: 760px) {
+  .hero { min-height: 760px !important; display: block !important; background-position: 65% center !important; }
+  .hero::before { background: linear-gradient(180deg,rgba(17,24,32,.98),rgba(17,24,32,.78) 55%,rgba(17,24,32,.92)) !important; }
+  .hero-copy { padding: 82px 0 30px !important; }
+  .hero-message { margin: 0 32px 54px auto !important; }
+  .contribution-grid, .resource-pathway-grid { grid-template-columns: 1fr !important; }
+  .contribution-card, .contribution-card + .contribution-card, .pathway-card, .pathway-card + .pathway-card { padding: 28px 0 !important; border-right: 0 !important; border-left: 0 !important; border-bottom: 1px solid rgba(244,241,232,.16) !important; }
+  .resource-stats { grid-template-columns: 1fr !important; }
+}
+
+/* ==========================================================================\n+   Midnight Emerald Editorial Landing — replacement composition\n+   ========================================================================== */
+:root {
+  --landing-bg: #111820;
+  --landing-surface: #1b252d;
+  --landing-text: #f4f1e8;
+  --landing-body: #9aa7b2;
+  --landing-green: #10b981;
+  --landing-blue: #5b9bd5;
+  --landing-border: rgba(244,241,232,.16);
+}
+body.public-home { background: #111820; color: #f4f1e8; }
+body.public-home::before { background: none; }
+.site-header { background: rgba(17,24,32,.94); border-bottom-color: rgba(244,241,232,.14); }
+.site-header-inner { height: 84px; }
+.brand-mark { border-radius: 3px; background: #10b981; color: #111820; }
+.brand-name strong { color: #10b981; }
+.primary-navigation a { color: #9aa7b2 !important; }
+.primary-navigation a:hover { color: #f4f1e8 !important; }
+.theme-toggle { color: #9aa7b2; border-color: rgba(244,241,232,.16); }
+.button { border-radius: 2px; }
+.button-primary { color: #111820; background: #10b981; border-color: #10b981; }
+.button-primary:hover { background: #49d7a7; border-color: #49d7a7; }
+.button-outline { color: #f4f1e8; border-color: #5b9bd5; background: transparent; }
+.button-outline:hover { background: rgba(91,155,213,.12); }
+.hero { min-height: 720px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, .72fr); align-items: center; position: relative; overflow: hidden; background: #111820 url("../assets/images/north-shewa-hero.png") right center / 56% 100% no-repeat; }
+.hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #111820 0%, rgba(17,24,32,.97) 38%, rgba(17,24,32,.25) 100%); }
+.hero-content { position: relative; z-index: 1; width: min(1280px, calc(100% - 64px)); margin: 0 auto; }
+.hero-copy { max-width: 700px; padding: 90px 0; }
+.eyebrow { color: #10b981; letter-spacing: .2em; font-size: .68rem; }
+.eyebrow-line { background: #10b981; }
+.hero h1 { max-width: 8ch; color: #f4f1e8; font-family: Georgia, "Times New Roman", serif; font-size: clamp(4.8rem, 11vw, 9.5rem); font-weight: 400; letter-spacing: -.08em; line-height: .83; }
+.hero-supporting { max-width: 12ch; margin-top: 28px; color: #f4f1e8; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2rem, 4vw, 3.6rem); font-weight: 400; line-height: .98; }
+.hero-description { max-width: 43ch; margin-top: 28px; color: #9aa7b2; font-size: 1.12rem; }
+.hero-actions { margin-top: 34px; }
+.hero-note { margin-top: 72px; color: #9aa7b2; border-left: 2px solid #5b9bd5; padding-left: 14px; }
+.hero-message { position: relative; z-index: 1; align-self: end; max-width: 300px; margin: 0 8vw 75px 0; padding: 26px 0 0 20px; border-left: 1px solid #10b981; }
+.hero-message-title { color: #f4f1e8; font-family: Georgia, "Times New Roman", serif; font-size: 1.5rem; line-height: 1.1; }
+.hero-message-title span { color: #10b981; }
+.hero-message-support { color: #9aa7b2; font-size: .78rem; }
+.contribution-section, .about-section, .learning-section, .features-section { background: #111820; }
+.contribution-section { padding: 120px 0 105px; border-top: 1px solid rgba(244,241,232,.14); }
+.contribution-intro { display: grid; grid-template-columns: .7fr 1.3fr; gap: 40px; align-items: end; }
+.contribution-intro h2, .about-section h2, .learning-section h2, .features-section h2, .closing-section h2 { color: #f4f1e8; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.6rem, 5vw, 5rem); font-weight: 400; letter-spacing: -.06em; line-height: .94; }
+.contribution-intro > p:last-child { max-width: 50ch; color: #9aa7b2; }
+.contribution-grid { display: grid; grid-template-columns: 1.15fr .85fr .85fr; gap: 0; margin-top: 70px; border-top: 1px solid rgba(244,241,232,.16); }
+.contribution-card { min-height: 370px; padding: 28px 28px 30px 0; border-right: 1px solid rgba(244,241,232,.16); border-bottom: 0; border-radius: 0; background: transparent; }
+.contribution-card + .contribution-card { padding-left: 28px; }
+.contribution-card:hover { transform: none; background: rgba(16,185,129,.04); }
+.contribution-portrait { width: 86px; height: 86px; border-radius: 50%; filter: grayscale(1); margin: 35px 0 18px; }
+.contribution-card h3 { color: #f4f1e8; font-family: Georgia, "Times New Roman", serif; font-size: 1.6rem; font-weight: 400; }
+.contribution-card h4 { margin-top: 20px; color: #f4f1e8; font-family: Georgia, "Times New Roman", serif; font-size: 1.35rem; font-weight: 400; }
+.contribution-role, .contribution-description { color: #9aa7b2; }
+.contribution-label { color: #10b981; letter-spacing: .14em; font-size: .66rem; text-transform: uppercase; }
+.contribution-button, .text-link { color: #5b9bd5; }
+.trust-strip { background: #1b252d; border-block: 1px solid rgba(244,241,232,.14); }
+.trust-strip-inner { color: #9aa7b2; }
+.trust-strip i { background: #10b981; }
+.about-section { display: grid; grid-template-columns: 1fr 1fr; gap: 110px; padding-top: 130px; padding-bottom: 130px; }
+.about-section h2 span, .learning-section h2 span, .features-section h2 span { color: #5b9bd5; }
+.about-copy { max-width: 48ch; align-self: end; color: #9aa7b2; }
+.learning-section { padding: 110px 0 130px; border-top: 1px solid rgba(244,241,232,.14); }
+.section-heading-row { display: grid; grid-template-columns: 1.1fr .9fr; gap: 80px; align-items: end; }
+.section-heading-note { color: #9aa7b2; }
+.resource-stats { display: grid; grid-template-columns: 1fr 1fr; margin-top: 80px; border-block: 1px solid rgba(244,241,232,.16); }
+.resource-stat-card { display: flex; gap: 24px; align-items: baseline; padding: 34px 0; background: transparent; border: 0; border-radius: 0; }
+.resource-stat-card + .resource-stat-card { border-left: 1px solid rgba(244,241,232,.16); padding-left: 34px; }
+.resource-stat-value { color: #10b981; font-family: Georgia, "Times New Roman", serif; font-size: 4rem; font-weight: 400; }
+.resource-stat-copy h3 { color: #f4f1e8; font-family: Georgia, "Times New Roman", serif; font-size: 1.4rem; font-weight: 400; }
+.resource-stat-copy p { color: #9aa7b2; }
+.resource-pathway-grid { grid-template-columns: 1.35fr .65fr; gap: 0; margin-top: 60px; }
+.pathway-card { min-height: 480px; padding: 38px 42px 38px 0; border: 0; border-top: 3px solid #10b981; border-radius: 0; background: transparent; }
+.pathway-card + .pathway-card { padding-left: 42px; border-top-color: #5b9bd5; border-left: 1px solid rgba(244,241,232,.16); }
+.pathway-card h3 { color: #f4f1e8; font-family: Georgia, "Times New Roman", serif; font-size: 2.4rem; font-weight: 400; }
+.pathway-card p, .pathway-feature-list { color: #9aa7b2; }
+.pathway-number { color: #10b981; }
+.pathway-category { color: #9aa7b2; }
+.pathway-link { color: #10b981; }
+.pathway-secondary-link { color: #5b9bd5; }
+.features-section { display: grid; grid-template-columns: .9fr 1.1fr; gap: 90px; padding-top: 130px; padding-bottom: 130px; border-top: 1px solid rgba(244,241,232,.14); }
+.features-copy > p { color: #9aa7b2; }
+.feature-preview { border: 1px solid rgba(244,241,232,.18); border-radius: 0; background: #1b252d; box-shadow: 18px 18px 0 rgba(16,185,129,.12); }
+.feature-option { border-color: rgba(244,241,232,.16); background: transparent; }
+.feature-option-selected { border-color: #10b981; background: rgba(16,185,129,.12); }
+.closing-section { background: #1b252d; border-top: 1px solid rgba(244,241,232,.16); }
+.closing-content { padding-top: 120px; padding-bottom: 120px; }
+.site-footer { background: #0d141a; border-top-color: rgba(244,241,232,.16); }
+@media (max-width: 760px) {
+  .hero { min-height: 760px; display: block; background-position: 65% center; }
+  .hero::before { background: linear-gradient(180deg, rgba(17,24,32,.98) 0%, rgba(17,24,32,.78) 55%, rgba(17,24,32,.92) 100%); }
+  .hero-copy { padding: 82px 0 30px; }
+  .hero-message { margin: 0 32px 54px auto; }
+  .contribution-intro, .about-section, .section-heading-row, .features-section { display: block; }
+  .contribution-intro > p:last-child, .about-copy, .section-heading-note { margin-top: 26px; }
+  .contribution-grid, .resource-pathway-grid { grid-template-columns: 1fr; }
+  .contribution-card, .contribution-card + .contribution-card, .pathway-card, .pathway-card + .pathway-card { padding: 28px 0; border-right: 0; border-left: 0; border-bottom: 1px solid rgba(244,241,232,.16); }
+  .resource-stats { grid-template-columns: 1fr; }
+  .resource-stat-card + .resource-stat-card { border-left: 0; border-top: 1px solid rgba(244,241,232,.16); padding-left: 0; }
+  .features-section { padding-top: 90px; padding-bottom: 90px; }
+  .feature-preview { margin-top: 45px; }
 }
 
 .site-header {
@@ -2669,5 +2896,531 @@ body.public-home a {
   .contribution-dialog,
   .contribution-dialog::backdrop {
     transition-duration: 0.01ms;
+  }
+}
+
+/* End-of-file cascade marker */
+body.public-home .site-header { margin-bottom: 0 !important; background: #111820 !important; }
+body.public-home .hero { background-color: #111820 !important; }
+body.public-home .hero {
+  min-height: 720px !important;
+  display: grid !important;
+  grid-template-columns: minmax(0,1fr) minmax(320px,.72fr) !important;
+  background-image: url("../assets/images/north-shewa-hero.png") !important;
+  background-position: right center !important;
+  background-size: 56% 100% !important;
+  background-repeat: no-repeat !important;
+}
+body.public-home .hero::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  background: linear-gradient(90deg,#111820 0%,rgba(17,24,32,.97) 38%,rgba(17,24,32,.25) 100%) !important;
+}
+body.public-home .hero::after { display: none !important; }
+body.public-home .hero-content { width: min(1280px,calc(100% - 64px)) !important; padding: 0 !important; margin: 0 auto !important; }
+body.public-home .hero-copy { max-width: 700px !important; padding: 90px 0 !important; }
+body.public-home .hero h1 { color: #f4f1e8 !important; font-family: Georgia,"Times New Roman",serif !important; font-size: clamp(4.8rem,11vw,9.5rem) !important; font-weight: 400 !important; letter-spacing: -.08em !important; line-height: .83 !important; text-shadow: none !important; }
+body.public-home .hero-supporting { color: #f4f1e8 !important; font-family: Georgia,"Times New Roman",serif !important; font-size: clamp(2rem,4vw,3.6rem) !important; font-weight: 400 !important; line-height: .98 !important; }
+body.public-home .hero-description, body.public-home .hero-note { color: #9aa7b2 !important; text-shadow: none !important; }
+body.public-home .hero-message { max-width: 300px !important; margin: 0 8vw 75px 0 !important; padding: 26px 0 0 20px !important; border: 0 !important; border-left: 1px solid #10b981 !important; border-radius: 0 !important; background: transparent !important; box-shadow: none !important; text-align: left !important; }
+body.public-home .hero-message-title { color: #f4f1e8 !important; font-family: Georgia,"Times New Roman",serif !important; text-shadow: none !important; }
+body.public-home .hero-message-title span { color: #10b981 !important; }
+body.public-home .hero-message-support { color: #9aa7b2 !important; text-shadow: none !important; }
+body.public-home .contribution-section, body.public-home .about-section, body.public-home .learning-section, body.public-home .features-section { background: #111820 !important; }
+body.public-home .contribution-card, body.public-home .resource-stat-card, body.public-home .pathway-card { border-radius: 0 !important; background: transparent !important; }
+body.public-home .contribution-card { border-right: 1px solid rgba(244,241,232,.16) !important; }
+body.public-home .contribution-card h3, body.public-home .contribution-card h4, body.public-home .contribution-intro h2, body.public-home .about-section h2, body.public-home .learning-section h2, body.public-home .features-section h2, body.public-home .closing-section h2 { color: #f4f1e8 !important; font-family: Georgia,"Times New Roman",serif !important; font-weight: 400 !important; }
+body.public-home .contribution-label, body.public-home .eyebrow, body.public-home .resource-stat-value { color: #10b981 !important; }
+body.public-home .contribution-role, body.public-home .contribution-description, body.public-home .about-copy, body.public-home .section-heading-note, body.public-home .resource-stat-copy p, body.public-home .pathway-card p, body.public-home .pathway-feature-list { color: #9aa7b2 !important; }
+body.public-home .trust-strip, body.public-home .closing-section { background: #1b252d !important; }
+body.public-home .feature-preview { border-radius: 0 !important; background: #1b252d !important; box-shadow: 18px 18px 0 rgba(16,185,129,.12) !important; }
+@media (max-width: 760px) {
+  body.public-home .hero { min-height: 760px !important; display: block !important; background-position: 65% center !important; background-size: cover !important; }
+  body.public-home .hero::before { background: linear-gradient(180deg,rgba(17,24,32,.98),rgba(17,24,32,.78) 55%,rgba(17,24,32,.92)) !important; }
+  body.public-home .hero-copy { padding: 82px 0 30px !important; }
+  body.public-home .hero-message { margin: 0 32px 54px auto !important; }
+  body.public-home .contribution-grid, body.public-home .resource-pathway-grid { grid-template-columns: 1fr !important; }
+  body.public-home .contribution-card { border-right: 0 !important; border-bottom: 1px solid rgba(244,241,232,.16) !important; }
+}
+
+/* Final bright landing cascade: light mode is the primary public experience. */
+[data-theme="light"] body.public-home { background: #FAF9F6 !important; color: #202C32 !important; }
+[data-theme="light"] body.public-home .site-header { background: #FFFFFF !important; border-bottom-color: #E7EAE7 !important; }
+[data-theme="light"] body.public-home .site-header .brand, [data-theme="light"] body.public-home .site-header a { color: #202C32 !important; }
+[data-theme="light"] body.public-home .brand-name strong, [data-theme="light"] body.public-home .brand-mark { color: #176B50 !important; }
+[data-theme="light"] body.public-home .hero { background-color: #FAF9F6 !important; background-image: linear-gradient(90deg, rgba(250,249,246,.99) 0%, rgba(250,249,246,.91) 43%, rgba(250,249,246,.2) 100%), url("../assets/images/north-shewa-hero.png") !important; color: #202C32 !important; }
+[data-theme="light"] body.public-home .hero::before { background: transparent !important; }
+[data-theme="light"] body.public-home .hero h1, [data-theme="light"] body.public-home .hero-supporting, [data-theme="light"] body.public-home .hero-message-title { color: #202C32 !important; text-shadow: none !important; }
+[data-theme="light"] body.public-home .hero-message-title span, [data-theme="light"] body.public-home .eyebrow, [data-theme="light"] body.public-home .contribution-label, [data-theme="light"] body.public-home .resource-stat-value { color: #176B50 !important; }
+[data-theme="light"] body.public-home .hero-description, [data-theme="light"] body.public-home .hero-note, [data-theme="light"] body.public-home .hero-message-support, [data-theme="light"] body.public-home .contribution-role, [data-theme="light"] body.public-home .contribution-description, [data-theme="light"] body.public-home .about-copy, [data-theme="light"] body.public-home .section-heading-note, [data-theme="light"] body.public-home .resource-stat-copy p, [data-theme="light"] body.public-home .pathway-card p, [data-theme="light"] body.public-home .pathway-feature-list { color: #687780 !important; }
+[data-theme="light"] body.public-home .hero-message { border-left-color: #25A879 !important; background: transparent !important; }
+[data-theme="light"] body.public-home .contribution-section, [data-theme="light"] body.public-home .about-section, [data-theme="light"] body.public-home .learning-section, [data-theme="light"] body.public-home .features-section { background: #FAF9F6 !important; }
+[data-theme="light"] body.public-home .contribution-card h3, [data-theme="light"] body.public-home .contribution-card h4, [data-theme="light"] body.public-home .contribution-intro h2, [data-theme="light"] body.public-home .about-section h2, [data-theme="light"] body.public-home .learning-section h2, [data-theme="light"] body.public-home .features-section h2, [data-theme="light"] body.public-home .closing-section h2 { color: #202C32 !important; }
+[data-theme="light"] body.public-home .trust-strip, [data-theme="light"] body.public-home .closing-section { background: #E5F1EA !important; }
+[data-theme="light"] body.public-home .feature-preview { background: #FFFFFF !important; box-shadow: 18px 18px 0 #E5F1EA !important; }
+@media (max-width: 760px) {
+  [data-theme="light"] body.public-home .hero::before { background: linear-gradient(180deg, rgba(250,249,246,.98), rgba(250,249,246,.84) 58%, rgba(250,249,246,.96)) !important; }
+}
+
+/* Clear, full-width photography and natural portrait color in both themes. */
+body.public-home .hero {
+  background-size: cover !important;
+  background-position: center center !important;
+}
+body.public-home .contribution-portrait-derese,
+body.public-home .contribution-portrait-eliyas {
+  filter: none !important;
+  opacity: 1 !important;
+  background: #FFFFFF !important;
+  mix-blend-mode: normal !important;
+}
+body.public-home .contribution-portrait-thomas {
+  opacity: 1 !important;
+  mix-blend-mode: normal !important;
+}
+[data-theme="dark"] body.public-home .hero::before {
+  background: linear-gradient(90deg, rgba(17,24,32,.9) 0%, rgba(17,24,32,.64) 42%, rgba(17,24,32,.12) 100%) !important;
+}
+[data-theme="light"] body.public-home .hero {
+  background-image: linear-gradient(90deg, rgba(250,249,246,.94) 0%, rgba(250,249,246,.67) 40%, rgba(250,249,246,.08) 100%), url("../assets/images/north-shewa-farmer.png") !important;
+}
+[data-theme="light"] body.public-home .hero::before { background: transparent !important; }
+[data-theme="dark"] body.public-home .hero { background-image: linear-gradient(90deg, rgba(17,24,32,.9) 0%, rgba(17,24,32,.64) 42%, rgba(17,24,32,.12) 100%), url("../assets/images/north-shewa-farmer.png") !important; }
+[data-theme="light"] body.public-home .about-section { background-image: linear-gradient(90deg, rgba(250,249,246,.94), rgba(250,249,246,.64)), url("../assets/images/north-shewa-cattle.png") !important; background-size: cover !important; background-position: center !important; }
+[data-theme="dark"] body.public-home .about-section { background-image: linear-gradient(90deg, rgba(17,24,32,.92), rgba(17,24,32,.62)), url("../assets/images/north-shewa-cattle.png") !important; background-size: cover !important; background-position: center !important; }
+@media (max-width: 760px) {
+  [data-theme="dark"] body.public-home .hero::before { background: linear-gradient(180deg, rgba(17,24,32,.88), rgba(17,24,32,.42) 55%, rgba(17,24,32,.78)) !important; }
+  [data-theme="light"] body.public-home .hero { background-image: linear-gradient(180deg, rgba(250,249,246,.92), rgba(250,249,246,.48) 55%, rgba(250,249,246,.9)), url("../assets/images/north-shewa-farmer.png") !important; }
+}
+
+/* Hero message: give the North Shewa photograph more room and keep the closing message
+   bold, grounded, and visually separate from the foreground image. */
+body.public-home .hero {
+  min-height: clamp(780px, 92vh, 1040px) !important;
+  background-size: cover !important;
+  background-position: center 42% !important;
+  background-blend-mode: normal !important;
+}
+body.public-home .hero-message {
+  margin-top: auto !important;
+  margin-bottom: 58px !important;
+  transform: translateY(24px) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, .22) !important;
+}
+body.public-home .hero-message-title {
+  font-weight: 800 !important;
+  text-shadow: 0 3px 18px rgba(0, 0, 0, .42) !important;
+}
+body.public-home .hero-message-support {
+  font-weight: 700 !important;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, .38) !important;
+}
+[data-theme="light"] body.public-home .hero-message-title,
+[data-theme="light"] body.public-home .hero-message-support {
+  text-shadow: 0 2px 10px rgba(255, 255, 255, .9) !important;
+}
+@media (max-width: 760px) {
+  body.public-home .hero {
+    min-height: 820px !important;
+    background-position: 62% center !important;
+  }
+  body.public-home .hero-message {
+    margin-bottom: 48px !important;
+    transform: translateY(16px) !important;
+  }
+}
+
+/* Unified public-page visual system. This final layer resolves the older
+   landing cascades above and keeps light/dark mode visually related. */
+html[data-theme="light"] body.public-home {
+  --landing-page-bg: #FAF9F6;
+  --landing-page-surface: #FFFFFF;
+  --landing-page-soft: #E5F1EA;
+  --landing-page-text: #202C32;
+  --landing-page-body: #52616A;
+  --landing-page-muted: #687780;
+  --landing-page-brand: #176B50;
+  --landing-page-accent: #25A879;
+  --landing-page-blue: #5B9BD5;
+  --landing-page-border: #E2E7E3;
+  background: var(--landing-page-bg) !important;
+  color: var(--landing-page-text) !important;
+}
+
+html[data-theme="light"] body.public-home .site-header {
+  background: rgba(255, 255, 255, 0.96) !important;
+  border-bottom: 1px solid var(--landing-page-border) !important;
+}
+
+html[data-theme="light"] body.public-home .site-header .brand,
+html[data-theme="light"] body.public-home .site-header .primary-navigation a,
+html[data-theme="light"] body.public-home .site-header .theme-toggle {
+  color: var(--landing-page-text) !important;
+}
+
+html[data-theme="light"] body.public-home .site-header .brand-name strong,
+html[data-theme="light"] body.public-home .site-header .primary-navigation a:hover,
+html[data-theme="light"] body.public-home .site-header .theme-toggle:hover {
+  color: var(--landing-page-brand) !important;
+}
+
+html[data-theme="light"] body.public-home .hero {
+  background-color: var(--landing-page-soft) !important;
+  background-image: linear-gradient(90deg, rgba(250, 249, 246, 0.98) 0%, rgba(250, 249, 246, 0.84) 38%, rgba(250, 249, 246, 0.12) 78%), url("../assets/images/north-shewa-farmer.png") !important;
+  background-position: center center !important;
+  background-size: cover !important;
+  color: var(--landing-page-text) !important;
+}
+
+html[data-theme="light"] body.public-home .hero::before,
+html[data-theme="light"] body.public-home .hero::after {
+  display: none !important;
+}
+
+html[data-theme="light"] body.public-home .hero h1,
+html[data-theme="light"] body.public-home .hero-supporting,
+html[data-theme="light"] body.public-home .hero-message-title,
+html[data-theme="light"] body.public-home .contribution-card h3,
+html[data-theme="light"] body.public-home .contribution-card h4,
+html[data-theme="light"] body.public-home h2,
+html[data-theme="light"] body.public-home h3 {
+  color: var(--landing-page-text) !important;
+  text-shadow: none !important;
+}
+
+html[data-theme="light"] body.public-home .hero-description,
+html[data-theme="light"] body.public-home .hero-note,
+html[data-theme="light"] body.public-home .hero-message-support,
+html[data-theme="light"] body.public-home .contribution-role,
+html[data-theme="light"] body.public-home .contribution-description,
+html[data-theme="light"] body.public-home p,
+html[data-theme="light"] body.public-home li {
+  color: var(--landing-page-body) !important;
+  text-shadow: none !important;
+}
+
+html[data-theme="light"] body.public-home .hero .eyebrow,
+html[data-theme="light"] body.public-home .contribution-label,
+html[data-theme="light"] body.public-home .resource-stat-value,
+html[data-theme="light"] body.public-home .hero-message-title span {
+  color: var(--landing-page-brand) !important;
+}
+
+html[data-theme="light"] body.public-home .contribution-section,
+html[data-theme="light"] body.public-home .about-section,
+html[data-theme="light"] body.public-home .learning-section,
+html[data-theme="light"] body.public-home .features-section {
+  background-color: var(--landing-page-bg) !important;
+  border-color: var(--landing-page-border) !important;
+}
+
+html[data-theme="light"] body.public-home .about-section {
+  background-image: linear-gradient(90deg, rgba(250, 249, 246, 0.96), rgba(250, 249, 246, 0.82)), url("../assets/images/north-shewa-cattle.png") !important;
+  background-size: cover !important;
+  background-position: center !important;
+}
+
+html[data-theme="light"] body.public-home .trust-strip,
+html[data-theme="light"] body.public-home .closing-section {
+  background: var(--landing-page-soft) !important;
+  border-color: var(--landing-page-border) !important;
+}
+
+html[data-theme="light"] body.public-home .feature-preview,
+html[data-theme="light"] body.public-home .contribution-dialog {
+  background: var(--landing-page-surface) !important;
+  border-color: var(--landing-page-border) !important;
+  color: var(--landing-page-text) !important;
+}
+
+html[data-theme="dark"] body.public-home {
+  --landing-page-bg: #111820;
+  --landing-page-surface: #1B252D;
+  --landing-page-soft: #25323B;
+  --landing-page-text: #F4F1E8;
+  --landing-page-body: #D9E1DE;
+  --landing-page-muted: #9AA7B2;
+  --landing-page-brand: #10B981;
+  --landing-page-accent: #25A879;
+  --landing-page-blue: #5B9BD5;
+  --landing-page-border: rgba(154, 167, 178, 0.22);
+  background: var(--landing-page-bg) !important;
+  color: var(--landing-page-text) !important;
+}
+
+html[data-theme="dark"] body.public-home .site-header {
+  background: rgba(17, 24, 32, 0.96) !important;
+  border-bottom: 1px solid var(--landing-page-border) !important;
+}
+
+html[data-theme="dark"] body.public-home .site-header .brand,
+html[data-theme="dark"] body.public-home .site-header .primary-navigation a,
+html[data-theme="dark"] body.public-home .site-header .theme-toggle {
+  color: var(--landing-page-text) !important;
+}
+
+html[data-theme="dark"] body.public-home .hero {
+  background-color: var(--landing-page-bg) !important;
+  background-image: linear-gradient(90deg, rgba(17, 24, 32, 0.9) 0%, rgba(17, 24, 32, 0.68) 38%, rgba(17, 24, 32, 0.16) 82%), url("../assets/images/north-shewa-farmer.png") !important;
+  background-position: center center !important;
+  background-size: cover !important;
+  color: var(--landing-page-text) !important;
+}
+
+html[data-theme="dark"] body.public-home .hero::before,
+html[data-theme="dark"] body.public-home .hero::after {
+  display: none !important;
+}
+
+html[data-theme="dark"] body.public-home .hero h1,
+html[data-theme="dark"] body.public-home .hero-supporting,
+html[data-theme="dark"] body.public-home .hero-message-title,
+html[data-theme="dark"] body.public-home h2,
+html[data-theme="dark"] body.public-home h3,
+html[data-theme="dark"] body.public-home .contribution-card h3,
+html[data-theme="dark"] body.public-home .contribution-card h4 {
+  color: var(--landing-page-text) !important;
+  text-shadow: none !important;
+}
+
+html[data-theme="dark"] body.public-home .hero-description,
+html[data-theme="dark"] body.public-home .hero-note,
+html[data-theme="dark"] body.public-home .hero-message-support,
+html[data-theme="dark"] body.public-home p,
+html[data-theme="dark"] body.public-home li,
+html[data-theme="dark"] body.public-home .contribution-role,
+html[data-theme="dark"] body.public-home .contribution-description {
+  color: var(--landing-page-body) !important;
+  text-shadow: none !important;
+}
+
+html[data-theme="dark"] body.public-home .hero .eyebrow,
+html[data-theme="dark"] body.public-home .contribution-label,
+html[data-theme="dark"] body.public-home .resource-stat-value,
+html[data-theme="dark"] body.public-home .hero-message-title span {
+  color: var(--landing-page-brand) !important;
+}
+
+html[data-theme="dark"] body.public-home .contribution-section,
+html[data-theme="dark"] body.public-home .about-section,
+html[data-theme="dark"] body.public-home .learning-section,
+html[data-theme="dark"] body.public-home .features-section {
+  background-color: var(--landing-page-bg) !important;
+  border-color: var(--landing-page-border) !important;
+}
+
+html[data-theme="dark"] body.public-home .about-section {
+  background-image: linear-gradient(90deg, rgba(17, 24, 32, 0.92), rgba(17, 24, 32, 0.68)), url("../assets/images/north-shewa-cattle.png") !important;
+  background-size: cover !important;
+  background-position: center !important;
+}
+
+html[data-theme="dark"] body.public-home .trust-strip,
+html[data-theme="dark"] body.public-home .closing-section,
+html[data-theme="dark"] body.public-home .feature-preview,
+html[data-theme="dark"] body.public-home .contribution-dialog {
+  background: var(--landing-page-surface) !important;
+  border-color: var(--landing-page-border) !important;
+  color: var(--landing-page-text) !important;
+}
+
+body.public-home .contribution-portrait {
+  filter: none !important;
+  opacity: 1 !important;
+  mix-blend-mode: normal !important;
+}
+
+body.public-home .button-primary {
+  border-color: var(--landing-page-brand) !important;
+  background: var(--landing-page-brand) !important;
+}
+
+body.public-home .button-primary:hover {
+  background: var(--landing-page-accent) !important;
+  border-color: var(--landing-page-accent) !important;
+}
+
+body.public-home .button-outline {
+  border-color: var(--landing-page-blue) !important;
+}
+
+/* Compact sign-in card: keep the action clear without an oversized block of copy. */
+body.public-home .login-dialog-card { padding: 26px !important; }
+body.public-home .login-dialog-mark { margin-bottom: 14px !important; }
+body.public-home .login-dialog-card .eyebrow { margin-bottom: 5px !important; }
+body.public-home .login-dialog-card h2 { font-size: 1.8rem !important; }
+body.public-home .login-dialog-intro { margin: 6px 0 16px !important; font-size: 0.95rem !important; line-height: 1.45 !important; }
+body.public-home .login-dialog-card .login-form { gap: 12px !important; }
+body.public-home .login-dialog-footnote { margin-top: 12px !important; font-size: 0.78rem !important; }
+
+/* Sharp rendering mode: retain the theme colors without glass blur or
+   animated haze over the educational photography. */
+body.public-home *,
+body.public-home *::before,
+body.public-home *::after {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+body.public-home::before {
+  display: none !important;
+  filter: none !important;
+  animation: none !important;
+}
+
+/* Public-page typography: strong editorial hierarchy without thin or faded text. */
+body.public-home,
+body.public-home button,
+body.public-home a {
+  font-family: var(--font-sans) !important;
+  text-rendering: optimizeLegibility;
+}
+body.public-home { font-size: 16px; line-height: 1.55; }
+body.public-home h1,
+body.public-home h2,
+body.public-home h3,
+body.public-home h4,
+body.public-home h5,
+body.public-home h6 {
+  font-weight: 750 !important;
+  letter-spacing: -0.025em;
+  line-height: 1.14;
+  text-shadow: none !important;
+}
+body.public-home p,
+body.public-home li {
+  font-size: 1rem;
+  line-height: 1.65;
+  font-weight: 450;
+}
+body.public-home .hero h1 {
+  max-width: 10ch !important;
+  font-size: clamp(3rem, 7vw, 4.8rem) !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.045em !important;
+  line-height: 0.98 !important;
+}
+body.public-home .hero-supporting {
+  font-size: clamp(1.7rem, 3.6vw, 2.7rem) !important;
+  font-weight: 750 !important;
+  line-height: 1.08 !important;
+}
+body.public-home .hero-description,
+body.public-home .hero-note,
+body.public-home .hero-message-support {
+  font-size: 1rem !important;
+  font-weight: 500 !important;
+}
+body.public-home .site-header .primary-navigation a,
+body.public-home .site-header .theme-toggle,
+body.public-home .site-header .header-login,
+body.public-home .button {
+  font-size: 0.96rem !important;
+  font-weight: 700 !important;
+}
+body.public-home .hero-message-title { font-weight: 800 !important; }
+body.public-home .resource-stat-value { font-weight: 800 !important; }
+body.public-home .resource-stat-copy h3,
+body.public-home .pathway-card h3,
+body.public-home .feature-option strong { font-weight: 750 !important; }
+html[data-theme="light"] body.public-home p,
+html[data-theme="light"] body.public-home li { color: #52616A !important; }
+html[data-theme="dark"] body.public-home p,
+html[data-theme="dark"] body.public-home li { color: #C0CBD2 !important; }
+html[data-theme="dark"] body.public-home h1,
+html[data-theme="dark"] body.public-home h2,
+html[data-theme="dark"] body.public-home h3,
+html[data-theme="dark"] body.public-home h4,
+html[data-theme="dark"] body.public-home h5,
+html[data-theme="dark"] body.public-home h6 { color: #F4F1E8 !important; }
+html[data-theme="light"] body.public-home h1,
+html[data-theme="light"] body.public-home h2,
+html[data-theme="light"] body.public-home h3,
+html[data-theme="light"] body.public-home h4,
+html[data-theme="light"] body.public-home h5,
+html[data-theme="light"] body.public-home h6 { color: #202C32 !important; }
+
+/* Give the photographic hero enough vertical room to read as a full landscape. */
+body.public-home .hero {
+  min-height: clamp(820px, 86vh, 980px) !important;
+}
+
+@media (max-width: 760px) {
+  body.public-home .hero {
+    min-height: 760px !important;
+  }
+}
+
+/* Keep the regional statement on a crisp surface below the photography. */
+body.public-home .hero-message-band {
+  position: relative;
+  z-index: 2;
+  padding: clamp(34px, 5vw, 62px) 0 clamp(38px, 5vw, 68px) !important;
+  background: #FFFFFF !important;
+  border-bottom: 1px solid #E2E7E3 !important;
+}
+
+body.public-home .hero-message-band-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(240px, .8fr);
+  gap: 28px;
+  align-items: end;
+}
+
+body.public-home .hero-message-band .hero-message-title {
+  max-width: 15ch;
+  margin: 0 !important;
+  color: #202C32 !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: clamp(2rem, 4.4vw, 4rem) !important;
+  font-weight: 800 !important;
+  line-height: 1.02 !important;
+  letter-spacing: -.035em !important;
+  text-shadow: none !important;
+}
+
+body.public-home .hero-message-band .hero-message-title span {
+  color: #176B50 !important;
+}
+
+body.public-home .hero-message-band .hero-message-support {
+  max-width: 28ch;
+  margin: 0 !important;
+  padding-left: 22px;
+  color: #52616A !important;
+  border-left: 3px solid #25A879;
+  font-size: clamp(1rem, 1.6vw, 1.25rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.45 !important;
+  text-shadow: none !important;
+}
+
+html[data-theme="dark"] body.public-home .hero-message-band {
+  background: #1B252D !important;
+  border-bottom-color: #34424B !important;
+}
+
+html[data-theme="dark"] body.public-home .hero-message-band .hero-message-title {
+  color: #F4F1E8 !important;
+}
+
+html[data-theme="dark"] body.public-home .hero-message-band .hero-message-title span {
+  color: #34C991 !important;
+}
+
+html[data-theme="dark"] body.public-home .hero-message-band .hero-message-support {
+  color: #C0CBD2 !important;
+  border-left-color: #34C991;
+}
+
+@media (max-width: 760px) {
+  body.public-home .hero-message-band-inner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  body.public-home .hero-message-band .hero-message-support {
+    max-width: 32ch;
   }
 }

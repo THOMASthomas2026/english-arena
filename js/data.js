@@ -22,7 +22,7 @@ window.EnglishArena.data = (() => {
         if (window.location.protocol === "file:") {
           throw new Error("Local file protocol uses fallback bundle");
         }
-        const [contentMap, flagsDoc, lessonsDoc, readingDoc, pdf1Doc, pdf2Doc, selectiveEnglishDoc] =
+        const [contentMap, flagsDoc, lessonsDoc, readingDoc, pdf1Doc, pdf2Doc, selectiveEnglishDoc, vocabularyDoc] =
           await Promise.all([
             fetchJSON(`${basePath}/data/content-map.json`),
             fetchJSON(`${basePath}/data/source-flags.json`),
@@ -30,7 +30,8 @@ window.EnglishArena.data = (() => {
             fetchJSON(`${basePath}/data/reading-passages.json`),
             fetchJSON(`${basePath}/data/questions-exam-pdf1.json`),
             fetchJSON(`${basePath}/data/questions-grammar-pdf2.json`),
-            fetchJSON(`${basePath}/data/questions-selective-english.json`)
+            fetchJSON(`${basePath}/data/questions-selective-english.json`),
+            fetchJSON(`${basePath}/data/vocabulary.json`)
           ]);
 
         cache = normalize({
@@ -40,7 +41,8 @@ window.EnglishArena.data = (() => {
           reading: readingDoc,
           examPdf1: pdf1Doc.questions || [],
           grammarPdf2: pdf2Doc.questions || [],
-          selectiveEnglish: selectiveEnglishDoc.questions || []
+          selectiveEnglish: selectiveEnglishDoc.questions || [],
+          vocabulary: vocabularyDoc
         });
       } catch (err) {
         const bundle = window.EnglishArena.DATA_BUNDLE;
@@ -81,6 +83,17 @@ window.EnglishArena.data = (() => {
       examPdf1: raw.examPdf1 || [],
       grammarPdf2: raw.grammarPdf2 || [],
       selectiveEnglish: raw.selectiveEnglish || [],
+      vocabulary: Array.isArray(raw.vocabulary)
+        ? raw.vocabulary
+        : [
+            ...((raw.vocabulary && raw.vocabulary.grade11) || []),
+            ...((raw.vocabulary && raw.vocabulary.grade12) || [])
+          ],
+      vocabularyByGrade: {
+        "11": (raw.vocabulary && raw.vocabulary.grade11) || [],
+        "12": (raw.vocabulary && raw.vocabulary.grade12) || []
+      },
+      vocabularyQuiz: (raw.vocabulary && raw.vocabulary.vocabularyQuiz) || [],
       allQuestions,
       questionsById,
       categories,

@@ -3,45 +3,138 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>English Arena — Vocabulary Practice</title>
+  <title>English Arena - Vocabulary Center</title>
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="../css/tokens.css">
   <link rel="stylesheet" href="../css/app.css">
 </head>
-<body class="app-page">
-  <div class="arena-shell">
+<body class="app-page vocabulary-page">
+  <div class="arena-shell vocabulary-shell">
     <header id="app-topbar"></header>
-
-    <section class="page-header">
+    <section class="page-header vocab-hero">
       <div class="page-header-copy">
-        <span class="badge">Lexicon &amp; Idioms</span>
-        <h1>Vocabulary Practice</h1>
-        <p>Build exam-ready vocabulary across sentence completion, synonyms, idioms, phrasal verbs, collocations, and word building with audio pronunciation.</p>
+        <span class="vocab-kicker">ENGLISH ARENA · LANGUAGE STUDY</span>
+        <h1>Vocabulary Center</h1>
+        <p>Expand your English, one word at a time.</p>
       </div>
       <div class="hero-actions">
-        <a href="quiz.html?mode=category&quizMode=learning&category=Vocabulary%20Completion" class="btn btn-primary">Quiz: Vocabulary Completion</a>
-        <a href="quiz.html?mode=category&quizMode=learning&category=Substitution" class="btn btn-secondary">Quiz: Substitution</a>
+        <button id="vocab-change-mode" type="button" class="btn btn-primary">Vocabulary Exam</button>
+        <a href="progress.html" class="btn btn-secondary">My Progress</a>
       </div>
     </section>
 
-    <section class="surface-card">
+    <section class="surface-card vocab-library-panel" aria-labelledby="vocabulary-library-heading">
       <div class="section-header">
         <div class="section-heading-stack">
-          <h3>Interactive Vocabulary Deck</h3>
+          <h2 id="vocabulary-library-heading">Vocabulary Library</h2>
           <div id="vocab-reading-size"></div>
         </div>
-        <div id="vocab-filters" class="filter-bar">
-          <button type="button" class="filter-pill is-active" data-filter="all">All Vocabulary</button>
-          <button type="button" class="filter-pill" data-filter="Vocabulary Completion">Completion</button>
-          <button type="button" class="filter-pill" data-filter="Substitution">Substitution</button>
-          <button type="button" class="filter-pill" data-filter="collocations">Collocations &amp; Affixes</button>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Vocabulary grade selection">
+        <button type="button" class="filter-pill is-active" data-grade="all">All</button>
+        <button type="button" class="filter-pill" data-grade="11">Grade 11</button>
+        <button type="button" class="filter-pill" data-grade="12">Grade 12</button>
+      </div>
+      <div class="quiz-setup-grid">
+        <label>Search word, meaning, synonym, or antonym
+          <input id="vocab-search" class="app-input" type="search" placeholder="Search vocabulary" autocomplete="off">
+        </label>
+        <label>Unit
+          <select id="vocab-unit" class="app-select"><option value="all">General vocabulary</option></select>
+        </label>
+        <label class="vocab-review-toggle"><input id="vocab-review-only" type="checkbox"> Review studied</label>
+      </div>
+      <div id="vocab-summary" class="vocab-summary" role="status"></div>
+      <div id="vocab-word-of-day" class="callout callout-explanation"></div>
+      <div id="vocab-card-area" class="vocab-grid"></div>
+      <div id="vocab-details" class="surface-card" hidden></div>
+    </section>
+
+    <section class="surface-card vocab-practice-panel" aria-labelledby="vocab-practice-heading">
+      <div class="section-header"><h2 id="vocab-practice-heading">Vocabulary Practice</h2></div>
+      <p>Practice activities use only relationships and meanings that are available and reliable in the current collection.</p>
+      <p id="vocab-quiz-bank-status" class="topic-meta"></p>
+      <div id="vocab-practice-modes" class="filter-bar" role="group" aria-label="Vocabulary practice modes">
+        <button type="button" class="filter-pill is-active" data-practice-mode="meaning">Meaning Challenge</button>
+        <button type="button" class="filter-pill" data-practice-mode="matching">Vocabulary Matching</button>
+        <button type="button" class="filter-pill" data-practice-mode="synonym">Synonym Challenge</button>
+        <button type="button" class="filter-pill" data-practice-mode="antonym">Antonym Challenge</button>
+        <button type="button" class="filter-pill" data-practice-mode="sentence">Complete the Sentence</button>
+        <button type="button" class="filter-pill" data-practice-mode="mixed">Mixed Vocabulary Test</button>
+        <button type="button" class="filter-pill" data-practice-mode="review">Review</button>
+        <button type="button" class="filter-pill" data-practice-mode="incorrect">Review Incorrect Answers</button>
+      </div>
+      <div id="vocab-practice" class="callout callout-explanation"></div>
+    </section>
+
+    <section class="surface-card vocabulary-exam" aria-labelledby="vocabulary-exam-heading">
+      <div class="section-header">
+        <div>
+          <span class="vocab-kicker">ASSESSMENT · 50+ VERIFIED ITEMS</span>
+          <h2 id="vocabulary-exam-heading">Vocabulary Exam</h2>
+          <p>Practice vocabulary with the same focused question flow used by English and Aptitude exams.</p>
         </div>
+        <button id="vocabulary-exam-start-link" type="button" class="btn btn-primary">Start Vocabulary Exam</button>
       </div>
 
-      <div id="vocab-card-area"></div>
+      <div id="vocabulary-exam-setup" class="vocabulary-exam-setup">
+        <label>Practice Mode
+          <select id="vocabulary-exam-mode" class="app-select">
+            <option value="learning">Learning Mode (No timer · Instant explanations)</option>
+            <option value="exam">Exam Mode (Countdown · Flagging · Auto-submit)</option>
+          </select>
+        </label>
+        <label>Grade
+          <select id="vocabulary-exam-grade" class="app-select">
+            <option value="all">Grade 11 &amp; 12</option>
+            <option value="11">Grade 11</option>
+            <option value="12">Grade 12</option>
+          </select>
+        </label>
+        <label>Questions
+          <select id="vocabulary-exam-count" class="app-select">
+            <option value="50">50 questions</option>
+            <option value="75">75 questions</option>
+            <option value="100">100 questions</option>
+          </select>
+        </label>
+        <p id="vocabulary-exam-availability" class="topic-meta"></p>
+      </div>
+
+      <div id="vocabulary-exam-workspace" class="vocabulary-exam-workspace" hidden>
+        <div class="vocabulary-exam-main">
+          <div class="quiz-meta-row">
+            <span id="vocabulary-exam-counter" class="badge">Question 1 of 50</span>
+            <span id="vocabulary-exam-timer" class="badge" hidden>Learning Mode</span>
+            <button id="vocabulary-exam-flag" type="button" class="btn btn-ghost btn-sm" hidden>Flag question</button>
+            <button id="vocabulary-exam-listen" type="button" class="btn btn-secondary btn-sm">Listen</button>
+          </div>
+          <div class="progress-track"><div id="vocabulary-exam-progress" class="progress-fill"></div></div>
+          <p id="vocabulary-exam-type" class="topic-meta"></p>
+          <h3 id="vocabulary-exam-question" class="quiz-prompt"></h3>
+          <div id="vocabulary-exam-options" class="options-list"></div>
+          <div id="vocabulary-exam-feedback" class="feedback-box" hidden></div>
+          <div class="quiz-controls">
+            <button id="vocabulary-exam-previous" type="button" class="btn btn-ghost">Previous</button>
+            <button id="vocabulary-exam-next" type="button" class="btn btn-secondary">Next</button>
+            <button id="vocabulary-exam-submit" type="button" class="btn btn-primary">Submit Exam</button>
+          </div>
+        </div>
+        <aside class="vocabulary-exam-nav">
+          <div class="section-header"><h3>Questions</h3><span id="vocabulary-exam-unanswered" class="topic-meta"></span></div>
+          <div id="vocabulary-exam-qnav" class="qnav-grid"></div>
+        </aside>
+      </div>
+
+      <div id="vocabulary-exam-results" class="vocabulary-exam-results" hidden>
+        <span class="vocab-kicker">EXAM COMPLETE</span>
+        <h3 id="vocabulary-exam-results-score"></h3>
+        <p id="vocabulary-exam-results-summary"></p>
+        <div id="vocabulary-exam-review" class="stack-list"></div>
+        <button id="vocabulary-exam-retry" type="button" class="btn btn-primary">Try Again</button>
+      </div>
     </section>
   </div>
-
   <script src="../js/data-bundle.js" defer></script>
   <script src="../js/data.js" defer></script>
   <script src="../js/storage.js" defer></script>
