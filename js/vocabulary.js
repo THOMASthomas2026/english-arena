@@ -125,15 +125,23 @@ document.addEventListener("DOMContentLoaded", async () => {
       button.setAttribute("aria-label", `Listen to ${entry.word}`);
       return;
     }
-    button.classList.add("is-speaking");
-    button.setAttribute("aria-label", `Stop listening to ${entry.word}`);
-    sound.speak(entry.word, () => {
+    const reset = () => {
       button.classList.remove("is-speaking");
       button.setAttribute("aria-label", `Listen to ${entry.word}`);
+      button.title = "Listen";
+    };
+    const started = sound.speak(entry.word, reset, () => {
+      reset();
+      button.title = "Speech could not be started in this browser";
     }, () => {
-      button.classList.remove("is-speaking");
-      button.setAttribute("aria-label", `Listen to ${entry.word}`);
+      button.classList.add("is-speaking");
+      button.setAttribute("aria-label", `Stop listening to ${entry.word}`);
+      button.title = "Stop listening";
     });
+    if (!started) {
+      reset();
+      button.title = "Speech is not supported in this browser";
+    }
   }
 
   function speakExamQuestion() {
@@ -147,18 +155,25 @@ document.addEventListener("DOMContentLoaded", async () => {
     examListen.textContent = "Listen";
     examListen.setAttribute("aria-label", "Read the exact exam question aloud");
     if (wasSpeaking) return;
-    examListen.classList.add("is-speaking");
-    examListen.textContent = "Stop listening";
-    examListen.setAttribute("aria-label", "Stop reading the exam question");
-    sound.speak(examQuestion.textContent, () => {
+    const reset = () => {
       examListen.classList.remove("is-speaking");
       examListen.textContent = "Listen";
       examListen.setAttribute("aria-label", "Read the exact exam question aloud");
+      examListen.title = "Listen";
+    };
+    const started = sound.speak(examQuestion.textContent, reset, () => {
+      reset();
+      examListen.title = "Speech could not be started in this browser";
     }, () => {
-      examListen.classList.remove("is-speaking");
-      examListen.textContent = "Listen";
-      examListen.setAttribute("aria-label", "Read the exact exam question aloud");
+      examListen.classList.add("is-speaking");
+      examListen.textContent = "Stop listening";
+      examListen.setAttribute("aria-label", "Stop reading the exam question");
+      examListen.title = "Stop listening";
     });
+    if (!started) {
+      reset();
+      examListen.title = "Speech is not supported in this browser";
+    }
   }
 
   function showDetails(entry, anchor = null) {
@@ -197,14 +212,6 @@ document.addEventListener("DOMContentLoaded", async () => {
       return `<article class="vocab-card"><div class="vocab-card-top">${gradeLabel}<button type="button" class="icon-btn vocab-listen-btn" data-entry-id="${esc(entry.id)}" aria-label="Listen to ${esc(entry.word)}" title="Listen">${nav.ICONS.soundOn}</button>${stats ? `<span class="topic-meta">Reviewed ${stats.studied}×</span>` : ""}</div><h3>${esc(entry.word)}</h3>${pos}<p>${esc(meaning)}</p>${synonyms.length ? `<p class="vocab-related"><strong>Synonyms:</strong> ${synonyms.slice(0, 2).map(esc).join(", ")}</p>` : ""}${antonyms.length ? `<p class="vocab-related"><strong>Antonyms:</strong> ${antonyms.slice(0, 2).map(esc).join(", ")}</p>` : ""}<button type="button" class="btn btn-secondary btn-sm vocab-details-btn" data-entry-id="${esc(entry.id)}">Open complete entry</button></article>`;
     }).join("");
     cardsEl.parentElement.appendChild(detailsEl);
-    cardsEl.querySelectorAll(".vocab-listen-btn").forEach((button) => button.addEventListener("click", () => {
-      const entry = gradeEntries().find((item) => item.id === button.dataset.entryId);
-      speakEntry(entry, button);
-    }));
-    cardsEl.querySelectorAll(".vocab-details-btn").forEach((button) => button.addEventListener("click", () => {
-      const card = button.closest(".vocab-card");
-      showDetails(gradeEntries().find((entry) => entry.id === button.dataset.entryId), card);
-    }));
   }
 
   function availablePracticeEntries(mode) {
@@ -407,6 +414,19 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
 
   [examMode, examGrade, examCount].forEach((element) => element && element.addEventListener("change", updateExamAvailability));
+  cardsEl.addEventListener("click", (event) => {
+    const listenButton = event.target.closest(".vocab-listen-btn[data-entry-id]");
+    if (listenButton) {
+      const entry = gradeEntries().find((item) => item.id === listenButton.dataset.entryId);
+      speakEntry(entry, listenButton);
+      return;
+    }
+    const detailsButton = event.target.closest(".vocab-details-btn[data-entry-id]");
+    if (detailsButton) {
+      const card = detailsButton.closest(".vocab-card");
+      showDetails(gradeEntries().find((entry) => entry.id === detailsButton.dataset.entryId), card);
+    }
+  });
   if (examStartLink) examStartLink.addEventListener("click", startVocabularyExam);
   if (examRetry) examRetry.addEventListener("click", () => { examSession.submitted = false; startVocabularyExam(); });
   if (examPrevious) examPrevious.addEventListener("click", () => { if (examSession.currentIndex > 0) { examSession.currentIndex -= 1; renderExamQuestion(); } });

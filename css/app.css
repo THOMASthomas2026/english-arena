@@ -2848,6 +2848,38 @@ body.app-page {
   }
 }
 
+/* Shared desktop shell: the sidebar owns its column and the page fills the
+   remaining viewport instead of being centered inside a second max-width. */
+@media (min-width: 1025px) {
+  .app-layout > .arena-shell {
+    flex: 1 1 auto;
+    width: auto;
+    max-width: none;
+    margin: 0;
+    min-width: 0;
+  }
+
+  .app-sidebar {
+    width: 264px;
+    height: 100dvh;
+    max-height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+    gap: 16px;
+    padding-block: 16px;
+  }
+
+  .sidebar-header,
+  .sidebar-footer {
+    flex: 0 0 auto;
+  }
+
+  .sidebar-nav {
+    min-height: 0;
+    gap: 12px;
+  }
+}
+
 /* Color-forward brand layer */
 .app-sidebar {
   color: #eef4ff;
@@ -4729,5 +4761,294 @@ body.exam-navigator-open .quiz-workspace > aside {
 
   .quiz-workspace .quiz-status-group .topic-meta {
     width: 100%;
+  }
+}
+
+.exam-scratchpad {
+  margin-top: 24px;
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 14px;
+}
+
+.exam-scratchpad summary {
+  cursor: pointer;
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.exam-scratchpad label {
+  display: block;
+  margin: 12px 0 6px;
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+.exam-scratchpad textarea {
+  display: block;
+  width: 100%;
+  min-height: 92px;
+  resize: vertical;
+  color: var(--text-primary);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  font: inherit;
+  line-height: 1.5;
+}
+
+.exam-review-note {
+  margin: 10px 0;
+  padding: 10px 12px;
+  color: var(--text-secondary);
+  background: var(--bg-surface-2);
+  border-left: 3px solid var(--primary);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Unified card and panel system                                              */
+/*                                                                            */
+/* This is intentionally last in the shared stylesheet. Earlier page-specific
+   rules included transparent/editorial variants that could override the
+   theme-aware card surfaces. The final layer keeps the content hierarchy and
+   layout from those rules while giving every standard surface one dependable
+   light/dark treatment. */
+/* -------------------------------------------------------------------------- */
+:root {
+  --card-page-bg: #F8F9FA;
+  --card-surface: #FFFFFF;
+  --card-surface-hover: #F1F5F9;
+  --card-border: #E2E8F0;
+  --card-text: #1E293B;
+  --card-text-secondary: #64748B;
+  --card-accent: #6366F1;
+  --card-radius: 14px;
+  --card-radius-small: 10px;
+  --card-transition: 180ms ease;
+  --card-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+  --card-shadow-hover: 0 12px 28px rgba(15, 23, 42, 0.11);
+  --card-focus: rgba(99, 102, 241, 0.42);
+}
+
+:root:not([data-theme]),
+[data-theme="dark"] {
+  --card-page-bg: #121212;
+  --card-surface: #1E1E1E;
+  --card-surface-hover: #2A2A2A;
+  --card-border: #2E2E2E;
+  --card-text: #E5E7EB;
+  --card-text-secondary: #9CA3AF;
+  --card-accent: #818CF8;
+  --card-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+  --card-shadow-hover: 0 12px 28px rgba(0, 0, 0, 0.30);
+  --card-focus: rgba(129, 140, 248, 0.55);
+}
+
+body.app-page {
+  background: var(--card-page-bg) !important;
+  color: var(--card-text) !important;
+}
+
+body.app-page .app-sidebar,
+body.app-page .surface-card,
+body.app-page .glass-card,
+body.app-page .page-header,
+body.app-page .hero-banner,
+body.app-page .stat-card,
+body.app-page .feature-card,
+body.app-page .module-card,
+body.app-page .badge-card,
+body.app-page .list-row,
+body.app-page .review-item,
+body.app-page .callout,
+body.app-page .notes-card,
+body.app-page .reading-question-card,
+body.app-page .conversation-card-shell,
+body.app-page .aptitude-feature-card,
+body.app-page .results-summary,
+body.app-page .quiz-setup,
+body.app-page .practice-setup,
+body.app-page .quiz-workspace > main,
+body.app-page .quiz-workspace > aside,
+body.app-page .vocab-library-panel,
+body.app-page .vocab-practice-panel,
+body.app-page .vocabulary-exam,
+body.app-page .vocabulary-exam-results,
+body.app-page .vocab-card,
+body.app-page .empty-state,
+body.app-page .dashboard-aside > section,
+body.app-page .arena-modal {
+  background: var(--card-surface) !important;
+  color: var(--card-text) !important;
+  border-color: var(--card-border) !important;
+  box-shadow: var(--card-shadow);
+}
+
+body.app-page .app-sidebar {
+  border-right: 1px solid var(--card-border) !important;
+  box-shadow: 8px 0 24px rgba(15, 23, 42, 0.05);
+}
+
+[data-theme="dark"] body.app-page .app-sidebar {
+  box-shadow: 8px 0 24px rgba(0, 0, 0, 0.22);
+}
+
+body.app-page .sidebar-header,
+body.app-page .sidebar-footer,
+body.app-page .mobile-topbar {
+  background: var(--card-surface) !important;
+  border-color: var(--card-border) !important;
+  backdrop-filter: none !important;
+}
+
+body.app-page .page-header,
+body.app-page .hero-banner {
+  border: 1px solid var(--card-border) !important;
+  border-left: 4px solid var(--card-accent) !important;
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+}
+
+body.app-page .page-header::after,
+body.app-page .stat-card::after {
+  display: none !important;
+}
+
+body.app-page :is(.page-header h1, .page-header h2, .page-header h3,
+  .section-header h2, .section-header h3, .feature-card h3,
+  .feature-card h4, .stat-value, .vocab-card h3,
+  .vocabulary-page #vocab-word-of-day h3,
+  .vocabulary-page #vocab-details h2,
+  .vocabulary-page #vocab-details h3,
+  .notes-card h3, .results-score) {
+  color: var(--card-text) !important;
+}
+
+body.app-page :is(.page-header p, .feature-card p, .stat-label,
+  .stat-sub, .vocab-card p, .vocab-card details,
+  .notes-card p, .notes-card li, .list-row-sub,
+  .review-item p, .callout p, .topic-meta, .text-muted, .muted) {
+  color: var(--card-text-secondary) !important;
+}
+
+body.app-page :is(.section-header, .stat-card, .module-card,
+  .vocab-card, .vocabulary-page #vocab-word-of-day,
+  .vocabulary-page #vocab-details, .notes-topic-nav,
+  .quiz-workspace > aside) {
+  border-color: var(--card-border) !important;
+}
+
+body.app-page :is(.feature-card, .stat-card, .module-card, .badge-card,
+  .list-row, .review-item, .callout, .notes-card, .vocab-card,
+  .reading-question-card, .conversation-card-shell,
+  .aptitude-feature-card, .results-summary, .quiz-setup,
+  .practice-setup, .vocabulary-exam, .vocabulary-exam-results,
+  .empty-state, .dashboard-aside > section) {
+  border-radius: var(--card-radius);
+  transition: background-color var(--card-transition),
+    border-color var(--card-transition), box-shadow var(--card-transition),
+    transform var(--card-transition);
+}
+
+/* Interactive cards and panels get a shared, restrained hover treatment. */
+body.app-page :is(.feature-card, .module-card, .badge-card, .list-row,
+  .review-item, .callout, .notes-card, .vocab-card,
+  .conversation-answer-option, .lesson-nav-btn, .qnav-btn,
+  .option-btn, .filter-pill):hover:not(:disabled) {
+  background: var(--card-surface-hover) !important;
+  border-color: var(--card-accent) !important;
+  box-shadow: var(--card-shadow-hover);
+}
+
+body.app-page :is(.feature-card, .module-card, .badge-card, .list-row,
+  .review-item, .callout, .notes-card, .vocab-card,
+  .conversation-answer-option, .lesson-nav-btn, .qnav-btn,
+  .option-btn, .filter-pill):focus-within,
+body.app-page :is(.lesson-nav-btn, .qnav-btn, .option-btn,
+  .filter-pill):focus-visible {
+  outline: 3px solid var(--card-focus);
+  outline-offset: 2px;
+}
+
+body.app-page :is(.feature-card, .module-card, .badge-card,
+  .conversation-answer-option, .lesson-nav-btn, .qnav-btn,
+  .option-btn, .filter-pill):is(:hover, :focus-within) {
+  transform: translateY(-1px);
+}
+
+body.app-page :is(.option-btn, .qnav-btn, .lesson-nav-btn,
+  .filter-pill, .conversation-answer-option) {
+  color: var(--card-text) !important;
+  border-color: var(--card-border) !important;
+}
+
+body.app-page .option-btn:not(.is-selected):not(.is-correct):not(.is-wrong),
+body.app-page .qnav-btn:not(.is-current):not(.is-answered):not(.is-flagged),
+body.app-page .lesson-nav-btn:not(.is-active),
+body.app-page .filter-pill:not(.is-active),
+body.app-page .conversation-answer-option:not(.is-selected):not(.is-correct):not(.is-wrong) {
+  background: var(--card-surface) !important;
+}
+
+body.app-page .option-btn:hover:not(:disabled),
+body.app-page .qnav-btn:hover,
+body.app-page .lesson-nav-btn:hover,
+body.app-page .filter-pill:hover {
+  border-color: var(--card-accent) !important;
+}
+
+body.app-page :is(input, select, textarea) {
+  color: var(--card-text) !important;
+  background: var(--card-surface) !important;
+  border-color: var(--card-border) !important;
+}
+
+body.app-page :is(input, select, textarea)::placeholder {
+  color: var(--card-text-secondary) !important;
+  opacity: 1;
+}
+
+body.app-page option {
+  color: var(--card-text);
+  background: var(--card-surface);
+}
+
+body.app-page .arena-modal-backdrop {
+  background: rgba(15, 23, 42, 0.48) !important;
+  backdrop-filter: none !important;
+}
+
+[data-theme="dark"] body.app-page .arena-modal-backdrop {
+  background: rgba(0, 0, 0, 0.66) !important;
+}
+
+body.app-page .feedback-box {
+  box-shadow: none;
+}
+
+@media (max-width: 900px) {
+  body.app-page .app-sidebar,
+  body.app-page .surface-card,
+  body.app-page .glass-card,
+  body.app-page .page-header,
+  body.app-page .hero-banner,
+  body.app-page .stat-card,
+  body.app-page .feature-card,
+  body.app-page .module-card,
+  body.app-page .notes-card,
+  body.app-page .vocab-card,
+  body.app-page .vocabulary-exam,
+  body.app-page .quiz-workspace > main,
+  body.app-page .quiz-workspace > aside {
+    box-shadow: var(--card-shadow);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.app-page :is(.feature-card, .module-card, .badge-card, .list-row,
+    .review-item, .callout, .notes-card, .vocab-card,
+    .conversation-answer-option, .lesson-nav-btn, .qnav-btn,
+    .option-btn, .filter-pill) {
+    transition: none;
   }
 }

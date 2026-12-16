@@ -38,6 +38,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const passageText = document.getElementById("passage-context-text");
   const promptEl = document.getElementById("quiz-prompt");
   const optionsListEl = document.getElementById("options-list");
+  const scratchpadEl = document.getElementById("quiz-scratchpad");
   const feedbackBox = document.getElementById("feedback-box");
   const feedbackTitle = document.getElementById("feedback-title");
   const feedbackExplanation = document.getElementById("feedback-explanation");
@@ -71,6 +72,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     questions: [],
     currentIndex: 0,
     answers: {},
+    scratchpad: {},
     flagged: new Set(),
     submitted: false,
     startedAt: 0,
@@ -91,6 +93,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         questionIds: session.questions.map((q) => q.id),
         currentIndex: session.currentIndex,
         answers: session.answers,
+        scratchpad: session.scratchpad,
         flagged: Array.from(session.flagged),
         startedAt: session.startedAt,
         remainingSeconds: session.remainingSeconds,
@@ -330,6 +333,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       questions,
       currentIndex: Math.min(restoreState?.currentIndex || 0, questions.length - 1),
       answers: restoreState?.answers || {},
+      scratchpad: restoreState?.scratchpad || {},
       flagged: new Set(restoreState?.flagged || []),
       submitted: false,
       startedAt: restoreState?.startedAt || Date.now(),
@@ -383,6 +387,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     sourceBadge.textContent = `${nav.formatSourceName(q.source)} · #${q.originalQuestionNumber}`;
     updateBookmarkButton(q);
     updateSpeakButtonLabel(q, chosen);
+    if (scratchpadEl) scratchpadEl.value = session.scratchpad[q.id] || "";
 
     if (reportQuestionLink) {
       reportQuestionLink.href = `about.html?qid=${encodeURIComponent(q.id)}#feedback`;
@@ -683,6 +688,7 @@ document.addEventListener("DOMContentLoaded", async () => {
           </div>
         </div>
         <p class="review-question">${escapeHtml(q.question)}</p>
+        ${session.scratchpad[q.id] ? `<div class="exam-review-note"><strong>Scratchpad:</strong> ${escapeHtml(session.scratchpad[q.id])}</div>` : ""}
         <div><strong>Your answer:</strong> ${escapeHtml(chosenDisplay)}</div>
         ${nav.renderExplanationHtml(q)}
         <div class="review-actions">
@@ -800,6 +806,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   });
 
   exitSetupBtn.addEventListener("click", () => {
+    saveDraft();
     stopTimer();
     if (sound) sound.stopSpeaking();
     workspace.hidden = true;
@@ -816,6 +823,14 @@ document.addEventListener("DOMContentLoaded", async () => {
       questions: [...session.questions],
       resumeHref: session.resumeHref
     });
+  });
+
+  scratchpadEl?.addEventListener("input", () => {
+    const q = session.questions[session.currentIndex];
+    if (!q) return;
+    session.scratchpad[q.id] = scratchpadEl.value;
+    if (!scratchpadEl.value.trim()) delete session.scratchpad[q.id];
+    saveDraft();
   });
 
   // Keyboard navigation (1-5 or A-E when active)

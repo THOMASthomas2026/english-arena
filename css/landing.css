@@ -3424,3 +3424,113 @@ html[data-theme="dark"] body.public-home .hero-message-band .hero-message-suppor
     max-width: 32ch;
   }
 }
+
+/* -------------------------------------------------------------------------- */
+/* Landing-page card system                                                   */
+/* -------------------------------------------------------------------------- */
+:root {
+  --landing-card-bg: #FFFFFF;
+  --landing-card-hover: #F1F5F9;
+  --landing-card-border: #E2E8F0;
+  --landing-card-text: #1E293B;
+  --landing-card-muted: #64748B;
+  --landing-card-accent: #6366F1;
+  --landing-card-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+  --landing-card-shadow-hover: 0 12px 28px rgba(15, 23, 42, 0.11);
+}
+
+html[data-theme="dark"] {
+  --landing-card-bg: #1E1E1E;
+  --landing-card-hover: #2A2A2A;
+  --landing-card-border: #2E2E2E;
+  --landing-card-text: #E5E7EB;
+  --landing-card-muted: #9CA3AF;
+  --landing-card-accent: #818CF8;
+  --landing-card-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+  --landing-card-shadow-hover: 0 12px 28px rgba(0, 0, 0, 0.30);
+}
+
+body.public-home :is(.contribution-card, .resource-stat-card, .pathway-card,
+  .feature-preview, .login-dialog-card, .contribution-dialog-panel) {
+  background: var(--landing-card-bg) !important;
+  color: var(--landing-card-text) !important;
+  border-color: var(--landing-card-border) !important;
+  box-shadow: var(--landing-card-shadow);
+}
+
+body.public-home :is(.contribution-card, .resource-stat-card, .pathway-card,
+  .feature-preview, .login-dialog-card, .contribution-dialog-panel) {
+  transition: background-color 180ms ease, border-color 180ms ease,
+    box-shadow 180ms ease, transform 180ms ease;
+}
+
+body.public-home :is(.contribution-card, .resource-stat-card, .pathway-card,
+  .feature-preview, .login-dialog-card, .contribution-dialog-panel):hover {
+  background: var(--landing-card-hover) !important;
+  border-color: var(--landing-card-accent) !important;
+  box-shadow: var(--landing-card-shadow-hover);
+}
+
+body.public-home :is(.contribution-card, .pathway-card,
+  .feature-preview, .login-dialog-card, .contribution-dialog-panel):focus-within {
+  outline: 3px solid color-mix(in srgb, var(--landing-card-accent) 42%, transparent);
+  outline-offset: 2px;
+}
+
+body.public-home :is(.contribution-card, .pathway-card):hover {
+  transform: translateY(-1px);
+}
+
+body.public-home :is(.contribution-card h3, .contribution-card h4,
+  .resource-stat-card h3, .pathway-card h3, .feature-preview h3,
+  .login-dialog-card h2, .contribution-dialog-panel h2,
+  .contribution-dialog-panel h3) {
+  color: var(--landing-card-text) !important;
+}
+
+body.public-home :is(.contribution-card p, .resource-stat-card p,
+  .pathway-card p, .pathway-feature-list, .feature-preview p,
+  .login-dialog-card p, .contribution-dialog-panel p) {
+  color: var(--landing-card-muted) !important;
+}
+
+body.public-home :is(.resource-stat-card, .pathway-card,
+  .feature-preview, .login-dialog-card, .contribution-dialog-panel) {
+  border: 1px solid var(--landing-card-border) !important;
+  border-radius: 14px !important;
+}
+
+/* Some legacy landing selectors include html[data-theme] and therefore have
+   higher specificity. Match that specificity so the shared card surface wins
+   in both themes, including the interactive question preview. */
+html[data-theme] body.public-home :is(.contribution-card,
+  .resource-stat-card, .pathway-card, .feature-preview,
+  .login-dialog-card, .contribution-dialog-panel) {
+  background: var(--landing-card-bg) !important;
+  color: var(--landing-card-text) !important;
+  border-color: var(--landing-card-border) !important;
+}
+
+body.public-home .contribution-card {
+  border: 1px solid var(--landing-card-border) !important;
+  border-radius: 14px !important;
+}
+
+body.public-home :is(input, select, textarea) {
+  color: var(--landing-card-text) !important;
+  background: var(--landing-card-bg) !important;
+  border-color: var(--landing-card-border) !important;
+}
+
+body.public-home :is(input, select, textarea)::placeholder {
+  color: var(--landing-card-muted) !important;
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.public-home :is(.contribution-card, .resource-stat-card,
+    .pathway-card, .feature-preview, .login-dialog-card,
+    .contribution-dialog-panel) {
+    transition: none;
+  }
+}

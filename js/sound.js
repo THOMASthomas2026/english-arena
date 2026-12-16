@@ -171,6 +171,12 @@ window.EnglishArena.sound = (() => {
         if (typeof onError === "function") onError(error);
       };
       reportError = fail;
+      const notifyStart = () => {
+        if (!started) {
+          started = true;
+          if (typeof onStart === "function") onStart();
+        }
+      };
       const complete = () => {
         if (finished || runId !== activeRunId) return;
         finished = true;
@@ -188,10 +194,7 @@ window.EnglishArena.sound = (() => {
         utterance.pitch = 1.02;
         if (voice) utterance.voice = voice;
         utterance.onstart = () => {
-          if (!started) {
-            started = true;
-            if (typeof onStart === "function") onStart();
-          }
+          notifyStart();
         };
         utterance.onend = () => {
           if (runId !== activeRunId) return;
@@ -203,6 +206,9 @@ window.EnglishArena.sound = (() => {
           fail(event);
         };
         window.speechSynthesis.speak(utterance);
+        // Chromium can set `speaking` before dispatching `onstart`. Reflect
+        // that real engine state immediately so the control is not stale.
+        if (window.speechSynthesis.speaking) notifyStart();
       };
       speakNext();
     } catch (error) {

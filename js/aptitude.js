@@ -138,6 +138,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     questions: [],
     currentIndex: 0,
     answers: {},
+    scratchpad: {},
     flagged: new Set(),
     startedAt: 0,
     timerId: null,
@@ -153,6 +154,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         questionIds: session.questions.map((q) => q.id),
         currentIndex: session.currentIndex,
         answers: session.answers,
+        scratchpad: session.scratchpad,
         flagged: Array.from(session.flagged),
         startedAt: session.startedAt,
         remainingSeconds: session.remainingSeconds,
@@ -272,6 +274,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       : setupSet.value === "mixed" ? pool : shuffle(pool);
     session.currentIndex = Math.min(restoreState?.currentIndex || 0, pool.length - 1);
     session.answers = restoreState?.answers || {};
+    session.scratchpad = restoreState?.scratchpad || {};
     session.flagged = new Set(restoreState?.flagged || []);
     session.startedAt = restoreState?.startedAt || Date.now();
     session.remainingSeconds = restoreState?.remainingSeconds || 0;
@@ -298,6 +301,8 @@ document.addEventListener("DOMContentLoaded", async () => {
     document.getElementById("unanswered-count").textContent =
       `${total - Object.keys(session.answers).length} unanswered`;
     document.getElementById("quiz-prompt").textContent = q.question;
+    const scratchpad = document.getElementById("aptitude-scratchpad");
+    if (scratchpad) scratchpad.value = session.scratchpad[q.id] || "";
 
     const options = document.getElementById("options-list");
     options.innerHTML = "";
@@ -469,6 +474,7 @@ document.addEventListener("DOMContentLoaded", async () => {
           <span class="badge ${badge}">${status}</span>
         </div>
         <p class="review-question">${escapeHtml(q.question)}</p>
+        ${session.scratchpad[q.id] ? `<div class="exam-review-note"><strong>Scratchpad:</strong> ${escapeHtml(session.scratchpad[q.id])}</div>` : ""}
         <div><strong>Your answer:</strong> ${chosen ? `${chosen}. ${escapeHtml(q.options[chosen])}` : "No answer selected"}</div>
         <div><strong>${isUnscored ? "Answer key:" : "Correct answer:"}</strong> ${isUnscored ? "Not scored; the source does not establish one verified answer." : `${q.correctAnswer}. ${escapeHtml(q.options[q.correctAnswer])}`}</div>
         <div class="feedback-box ${isUnscored ? "is-unscored" : isCorrect ? "is-correct" : "is-wrong"}">
@@ -518,12 +524,20 @@ document.addEventListener("DOMContentLoaded", async () => {
     finalize(false);
   });
   document.getElementById("exit-setup-btn").addEventListener("click", () => {
+    saveDraft();
     stopTimer();
     workspace.hidden = true;
     resultsPanel.hidden = true;
     setupPanel.hidden = false;
   });
   document.getElementById("retry-same-btn").addEventListener("click", begin);
+  document.getElementById("aptitude-scratchpad")?.addEventListener("input", (event) => {
+    const q = session.questions[session.currentIndex];
+    if (!q) return;
+    session.scratchpad[q.id] = event.currentTarget.value;
+    if (!event.currentTarget.value.trim()) delete session.scratchpad[q.id];
+    saveDraft();
+  });
   document.getElementById("quiz-speak-btn").addEventListener("click", () => {
     if (!sound) return;
     const q = session.questions[session.currentIndex];
