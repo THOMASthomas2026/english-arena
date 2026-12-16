@@ -29,6 +29,9 @@ document.addEventListener("DOMContentLoaded", async () => {
   const quizReadingSizeEl = document.getElementById("quiz-reading-size");
   const counterEl = document.getElementById("quiz-counter");
   const timerEl = document.getElementById("quiz-timer");
+  const examTopProgress = document.getElementById("exam-top-progress");
+  const timerToggleBtn = document.getElementById("timer-toggle-btn");
+  const navigatorToggleBtn = document.getElementById("navigator-toggle-btn");
   const progressFill = document.getElementById("quiz-progress-fill");
   const passageBox = document.getElementById("passage-context");
   const passageTitle = document.getElementById("passage-context-title");
@@ -75,6 +78,33 @@ document.addEventListener("DOMContentLoaded", async () => {
     remainingSeconds: 0,
     resumeHref: "quiz.html"
   };
+  const draftKey = `english_arena_exam_draft_${user.studentId}_english`;
+
+  function saveDraft() {
+    if (!session.questions.length || session.submitted || session.quizMode !== "exam") return;
+    try {
+      localStorage.setItem(draftKey, JSON.stringify({
+        quizName: session.quizName,
+        subject: session.subject,
+        quizMode: session.quizMode,
+        scopeMode: session.scopeMode,
+        questionIds: session.questions.map((q) => q.id),
+        currentIndex: session.currentIndex,
+        answers: session.answers,
+        flagged: Array.from(session.flagged),
+        startedAt: session.startedAt,
+        remainingSeconds: session.remainingSeconds,
+        resumeHref: session.resumeHref,
+        savedAt: Date.now()
+      }));
+    } catch (error) {
+      console.warn("English exam draft could not be saved.", error);
+    }
+  }
+
+  function clearDraft() {
+    try { localStorage.removeItem(draftKey); } catch (error) { /* ignore storage errors */ }
+  }
 
   function shuffle(array) {
     const copy = [...array];
@@ -90,6 +120,27 @@ document.addEventListener("DOMContentLoaded", async () => {
     const mins = Math.floor(s / 60);
     const secs = s % 60;
     return `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+  }
+
+  function updateExamChrome() {
+    const total = session.questions.length || 1;
+    const currentProgress = ((session.currentIndex + 1) / total) * 100;
+    if (examTopProgress) examTopProgress.style.width = `${currentProgress}%`;
+  }
+
+  function toggleTimerVisibility() {
+    if (!timerEl || !timerToggleBtn) return;
+    const hidden = timerEl.hidden;
+    timerEl.hidden = !hidden;
+    timerToggleBtn.textContent = hidden ? "Hide Timer" : "Show Timer";
+    timerToggleBtn.setAttribute("aria-pressed", hidden ? "false" : "true");
+  }
+
+  function toggleNavigatorMode() {
+    const zen = document.body.classList.toggle("exam-zen-mode");
+    navigatorToggleBtn?.classList.toggle("is-active", zen);
+    navigatorToggleBtn?.setAttribute("aria-pressed", String(zen));
+    if (navigatorToggleBtn) navigatorToggleBtn.textContent = zen ? "Show Navigator" : "Zen Mode";
   }
 
   function populateFilterDropdown() {
@@ -238,7 +289,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (session.quizMode === "exam") {
       const examMinutes =
         session.scopeMode === "full_exam" ? 105 : Math.max(5, session.questions.length);
-      session.remainingSeconds = examMinutes * 60;
+      if (!session.remainingSeconds || session.remainingSeconds <= 0) session.remainingSeconds = examMinutes * 60;
       timerEl.textContent = formatMMSS(session.remainingSeconds);
       timerEl.classList.remove("is-low");
 
@@ -263,7 +314,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
   }
 
-  function beginSession({ quizName, subject, quizMode, scopeMode, questions, resumeHref }) {
+  function beginSession({ quizName, subject, quizMode, scopeMode, questions, resumeHref, restoreState = null }) {
     if (!questions || questions.length === 0) {
       setupAvailability.textContent = "Cannot start: no questions found for this mode.";
       return;
@@ -277,13 +328,13 @@ document.addEventListener("DOMContentLoaded", async () => {
       quizMode,
       scopeMode,
       questions,
-      currentIndex: 0,
-      answers: {},
-      flagged: new Set(),
+      currentIndex: Math.min(restoreState?.currentIndex || 0, questions.length - 1),
+      answers: restoreState?.answers || {},
+      flagged: new Set(restoreState?.flagged || []),
       submitted: false,
-      startedAt: Date.now(),
+      startedAt: restoreState?.startedAt || Date.now(),
       timerId: null,
-      remainingSeconds: 0,
+      remainingSeconds: restoreState?.remainingSeconds || 0,
       resumeHref: resumeHref || "quiz.html"
     };
 
@@ -297,6 +348,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     startTimer();
     renderQuestion();
+    saveDraft();
   }
 
   function updateBookmarkButton(q) {
@@ -326,6 +378,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     const total = session.questions.length;
     const chosen = session.answers[q.id];
     const isLearning = session.quizMode === "learning";
+    updateExamChrome();
 
     sourceBadge.textContent = `${nav.formatSourceName(q.source)} · #${q.originalQuestionNumber}`;
     updateBookmarkButton(q);
@@ -431,6 +484,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
 
     renderQuestionNav();
+    saveDraft();
   }
 
   function renderQuestionNav() {
@@ -465,6 +519,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       }
     }
     renderQuestion();
+    saveDraft();
   }
 
   if (bookmarkBtn) {
@@ -495,6 +550,9 @@ document.addEventListener("DOMContentLoaded", async () => {
       }
     });
   }
+
+  timerToggleBtn?.addEventListener("click", toggleTimerVisibility);
+  navigatorToggleBtn?.addEventListener("click", toggleNavigatorMode);
 
   function finalizeQuiz(autoSubmitted = false) {
     if (session.submitted) return;
@@ -554,6 +612,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     workspace.hidden = true;
     resultsPanel.hidden = false;
     if (sound) sound.playComplete();
+    clearDraft();
 
     resultsModeBadge.textContent = autoSubmitted
       ? "Time Expired · Auto-Submitted"
@@ -723,6 +782,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       session.flagged.add(q.id);
     }
     renderQuestion();
+    saveDraft();
   });
 
   submitQuizBtn.addEventListener("click", async () => {
@@ -761,6 +821,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   // Keyboard navigation (1-5 or A-E when active)
   document.addEventListener("keydown", (event) => {
     if (workspace.hidden || session.submitted) return;
+    if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName)) return;
     const q = session.questions[session.currentIndex];
     if (!q) return;
     const keys = Object.keys(q.options || {});
@@ -771,6 +832,15 @@ document.addEventListener("DOMContentLoaded", async () => {
       handleSelectAnswer(upper);
     } else if (!Number.isNaN(numIdx) && numIdx >= 0 && numIdx < keys.length) {
       handleSelectAnswer(keys[numIdx]);
+    } else if (event.key === "ArrowLeft") {
+      event.preventDefault();
+      prevBtn.click();
+    } else if (event.key === "ArrowRight") {
+      event.preventDefault();
+      nextBtn.click();
+    } else if (upper === "F" && session.quizMode === "exam") {
+      event.preventDefault();
+      flagBtn.click();
     }
   });
 
@@ -784,6 +854,30 @@ document.addEventListener("DOMContentLoaded", async () => {
   const quizModeParam = urlParams.get("quizMode") || "learning";
   const topicParam = urlParams.get("topic");
   const categoryParam = urlParams.get("category");
+
+  async function offerDraftResume() {
+    if (preset || modeParam || topicParam || categoryParam) return;
+    let draft = null;
+    try { draft = JSON.parse(localStorage.getItem(draftKey) || "null"); } catch (error) { draft = null; }
+    if (!draft || !Array.isArray(draft.questionIds) || !draft.questionIds.length) return;
+    const questions = draft.questionIds.map((id) => dataset.questionsById.get(id)).filter(Boolean);
+    if (questions.length !== draft.questionIds.length || draft.quizMode === "learning") return;
+    const resume = await nav.confirmModal({
+      title: "Resume saved exam?",
+      message: "A timed English exam was saved on this device. Resume where you left off?",
+      confirmLabel: "Resume Exam"
+    });
+    if (!resume) { clearDraft(); return; }
+    beginSession({
+      quizName: draft.quizName || "Saved English Exam",
+      subject: draft.subject || "Saved English Exam",
+      quizMode: draft.quizMode,
+      scopeMode: draft.scopeMode || "random",
+      questions,
+      resumeHref: draft.resumeHref || "quiz.html",
+      restoreState: draft
+    });
+  }
 
   if (preset === "full_exam") {
     launchFullExamBtn.click();
@@ -844,4 +938,5 @@ document.addEventListener("DOMContentLoaded", async () => {
     updateAvailabilityPreview();
     if (!startQuizBtn.disabled) startQuizBtn.click();
   }
+  offerDraftResume();
 });

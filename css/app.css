@@ -4609,3 +4609,125 @@ body.app-page ::placeholder { font-weight: 450; }
   background: #34C991 !important;
   border-color: #34C991 !important;
 }
+
+/* Grade 12 Notes: use the available viewport while keeping the reading measure
+   comfortable for prose and giving tables/equations room to breathe. */
+.notes-page .arena-shell {
+  width: min(100% - 32px, 1600px) !important;
+  max-width: 1600px !important;
+}
+
+.notes-page .notes-layout,
+.notes-page .notes-content,
+.notes-page #notes-article {
+  width: 100%;
+  max-width: none !important;
+}
+
+.notes-page .notes-layout {
+  display: block !important;
+}
+
+.notes-page .notes-topic-article {
+  width: 100%;
+  max-width: none !important;
+  margin-inline: 0 !important;
+}
+
+.notes-page .notes-topic-header,
+.notes-page .notes-topic-intro,
+.notes-page .notes-topic-navigation,
+.notes-page .notes-topic-article > .notes-card,
+.notes-page .notes-topic-article > .lesson-prose,
+.notes-page .notes-topic-article > .notes-section,
+.notes-page .notes-topic-article > .notes-summary {
+  width: min(100%, 96ch);
+}
+
+.notes-page .notes-topic-article table,
+.notes-page .notes-topic-article .notes-table,
+.notes-page .notes-topic-article .notes-choice-grid {
+  width: 100%;
+  max-width: 100%;
+}
+
+.notes-page .notes-topic-article table {
+  display: block;
+  overflow-x: auto;
+}
+
+.notes-page .notes-topic-article pre,
+.notes-page .notes-topic-article code {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 640px) {
+  .notes-page .arena-shell {
+    width: calc(100% - 20px) !important;
+  }
+}
+
+/* Calm examination shell controls shared by English and Aptitude practice. */
+.quiz-workspace > main {
+  position: relative;
+  overflow: hidden;
+}
+
+.exam-progress-edge {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  background: var(--bg-surface-2);
+}
+
+.exam-progress-edge-fill {
+  width: 0;
+  height: 100%;
+  background: var(--primary);
+  transition: width 180ms ease;
+}
+
+.quiz-workspace .quiz-meta-row {
+  padding-top: 8px;
+}
+
+.quiz-workspace .quiz-status-group {
+  flex-wrap: wrap;
+}
+
+body.exam-zen-mode .quiz-workspace {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+
+body.exam-zen-mode .quiz-workspace > aside {
+  display: none;
+}
+
+body.exam-navigator-open .quiz-workspace > aside {
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .quiz-workspace .quiz-status-group .btn-sm {
+    min-height: 36px;
+  }
+
+  .quiz-workspace > aside {
+    position: relative;
+  }
+}
+
+@media (max-width: 640px) {
+  .quiz-workspace .quiz-meta-row {
+    align-items: flex-start;
+  }
+
+  .quiz-workspace .quiz-status-group {
+    justify-content: flex-start;
+  }
+
+  .quiz-workspace .quiz-status-group .topic-meta {
+    width: 100%;
+  }
+}

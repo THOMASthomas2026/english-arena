@@ -77,6 +77,7 @@
     <!-- Active Quiz Workspace -->
     <section id="quiz-workspace" class="quiz-workspace" hidden>
       <main class="surface-card">
+        <div class="exam-progress-edge" aria-label="Exam progress"><div id="exam-top-progress" class="exam-progress-edge-fill"></div></div>
         <div class="quiz-meta-row">
           <div class="badge-group">
             <span id="quiz-mode-badge" class="badge">Learning Mode</span>
@@ -85,6 +86,8 @@
           <div class="quiz-status-group">
             <button id="bookmark-btn" type="button" class="btn btn-secondary btn-sm bookmark-btn" aria-pressed="false" title="Save question to revisit later">Save</button>
             <button id="quiz-speak-btn" type="button" class="btn btn-secondary btn-sm">Listen to Question</button>
+            <button id="timer-toggle-btn" type="button" class="btn btn-ghost btn-sm" aria-pressed="false">Hide Timer</button>
+            <button id="navigator-toggle-btn" type="button" class="btn btn-ghost btn-sm" aria-pressed="false">Zen Mode</button>
             <span id="quiz-counter" class="topic-meta">Question 1 of 10</span>
             <span id="quiz-timer" class="timer-pill">00:00</span>
           </div>

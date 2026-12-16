@@ -658,6 +658,9 @@ document.addEventListener("DOMContentLoaded", async () => {
       const started = sound.speak(topicSpeechText(section), () => {
         listenButton.textContent = "Listen to lesson";
         statusMessage.textContent = "Read-aloud finished.";
+      }, () => {
+        listenButton.textContent = "Listen to lesson";
+        statusMessage.textContent = "Read-aloud could not be started in this browser.";
       });
       if (!started) {
         statusMessage.textContent = "Read-aloud is not available in this browser.";

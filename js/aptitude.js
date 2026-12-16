@@ -143,10 +143,56 @@ document.addEventListener("DOMContentLoaded", async () => {
     timerId: null,
     remainingSeconds: 0
   };
+  const draftKey = `english_arena_exam_draft_${user.studentId}_aptitude`;
+
+  function saveDraft() {
+    if (!session.questions.length || session.mode !== "exam") return;
+    try {
+      localStorage.setItem(draftKey, JSON.stringify({
+        mode: session.mode,
+        questionIds: session.questions.map((q) => q.id),
+        currentIndex: session.currentIndex,
+        answers: session.answers,
+        flagged: Array.from(session.flagged),
+        startedAt: session.startedAt,
+        remainingSeconds: session.remainingSeconds,
+        savedAt: Date.now()
+      }));
+    } catch (error) { console.warn("Aptitude exam draft could not be saved.", error); }
+  }
+
+  function clearDraft() {
+    try { localStorage.removeItem(draftKey); } catch (error) { /* ignore storage errors */ }
+  }
 
   function formatTime(seconds) {
     const value = Math.max(0, seconds);
     return `${String(Math.floor(value / 60)).padStart(2, "0")}:${String(value % 60).padStart(2, "0")}`;
+  }
+
+  const examTopProgress = document.getElementById("exam-top-progress");
+  const timerToggleBtn = document.getElementById("timer-toggle-btn");
+  const navigatorToggleBtn = document.getElementById("navigator-toggle-btn");
+
+  function updateExamChrome() {
+    const total = session.questions.length || 1;
+    if (examTopProgress) examTopProgress.style.width = `${((session.currentIndex + 1) / total) * 100}%`;
+  }
+
+  function toggleTimerVisibility() {
+    const timer = document.getElementById("quiz-timer");
+    if (!timer || !timerToggleBtn) return;
+    const hidden = timer.hidden;
+    timer.hidden = !hidden;
+    timerToggleBtn.textContent = hidden ? "Hide Timer" : "Show Timer";
+    timerToggleBtn.setAttribute("aria-pressed", hidden ? "false" : "true");
+  }
+
+  function toggleNavigatorMode() {
+    const zen = document.body.classList.toggle("exam-zen-mode");
+    navigatorToggleBtn?.classList.toggle("is-active", zen);
+    navigatorToggleBtn?.setAttribute("aria-pressed", String(zen));
+    if (navigatorToggleBtn) navigatorToggleBtn.textContent = zen ? "Show Navigator" : "Zen Mode";
   }
 
   function getPool() {
@@ -202,7 +248,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         timer.textContent = formatTime(Math.floor((Date.now() - session.startedAt) / 1000));
       }, 1000);
     } else {
-      session.remainingSeconds = Math.max(5, session.questions.length) * 60;
+      if (!session.remainingSeconds || session.remainingSeconds <= 0) session.remainingSeconds = Math.max(5, session.questions.length) * 60;
       timer.textContent = formatTime(session.remainingSeconds);
       session.timerId = setInterval(() => {
         session.remainingSeconds -= 1;
@@ -213,7 +259,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
   }
 
-  function begin() {
+  function begin(restoreState = null) {
     const pool = getPool();
     if (!pool.length) return;
     if (setupSet.value === "exam100" && pool.length < 100) {
@@ -224,10 +270,11 @@ document.addEventListener("DOMContentLoaded", async () => {
     session.questions = setupSet.value === "random" || setupSet.value === "exam100"
       ? pool
       : setupSet.value === "mixed" ? pool : shuffle(pool);
-    session.currentIndex = 0;
-    session.answers = {};
-    session.flagged = new Set();
-    session.startedAt = Date.now();
+    session.currentIndex = Math.min(restoreState?.currentIndex || 0, pool.length - 1);
+    session.answers = restoreState?.answers || {};
+    session.flagged = new Set(restoreState?.flagged || []);
+    session.startedAt = restoreState?.startedAt || Date.now();
+    session.remainingSeconds = restoreState?.remainingSeconds || 0;
     setupPanel.hidden = true;
     resultsPanel.hidden = true;
     workspace.hidden = false;
@@ -236,12 +283,14 @@ document.addEventListener("DOMContentLoaded", async () => {
     document.getElementById("flag-btn").hidden = session.mode !== "exam";
     startTimer();
     renderQuestion();
+    saveDraft();
   }
 
   function renderQuestion() {
     const q = session.questions[session.currentIndex];
     const chosen = session.answers[q.id];
     const total = session.questions.length;
+    updateExamChrome();
     document.getElementById("quiz-counter").textContent = `Question ${session.currentIndex + 1} of ${total}`;
     document.getElementById("quiz-source-badge").textContent = `${q.source} · p. ${q.page}`;
     document.getElementById("quiz-progress-fill").style.width =
@@ -309,6 +358,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       flag.textContent = flagged ? "Unflag Question" : "Flag Question";
     }
     renderNavigation();
+    saveDraft();
   }
 
   function selectAnswer(letter) {
@@ -323,6 +373,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       }
     }
     renderQuestion();
+    saveDraft();
   }
 
   function renderNavigation() {
@@ -389,6 +440,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     workspace.hidden = true;
     resultsPanel.hidden = false;
+    clearDraft();
     document.getElementById("results-heading").textContent =
       percentage >= 80 ? `Excellent, ${user.username}!` : `Review & Improve, ${user.username}`;
     document.getElementById("results-score").textContent =
@@ -451,6 +503,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     const q = session.questions[session.currentIndex];
     session.flagged.has(q.id) ? session.flagged.delete(q.id) : session.flagged.add(q.id);
     renderQuestion();
+    saveDraft();
   });
   document.getElementById("submit-quiz-btn").addEventListener("click", async () => {
     const unanswered = session.questions.length - Object.keys(session.answers).length;
@@ -484,12 +537,52 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
     sound.speak(`${q.question}. ${Object.entries(q.options).map(([key, value]) => `Option ${key}: ${value}`).join(". ")}`);
   });
+  timerToggleBtn?.addEventListener("click", toggleTimerVisibility);
+  navigatorToggleBtn?.addEventListener("click", toggleNavigatorMode);
   document.addEventListener("keydown", (event) => {
-    if (workspace.hidden) return;
+    if (workspace.hidden || ["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName)) return;
     const q = session.questions[session.currentIndex];
+    if (!q) return;
     const key = event.key.toUpperCase();
-    if (q && q.options[key]) selectAnswer(key);
+    const keys = Object.keys(q.options || {});
+    const index = Number(event.key) - 1;
+    if (q.options[key]) selectAnswer(key);
+    else if (Number.isInteger(index) && index >= 0 && index < keys.length) selectAnswer(keys[index]);
+    else if (event.key === "ArrowLeft") { event.preventDefault(); document.getElementById("prev-btn").click(); }
+    else if (event.key === "ArrowRight") { event.preventDefault(); document.getElementById("next-btn").click(); }
+    else if (key === "F" && session.mode === "exam") { event.preventDefault(); document.getElementById("flag-btn").click(); }
   });
 
   updateAvailability();
+
+  async function offerDraftResume() {
+    let draft = null;
+    try { draft = JSON.parse(localStorage.getItem(draftKey) || "null"); } catch (error) { draft = null; }
+    if (!draft || draft.mode !== "exam" || !Array.isArray(draft.questionIds) || !draft.questionIds.length) return;
+    const restoredQuestions = draft.questionIds.map((id) => questions.find((question) => question.id === id)).filter(Boolean);
+    if (restoredQuestions.length !== draft.questionIds.length) { clearDraft(); return; }
+    const resume = await nav.confirmModal({
+      title: "Resume saved aptitude exam?",
+      message: "A timed Aptitude exam was saved on this device. Resume where you left off?",
+      confirmLabel: "Resume Exam"
+    });
+    if (!resume) { clearDraft(); return; }
+    setupSet.value = "all";
+    session.mode = "exam";
+    session.questions = restoredQuestions;
+    setupPanel.hidden = true;
+    resultsPanel.hidden = true;
+    workspace.hidden = false;
+    document.getElementById("quiz-mode-badge").textContent = "Exam Mode (Timed)";
+    document.getElementById("flag-btn").hidden = false;
+    session.currentIndex = Math.min(draft.currentIndex || 0, restoredQuestions.length - 1);
+    session.answers = draft.answers || {};
+    session.flagged = new Set(draft.flagged || []);
+    session.startedAt = draft.startedAt || Date.now();
+    session.remainingSeconds = draft.remainingSeconds || 0;
+    startTimer();
+    renderQuestion();
+  }
+
+  offerDraftResume();
 });

@@ -89,6 +89,25 @@ window.EnglishArena.sound = (() => {
     return "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";
   }
 
+  function voicesReady() {
+    return canSpeak() && typeof window.speechSynthesis.getVoices === "function" && window.speechSynthesis.getVoices().length > 0;
+  }
+
+  function waitForVoices(timeout = 1200) {
+    if (!canSpeak() || voicesReady()) return Promise.resolve();
+    return new Promise((resolve) => {
+      let settled = false;
+      const finish = () => {
+        if (settled) return;
+        settled = true;
+        window.speechSynthesis.removeEventListener("voiceschanged", finish);
+        resolve();
+      };
+      window.speechSynthesis.addEventListener("voiceschanged", finish, { once: true });
+      window.setTimeout(finish, timeout);
+    });
+  }
+
   function stopSpeaking() {
     if (canSpeak()) {
       window.speechSynthesis.cancel();
@@ -127,25 +146,78 @@ window.EnglishArena.sound = (() => {
     );
   }
 
-  function speak(text, onComplete = null) {
-    if (!canSpeak() || !text) return false;
-    window.speechSynthesis.cancel();
+  function speak(text, onComplete = null, onError = null, onStart = null) {
+    if (!canSpeak() || !isEnabled() || !text) return false;
     const chunks = splitSpeechChunks(text);
-    const voice = pickEnglishVoice();
+    if (!chunks.length) return false;
 
-    chunks.forEach((chunk, index) => {
-      const utterance = new SpeechSynthesisUtterance(chunk);
-      utterance.lang = "en-US";
-      utterance.rate = 0.91;
-      utterance.pitch = 1.02;
-      if (voice) utterance.voice = voice;
-      if (index === chunks.length - 1 && typeof onComplete === "function") {
-        utterance.onend = onComplete;
-      }
-      window.speechSynthesis.speak(utterance);
-    });
+    stopSpeaking();
+    const runId = `${Date.now()}-${Math.random()}`;
+    activeRunId = runId;
+    let started = false;
+    let reportError = null;
+
+    // Do not wait for `voiceschanged`: some browsers expose no voices at first
+    // and never dispatch that event. Speech can still start with the browser's
+    // default voice, which is more reliable than silently doing nothing.
+    try {
+      window.speechSynthesis.resume();
+      const voice = pickEnglishVoice();
+      let index = 0;
+      let finished = false;
+      const fail = (error) => {
+        if (finished || runId !== activeRunId) return;
+        finished = true;
+        if (typeof onError === "function") onError(error);
+      };
+      reportError = fail;
+      const complete = () => {
+        if (finished || runId !== activeRunId) return;
+        finished = true;
+        if (typeof onComplete === "function") onComplete();
+      };
+      const speakNext = () => {
+        if (runId !== activeRunId) return;
+        if (index >= chunks.length) {
+          complete();
+          return;
+        }
+        const utterance = new SpeechSynthesisUtterance(chunks[index]);
+        utterance.lang = voice?.lang || "en-US";
+        utterance.rate = 0.91;
+        utterance.pitch = 1.02;
+        if (voice) utterance.voice = voice;
+        utterance.onstart = () => {
+          if (!started) {
+            started = true;
+            if (typeof onStart === "function") onStart();
+          }
+        };
+        utterance.onend = () => {
+          if (runId !== activeRunId) return;
+          index += 1;
+          speakNext();
+        };
+        utterance.onerror = (event) => {
+          if (event.error === "canceled" || event.error === "interrupted") return;
+          fail(event);
+        };
+        window.speechSynthesis.speak(utterance);
+      };
+      speakNext();
+    } catch (error) {
+      if (typeof reportError === "function") reportError(error);
+      else if (typeof onError === "function") onError(error);
+    }
     return true;
   }
+
+  let activeRunId = null;
+  const originalStopSpeaking = stopSpeaking;
+  stopSpeaking = function stopSpeakingWithRunReset() {
+    activeRunId = null;
+    originalStopSpeaking();
+  };
 
   return {
     isEnabled,
@@ -156,6 +228,7 @@ window.EnglishArena.sound = (() => {
     playWrong,
     playComplete,
     canSpeak,
+    voicesReady,
     speak,
     stopSpeaking
   };

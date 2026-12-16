@@ -121,10 +121,16 @@ document.addEventListener("DOMContentLoaded", async () => {
     const wasSpeaking = button.classList.contains("is-speaking");
     document.querySelectorAll(".vocab-listen-btn.is-speaking").forEach((item) => item.classList.remove("is-speaking"));
     sound.stopSpeaking();
-    if (wasSpeaking) return;
+    if (wasSpeaking) {
+      button.setAttribute("aria-label", `Listen to ${entry.word}`);
+      return;
+    }
     button.classList.add("is-speaking");
     button.setAttribute("aria-label", `Stop listening to ${entry.word}`);
     sound.speak(entry.word, () => {
+      button.classList.remove("is-speaking");
+      button.setAttribute("aria-label", `Listen to ${entry.word}`);
+    }, () => {
       button.classList.remove("is-speaking");
       button.setAttribute("aria-label", `Listen to ${entry.word}`);
     });
@@ -145,6 +151,10 @@ document.addEventListener("DOMContentLoaded", async () => {
     examListen.textContent = "Stop listening";
     examListen.setAttribute("aria-label", "Stop reading the exam question");
     sound.speak(examQuestion.textContent, () => {
+      examListen.classList.remove("is-speaking");
+      examListen.textContent = "Listen";
+      examListen.setAttribute("aria-label", "Read the exact exam question aloud");
+    }, () => {
       examListen.classList.remove("is-speaking");
       examListen.textContent = "Listen";
       examListen.setAttribute("aria-label", "Read the exact exam question aloud");
