@@ -1659,3 +1659,400 @@ body.app-page .sidebar-nav::-webkit-scrollbar-thumb {
     margin-left: 0;
   }
 }
+
+/* -------------------------------------------------------------------------
+   Deep Petrol + Marigold light theme
+   Authoritative final layer: legacy compatibility rules above must not make
+   light-mode surfaces, controls, or text unreadable.
+--------------------------------------------------------------------------- */
+html[data-theme="light"] {
+  --ds-page: #F4F6F2;
+  --ds-sidebar: #FFFFFF;
+  --ds-surface: #FFFFFF;
+  --ds-surface-2: #E8F0EC;
+  --ds-hover: #F9FBF8;
+  --ds-text: #173438;
+  --ds-text-2: #526765;
+  --ds-muted: #687B78;
+  --ds-border: #DCE5DF;
+  --ds-border-strong: #B8CAC0;
+  --ds-brand: #B98720;
+  --ds-brand-hover: #976D14;
+  --ds-brand-soft: #F8EDCF;
+  --ds-focus: rgba(185, 135, 32, 0.42);
+  --ds-shadow-card: 0 8px 24px rgba(23, 52, 56, 0.08);
+  --ds-shadow-hover: 0 12px 28px rgba(23, 52, 56, 0.13);
+}
+
+html[data-theme="light"] body.app-page {
+  background: #F4F6F2 !important;
+  color: #173438 !important;
+  font-size: 16px;
+  -webkit-font-smoothing: auto;
+}
+
+html[data-theme="light"] body.app-page :is(h1, h2, h3, h4, h5, h6,
+  .quiz-prompt, .question-text, .option-main, .page-header h1,
+  .page-header h2, .vocab-word, .vocab-card h3, .brand-name) {
+  color: #173438 !important;
+  font-weight: 750 !important;
+}
+
+html[data-theme="light"] body.app-page :is(p, li, dd, dt, label, small,
+  .list-row-sub, .topic-meta, .stat-label, .stat-sub, .muted,
+  .text-muted, .section-kicker, .vocab-card p, .vocab-related) {
+  color: #526765 !important;
+  opacity: 1 !important;
+  font-weight: 550;
+}
+
+html[data-theme="light"] body.app-page :is(a, .link, .breadcrumb a) {
+  color: #176B60 !important;
+}
+
+html[data-theme="light"] body.app-page :is(button, .btn, select, option,
+  input, textarea) {
+  color: #173438 !important;
+  font-weight: 700 !important;
+}
+
+html[data-theme="light"] body.app-page :is(.app-sidebar, .mobile-topbar,
+  .surface-card, .glass-card, .page-header, .hero-banner, .feature-card,
+  .stat-card, .module-card, .badge-card, .list-row, .review-item, .callout,
+  .notes-card, .reading-question-card, .conversation-card-shell,
+  .aptitude-feature-card, .results-summary, .quiz-setup, .practice-setup,
+  .quiz-workspace > main, .quiz-workspace > aside, .vocab-library-panel,
+  .vocab-practice-panel, .vocabulary-exam, .vocabulary-exam-results,
+  .vocab-card, .empty-state, .dashboard-aside > section, .arena-modal,
+  .credit-item, .lesson-article, .passage-text, .notes-toc) {
+  background: #FFFFFF !important;
+  background-image: none !important;
+  color: #173438 !important;
+  border-color: #DCE5DF !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="light"] body.app-page :is(.surface-card, .glass-card,
+  .feature-card, .stat-card, .module-card, .badge-card, .list-row,
+  .review-item, .notes-card, .reading-question-card, .vocab-card,
+  .dashboard-aside > section, .arena-modal) {
+  box-shadow: 0 8px 24px rgba(23, 52, 56, 0.08) !important;
+}
+
+html[data-theme="light"] body.app-page :is(input, select, textarea) {
+  background: #FFFFFF !important;
+  color: #173438 !important;
+  border-color: #B8CAC0 !important;
+}
+
+html[data-theme="light"] body.app-page :is(input, select, textarea)::placeholder {
+  color: #687B78 !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="light"] body.app-page option {
+  background: #FFFFFF !important;
+  color: #173438 !important;
+}
+
+html[data-theme="light"] body.app-page :is(.btn-primary, .button-primary,
+  a.btn-primary, a.button-primary) {
+  background: #B98720 !important;
+  border-color: #B98720 !important;
+  color: #FFFFFF !important;
+}
+
+html[data-theme="light"] body.app-page :is(.btn-primary, .button-primary,
+  a.btn-primary, a.button-primary):hover,
+html[data-theme="light"] body.app-page :is(.btn-primary, .button-primary,
+  a.btn-primary, a.button-primary):focus-visible {
+  background: #976D14 !important;
+  border-color: #976D14 !important;
+  color: #FFFFFF !important;
+}
+
+html[data-theme="light"] body.app-page :is(.btn-secondary, .btn-ghost,
+  .btn-outline, .option-btn, .qnav-btn, .lesson-nav-btn, .filter-pill) {
+  background: #FFFFFF !important;
+  color: #176B60 !important;
+  border-color: #B8CAC0 !important;
+}
+
+html[data-theme="light"] body.app-page :is(.btn-secondary, .btn-ghost,
+  .btn-outline, .option-btn, .qnav-btn, .lesson-nav-btn, .filter-pill):hover,
+html[data-theme="light"] body.app-page :is(.option-btn, .qnav-btn).is-selected {
+  background: #F8EDCF !important;
+  border-color: #B98720 !important;
+  color: #173438 !important;
+}
+
+html[data-theme="light"] body.app-page .app-sidebar {
+  background: #FFFFFF !important;
+  color: #173438 !important;
+  border-right-color: #DCE5DF !important;
+}
+
+html[data-theme="light"] body.app-page .app-sidebar :is(.sidebar-header,
+  .sidebar-footer, .sidebar-nav) { background: transparent !important; }
+
+html[data-theme="light"] body.app-page .app-sidebar :is(.brand-name,
+  .brand-sub, .sidebar-group-label) { color: #176B60 !important; }
+
+html[data-theme="light"] body.app-page .app-sidebar .sidebar-link {
+  color: #526765 !important;
+}
+
+html[data-theme="light"] body.app-page .app-sidebar .sidebar-link:hover,
+html[data-theme="light"] body.app-page .app-sidebar .sidebar-link:focus-visible {
+  background: #F9FBF8 !important;
+  color: #176B60 !important;
+  border-color: #B8CAC0 !important;
+}
+
+html[data-theme="light"] body.app-page .app-sidebar .sidebar-link.is-active {
+  background: #E8F0EC !important;
+  color: #176B60 !important;
+  border-color: #B98720 !important;
+}
+
+/* Keep photography sharp; use a localized readable surface for hero copy. */
+html[data-theme="light"] body.public-home {
+  background: #F4F6F2 !important;
+  color: #173438 !important;
+}
+
+html[data-theme="light"] body.public-home .site-header {
+  background: rgba(255, 255, 255, 0.98) !important;
+  border-bottom-color: #DCE5DF !important;
+}
+
+html[data-theme="light"] body.public-home .site-header :is(.brand,
+  .primary-navigation a, .theme-toggle) { color: #173438 !important; }
+
+html[data-theme="light"] body.public-home .hero {
+  background-color: #E8F0EC !important;
+  background-image: url("../assets/images/north-shewa-hero.png") !important;
+  background-position: center 52% !important;
+  background-size: cover !important;
+  filter: none !important;
+}
+
+html[data-theme="light"] body.public-home .hero::before {
+  background: linear-gradient(90deg, rgba(244, 246, 242, 0.98) 0%,
+    rgba(244, 246, 242, 0.90) 32%, rgba(244, 246, 242, 0.26) 68%,
+    rgba(244, 246, 242, 0.05) 100%) !important;
+}
+
+html[data-theme="light"] body.public-home .hero-copy {
+  padding: 38px 42px !important;
+  border-left: 4px solid #B98720 !important;
+  background: rgba(255, 255, 255, 0.90) !important;
+  box-shadow: 0 14px 34px rgba(23, 52, 56, 0.12) !important;
+}
+
+html[data-theme="light"] body.public-home .hero :is(h1, .hero-supporting,
+  .hero-message-title) { color: #173438 !important; text-shadow: none !important; }
+
+html[data-theme="light"] body.public-home .hero :is(.hero-description,
+  .hero-note, .hero-message-support) { color: #526765 !important; text-shadow: none !important; }
+
+html[data-theme="light"] body.public-home .hero .button-outline {
+  background: #FFFFFF !important;
+  border-color: #176B60 !important;
+  color: #176B60 !important;
+}
+
+html[data-theme="light"] body.public-home :is(.contribution-section,
+  .about-section, .learning-section, .features-section) {
+  background: #F4F6F2 !important;
+  color: #173438 !important;
+}
+
+html[data-theme="light"] body.public-home :is(.contribution-card,
+  .pathway-card, .resource-stat-card, .feature-preview) {
+  background: #FFFFFF !important;
+  color: #173438 !important;
+  border-color: #DCE5DF !important;
+  box-shadow: 0 8px 24px rgba(23, 52, 56, 0.08) !important;
+}
+
+html[data-theme="light"] body.public-home :is(.contribution-card h3,
+  .contribution-card h4, .contribution-intro h2, .about-section h2,
+  .learning-section h2, .features-section h2, .closing-section h2) {
+  color: #173438 !important;
+}
+
+html[data-theme="light"] body.public-home :is(.contribution-role,
+  .contribution-description, .about-copy, .section-heading-note,
+  .resource-stat-copy p, .pathway-card p, .pathway-feature-list) {
+  color: #526765 !important;
+}
+
+html[data-theme="light"] body.public-home :is(.trust-strip, .closing-section) {
+  background: #E8F0EC !important;
+  color: #173438 !important;
+  border-color: #DCE5DF !important;
+}
+
+/* Final theme consistency lock: the navigation rail is the shared green
+   anchor in both themes, while dark content uses neutral charcoal surfaces. */
+html[data-theme="light"] body.app-page.app-page .app-layout .app-sidebar,
+html[data-theme="dark"] body.app-page.app-page .app-layout .app-sidebar {
+  background: #176B4A !important;
+  background-color: #176B4A !important;
+  color: #FFFFFF !important;
+  border-right-color: #2D8B60 !important;
+}
+
+html[data-theme="light"] body.app-page.app-page .app-layout .app-sidebar :is(.brand-name,
+  .brand-sub, .sidebar-group-label, .sidebar-link, .sidebar-footer,
+  .sidebar-action-btn) {
+  color: #F5FFF8 !important;
+}
+
+html[data-theme="light"] body.app-page.app-page .app-layout .app-sidebar .sidebar-link:hover,
+html[data-theme="light"] body.app-page.app-page .app-layout .app-sidebar .sidebar-link:focus-visible {
+  background: #23865A !important;
+  color: #FFFFFF !important;
+  border-color: #6DD59A !important;
+}
+
+html[data-theme="light"] body.app-page.app-page .app-layout .app-sidebar .sidebar-link.is-active {
+  background: #0F5137 !important;
+  color: #FFFFFF !important;
+  border-color: #7DE0A5 !important;
+}
+
+html[data-theme="dark"] {
+  --ds-page: #111214;
+  --ds-sidebar: #176B4A;
+  --ds-surface: #191B1F;
+  --ds-surface-2: #22252A;
+  --ds-hover: #292D33;
+  --ds-text: #F5F5F5;
+  --ds-text-2: #B5B8BE;
+  --ds-muted: #A7ABB2;
+  --ds-border: #30343A;
+  --ds-border-strong: #464B53;
+  --ds-brand: #55B88A;
+  --ds-brand-hover: #72C79E;
+  --ds-brand-soft: #20372D;
+  --ds-focus: rgba(85, 184, 138, 0.45);
+  --ds-shadow-card: 0 8px 24px rgba(0, 0, 0, 0.20);
+  --ds-shadow-hover: 0 12px 30px rgba(0, 0, 0, 0.28);
+}
+
+html[data-theme="dark"] body.app-page {
+  background: #111214 !important;
+  background-color: #111214 !important;
+  color: #F5F5F5 !important;
+}
+
+html[data-theme="dark"] body.app-page :is(.surface-card, .glass-card,
+  .page-header, .hero-banner, .feature-card, .stat-card, .module-card,
+  .badge-card, .list-row, .review-item, .callout, .notes-card,
+  .reading-question-card, .conversation-card-shell, .aptitude-feature-card,
+  .results-summary, .quiz-setup, .practice-setup, .quiz-workspace > main,
+  .quiz-workspace > aside, .vocab-library-panel, .vocab-practice-panel,
+  .vocabulary-exam, .vocabulary-exam-results, .vocab-card, .empty-state,
+  .dashboard-aside > section, .arena-modal, .credit-item, .lesson-article,
+  .passage-text, .notes-toc, .mobile-topbar) {
+  background: #191B1F !important;
+  background-color: #191B1F !important;
+  color: #F5F5F5 !important;
+  border-color: #30343A !important;
+}
+
+html[data-theme="dark"] body.app-page :is(h1, h2, h3, h4, h5, h6,
+  .quiz-prompt, .question-text, .option-main, .page-header h1,
+  .page-header h2, .vocab-word, .vocab-card h3) {
+  color: #F5F5F5 !important;
+  font-weight: 750 !important;
+}
+
+html[data-theme="dark"] body.app-page :is(p, li, dd, dt, label, small,
+  .list-row-sub, .topic-meta, .stat-label, .stat-sub, .muted,
+  .text-muted, .section-kicker, .vocab-card p, .vocab-related) {
+  color: #B5B8BE !important;
+  opacity: 1 !important;
+  font-weight: 550;
+}
+
+html[data-theme="dark"] body.app-page :is(input, select, textarea, option) {
+  background: #22252A !important;
+  color: #F5F5F5 !important;
+  border-color: #464B53 !important;
+}
+
+html[data-theme="dark"] body.app-page :is(input, select, textarea)::placeholder {
+  color: #A7ABB2 !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="dark"] body.app-page :is(.btn-primary, .button-primary,
+  a.btn-primary, a.button-primary) {
+  background: #55B88A !important;
+  border-color: #55B88A !important;
+  color: #111214 !important;
+}
+
+html[data-theme="dark"] body.app-page :is(.btn-secondary, .btn-ghost,
+  .btn-outline, .option-btn, .qnav-btn, .lesson-nav-btn, .filter-pill) {
+  background: #191B1F !important;
+  color: #F5F5F5 !important;
+  border-color: #464B53 !important;
+}
+
+html[data-theme="dark"] body.app-page :is(.btn-secondary, .btn-ghost,
+  .btn-outline, .option-btn, .qnav-btn, .lesson-nav-btn, .filter-pill):hover,
+html[data-theme="dark"] body.app-page :is(.option-btn, .qnav-btn).is-selected {
+  background: #292D33 !important;
+  border-color: #55B88A !important;
+  color: #F5F5F5 !important;
+}
+
+/* Both themes use the same image asset and focal point; only the supporting
+   overlay changes to suit the active text color. */
+html[data-theme="light"] body.public-home .hero,
+html[data-theme="dark"] body.public-home .hero {
+  background-image: url("../assets/images/north-shewa-hero.png") !important;
+  background-position: center 52% !important;
+  background-size: cover !important;
+  filter: none !important;
+}
+
+html[data-theme="dark"] body.public-home {
+  background: #111214 !important;
+  color: #F5F5F5 !important;
+}
+
+html[data-theme="dark"] body.public-home .site-header {
+  background: #191B1F !important;
+  border-bottom-color: #30343A !important;
+}
+
+html[data-theme="dark"] body.public-home .hero::before {
+  background: linear-gradient(90deg, rgba(17, 18, 20, 0.94) 0%,
+    rgba(17, 18, 20, 0.82) 34%, rgba(17, 18, 20, 0.20) 76%,
+    rgba(17, 18, 20, 0.06) 100%) !important;
+}
+
+html[data-theme="dark"] body.public-home :is(.contribution-section,
+  .about-section, .learning-section, .features-section) {
+  background: #111214 !important;
+  color: #F5F5F5 !important;
+}
+
+html[data-theme="dark"] body.public-home :is(.contribution-card,
+  .pathway-card, .resource-stat-card, .feature-preview, .trust-strip,
+  .closing-section) {
+  background: #191B1F !important;
+  color: #F5F5F5 !important;
+  border-color: #30343A !important;
+}
+
+html[data-theme="dark"] body.public-home :is(.contribution-role,
+  .contribution-description, .about-copy, .section-heading-note,
+  .resource-stat-copy p, .pathway-card p, .pathway-feature-list) {
+  color: #B5B8BE !important;
+}
