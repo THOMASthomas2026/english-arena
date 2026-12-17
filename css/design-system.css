@@ -3033,7 +3033,7 @@ body.public-home .footer-brand .brand-logo {
    every viewport height; the image remains behind the content and does not
    affect document flow. */
 html[data-theme] body.public-home .hero {
-  min-height: max(760px, calc(100dvh - 84px)) !important;
+  min-height: max(760px, 100dvh) !important;
 }
 
 html[data-theme] body.public-home .hero-photo {
