@@ -1329,7 +1329,7 @@ body.app-page :is(.app-sidebar, .sidebar-header, .sidebar-footer,
 body.app-page .app-sidebar {
   position: sticky;
   top: 0;
-  z-index: 20;
+  z-index: 40;
   width: var(--ds-sidebar-width) !important;
   min-height: 100vh;
   height: 100vh;
@@ -1630,7 +1630,7 @@ body.app-page .sidebar-nav::-webkit-scrollbar-thumb {
 
 /* Desktop rail geometry: fixed to the viewport, while the content column
    occupies the remaining width beside it. */
-@media (min-width: 761px) {
+@media (min-width: 1025px) {
   body.app-page .app-layout {
     display: block;
   }
@@ -1646,10 +1646,50 @@ body.app-page .sidebar-nav::-webkit-scrollbar-thumb {
   }
 }
 
-@media (min-width: 761px) and (max-width: 1024px) {
+@media (max-width: 1024px) {
+  body.app-page .app-layout {
+    display: block;
+  }
+
   body.app-page .app-layout > .arena-shell {
-    width: calc(100% - 224px);
-    margin-left: 224px;
+    width: 100%;
+    margin-left: 0;
+    padding-top: 84px;
+    animation: none !important;
+  }
+
+  body.app-page .mobile-topbar {
+    position: fixed !important;
+    top: 0;
+    right: 0;
+    left: 0;
+    width: 100%;
+    z-index: 30;
+    border-radius: 0 !important;
+  }
+
+  body.app-page .app-sidebar {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    right: auto;
+    bottom: auto;
+    width: min(280px, 85vw) !important;
+    max-width: 85vw;
+    min-height: 100dvh;
+    height: 100dvh;
+    transform: translateX(-100%);
+    transition: transform 220ms ease;
+  }
+
+  body.app-page .app-sidebar.is-open {
+    transform: translateX(0);
+  }
+
+  body.app-page .sidebar-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 35;
   }
 }
 
@@ -1658,6 +1698,16 @@ body.app-page .sidebar-nav::-webkit-scrollbar-thumb {
     width: 100%;
     margin-left: 0;
   }
+}
+
+@media (max-width: 640px) {
+  .mobile-topbar .brand-text {
+    max-width: min(52vw, calc(100vw - 150px));
+  }
+}
+
+body.app-page.drawer-open {
+  overflow: hidden;
 }
 
 /* -------------------------------------------------------------------------
@@ -2156,6 +2206,284 @@ html[data-theme="dark"] body.public-home :is(.contribution-role,
   color: #B5B8BE !important;
 }
 
+/* Public landing visual direction: a restrained technical-collab treatment
+   inspired by the supplied reference, while preserving English Arena's
+   photography, educational copy, and existing interaction model. */
+html[data-theme="dark"] body.public-home {
+  --landing-tech-ink: #080D0B;
+  --landing-tech-panel: #111814;
+  --landing-tech-panel-strong: #151D17;
+  --landing-tech-mint: #48E0AA;
+  --landing-tech-gold: #FFC928;
+  background: var(--landing-tech-ink) !important;
+}
+
+html[data-theme="dark"] body.public-home .site-header {
+  background: rgba(8, 13, 11, 0.92) !important;
+  border-bottom: 1px solid rgba(72, 224, 170, 0.22) !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.24) !important;
+  backdrop-filter: blur(14px);
+}
+
+html[data-theme="dark"] body.public-home .site-header .brand-mark {
+  background: var(--landing-tech-mint) !important;
+  color: #07100C !important;
+  border-radius: 10px !important;
+}
+
+html[data-theme="dark"] body.public-home .site-header .brand-name strong,
+html[data-theme="dark"] body.public-home .site-header .primary-navigation a:hover {
+  color: var(--landing-tech-mint) !important;
+}
+
+html[data-theme="dark"] body.public-home .hero-copy-band {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--landing-tech-ink) !important;
+  background-image:
+    linear-gradient(rgba(72, 224, 170, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(72, 224, 170, 0.055) 1px, transparent 1px),
+    radial-gradient(circle at 78% 18%, rgba(255, 201, 40, 0.13), transparent 22%),
+    radial-gradient(circle at 16% 70%, rgba(72, 224, 170, 0.10), transparent 28%) !important;
+  background-size: 44px 44px, 44px 44px, auto, auto !important;
+}
+
+html[data-theme="dark"] body.public-home .hero-copy-band::after {
+  content: "";
+  position: absolute;
+  inset: 12% 7% auto auto;
+  width: 160px;
+  height: 160px;
+  border: 1px solid rgba(255, 201, 40, 0.25);
+  border-radius: 50%;
+  box-shadow: 0 0 0 18px rgba(255, 201, 40, 0.025), 0 0 70px rgba(72, 224, 170, 0.08);
+  pointer-events: none;
+}
+
+html[data-theme="dark"] body.public-home .hero-copy {
+  position: relative;
+  z-index: 1;
+}
+
+html[data-theme="dark"] body.public-home .hero .eyebrow,
+html[data-theme="dark"] body.public-home .trust-strip-inner,
+html[data-theme="dark"] body.public-home .pathway-category,
+html[data-theme="dark"] body.public-home .preview-section-tag {
+  color: var(--landing-tech-mint) !important;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace !important;
+  letter-spacing: 0.18em !important;
+  text-transform: uppercase;
+}
+
+html[data-theme="dark"] body.public-home .hero h1 {
+  background: linear-gradient(100deg, #FFD95D 5%, #F4C33D 48%, #A6D987 92%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.07em !important;
+}
+
+html[data-theme="dark"] body.public-home :is(.button-primary, .header-login) {
+  background: var(--landing-tech-gold) !important;
+  border-color: var(--landing-tech-gold) !important;
+  color: #171506 !important;
+  border-radius: 999px !important;
+  box-shadow: 0 10px 26px rgba(255, 201, 40, 0.18) !important;
+}
+
+html[data-theme="dark"] body.public-home :is(.button-outline, .button-light) {
+  border-radius: 999px !important;
+  border-color: rgba(72, 224, 170, 0.48) !important;
+  color: #D8F7E9 !important;
+  background: rgba(8, 13, 11, 0.46) !important;
+}
+
+html[data-theme="dark"] body.public-home :is(.resource-stat-card, .pathway-card,
+  .feature-preview, .contribution-card) {
+  background: linear-gradient(145deg, rgba(21, 29, 23, 0.96), rgba(10, 16, 12, 0.96)) !important;
+  border-color: rgba(72, 224, 170, 0.18) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.22) !important;
+}
+
+html[data-theme="dark"] body.public-home :is(.resource-stat-card, .pathway-card,
+  .feature-preview, .contribution-card):hover {
+  border-color: rgba(255, 201, 40, 0.46) !important;
+  box-shadow: 0 16px 42px rgba(0, 0, 0, 0.32), 0 0 0 1px rgba(72, 224, 170, 0.08) !important;
+}
+
+html[data-theme="dark"] body.public-home .resource-stat-value {
+  color: var(--landing-tech-gold) !important;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace !important;
+}
+
+html[data-theme="dark"] body.public-home .pathway-card {
+  border-top: 2px solid rgba(72, 224, 170, 0.7) !important;
+}
+
+html[data-theme="dark"] body.public-home .pathway-card:nth-child(2) {
+  border-top-color: rgba(255, 201, 40, 0.78) !important;
+}
+
+/* Final theme corrections */
+html[data-theme="dark"] body.public-home .hero-copy-band {
+  background: transparent !important;
+  background-image: none !important;
+}
+
+@media (max-width: 760px) {
+  html[data-theme="light"] body.public-home .site-header .primary-navigation {
+    background: #FFFFFF !important;
+    border-bottom-color: #DCE5DF !important;
+    box-shadow: 0 12px 24px rgba(23, 52, 56, 0.12) !important;
+  }
+  html[data-theme="light"] body.public-home .site-header .primary-navigation a {
+    color: #173438 !important;
+  }
+  html[data-theme="light"] body.public-home .site-header .primary-navigation a:hover,
+  html[data-theme="light"] body.public-home .site-header .primary-navigation a:focus-visible {
+    color: #176B4A !important;
+    background: #F4F6F2 !important;
+  }
+}
+
+/* Final theme corrections: keep the original dark photographic hero and
+   maintain readable light-theme mobile navigation. */
+html[data-theme="dark"] body.public-home .hero-copy-band {
+  background: transparent !important;
+  background-image: none !important;
+}
+
+@media (max-width: 760px) {
+  html[data-theme="light"] body.public-home .site-header .primary-navigation {
+    background: #FFFFFF !important;
+    border-bottom-color: #DCE5DF !important;
+    box-shadow: 0 12px 24px rgba(23, 52, 56, 0.12) !important;
+  }
+
+  html[data-theme="light"] body.public-home .site-header .primary-navigation a {
+    color: #173438 !important;
+  }
+
+  html[data-theme="light"] body.public-home .site-header .primary-navigation a:hover,
+  html[data-theme="light"] body.public-home .site-header .primary-navigation a:focus-visible {
+    color: #176B4A !important;
+    background: #F4F6F2 !important;
+  }
+
+  html[data-theme="light"] body.public-home .mobile-menu-toggle,
+  html[data-theme="light"] body.public-home .theme-toggle {
+    color: #176B4A !important;
+    background: #FFFFFF !important;
+    border-color: #DCE5DF !important;
+  }
+}
+
+/* Final theme corrections: keep the original dark photographic hero and
+   maintain readable light-theme mobile navigation. */
+html[data-theme="dark"] body.public-home .hero-copy-band {
+  background: transparent !important;
+  background-image: none !important;
+}
+
+@media (max-width: 760px) {
+  html[data-theme="light"] body.public-home .site-header .primary-navigation {
+    background: #FFFFFF !important;
+    border-bottom-color: #DCE5DF !important;
+    box-shadow: 0 12px 24px rgba(23, 52, 56, 0.12) !important;
+  }
+
+  html[data-theme="light"] body.public-home .site-header .primary-navigation a {
+    color: #173438 !important;
+  }
+
+  html[data-theme="light"] body.public-home .site-header .primary-navigation a:hover,
+  html[data-theme="light"] body.public-home .site-header .primary-navigation a:focus-visible {
+    color: #176B4A !important;
+    background: #F4F6F2 !important;
+  }
+
+  html[data-theme="light"] body.public-home .mobile-menu-toggle,
+  html[data-theme="light"] body.public-home .theme-toggle {
+    color: #176B4A !important;
+    background: #FFFFFF !important;
+    border-color: #DCE5DF !important;
+  }
+}
+
+/* Restore the photographic dark hero after the technical accent layer. */
+html[data-theme="dark"] body.public-home .hero-copy-band {
+  background: transparent !important;
+  background-image: none !important;
+}
+
+/* Ensure the light landing-page mobile menu has readable contrast. */
+@media (max-width: 760px) {
+  html[data-theme="light"] body.public-home .site-header .primary-navigation {
+    background: #FFFFFF !important;
+    border-bottom-color: #DCE5DF !important;
+    box-shadow: 0 12px 24px rgba(23, 52, 56, 0.12) !important;
+  }
+
+  html[data-theme="light"] body.public-home .site-header .primary-navigation a {
+    color: #173438 !important;
+  }
+
+  html[data-theme="light"] body.public-home .site-header .primary-navigation a:hover,
+  html[data-theme="light"] body.public-home .site-header .primary-navigation a:focus-visible {
+    color: #176B4A !important;
+    background: #F4F6F2 !important;
+  }
+
+  html[data-theme="light"] body.public-home .mobile-menu-toggle,
+  html[data-theme="light"] body.public-home .theme-toggle {
+    color: #176B4A !important;
+    background: #FFFFFF !important;
+    border-color: #DCE5DF !important;
+  }
+}
+
+/* Restore the full photographic dark hero; the technical accents stay on
+   controls and cards instead of replacing the existing image treatment. */
+html[data-theme="dark"] body.public-home .hero-copy-band {
+  background: transparent !important;
+  background-image: none !important;
+}
+
+/* The legacy mobile menu uses dark defaults. Give it an explicit light
+   surface and readable link contrast when the landing theme is light. */
+@media (max-width: 760px) {
+  html[data-theme="light"] body.public-home .site-header .primary-navigation {
+    background: #FFFFFF !important;
+    border-bottom-color: #DCE5DF !important;
+    box-shadow: 0 12px 24px rgba(23, 52, 56, 0.12) !important;
+  }
+
+  html[data-theme="light"] body.public-home .site-header .primary-navigation a {
+    color: #173438 !important;
+  }
+
+  html[data-theme="light"] body.public-home .site-header .primary-navigation a:hover,
+  html[data-theme="light"] body.public-home .site-header .primary-navigation a:focus-visible {
+    color: #176B4A !important;
+    background: #F4F6F2 !important;
+  }
+
+  html[data-theme="light"] body.public-home .mobile-menu-toggle,
+  html[data-theme="light"] body.public-home .theme-toggle {
+    color: #176B4A !important;
+    background: #FFFFFF !important;
+    border-color: #DCE5DF !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-theme="dark"] body.public-home .site-header {
+    backdrop-filter: none;
+  }
+}
+
 /* Keep contributor credits legible above the legacy credit-item audit rules. */
 html[data-theme="light"] body.app-page .credit-item .credit-value,
 html[data-theme="light"] body.app-page .credit-item .credit-contact-link {
@@ -2433,4 +2761,55 @@ html[data-theme="dark"] body.public-home .hero-photo {
     background: linear-gradient(180deg, rgba(17, 18, 20, 0.48) 0%,
       rgba(17, 18, 20, 0.18) 44%, rgba(17, 18, 20, 0.58) 100%) !important;
   }
+}
+
+/* Final landing treatment: keep the reference-inspired technical accents
+   above legacy hero/card overrides without changing the study workspace. */
+html[data-theme="dark"] body.public-home .hero-copy-band {
+  background: transparent !important;
+  background-image: none !important;
+}
+
+html[data-theme="dark"] body.public-home .hero h1 {
+  background: linear-gradient(100deg, #FFD95D 5%, #F4C33D 48%, #A6D987 92%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  font-weight: 800 !important;
+}
+
+html[data-theme="dark"] body.public-home :is(.button-primary, .header-login) {
+  background: #FFC928 !important;
+  border-color: #FFC928 !important;
+  color: #171506 !important;
+  border-radius: 999px !important;
+  box-shadow: 0 10px 26px rgba(255, 201, 40, 0.18) !important;
+}
+
+html[data-theme="dark"] body.public-home :is(.button-outline, .button-light) {
+  border-radius: 999px !important;
+  border-color: rgba(72, 224, 170, 0.48) !important;
+  color: #D8F7E9 !important;
+  background: rgba(8, 13, 11, 0.46) !important;
+}
+
+html[data-theme="dark"] body.public-home :is(.resource-stat-card, .pathway-card,
+  .feature-preview, .contribution-card) {
+  background: linear-gradient(145deg, rgba(21, 29, 23, 0.96), rgba(10, 16, 12, 0.96)) !important;
+  border-color: rgba(72, 224, 170, 0.18) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.22) !important;
+}
+
+html[data-theme="dark"] body.public-home .resource-stat-value {
+  color: #FFC928 !important;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace !important;
+}
+
+html[data-theme="dark"] body.public-home .pathway-card {
+  border-top: 2px solid rgba(72, 224, 170, 0.7) !important;
+}
+
+html[data-theme="dark"] body.public-home .pathway-card:nth-child(2) {
+  border-top-color: rgba(255, 201, 40, 0.78) !important;
 }
