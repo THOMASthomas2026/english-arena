@@ -1941,6 +1941,38 @@ html[data-theme="light"] body.app-page.app-page .app-layout .app-sidebar .sideba
   border-color: #7DE0A5 !important;
 }
 
+html[data-theme="light"] body.app-page.app-page .app-layout .app-sidebar
+  .sidebar-action-btn {
+  background: #0F5137 !important;
+  color: #FFFFFF !important;
+  border-color: #7DE0A5 !important;
+}
+
+html[data-theme="light"] body.app-page.app-page .app-layout .app-sidebar
+  .sidebar-action-btn:hover,
+html[data-theme="light"] body.app-page.app-page .app-layout .app-sidebar
+  .sidebar-action-btn:focus-visible {
+  background: #23865A !important;
+  color: #FFFFFF !important;
+  border-color: #B7F0C9 !important;
+}
+
+html[data-theme="light"] body.app-page.app-page .app-layout .app-sidebar
+  :is(#sidebar-sound-btn, .telegram-link-btn, #logout-btn) {
+  background: #0F5137 !important;
+  color: #FFFFFF !important;
+  border-color: #7DE0A5 !important;
+}
+
+html[data-theme="light"] body.app-page.app-page .app-layout .app-sidebar
+  :is(#sidebar-sound-btn, .telegram-link-btn, #logout-btn):hover,
+html[data-theme="light"] body.app-page.app-page .app-layout .app-sidebar
+  :is(#sidebar-sound-btn, .telegram-link-btn, #logout-btn):focus-visible {
+  background: #23865A !important;
+  color: #FFFFFF !important;
+  border-color: #B7F0C9 !important;
+}
+
 html[data-theme="dark"] {
   --ds-page: #111214;
   --ds-sidebar: #176B4A;
