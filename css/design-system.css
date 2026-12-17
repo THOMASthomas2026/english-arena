@@ -1831,7 +1831,7 @@ html[data-theme="light"] body.public-home .site-header :is(.brand,
 
 html[data-theme="light"] body.public-home .hero {
   background-color: #E8F0EC !important;
-  background-image: url("../assets/images/north-shewa-hero.png") !important;
+  background-image: url("../assets/images/north-shewa-farmer.png") !important;
   background-position: center 52% !important;
   background-size: cover !important;
   filter: none !important;
@@ -1844,10 +1844,10 @@ html[data-theme="light"] body.public-home .hero::before {
 }
 
 html[data-theme="light"] body.public-home .hero-copy {
-  padding: 38px 42px !important;
+  padding: 38px 0 38px 24px !important;
   border-left: 4px solid #B98720 !important;
-  background: rgba(255, 255, 255, 0.90) !important;
-  box-shadow: 0 14px 34px rgba(23, 52, 56, 0.12) !important;
+  background: transparent !important;
+  box-shadow: none !important;
 }
 
 html[data-theme="light"] body.public-home .hero :is(h1, .hero-supporting,
@@ -1892,6 +1892,24 @@ html[data-theme="light"] body.public-home :is(.trust-strip, .closing-section) {
   background: #E8F0EC !important;
   color: #173438 !important;
   border-color: #DCE5DF !important;
+}
+
+html[data-theme="light"] body.public-home .contribution-button {
+  color: #FFFFFF !important;
+  background: #176B60 !important;
+  border-color: #176B60 !important;
+  box-shadow: 0 4px 12px rgba(23, 107, 96, 0.18) !important;
+}
+
+html[data-theme="light"] body.public-home .contribution-button:hover,
+html[data-theme="light"] body.public-home .contribution-button:focus-visible {
+  color: #FFFFFF !important;
+  background: #0F514A !important;
+  border-color: #0F514A !important;
+}
+
+html[data-theme="light"] body.public-home .contribution-button span {
+  color: #F8EDCF !important;
 }
 
 /* Final theme consistency lock: the navigation rail is the shared green
@@ -2015,7 +2033,7 @@ html[data-theme="dark"] body.app-page :is(.option-btn, .qnav-btn).is-selected {
    overlay changes to suit the active text color. */
 html[data-theme="light"] body.public-home .hero,
 html[data-theme="dark"] body.public-home .hero {
-  background-image: url("../assets/images/north-shewa-hero.png") !important;
+  background-image: url("../assets/images/north-shewa-farmer.png") !important;
   background-position: center 52% !important;
   background-size: cover !important;
   filter: none !important;
