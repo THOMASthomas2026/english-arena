@@ -120,7 +120,7 @@ window.EnglishArena.nav = (() => {
     headerMount.className = "surface-card mobile-topbar";
     headerMount.innerHTML = `
       <div class="mobile-topbar-left">
-        <button id="sidebar-open-btn" type="button" class="icon-btn" aria-label="Open navigation menu">
+        <button id="sidebar-open-btn" type="button" class="icon-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="app-sidebar">
           ${ICONS.menu}
         </button>
         <a class="brand" href="dashboard.html">
@@ -149,6 +149,8 @@ window.EnglishArena.nav = (() => {
     sidebar.id = "app-sidebar";
     sidebar.className = "app-sidebar";
     sidebar.setAttribute("aria-label", "Main Navigation");
+    sidebar.setAttribute("aria-hidden", String(window.matchMedia("(max-width: 1024px)").matches));
+    backdrop.setAttribute("aria-hidden", "true");
 
     const groupsHtml = NAV_GROUPS.map((group) => {
       const linksHtml = group.items
@@ -232,13 +234,29 @@ window.EnglishArena.nav = (() => {
     function setDrawerOpen(open) {
       sidebar.classList.toggle("is-open", open);
       backdrop.classList.toggle("is-open", open);
+      const openButton = document.getElementById("sidebar-open-btn");
+      if (openButton) openButton.setAttribute("aria-expanded", String(open));
+      backdrop.setAttribute("aria-hidden", String(!open));
+      sidebar.setAttribute("aria-hidden", String(!open && window.matchMedia("(max-width: 1024px)").matches));
+      document.body.classList.toggle("drawer-open", open && window.matchMedia("(max-width: 1024px)").matches);
     }
 
     document.getElementById("sidebar-open-btn").addEventListener("click", () => setDrawerOpen(true));
     document.getElementById("sidebar-close-btn").addEventListener("click", () => setDrawerOpen(false));
     backdrop.addEventListener("click", () => setDrawerOpen(false));
+    sidebar.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => setDrawerOpen(false));
+    });
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") setDrawerOpen(false);
+    });
+    window.addEventListener("resize", () => {
+      if (!window.matchMedia("(max-width: 1024px)").matches) {
+        setDrawerOpen(false);
+        sidebar.removeAttribute("aria-hidden");
+      } else if (!sidebar.classList.contains("is-open")) {
+        sidebar.setAttribute("aria-hidden", "true");
+      }
     });
 
     function updateSoundButtons(isOn) {
