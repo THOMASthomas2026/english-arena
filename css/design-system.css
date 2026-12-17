@@ -2813,3 +2813,150 @@ html[data-theme="dark"] body.public-home .pathway-card {
 html[data-theme="dark"] body.public-home .pathway-card:nth-child(2) {
   border-top-color: rgba(255, 201, 40, 0.78) !important;
 }
+
+/* Extend the technical landing language to the footer and sign-in surface. */
+html[data-theme="dark"] body.public-home .site-footer {
+  position: relative;
+  overflow: hidden;
+  background: #080D0B !important;
+  border-top: 1px solid rgba(72, 224, 170, 0.22) !important;
+}
+
+html[data-theme="dark"] body.public-home .site-footer::before {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image:
+    linear-gradient(rgba(72, 224, 170, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(72, 224, 170, 0.045) 1px, transparent 1px);
+  background-size: 38px 38px;
+  content: "";
+  pointer-events: none;
+}
+
+html[data-theme="dark"] body.public-home .site-footer > * {
+  position: relative;
+  z-index: 1;
+}
+
+body.public-home .site-footer .footer-column h2 {
+  color: #FFC928 !important;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace !important;
+  font-size: 0.7rem !important;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+body.public-home .site-footer .footer-column a,
+body.public-home .site-footer .footer-bottom,
+body.public-home .site-footer .footer-brand-block > p {
+  transition: color 150ms ease, background-color 150ms ease, border-color 150ms ease;
+}
+
+body.public-home .site-footer .footer-column a:hover,
+body.public-home .site-footer .footer-column a:focus-visible,
+body.public-home .site-footer .back-to-top:hover,
+body.public-home .site-footer .back-to-top:focus-visible {
+  color: #48E0AA !important;
+}
+
+body.public-home .site-footer .footer-bottom {
+  border-top-color: rgba(72, 224, 170, 0.2) !important;
+}
+
+html[data-theme="light"] body.public-home .site-footer {
+  background: #F4F6F2 !important;
+  border-top-color: #DCE5DF !important;
+}
+
+html[data-theme="light"] body.public-home .site-footer .footer-column h2 {
+  color: #176B4A !important;
+}
+
+html[data-theme="light"] body.public-home .site-footer .footer-column a:hover,
+html[data-theme="light"] body.public-home .site-footer .footer-column a:focus-visible,
+html[data-theme="light"] body.public-home .site-footer .back-to-top:hover,
+html[data-theme="light"] body.public-home .site-footer .back-to-top:focus-visible {
+  color: #176B4A !important;
+}
+
+html[data-theme="light"] body.public-home .site-footer .footer-bottom {
+  border-top-color: #DCE5DF !important;
+}
+
+body.public-home .login-dialog {
+  overflow: hidden;
+  border: 1px solid rgba(72, 224, 170, 0.38) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 28px 90px rgba(0, 0, 0, 0.34) !important;
+}
+
+html[data-theme="dark"] body.public-home .login-dialog {
+  background: linear-gradient(145deg, #151D17, #0A100C) !important;
+}
+
+body.public-home .login-dialog-card {
+  background-image:
+    linear-gradient(rgba(72, 224, 170, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(72, 224, 170, 0.045) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+body.public-home .login-dialog-mark {
+  border: 1px solid rgba(255, 201, 40, 0.64) !important;
+  background: #FFC928 !important;
+  color: #171506 !important;
+  box-shadow: 0 10px 24px rgba(255, 201, 40, 0.18);
+}
+
+body.public-home .login-dialog-card .eyebrow,
+body.public-home .login-dialog-footnote {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace !important;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+body.public-home .login-dialog-card h2 {
+  letter-spacing: -0.035em !important;
+}
+
+body.public-home .login-dialog-close {
+  border-color: rgba(72, 224, 170, 0.3) !important;
+}
+
+body.public-home .login-dialog-close:hover,
+body.public-home .login-dialog-close:focus-visible {
+  border-color: #48E0AA !important;
+  color: #176B4A !important;
+}
+
+body.public-home .login-form .input-group input {
+  min-height: 46px;
+  border-radius: 10px !important;
+}
+
+body.public-home .login-btn {
+  border-radius: 999px !important;
+  background: #FFC928 !important;
+  border-color: #FFC928 !important;
+  color: #171506 !important;
+  box-shadow: 0 10px 24px rgba(255, 201, 40, 0.16);
+}
+
+body.public-home .login-btn:hover,
+body.public-home .login-btn:focus-visible {
+  background: #FFD95D !important;
+  border-color: #FFD95D !important;
+}
+
+html[data-theme="light"] body.public-home .login-dialog {
+  border-color: #B9D8C7 !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 24px 70px rgba(23, 52, 56, 0.2) !important;
+}
+
+html[data-theme="light"] body.public-home .login-dialog-card {
+  background-image:
+    linear-gradient(rgba(23, 107, 74, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23, 107, 74, 0.035) 1px, transparent 1px);
+}
