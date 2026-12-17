@@ -87,7 +87,7 @@ body.app-page a { color: var(--ds-brand); }
   background: var(--ds-page);
 }
 
-.app-sidebar {
+body.app-page .app-sidebar {
   flex: 0 0 240px;
   width: 240px;
   min-height: 100vh;
@@ -147,6 +147,10 @@ body.app-page a { color: var(--ds-brand); }
   background: var(--ds-hover) !important;
   border-color: var(--ds-border-strong) !important;
   color: var(--ds-text) !important;
+}
+
+html[data-theme] body.app-page .app-sidebar {
+  background: var(--bg-sidebar) !important;
 }
 
 .sidebar-link.is-active {
@@ -1266,4 +1270,310 @@ html[data-theme="dark"] body.app-page.vocabulary-page .section-header h2,
 html[data-theme="dark"] body.app-page.vocabulary-page .page-header h1 {
   color: #FFFFFF !important;
   font-weight: 700 !important;
+}
+
+/* ========================================================================== */
+/* Academic Emerald system contract                                          */
+/* This final shared layer normalizes legacy page styles without changing     */
+/* markup, data, routes, or application behavior.                            */
+/* ========================================================================== */
+:root {
+  --ds-page-padding: clamp(16px, 3vw, 36px);
+  --ds-content-gap: clamp(20px, 2.4vw, 32px);
+  --ds-sidebar-width: 248px;
+  --ds-sidebar: #151E18;
+  --ds-card-radius: 10px;
+  --ds-control-radius: 7px;
+  --ds-modal-radius: 14px;
+  --ds-card-border: var(--ds-border);
+}
+
+[data-theme="light"] {
+  --ds-sidebar: #FFFFFF;
+}
+
+html,
+body {
+  min-width: 0;
+  overflow-x: hidden;
+}
+
+body.app-page {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+html[data-theme] body.app-page {
+  background: var(--ds-page) !important;
+  background-color: var(--ds-page) !important;
+  background-image: none !important;
+}
+
+/* Remove the old glass treatment. Surfaces are intentionally crisp and
+   opaque so text remains readable in both themes. */
+body.app-page :is(.app-sidebar, .sidebar-header, .sidebar-footer,
+  .mobile-topbar, .surface-card, .glass-card, .arena-modal) {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+.app-layout {
+  display: grid;
+  grid-template-columns: var(--ds-sidebar-width) minmax(0, 1fr);
+  align-items: start;
+  min-height: 100vh;
+  gap: 0;
+}
+
+body.app-page .app-sidebar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  width: var(--ds-sidebar-width) !important;
+  min-height: 100vh;
+  height: 100vh;
+  padding: 20px 14px 16px;
+  gap: 14px;
+  overflow: hidden;
+  border-right: 1px solid var(--ds-border) !important;
+  background: var(--bg-sidebar) !important;
+  color: var(--ds-text) !important;
+}
+
+.sidebar-nav {
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--ds-border-strong) transparent;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.app-layout > .arena-shell {
+  width: auto;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+  padding: 30px var(--ds-page-padding) 64px;
+}
+
+.desktop-top-actions {
+  right: var(--ds-page-padding);
+}
+
+body.app-page :is(.surface-card, .glass-card, .page-header, .hero-banner,
+  .feature-card, .stat-card, .module-card, .badge-card, .list-row,
+  .review-item, .callout, .notes-card, .reading-question-card,
+  .conversation-card-shell, .aptitude-feature-card, .results-summary,
+  .quiz-setup, .practice-setup, .quiz-workspace > main,
+  .quiz-workspace > aside, .vocab-library-panel, .vocab-practice-panel,
+  .vocabulary-exam, .vocabulary-exam-results, .vocab-card, .empty-state,
+  .dashboard-aside > section, .arena-modal) {
+  border-radius: var(--ds-card-radius) !important;
+  border: 1px solid var(--ds-card-border) !important;
+  background: var(--ds-surface) !important;
+  color: var(--ds-text) !important;
+  box-shadow: var(--ds-shadow-card) !important;
+}
+
+body.app-page :is(.feature-card, .stat-card, .module-card, .badge-card,
+  .list-row, .review-item, .notes-card, .vocab-card,
+  .reading-question-card, .conversation-card-shell,
+  .aptitude-feature-card) {
+  margin: 0;
+  padding: 20px;
+}
+
+body.app-page :is(.feature-card, .module-card, .badge-card, .list-row,
+  .review-item, .vocab-card, .notes-card, .conversation-card-shell,
+  .aptitude-feature-card):hover {
+  background: var(--ds-hover) !important;
+  border-color: var(--ds-border-strong) !important;
+  box-shadow: var(--ds-shadow-hover) !important;
+}
+
+body.app-page :is(button, .btn, a.btn, input, select, textarea) {
+  border-radius: var(--ds-control-radius);
+}
+
+body.app-page :is(button, .btn, a.btn) {
+  font-weight: 700;
+}
+
+body.app-page :is(input, select, textarea) {
+  font-weight: 600;
+}
+
+body.app-page :is(button, a, input, select, textarea):focus-visible {
+  box-shadow: var(--focus-ring);
+}
+
+body.app-page :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--ds-text) !important;
+  font-weight: 800;
+}
+
+body.app-page :is(p, li, dd, dt, label, .stat-sub, .topic-meta,
+  .feature-card p, .notes-card p, .notes-card li) {
+  color: var(--ds-text-2) !important;
+  font-weight: 500;
+}
+
+body.app-page :is(.page-header, .section-header) {
+  background: var(--ds-surface) !important;
+}
+
+body.app-page .page-header {
+  padding: clamp(22px, 3vw, 32px);
+  margin-bottom: var(--ds-content-gap);
+}
+
+body.app-page .stats-grid,
+body.app-page .modules-grid,
+body.app-page .dashboard-split,
+body.app-page .results-stats-grid {
+  gap: var(--ds-content-gap);
+}
+
+body.app-page .stats-grid .stat-card {
+  min-width: 0;
+  border-right: 1px solid var(--ds-card-border) !important;
+}
+
+body.app-page .stats-grid {
+  border: 0;
+}
+
+body.app-page .stats-grid .stat-card:last-child {
+  border-right: 1px solid var(--ds-card-border) !important;
+}
+
+@media (max-width: 1024px) {
+  .app-layout { grid-template-columns: 224px minmax(0, 1fr); }
+  .app-sidebar { width: 224px !important; }
+}
+
+@media (max-width: 760px) {
+  .app-layout { display: block; }
+  .app-sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: min(300px, 86vw) !important;
+    min-height: 100dvh;
+    height: 100dvh;
+    transform: translateX(-105%);
+    transition: transform var(--ds-transition);
+  }
+  .app-sidebar.is-open { transform: translateX(0); }
+  .app-layout > .arena-shell { padding: 20px 16px 52px; }
+  body.app-page .stats-grid,
+  body.app-page .modules-grid,
+  body.app-page .dashboard-split { gap: 16px; }
+  body.app-page .stats-grid .stat-card,
+  body.app-page .stats-grid .stat-card:last-child { border-right: 1px solid var(--ds-card-border) !important; }
+}
+
+@media (max-width: 390px) {
+  .app-layout > .arena-shell { padding-inline: 14px; }
+  body.app-page :is(.feature-card, .stat-card, .module-card, .vocab-card) { padding: 16px; }
+}
+
+/* Public landing surface: share the same crisp Academic Emerald primitives
+   while leaving its editorial hero composition and photography intact. */
+body.public-home {
+  min-width: 0;
+  overflow-x: hidden;
+  font-family: var(--font-sans);
+  color: var(--ds-text);
+}
+
+body.public-home :is(.feature-preview, .contribution-card, .pathway-card,
+  .resource-stat, .trust-strip, .closing-section, .login-dialog-card,
+  .contribution-dialog-panel) {
+  border-radius: var(--ds-card-radius);
+  border: 1px solid var(--ds-border);
+  box-shadow: var(--ds-shadow-card);
+}
+
+body.public-home :is(.feature-preview, .contribution-card, .pathway-card,
+  .resource-stat, .login-dialog-card, .contribution-dialog-panel) {
+  background: var(--ds-surface);
+  color: var(--ds-text);
+}
+
+body.public-home :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--ds-text);
+  font-weight: 800;
+}
+
+body.public-home :is(p, li) {
+  color: var(--ds-text-2);
+  font-weight: 500;
+}
+
+body.public-home :is(button, .button, a.button) {
+  border-radius: var(--ds-control-radius);
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.public-home *, body.public-home *::before, body.public-home *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Final theme-specific rail contract. */
+html[data-theme] body.app-page .app-sidebar {
+  background: var(--ds-sidebar) !important;
+  background-color: var(--ds-sidebar) !important;
+  color: var(--ds-text) !important;
+  border-right-color: var(--ds-border) !important;
+}
+
+html[data-theme] body.app-page .app-sidebar .sidebar-link {
+  color: var(--ds-text-2) !important;
+}
+
+html[data-theme] body.app-page .app-sidebar .sidebar-link:hover,
+html[data-theme] body.app-page .app-sidebar .sidebar-link:focus-visible {
+  color: var(--ds-text) !important;
+  background: var(--ds-hover) !important;
+}
+
+html[data-theme] body.app-page .app-sidebar .sidebar-link.is-active {
+  color: var(--ds-brand) !important;
+  background: var(--ds-brand-soft) !important;
+  border-left-color: var(--ds-brand) !important;
+}
+
+/* User-facing navigation rail: emerald in both themes, with white readable
+   labels and a lighter selected state. Content surfaces remain theme-aware. */
+html[data-theme] body.app-page .app-sidebar {
+  background: #176B4A !important;
+  background-color: #176B4A !important;
+  color: #FFFFFF !important;
+  border-right-color: #2D8B60 !important;
+}
+
+html[data-theme] body.app-page .app-sidebar :is(.brand-name, .brand-sub,
+  .sidebar-group-label, .sidebar-link, .sidebar-action-btn) {
+  color: #FFFFFF !important;
+}
+
+html[data-theme] body.app-page .app-sidebar .sidebar-link:hover,
+html[data-theme] body.app-page .app-sidebar .sidebar-link:focus-visible {
+  background: #23865A !important;
+  color: #FFFFFF !important;
+}
+
+html[data-theme] body.app-page .app-sidebar .sidebar-link.is-active {
+  background: #0F5D3D !important;
+  border-left-color: #A7F3C6 !important;
+  color: #FFFFFF !important;
 }

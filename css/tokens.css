@@ -1,8 +1,11 @@
 /* English Arena — Academic Emerald design tokens (dark-first). */
 :root {
+  /* Academic Emerald spacing, radius, and type contract. */
+  --space-0: 0;
   --radius-sm: 8px;
   --radius-md: 10px;
   --radius-lg: 12px;
+  --radius-xl: 14px;
   --radius-pill: 999px;
 
   --space-1: 4px;
@@ -15,6 +18,7 @@
   --space-10: 40px;
   --space-12: 48px;
   --space-16: 64px;
+  --space-20: 80px;
 
   --font-sans: Inter, "Segoe UI", "Noto Sans Ethiopic", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   --text-xs: 0.78rem;
@@ -31,6 +35,8 @@
 
   --ease-fast: 150ms cubic-bezier(0.2, 0.8, 0.2, 1);
   --ease-base: 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  --focus-ring: 0 0 0 3px color-mix(in srgb, #55C58B 34%, transparent);
 }
 
 [data-theme="light"] {
