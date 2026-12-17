@@ -1973,6 +1973,55 @@ html[data-theme="light"] body.app-page.app-page .app-layout .app-sidebar
   border-color: #B7F0C9 !important;
 }
 
+/* Credits are intentionally prominent: names and contact details should be
+   easy to scan in the About English Arena sections. */
+html[data-theme="light"] body.app-page :is(.credit-label, .credit-value,
+  .credit-role-note, .credit-contact-link, .credit-portfolio-btn) {
+  font-weight: 750 !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="light"] body.app-page .credit-value {
+  color: #176B60 !important;
+}
+
+html[data-theme="light"] body.app-page .credit-contact-link {
+  color: #B06F00 !important;
+  text-decoration-color: #B06F00 !important;
+}
+
+html[data-theme="light"] body.app-page .credit-contact-link:hover,
+html[data-theme="light"] body.app-page .credit-contact-link:focus-visible {
+  color: #7D4D00 !important;
+}
+
+html[data-theme="light"] body.app-page .credit-portfolio-btn {
+  background: #176B60 !important;
+  border-color: #176B60 !important;
+  color: #FFFFFF !important;
+}
+
+html[data-theme="dark"] body.app-page :is(.credit-label, .credit-value,
+  .credit-role-note, .credit-contact-link, .credit-portfolio-btn) {
+  font-weight: 750 !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="dark"] body.app-page .credit-value {
+  color: #55B88A !important;
+}
+
+html[data-theme="dark"] body.app-page .credit-contact-link {
+  color: #F0D58F !important;
+  text-decoration-color: #F0D58F !important;
+}
+
+html[data-theme="dark"] body.app-page .credit-portfolio-btn {
+  background: #55B88A !important;
+  border-color: #55B88A !important;
+  color: #111214 !important;
+}
+
 html[data-theme="dark"] {
   --ds-page: #111214;
   --ds-sidebar: #176B4A;
@@ -2105,4 +2154,49 @@ html[data-theme="dark"] body.public-home :is(.contribution-role,
   .contribution-description, .about-copy, .section-heading-note,
   .resource-stat-copy p, .pathway-card p, .pathway-feature-list) {
   color: #B5B8BE !important;
+}
+
+/* Keep contributor credits legible above the legacy credit-item audit rules. */
+html[data-theme="light"] body.app-page .credit-item .credit-value,
+html[data-theme="light"] body.app-page .credit-item .credit-contact-link {
+  font-weight: 750 !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="light"] body.app-page .credit-item .credit-value {
+  color: #176B60 !important;
+}
+
+html[data-theme="light"] body.app-page .credit-item .credit-contact-link {
+  color: #B06F00 !important;
+  text-decoration-color: #B06F00 !important;
+}
+
+html[data-theme="light"] body.app-page .credit-item .credit-portfolio-btn {
+  background: #176B60 !important;
+  border-color: #176B60 !important;
+  color: #FFFFFF !important;
+  font-weight: 750 !important;
+}
+
+html[data-theme="dark"] body.app-page .credit-item .credit-value,
+html[data-theme="dark"] body.app-page .credit-item .credit-contact-link,
+html[data-theme="dark"] body.app-page .credit-item .credit-portfolio-btn {
+  font-weight: 750 !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="dark"] body.app-page .credit-item .credit-value {
+  color: #55B88A !important;
+}
+
+html[data-theme="dark"] body.app-page .credit-item .credit-contact-link {
+  color: #F0D58F !important;
+  text-decoration-color: #F0D58F !important;
+}
+
+html[data-theme="dark"] body.app-page .credit-item .credit-portfolio-btn {
+  background: #55B88A !important;
+  border-color: #55B88A !important;
+  color: #111214 !important;
 }
