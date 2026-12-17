@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const weakTopicsBox = document.getElementById("weak-topics-box");
   const recentResultsBox = document.getElementById("recent-results-box");
 
-  welcomeHeading.textContent = `Welcome back, ${user.username}!`;
+  welcomeHeading.textContent = `Good morning, ${user.username}.`;
   const dashTgBtn = document.getElementById("dashboard-telegram-btn");
   if (dashTgBtn) {
     dashTgBtn.innerHTML = `${nav.ICONS.telegram}<span>Contact Me on Telegram</span>`;
@@ -125,6 +125,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     // 11. Weak Topics
     if (analytics.weakTopics.length === 0) {
+      weakTopicsBox.closest("section")?.classList.add("is-empty-optional");
       weakTopicsBox.innerHTML = `
         <div class="empty-state">
           ${
@@ -135,6 +136,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         </div>
       `;
     } else {
+      weakTopicsBox.closest("section")?.classList.remove("is-empty-optional");
       const listHtml = analytics.weakTopics
         .slice(0, 4)
         .map(
