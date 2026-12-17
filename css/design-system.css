@@ -2960,3 +2960,32 @@ html[data-theme="light"] body.public-home .login-dialog-card {
     linear-gradient(rgba(23, 107, 74, 0.035) 1px, transparent 1px),
     linear-gradient(90deg, rgba(23, 107, 74, 0.035) 1px, transparent 1px);
 }
+
+/* Readability pass: strengthen text weight without changing the existing
+   type scale, spacing, or content hierarchy. */
+body.app-page,
+body.public-home {
+  font-weight: 500;
+}
+
+body.app-page :is(p, li, label, td, th, small, figcaption, dt, dd),
+body.public-home :is(p, li, label, td, th, small, figcaption, dt, dd) {
+  font-weight: 500 !important;
+}
+
+body.app-page :is(a, button, input, select, textarea, summary),
+body.public-home :is(a, button, input, select, textarea, summary) {
+  font-weight: 550 !important;
+}
+
+body.app-page :is(.sidebar-link, .sidebar-group-label, .mobile-topbar,
+  .page-eyebrow, .section-eyebrow, .meta, .topic-meta, .breadcrumb),
+body.public-home :is(.primary-navigation a, .eyebrow, .footer-column h2,
+  .footer-bottom, .login-dialog-footnote) {
+  font-weight: 650 !important;
+}
+
+body.app-page :is(h1, h2, h3, h4, h5, h6, strong, b),
+body.public-home :is(h1, h2, h3, h4, h5, h6, strong, b) {
+  font-weight: 750 !important;
+}
