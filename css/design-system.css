@@ -1174,3 +1174,61 @@ body.app-page :is(.quiz-workspace > main, .quiz-workspace > aside,
   .vocabulary-exam, .vocabulary-exam-results) {
   box-shadow: 0 14px 32px rgba(0, 0, 0, 0.25) !important;
 }
+
+/* Final readable type scale across every page. Small utility text stays
+   secondary, but all student-facing copy is large enough for comfortable
+   study on laptop and mobile screens. */
+body.app-page {
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+body.app-page :is(h1, h2, h3, h4, h5, h6) {
+  line-height: 1.2;
+}
+
+body.app-page .page-header h1 {
+  font-size: clamp(2.15rem, 4.2vw, 3.15rem) !important;
+}
+
+body.app-page :is(.section-header h2, .section-header h3,
+  .dashboard-main > .section-header h2) {
+  font-size: clamp(1.35rem, 2.2vw, 1.8rem) !important;
+}
+
+body.app-page :is(p, li, dd, dt, .feature-card p, .notes-card p,
+  .notes-card li, .callout p, .list-row-sub, .topic-meta,
+  .stat-label, .stat-sub, .review-item p) {
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+body.app-page :is(.feature-card h3, .module-card h3, .vocab-card h3,
+  .notes-card h3, .list-row-title, .review-item h3) {
+  font-size: 1.2rem !important;
+}
+
+body.app-page :is(.quiz-prompt, .question-text,
+  .reading-question-card .quiz-prompt-compact) {
+  font-size: clamp(1.3rem, 2vw, 1.6rem) !important;
+  line-height: 1.55;
+}
+
+body.app-page :is(.option-btn, .option-main, .answer-option,
+  .conversation-answer-option) {
+  font-size: 1.08rem !important;
+  line-height: 1.55;
+}
+
+body.app-page :is(.btn, .theme-chip, .filter-pill,
+  .sidebar-link, select, input, textarea) {
+  font-size: 1rem;
+}
+
+body.app-page .sidebar-group-label {
+  font-size: 0.82rem;
+}
+
+body.app-page .reading-size-label {
+  font-size: 0.82rem;
+}
