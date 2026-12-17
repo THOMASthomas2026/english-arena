@@ -25,6 +25,9 @@ document.addEventListener("DOMContentLoaded", async () => {
   const weakTopicsBox = document.getElementById("weak-topics-box");
   const recentResultsBox = document.getElementById("recent-results-box");
 
+  const dashboardReadingSize = document.getElementById("dashboard-reading-size");
+  if (dashboardReadingSize) nav.renderReadingControls(dashboardReadingSize);
+
   welcomeHeading.textContent = `Good morning, ${user.username}.`;
   const dashTgBtn = document.getElementById("dashboard-telegram-btn");
   if (dashTgBtn) {

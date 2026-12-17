@@ -520,12 +520,13 @@ body.app-page .arena-modal { border-radius: var(--ds-radius-modal); }
    dashboard-first stack. The existing cards remain data-backed; only their
    order and visual hierarchy change on this page. */
 .dashboard-page .arena-shell {
-  width: min(100% - 56px, 1180px);
-  max-width: 1180px;
+  width: auto;
+  max-width: none;
+  margin: 0;
   display: flex;
   flex-direction: column;
   gap: 22px;
-  padding-top: 34px;
+  padding: 34px clamp(28px, 3vw, 56px) 64px;
 }
 
 body.app-page.dashboard-page .page-header {
@@ -568,6 +569,10 @@ body.app-page.dashboard-page .page-header {
   margin: 0;
   font-size: 1rem;
   font-weight: 600;
+}
+
+.dashboard-page .dashboard-reading-size {
+  margin-top: 14px;
 }
 
 .dashboard-page .page-header .hero-actions { display: none; }
@@ -1047,4 +1052,125 @@ body.app-page :is(.btn, .theme-chip, .filter-pill, .option-btn,
     .aptitude-feature-card, .list-row, .review-item) {
     transition: none;
   }
+}
+
+/* Readability baseline and persistent text-size application. The preference
+   is already stored by storage.js; these selectors extend it to every major
+   learning surface, including questions and answer choices. */
+body.app-page {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+body.app-page :is(p, li, dd, dt, .list-row-sub, .topic-meta,
+  .stat-label, .stat-sub, .feature-card p, .notes-card p,
+  .notes-card li, .callout p) {
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+body.app-page :is(.quiz-prompt, .question-text, .lesson-title,
+  .passage-text, .notes-topic-article p, .notes-topic-article li) {
+  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+  line-height: 1.7;
+}
+
+body.app-page :is(.option-btn, .option-main, .answer-option,
+  .conversation-answer-option) {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+body.app-page :is(.btn, .theme-chip, .filter-pill, select, input,
+  textarea) {
+  font-size: 0.95rem;
+}
+
+[data-reading-size="small"] body.app-page :is(.quiz-prompt,
+  .question-text, .lesson-title, .passage-text, .notes-topic-article p,
+  .notes-topic-article li) { font-size: 1.05rem; }
+
+[data-reading-size="small"] body.app-page :is(.option-btn,
+  .option-main, .answer-option, .conversation-answer-option) { font-size: 0.94rem; }
+
+[data-reading-size="large"] body.app-page :is(.quiz-prompt,
+  .question-text, .lesson-title, .passage-text, .notes-topic-article p,
+  .notes-topic-article li) { font-size: clamp(1.25rem, 2vw, 1.5rem); }
+
+[data-reading-size="large"] body.app-page :is(.option-btn,
+  .option-main, .answer-option, .conversation-answer-option) { font-size: 1.12rem; }
+
+[data-reading-size="large"] body.app-page :is(p, li, dd, dt,
+  .list-row-sub, .topic-meta, .feature-card p, .notes-card p,
+  .notes-card li, .callout p) { font-size: 1.08rem; }
+
+body.app-page .reading-size-bar {
+  padding: 6px 8px;
+  border: 1px solid var(--ds-border);
+  border-radius: 10px;
+  background: var(--ds-surface);
+}
+
+body.app-page .reading-size-label {
+  color: var(--ds-text-2) !important;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+/* Rounded individual card system. Cards are intentionally distinct rather
+   than touching edge-to-edge like a flat rectangular stack. */
+body.app-page :is(.surface-card, .glass-card, .feature-card, .stat-card,
+  .module-card, .badge-card, .list-row, .review-item, .callout,
+  .notes-card, .reading-question-card, .conversation-card-shell,
+  .aptitude-feature-card, .results-summary, .quiz-setup,
+  .practice-setup, .quiz-workspace > main, .quiz-workspace > aside,
+  .vocab-card, .vocabulary-exam, .vocabulary-exam-results,
+  .empty-state, .arena-modal) {
+  border-radius: 18px !important;
+}
+
+body.app-page :is(.feature-card, .module-card, .badge-card,
+  .stat-card, .list-row, .review-item, .vocab-card, .notes-card,
+  .reading-question-card, .conversation-card-shell,
+  .aptitude-feature-card) {
+  border: 1px solid var(--ds-border) !important;
+  box-shadow: 0 10px 26px rgba(16, 35, 24, 0.09) !important;
+}
+
+body.app-page .stack-list {
+  display: grid;
+  gap: 12px;
+  overflow: visible;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.app-page .stack-list .list-row {
+  border: 1px solid var(--ds-border) !important;
+  border-radius: 16px !important;
+  background: var(--ds-surface) !important;
+}
+
+body.app-page :is(.options-list, .answer-options, .quiz-options) {
+  gap: 12px;
+}
+
+body.app-page :is(.option-btn, .answer-option,
+  .conversation-answer-option, .qnav-btn, .lesson-nav-btn) {
+  border-radius: 14px !important;
+}
+
+body.app-page :is(.quiz-workspace > main, .quiz-workspace > aside,
+  .quiz-setup, .practice-setup, .vocabulary-exam,
+  .vocabulary-exam-results) {
+  box-shadow: 0 14px 32px rgba(16, 35, 24, 0.11) !important;
+}
+
+[data-theme="dark"] body.app-page :is(.feature-card, .module-card,
+  .badge-card, .stat-card, .list-row, .review-item, .vocab-card,
+  .notes-card, .reading-question-card, .conversation-card-shell,
+  .aptitude-feature-card, .quiz-workspace > main,
+  .quiz-workspace > aside, .quiz-setup, .practice-setup,
+  .vocabulary-exam, .vocabulary-exam-results) {
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.25) !important;
 }
