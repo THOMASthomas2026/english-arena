@@ -1577,3 +1577,64 @@ html[data-theme] body.app-page .app-sidebar .sidebar-link.is-active {
   border-left-color: #A7F3C6 !important;
   color: #FFFFFF !important;
 }
+
+/* Light-mode surface audit: these page-specific legacy surfaces were still
+   carrying dark editorial backgrounds after the global theme switch. */
+[data-theme="light"] body.app-page :is(.credit-item, .lesson-article,
+  .passage-text, .notes-toc) {
+  background: #FFFFFF !important;
+  background-color: #FFFFFF !important;
+  color: #17231D !important;
+  border-color: #DFE8E0 !important;
+}
+
+[data-theme="light"] body.app-page :is(.credit-item, .lesson-article,
+  .passage-text, .notes-toc) :is(h1, h2, h3, h4, h5, h6,
+  .credit-value, .lesson-title) {
+  color: #17231D !important;
+}
+
+[data-theme="light"] body.app-page :is(.credit-item, .lesson-article,
+  .passage-text, .notes-toc) :is(p, li, span, .credit-label,
+  .credit-role-note, .topic-meta) {
+  color: #65766B !important;
+}
+
+/* The rail stays fixed in place; its navigation is compact and does not
+   introduce an inner scrollbar. */
+body.app-page .app-sidebar,
+body.app-page .sidebar-nav {
+  overflow: hidden !important;
+}
+
+/* Desktop rail geometry: fixed to the viewport, while the content column
+   occupies the remaining width beside it. */
+@media (min-width: 761px) {
+  body.app-page .app-layout {
+    display: block;
+  }
+
+  body.app-page .app-sidebar {
+    position: fixed !important;
+    inset: 0 auto 0 0;
+  }
+
+  body.app-page .app-layout > .arena-shell {
+    width: calc(100% - var(--ds-sidebar-width));
+    margin-left: var(--ds-sidebar-width);
+  }
+}
+
+@media (min-width: 761px) and (max-width: 1024px) {
+  body.app-page .app-layout > .arena-shell {
+    width: calc(100% - 224px);
+    margin-left: 224px;
+  }
+}
+
+@media (max-width: 760px) {
+  body.app-page .app-layout > .arena-shell {
+    width: 100%;
+    margin-left: 0;
+  }
+}
