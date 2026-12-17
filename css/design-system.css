@@ -921,6 +921,17 @@ body.app-page :is(button, .btn, .sidebar-link, select, option,
   font-weight: 700;
 }
 
+/* Keep every dark-mode text surface crisp and readable. */
+[data-theme="dark"] body.app-page :is(p, li, dd, dt, label, small, span, strong, em,
+  .topic-meta, .vocab-related, .section-kicker, .sidebar-group-label) {
+  color: #FFFFFF !important;
+  font-weight: 600;
+}
+[data-theme="dark"] body.app-page :is(h1, h2, h3, h4, h5, h6, button, a, input, select, textarea) {
+  color: #FFFFFF !important;
+  font-weight: 700;
+}
+
 /* The navigation rail intentionally stays the same emerald green in both
    themes so the application has one stable visual anchor. */
 body.app-page .app-sidebar {
@@ -1231,4 +1242,28 @@ body.app-page .sidebar-group-label {
 
 body.app-page .reading-size-label {
   font-size: 0.82rem;
+}
+
+/* Final dark-theme text lock, kept last so page-specific rules cannot restore
+   low-contrast text on dark surfaces. */
+[data-theme="dark"] body.app-page :is(h1, h2, h3, h4, h5, h6, button, a, input, select, textarea) {
+  color: #FFFFFF !important;
+  font-weight: 700 !important;
+}
+[data-theme="dark"] body.app-page :is(p, li, dd, dt, label, small, span, strong, em,
+  .topic-meta, .vocab-related, .section-kicker, .sidebar-group-label) {
+  color: #FFFFFF !important;
+  font-weight: 600 !important;
+}
+[data-theme="dark"] body.app-page :is(.vocab-card h3, .section-header h2,
+  .section-header h3, .page-header h1, .page-header h2, .quiz-prompt,
+  .question-text, .notes-card h3, .module-card h3, .feature-card h3) {
+  color: #FFFFFF !important;
+  font-weight: 700 !important;
+}
+html[data-theme="dark"] body.app-page.vocabulary-page .vocab-card h3,
+html[data-theme="dark"] body.app-page.vocabulary-page .section-header h2,
+html[data-theme="dark"] body.app-page.vocabulary-page .page-header h1 {
+  color: #FFFFFF !important;
+  font-weight: 700 !important;
 }

@@ -447,15 +447,14 @@ window.EnglishArena.storage = (() => {
   // Adjustable reading text size ("small" | "normal" | "large")
   function getReadingSize() {
     try {
-      const saved = localStorage.getItem(KEYS.FONT_SIZE);
-      return saved === "small" || saved === "large" ? saved : "normal";
+      localStorage.setItem(KEYS.FONT_SIZE, "large");
     } catch (e) {
-      return "normal";
+      return "large";
     }
   }
 
   function applyReadingSize(size) {
-    const valid = size === "small" || size === "large" ? size : "normal";
+    const valid = "large";
     if (typeof document !== "undefined" && document.documentElement) {
       document.documentElement.setAttribute("data-reading-size", valid);
     }

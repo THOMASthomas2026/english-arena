@@ -22,12 +22,15 @@ document.addEventListener("DOMContentLoaded", async () => {
   const examMode = document.getElementById("vocabulary-exam-mode");
   const examGrade = document.getElementById("vocabulary-exam-grade");
   const examCount = document.getElementById("vocabulary-exam-count");
+  const examCustomCountWrap = document.getElementById("vocabulary-exam-custom-count-wrap");
+  const examCustomCount = document.getElementById("vocabulary-exam-custom-count");
   const examAvailability = document.getElementById("vocabulary-exam-availability");
   const examWorkspace = document.getElementById("vocabulary-exam-workspace");
   const examCounter = document.getElementById("vocabulary-exam-counter");
   const examTimer = document.getElementById("vocabulary-exam-timer");
   const examFlag = document.getElementById("vocabulary-exam-flag");
   const examListen = document.getElementById("vocabulary-exam-listen");
+  const examChangeSettings = document.getElementById("vocabulary-exam-change-settings");
   const examProgress = document.getElementById("vocabulary-exam-progress");
   const examType = document.getElementById("vocabulary-exam-type");
   const examQuestion = document.getElementById("vocabulary-exam-question");
@@ -323,13 +326,22 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
 
   function updateExamAvailability() {
-    if (!examAvailability) return;
+    if (!examCount) return;
     const available = examPool().length;
+    if (examCustomCountWrap) examCustomCountWrap.hidden = examCount?.value !== "custom";
     const modeText = examMode && examMode.value === "exam" ? "Exam Mode · Countdown and flagging" : "Untimed Learning Mode";
-    examAvailability.textContent = `${available} questions ready · ${modeText}.`;
+    if (examAvailability) examAvailability.textContent = `${available} questions ready · ${modeText}.`;
     [...examCount.options].forEach((option) => {
-      option.disabled = Number(option.value) > available;
+      option.disabled = option.value !== "custom" && Number(option.value) > available;
     });
+  }
+
+  function requestedExamCount(available) {
+    if (examCount?.value === "custom") {
+      const custom = Number(examCustomCount?.value);
+      return Number.isFinite(custom) ? Math.min(Math.floor(custom), available) : 0;
+    }
+    return Math.min(Number(examCount?.value), available);
   }
 
   function renderExamNavigation() {
@@ -356,7 +368,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     examType.textContent = `${question.grade === 11 ? "Grade 11" : "Grade 12"} · ${question.type} challenge`;
     examQuestion.textContent = question.question;
     if (examFlag) {
-      examFlag.hidden = examSession.mode !== "exam";
+      examFlag.hidden = !(examSession.mode === "exam" || examMode?.value === "exam");
       examFlag.textContent = examSession.flagged[question.id] ? "Unflag question" : "Flag question";
     }
     examOptions.innerHTML = question.options.map((option, index) => {
@@ -384,15 +396,23 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   function startVocabularyExam() {
     const available = examPool();
-    const requested = Math.min(Number(examCount.value), available.length);
+    const requested = examCount?.value === "custom"
+      ? Math.min(Math.floor(Number(examCustomCount?.value)), available.length)
+      : Math.min(Number(examCount?.value), available.length);
     if (requested < 50) {
-      examAvailability.textContent = "At least 50 verified vocabulary questions are required for an exam.";
+      if (examAvailability) {
+        examAvailability.textContent = examCount?.value === "custom"
+          ? "Enter a whole-number count from 50 up to the available questions."
+          : "At least 50 verified vocabulary questions are required for an exam.";
+      }
       return;
     }
-    examSession = { questions: shuffleItems(available).slice(0, requested).map((question) => ({ ...question, options: shuffleItems(question.options) })), currentIndex: 0, answers: {}, flagged: {}, submitted: false, mode: examMode ? examMode.value : "learning", remainingSeconds: 0 };
+    const selectedMode = examMode && examMode.value === "exam" ? "exam" : "learning";
+    examSession = { questions: shuffleItems(available).slice(0, requested).map((question) => ({ ...question, options: shuffleItems(question.options) })), currentIndex: 0, answers: {}, flagged: {}, submitted: false, mode: selectedMode, remainingSeconds: 0 };
     examSetup.hidden = true;
     examResults.hidden = true;
     examWorkspace.hidden = false;
+    if (examChangeSettings) examChangeSettings.hidden = false;
     startExamTimer();
     renderExamQuestion();
     examWorkspace.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -414,6 +434,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
 
   [examMode, examGrade, examCount].forEach((element) => element && element.addEventListener("change", updateExamAvailability));
+  if (examCustomCount) examCustomCount.addEventListener("input", updateExamAvailability);
   cardsEl.addEventListener("click", (event) => {
     const listenButton = event.target.closest(".vocab-listen-btn[data-entry-id]");
     if (listenButton) {
@@ -432,6 +453,16 @@ document.addEventListener("DOMContentLoaded", async () => {
   if (examPrevious) examPrevious.addEventListener("click", () => { if (examSession.currentIndex > 0) { examSession.currentIndex -= 1; renderExamQuestion(); } });
   if (examNext) examNext.addEventListener("click", () => { if (examSession.currentIndex < examSession.questions.length - 1) { examSession.currentIndex += 1; renderExamQuestion(); } });
   if (examSubmit) examSubmit.addEventListener("click", submitVocabularyExam);
+  if (examChangeSettings) examChangeSettings.addEventListener("click", () => {
+    stopExamTimer();
+    if (sound && sound.stopSpeaking) sound.stopSpeaking();
+    examWorkspace.hidden = true;
+    examResults.hidden = true;
+    examSetup.hidden = false;
+    examChangeSettings.hidden = true;
+    updateExamAvailability();
+    examSetup.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
   if (examFlag) examFlag.addEventListener("click", () => {
     const question = examSession.questions[examSession.currentIndex];
     if (!question || examSession.mode !== "exam" || examSession.submitted) return;

@@ -300,34 +300,10 @@ window.EnglishArena.nav = (() => {
     return user;
   }
 
-  // Reusable adjustable reading text size bar (Small / Normal / Large / Reset)
+  // Apply the persistent large reading setting without per-page controls.
   function renderReadingControls(container) {
-    if (!container) return;
-    const storage = window.EnglishArena.storage;
-    const render = () => {
-      const current = storage.getReadingSize();
-      container.innerHTML = `
-        <div class="reading-size-bar" role="group" aria-label="Reading text size">
-          <span class="reading-size-label">Text Size:</span>
-          <button type="button" class="filter-pill btn-xs ${current === "small" ? "is-active" : ""}" data-size="small">Small</button>
-          <button type="button" class="filter-pill btn-xs ${current === "normal" ? "is-active" : ""}" data-size="normal">Normal</button>
-          <button type="button" class="filter-pill btn-xs ${current === "large" ? "is-active" : ""}" data-size="large">Large</button>
-          <button type="button" class="btn btn-ghost btn-xs" data-size-reset="true" ${current === "normal" ? "disabled" : ""}>Reset to Default</button>
-        </div>
-      `;
-    };
-    render();
-    container.addEventListener("click", (event) => {
-      const sizeBtn = event.target.closest("[data-size]");
-      const resetBtn = event.target.closest("[data-size-reset]");
-      if (sizeBtn) {
-        storage.setReadingSize(sizeBtn.dataset.size);
-        render();
-      } else if (resetBtn) {
-        storage.resetReadingSize();
-        render();
-      }
-    });
+    if (container) container.remove();
+    if (window.EnglishArena.storage) window.EnglishArena.storage.setReadingSize("large");
   }
 
   function cleanSpeechText(text) {

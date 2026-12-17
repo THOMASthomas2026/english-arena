@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="../css/tokens.css">
   <link rel="stylesheet" href="../css/app.css">
-  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/design-system.css?v=readability-1">
 </head>
 <body class="app-page vocabulary-page">
   <div class="arena-shell vocabulary-shell">
@@ -52,9 +52,7 @@
     </section>
 
     <section class="surface-card vocab-practice-panel" aria-labelledby="vocab-practice-heading">
-      <div class="section-header"><h2 id="vocab-practice-heading">Vocabulary Practice</h2></div>
-      <p>Practice activities use only relationships and meanings that are available and reliable in the current collection.</p>
-      <p id="vocab-quiz-bank-status" class="topic-meta"></p>
+      <div class="section-header"><h2 id="vocab-practice-heading">Practice</h2></div>
       <div id="vocab-practice-modes" class="filter-bar" role="group" aria-label="Vocabulary practice modes">
         <button type="button" class="filter-pill is-active" data-practice-mode="meaning">Meaning Challenge</button>
         <button type="button" class="filter-pill" data-practice-mode="matching">Vocabulary Matching</button>
@@ -97,9 +95,12 @@
             <option value="50">50 questions</option>
             <option value="75">75 questions</option>
             <option value="100">100 questions</option>
+            <option value="custom">Custom count</option>
           </select>
         </label>
-        <p id="vocabulary-exam-availability" class="topic-meta"></p>
+        <label id="vocabulary-exam-custom-count-wrap" hidden>Custom question count
+          <input id="vocabulary-exam-custom-count" class="app-input" type="number" min="50" max="500" step="1" inputmode="numeric" placeholder="e.g. 60">
+        </label>
       </div>
 
       <div id="vocabulary-exam-workspace" class="vocabulary-exam-workspace" hidden>
@@ -109,6 +110,7 @@
             <span id="vocabulary-exam-timer" class="badge" hidden>Learning Mode</span>
             <button id="vocabulary-exam-flag" type="button" class="btn btn-ghost btn-sm" hidden>Flag question</button>
             <button id="vocabulary-exam-listen" type="button" class="btn btn-secondary btn-sm">Listen</button>
+            <button id="vocabulary-exam-change-settings" type="button" class="btn btn-ghost btn-sm">Change exam settings</button>
           </div>
           <div class="progress-track"><div id="vocabulary-exam-progress" class="progress-fill"></div></div>
           <p id="vocabulary-exam-type" class="topic-meta"></p>
@@ -141,6 +143,6 @@
   <script src="../js/storage.js" defer></script>
   <script src="../js/sound.js" defer></script>
   <script src="../js/nav.js" defer></script>
-  <script src="../js/vocabulary.js" defer></script>
+  <script src="../js/vocabulary.js?v=exam-controls-3" defer></script>
 </body>
 </html>
