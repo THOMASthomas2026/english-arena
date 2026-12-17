@@ -3534,3 +3534,70 @@ body.public-home :is(input, select, textarea)::placeholder {
     transition: none;
   }
 }
+
+/* Keep essential landing copy off the photograph. The image remains crisp and
+   recognizable in its own visual column while copy uses a solid theme surface. */
+html[data-theme] body.public-home .hero {
+  min-height: 720px !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(360px, 52%) !important;
+  align-items: stretch !important;
+  background-color: var(--landing-bg) !important;
+  background-image: url("../assets/images/north-shewa-hero.png") !important;
+  background-position: right center !important;
+  background-size: 52% 100% !important;
+  background-repeat: no-repeat !important;
+}
+
+html[data-theme] body.public-home .hero::before,
+html[data-theme] body.public-home .hero::after {
+  display: none !important;
+}
+
+html[data-theme] body.public-home .hero-content {
+  width: min(1280px, calc(100% - 64px)) !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+html[data-theme] body.public-home .hero-copy {
+  max-width: 690px !important;
+  min-height: 100% !important;
+  padding: 96px 48px 96px 0 !important;
+  background: var(--landing-bg) !important;
+  color: var(--landing-text) !important;
+}
+
+html[data-theme] body.public-home .hero :is(h1, .hero-supporting,
+  .hero-description, .hero-note, .eyebrow) {
+  text-shadow: none !important;
+}
+
+html[data-theme] body.public-home .hero .button-outline {
+  background: var(--landing-card-bg) !important;
+  color: var(--landing-card-text) !important;
+  border-color: var(--landing-card-border) !important;
+  backdrop-filter: none !important;
+}
+
+@media (max-width: 760px) {
+  html[data-theme] body.public-home .hero {
+    min-height: 880px !important;
+    display: block !important;
+    background-size: 100% 42% !important;
+    background-position: center top !important;
+  }
+
+  html[data-theme] body.public-home .hero-content {
+    width: 100% !important;
+    padding-top: 42% !important;
+  }
+
+  html[data-theme] body.public-home .hero-copy {
+    min-height: 58% !important;
+    padding: 56px 24px 64px !important;
+  }
+}
