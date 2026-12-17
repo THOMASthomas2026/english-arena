@@ -124,9 +124,8 @@ window.EnglishArena.nav = (() => {
           ${ICONS.menu}
         </button>
         <a class="brand" href="dashboard.html">
-          <div class="brand-mark">${ICONS.brand}</div>
+          <img class="brand-logo" src="../assets/images/english-arena-logo.png" alt="English Arena">
           <div class="brand-text">
-            <span class="brand-name">English Arena</span>
             <span class="brand-sub">${escapeHtml(subtitle)}</span>
           </div>
         </a>
@@ -175,9 +174,8 @@ window.EnglishArena.nav = (() => {
     sidebar.innerHTML = `
       <div class="sidebar-header">
         <a class="brand" href="dashboard.html">
-          <div class="brand-mark">${ICONS.brand}</div>
+          <img class="brand-logo" src="../assets/images/english-arena-logo.png" alt="English Arena">
           <div class="brand-text">
-            <span class="brand-name">English Arena</span>
             <span class="brand-sub">Grade 12 Exam Prep</span>
           </div>
         </a>

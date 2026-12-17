@@ -2989,3 +2989,42 @@ body.app-page :is(h1, h2, h3, h4, h5, h6, strong, b),
 body.public-home :is(h1, h2, h3, h4, h5, h6, strong, b) {
   font-weight: 800 !important;
 }
+
+/* Supplied English Arena logo: keep the image crisp and contained at every
+   brand placement without changing the existing accessible labels. */
+.brand-logo {
+  display: block;
+  flex: 0 0 auto;
+  width: 58px;
+  height: 38px;
+  border-radius: 7px;
+  object-fit: cover;
+  object-position: center;
+}
+
+body.app-page .mobile-topbar .brand-logo {
+  width: 58px;
+  height: 38px;
+}
+
+body.app-page .sidebar-header .brand-logo {
+  width: 76px;
+  height: 46px;
+}
+
+body.public-home .site-header .brand-logo {
+  width: 74px;
+  height: 42px;
+}
+
+body.public-home .footer-brand .brand-logo {
+  width: 112px;
+  height: 62px;
+}
+
+@media (max-width: 640px) {
+  body.public-home .site-header .brand-logo {
+    width: 62px;
+    height: 36px;
+  }
+}
