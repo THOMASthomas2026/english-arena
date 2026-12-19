@@ -338,9 +338,12 @@ window.EnglishArena.nav = (() => {
   // ellipsis for the missing answer; all of those become a clear answer line.
   function formatQuestionText(text) {
     return String(text || "")
-      .replace(/_{2,}/g, "________")
+      .replace(/_+/g, "_____")
       .replace(/[.…·]{4,}/g, "________")
+      .replace(/-{3,}/g, "_____")
+      .replace(/(?:\.\s*){3,}/g, "_____")
       .replace(/\s{2,}/g, " ")
+      .replace(/_+/g, "_____")
       .trim();
   }
 
