@@ -4,6 +4,7 @@ window.EnglishArena.audioExperience = (() => {
   const MUSIC_KEY = "english_arena_music_preference_v1";
   const VOLUME_KEY = "english_arena_music_volume_v1";
   const TRACK_KEY = "english_arena_music_track_v1";
+  const NARRATION_LANG_KEY = "english_arena_welcome_language_v1";
   const NARRATIONS = {
     en: `Welcome to English Arena!\n\nYour journey towards academic success starts here.\n\nEnglish Arena is an online learning platform developed by Thomas Tadege Eshibel to support Grade 12 students across North Shewa in preparing for their English and aptitude examinations.\n\nHere, you can explore learning notes, practise hundreds of questions, strengthen your understanding, and build the confidence you need for your examinations.\n\nWhether you are improving your English, developing your reasoning skills, or preparing for your next examination, English Arena is here to support your learning journey.\n\nLearn at your own pace, practise consistently, and believe in your ability to succeed.\n\nWelcome to English Arena — Learn, Practise, and Succeed!`,
     am: `ወደ English Arena እንኳን በደህና በመጡ!\n\nየትምህርት ስኬት ጉዞዎ ከዚህ ይጀምራል።\n\nEnglish Arena በቶማስ ታደገ እሸብል የተዘጋጀ፣ በሰሜን ሸዋ የሚገኙ የ12ኛ ክፍል ተማሪዎች ለእንግሊዝኛና ለችሎታ ፈተናዎቻቸው እንዲዘጋጁ የሚደግፍ የመማሪያ መድረክ ነው።\n\nበዚህ መድረክ የትምህርት ማስታወሻዎችን ማንበብ፣ በብዙ የእንግሊዝኛና የችሎታ ጥያቄዎች ላይ መለማመድ፣ እውቀታችሁን ማጠናከር እና ለፈተናዎቻችሁ የሚያስፈልጋችሁን በራስ መተማመን ማዳበር ትችላላችሁ።\n\nየእንግሊዝኛ ቋንቋ ክህሎታችሁን ለማሻሻልም ሆነ የማስተዋልና የማሰብ ችሎታችሁን ለማዳበር፣ English Arena በትምህርት ጉዟችሁ አጋዥ ይሆናል።\n\nበራሳችሁ ፍጥነት ተማሩ፣ በቋሚነት ተለማመዱ፣ በራሳችሁ እመኑ፣ ወደ ስኬትም በቁርጠኝነት ቀጥሉ።\n\nEnglish Arena — ተማሩ፣ ተለማመዱ፣ ስኬታማ ይሁኑ!`
@@ -15,8 +16,8 @@ window.EnglishArena.audioExperience = (() => {
   ];
   const ICONS = {
     headphones: '<path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-8h3zM3 19a2 2 0 0 0 2 2h1v-8H3z"/>',
-    play: '<path d="m6 3 14 9-14 9z"/>',
-    pause: '<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>',
+    play: '<polygon points="6 3 20 12 6 21 6 3"/>',
+    pause: '<rect width="4" height="16" x="6" y="4"/><rect width="4" height="16" x="14" y="4"/>',
     square: '<rect x="5" y="5" width="14" height="14" rx="1"/>',
     "rotate-ccw": '<path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/>',
     x: '<path d="m6 6 12 12M18 6 6 18"/>',
@@ -31,7 +32,7 @@ window.EnglishArena.audioExperience = (() => {
   const publicHome = document.body.classList.contains("public-home");
   const appPage = document.body.classList.contains("app-page");
   const audioBase = publicHome ? "assets/audio/" : "../assets/audio/";
-  let root, panel, music, lang = "en", utterance = null, narrationState = "Welcome narration", narrationStartedAt = 0;
+  let root, panel, music, lang = read(NARRATION_LANG_KEY, "en") === "am" ? "am" : "en", utterance = null, narrationState = "Welcome narration", narrationStartedAt = 0;
   let trackIndex = Number(read(TRACK_KEY, 0)) || 0, musicState = read(MUSIC_KEY, "off") === "on" ? "Music paused" : "Music off";
   let volume = Number(read(VOLUME_KEY, 0.28));
 
@@ -41,14 +42,12 @@ window.EnglishArena.audioExperience = (() => {
   function render() {
     if (!root) return;
     if (publicHome) {
-      root.querySelector("[data-welcome-status]").textContent = narrationState;
-      root.querySelector("[data-welcome-transcript]").textContent = NARRATIONS[lang];
       root.querySelectorAll("[data-language]").forEach((button) => button.classList.toggle("is-active", button.dataset.language === lang));
-      const unavailable = lang === "am" && !hasVoice("am"), play = root.querySelector("[data-welcome-play]");
-      play.disabled = unavailable; play.innerHTML = `${icon(utterance && narrationState === "Playing" ? "pause" : "play")}<span>${utterance && narrationState === "Playing" ? "Pause Welcome" : "Listen to Welcome"}</span>`;
-      root.querySelector("[data-welcome-note]").textContent = unavailable ? "Amharic audio is unavailable in this browser. The transcript remains available below." : "Select a language to hear the welcome.";
-      const welcomeProgress = root.querySelector("[data-welcome-progress]");
-      if (welcomeProgress) { const duration = Math.max(30, NARRATIONS[lang].length / 13); welcomeProgress.max = duration; welcomeProgress.value = narrationStartedAt ? Math.min(duration, (Date.now() - narrationStartedAt) / 1000) : 0; }
+      const play = root.querySelector("[data-welcome-play]"), playing = utterance && narrationState === "Playing", unavailable = lang === "am" && !hasVoice("am");
+      play.innerHTML = icon(playing ? "pause" : "play");
+      play.setAttribute("aria-label", playing ? "Pause welcome narration" : unavailable ? "Amharic narration unavailable" : "Play welcome narration");
+      play.disabled = unavailable;
+      play.classList.toggle("is-playing", !!playing);
     } else {
       const track = TRACKS[trackIndex];
       root.querySelector("[data-track-title]").textContent = track.title; root.querySelector("[data-track-category]").textContent = track.category; root.querySelector("[data-music-status]").textContent = musicState;
@@ -69,7 +68,11 @@ window.EnglishArena.audioExperience = (() => {
     window.speechSynthesis.speak(speech); render();
   }
   function welcomeMarkup() {
-    root = document.createElement("section"); root.className = "welcome-audio-panel"; root.setAttribute("aria-label", "English Arena welcome narration");
+    root = document.createElement("div"); root.className = "welcome-audio-nav-controls"; root.setAttribute("aria-label", "Welcome narration controls");
+    root.innerHTML = `<button class="welcome-audio-nav-play" type="button" data-welcome-play aria-label="Play welcome narration">${icon("play")}</button><button class="welcome-audio-nav-language is-active" type="button" data-language="en" aria-label="Select English narration">EN</button><button class="welcome-audio-nav-language" type="button" data-language="am" aria-label="Select Amharic narration">አማ</button>`;
+    const header = document.querySelector(".site-header");
+    if (header) header.insertAdjacentElement("afterend", root);
+    return;
     root.innerHTML = `<div class="welcome-audio-copy"><div class="welcome-audio-icon">${icon("headphones")}</div><div><span class="welcome-audio-kicker">English Arena audio</span><h2>Listen to Welcome</h2><p>Select English or አማርኛ, then choose play.</p></div></div><div class="audio-center-languages"><button type="button" data-language="en" class="is-active">English</button><button type="button" data-language="am">አማርኛ</button></div><div class="welcome-audio-actions"><button class="button welcome-audio-button" type="button" data-welcome-play>${icon("play")}<span>Listen to Welcome</span></button><button class="button welcome-audio-replay" type="button" data-welcome-replay>${icon("rotate-ccw")}<span>Replay</span></button><button class="button" type="button" data-welcome-stop>${icon("square")}<span>Stop</span></button></div><span class="welcome-audio-status" data-welcome-status>Welcome narration</span><p class="welcome-audio-note" data-welcome-note>Select a language to hear the welcome.</p><details><summary>Read transcript</summary><p class="audio-center-transcript" data-welcome-transcript></p></details>`;
     const welcomeProgress = document.createElement("input"); welcomeProgress.className = "welcome-audio-progress"; welcomeProgress.type = "range"; welcomeProgress.min = "0"; welcomeProgress.max = "30"; welcomeProgress.value = "0"; welcomeProgress.step = "0.1"; welcomeProgress.disabled = true; welcomeProgress.dataset.welcomeProgress = ""; welcomeProgress.setAttribute("aria-label", "Welcome narration progress"); root.querySelector(".welcome-audio-actions").before(welcomeProgress);
     const anchor = document.querySelector(".hero-note");
@@ -85,8 +88,9 @@ window.EnglishArena.audioExperience = (() => {
   function loadTrack() { if (!music) return; music.src = audioBase + TRACKS[trackIndex].file; music.load(); write(TRACK_KEY, trackIndex); render(); }
   function playMusic() { write(MUSIC_KEY, "on"); musicState = "Playing"; music.play().catch(() => { musicState = "Audio unavailable"; render(); }); render(); }
   function bindWelcome() {
-    root.querySelector("[data-welcome-play]").addEventListener("click", speakWelcome); root.querySelector("[data-welcome-stop]").addEventListener("click", stopNarration); root.querySelector("[data-welcome-replay]").addEventListener("click", () => { stopNarration(); speakWelcome(); });
-    root.querySelectorAll("[data-language]").forEach((button) => button.addEventListener("click", () => { stopNarration(); lang = button.dataset.language; render(); })); window.speechSynthesis?.addEventListener?.("voiceschanged", render); window.setInterval(() => { if (utterance && narrationState === "Playing") render(); }, 250); render();
+    root.querySelector("[data-welcome-play]").addEventListener("click", speakWelcome);
+    root.querySelectorAll("[data-language]").forEach((button) => button.addEventListener("click", () => { if (button.dataset.language === lang) return; stopNarration(); lang = button.dataset.language; write(NARRATION_LANG_KEY, lang); render(); }));
+    window.speechSynthesis?.addEventListener?.("voiceschanged", render); render();
   }
   function bindMusic() {
     const q = (selector) => root.querySelector(selector), trigger = q(".audio-center-trigger"), open = (state) => { panel.hidden = !state; trigger.setAttribute("aria-expanded", String(state)); if (state) q("[data-close]").focus(); };

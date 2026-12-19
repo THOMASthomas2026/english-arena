@@ -3128,6 +3128,89 @@ html[data-theme="dark"] body.public-home .hero-copy-band {
   }
 }
 
+/* Compact public welcome narration controls below the navigation. */
+body.public-home .welcome-audio-nav-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  width: 100%;
+  min-height: 38px;
+  padding: 5px 12px;
+  background: transparent;
+}
+body.public-home .welcome-audio-nav-controls button {
+  display: inline-grid;
+  width: 30px;
+  height: 30px;
+  min-height: 30px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(148, 163, 184, .28);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, .04);
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  font-size: .68rem;
+  font-weight: 800;
+  line-height: 1;
+}
+body.public-home .welcome-audio-nav-controls .welcome-audio-nav-play {
+  border-radius: 50%;
+}
+body.public-home .welcome-audio-nav-controls svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+body.public-home .welcome-audio-nav-controls button:hover,
+body.public-home .welcome-audio-nav-controls button:focus-visible {
+  border-color: #48e0aa;
+  background: rgba(72, 224, 170, .12);
+  outline: 2px solid rgba(72, 224, 170, .18);
+  outline-offset: 1px;
+}
+body.public-home .welcome-audio-nav-controls button.is-active {
+  border-color: rgba(72, 224, 170, .62);
+  background: rgba(72, 224, 170, .16);
+  color: #48e0aa;
+}
+body.public-home .welcome-audio-nav-controls button:disabled {
+  cursor: not-allowed;
+  opacity: .45;
+}
+html[data-theme="light"] body.public-home .welcome-audio-nav-controls button {
+  border-color: rgba(23, 52, 56, .18);
+  background: rgba(23, 52, 56, .035);
+  color: #173438;
+}
+html[data-theme="light"] body.public-home .welcome-audio-nav-controls button.is-active {
+  border-color: rgba(23, 107, 80, .42);
+  background: rgba(23, 107, 80, .1);
+  color: #176b4a;
+}
+@media (max-width: 760px) {
+  body.public-home .welcome-audio-nav-controls {
+    min-height: 34px;
+    padding-block: 2px;
+  }
+  body.public-home .welcome-audio-nav-controls button {
+    width: 28px;
+    height: 28px;
+    min-height: 28px;
+    font-size: .62rem;
+  }
+  body.public-home .welcome-audio-nav-controls svg {
+    width: 13px;
+    height: 13px;
+  }
+}
+
 /* Keep contributor credits legible above the legacy credit-item audit rules. */
 html[data-theme="light"] body.app-page .credit-item .credit-value,
 html[data-theme="light"] body.app-page .credit-item .credit-contact-link {
