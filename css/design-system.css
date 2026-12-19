@@ -979,20 +979,20 @@ body.public-home .welcome-audio-status { display: inline-flex; margin: 8px 0 0 a
 body.public-home .welcome-audio-note { margin: 7px 0 0; color: #94a3b8; font-size: .7rem; }
 body.public-home .welcome-audio-panel details { margin-top: 8px; border-top: 1px solid rgba(148,163,184,.16); padding-top: 8px; }
 body.public-home .welcome-audio-panel summary { color: #a8d8ef; font-size: .75rem; }
-body.app-page.has-audio-center > .audio-center-shell .audio-center-panel { width: min(430px, calc(100vw - 24px)); border-radius: 18px; padding: 16px 18px; }
+body.app-page.has-audio-center > .audio-center-shell .audio-center-panel { width: min(340px, calc(100vw - 24px)); border-radius: 16px; padding: 12px 14px; }
 body.app-page.has-audio-center .audio-center-header { padding-bottom: 14px; }
 body.app-page.has-audio-center .audio-center-section-heading { align-items: center; }
 body.app-page.has-audio-center .audio-center-section-heading > div:first-child { display: flex; align-items: center; gap: 10px; }
-body.app-page.has-audio-center .audio-center-track-art { display: grid; width: 44px; height: 44px; flex: 0 0 auto; place-items: center; border-radius: 10px; background: #b9924a; color: #17120b; }
-body.app-page.has-audio-center .audio-center-track-art svg { width: 21px; height: 21px; }
-body.app-page.has-audio-center .audio-center-section-heading strong { font-size: .98rem; }
+body.app-page.has-audio-center .audio-center-track-art { display: grid; width: 38px; height: 38px; flex: 0 0 auto; place-items: center; border-radius: 9px; background: #b9924a; color: #17120b; }
+body.app-page.has-audio-center .audio-center-track-art svg { width: 18px; height: 18px; }
+body.app-page.has-audio-center .audio-center-section-heading strong { font-size: .88rem; }
 body.app-page.has-audio-center .audio-center-section-heading span[data-track-category] { color: #c4d0d8; font-size: .7rem; }
 body.app-page.has-audio-center .audio-center-section-heading > span[data-music-status] { padding: 4px 9px; border-radius: 999px; background: rgba(0, 180, 92, .16); color: #30d985; font-size: .68rem; }
-body.app-page.has-audio-center .audio-center-mood { margin: 10px 0 0; font-size: .72rem; }
-body.app-page.has-audio-center .audio-center-progress { height: 4px; margin: 12px 0 4px; accent-color: #b9924a; }
-body.app-page.has-audio-center .audio-center-controls { justify-content: center; margin: 18px 0 12px; padding-top: 13px; border-top: 1px solid rgba(148,163,184,.15); }
-body.app-page.has-audio-center .audio-center-controls .is-primary { width: 36px; height: 36px; border-radius: 50%; }
-body.app-page.has-audio-center .audio-center-volume { width: 100%; margin: 8px 0 0; padding-top: 12px; border-top: 1px solid rgba(148,163,184,.15); }
+body.app-page.has-audio-center .audio-center-progress { height: 3px; margin: 10px 0 2px; accent-color: #b9924a; }
+body.app-page.has-audio-center .audio-center-controls { justify-content: center; margin: 12px 0 8px; padding-top: 10px; border-top: 1px solid rgba(148,163,184,.15); }
+body.app-page.has-audio-center .audio-center-controls button { width: 32px; height: 32px; border-radius: 9px; }
+body.app-page.has-audio-center .audio-center-controls .is-primary { width: 34px; height: 34px; border-radius: 50%; }
+body.app-page.has-audio-center .audio-center-volume { width: 100%; margin: 6px 0 0; padding-top: 9px; border-top: 1px solid rgba(148,163,184,.15); }
 body.app-page.has-audio-center .audio-center-volume input { flex: 1; accent-color: #b9924a; }
 html[data-theme="light"] body.public-home .welcome-audio-panel { background: #fff; border-color: #d8e1e7; }
 html[data-theme="light"] body.public-home .welcome-audio-copy { border-color: #e2e8ee; }
@@ -1035,8 +1035,8 @@ body.app-page.has-audio-center > .audio-center-shell .audio-center-trigger svg {
 body.app-page.has-audio-center > .audio-center-shell .audio-center-panel {
   right: 0;
   bottom: 66px;
-  width: min(390px, calc(100vw - 24px));
-  max-height: min(72vh, 620px);
+  width: min(340px, calc(100vw - 24px));
+  max-height: min(68vh, 560px);
   background: #10283a;
   opacity: 1;
   visibility: visible;
