@@ -3136,6 +3136,9 @@ body.public-home .welcome-audio-nav-controls {
   gap: 4px;
   width: 100%;
   min-height: 38px;
+  position: relative;
+  z-index: 1001;
+  margin-top: 85px;
   padding: 5px 12px;
   background: transparent;
 }
@@ -4660,12 +4663,12 @@ body.public-home .site-header {
 }
 
 body.public-home > main {
-  padding-top: 88px;
+  padding-top: 0;
 }
 
 @media (max-width: 740px) {
   body.public-home > main {
-    padding-top: 88px;
+    padding-top: 0;
   }
 }
 
@@ -4673,4 +4676,49 @@ body.public-home > main {
   body.public-home .site-header {
     backdrop-filter: none;
   }
+}
+
+/* Hero copy stays readable over the photograph without covering it with a
+   solid panel. The stronger shadow is limited to the text itself and changes
+   with the active theme. */
+html[data-theme="dark"] body.public-home .hero-copy {
+  position: relative;
+  z-index: 2;
+}
+
+html[data-theme="dark"] body.public-home .hero-copy .eyebrow {
+  color: #6EE7B7 !important;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, .58) !important;
+}
+
+html[data-theme="dark"] body.public-home .hero-copy :is(h1, .hero-supporting) {
+  color: #FFFFFF !important;
+  text-shadow: 0 3px 22px rgba(0, 0, 0, .72) !important;
+}
+
+html[data-theme="dark"] body.public-home .hero-copy :is(.hero-description,
+  .hero-note) {
+  color: #E5F2ED !important;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, .66) !important;
+}
+
+html[data-theme="light"] body.public-home .hero-copy {
+  position: relative;
+  z-index: 2;
+}
+
+html[data-theme="light"] body.public-home .hero-copy .eyebrow {
+  color: #126B4B !important;
+  text-shadow: 0 1px 10px rgba(255, 255, 255, .95) !important;
+}
+
+html[data-theme="light"] body.public-home .hero-copy :is(h1, .hero-supporting) {
+  color: #102A2E !important;
+  text-shadow: 0 2px 12px rgba(255, 255, 255, .92) !important;
+}
+
+html[data-theme="light"] body.public-home .hero-copy :is(.hero-description,
+  .hero-note) {
+  color: #284D42 !important;
+  text-shadow: 0 1px 10px rgba(255, 255, 255, .96) !important;
 }
