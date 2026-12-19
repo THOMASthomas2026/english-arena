@@ -307,6 +307,7 @@ window.EnglishArena.nav = (() => {
     const logoutBtn = document.getElementById("logout-btn");
     if (logoutBtn) {
       logoutBtn.addEventListener("click", () => {
+        document.dispatchEvent(new CustomEvent("english-arena:logout"));
         if (sound) sound.stopSpeaking();
         storage.clearUser();
         window.location.href = "../index.html";
