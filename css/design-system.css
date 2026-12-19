@@ -953,6 +953,55 @@ body.public-home .site-footer .footer-bottom {
   }
 }
 
+/* Reference-style audio cards: structured rows, clear status pills, and compact controls. */
+body.public-home .welcome-audio-panel {
+  width: min(100%, 680px);
+  margin-top: 18px;
+  padding: 16px 18px 14px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  border-radius: 18px;
+  background: rgba(5, 10, 12, 0.82);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.18);
+}
+body.public-home .welcome-audio-copy { gap: 13px; padding-bottom: 14px; border-bottom: 1px solid rgba(148, 163, 184, 0.16); }
+body.public-home .welcome-audio-icon { width: 34px; height: 34px; border: 0; background: transparent; color: #f1f5f9; }
+body.public-home .welcome-audio-copy h2 { margin: 0; color: #f8fafc; font-size: 1rem; }
+body.public-home .welcome-audio-copy p { color: #b8c3ce; font-size: .76rem; }
+body.public-home .welcome-audio-kicker { color: #f8fafc; font-size: .95rem; letter-spacing: 0; text-transform: none; }
+body.public-home .welcome-audio-panel .audio-center-languages { margin-top: 12px; }
+body.public-home .welcome-audio-panel .audio-center-languages button { min-height: 28px; padding: 0 10px; border: 0; background: #111827; color: #dbe5ec; font-size: .75rem; }
+body.public-home .welcome-audio-panel .audio-center-languages button.is-active { background: #173b52; color: #6dd6ff; }
+.welcome-audio-progress { display: block; width: 100%; height: 4px; margin: 10px 0 2px; accent-color: #b9924a; }
+body.public-home .welcome-audio-actions { gap: 8px; margin-top: 10px; }
+body.public-home .welcome-audio-actions .button { min-height: 34px; border: 1px solid rgba(148, 163, 184, .2); border-radius: 9px; background: rgba(255,255,255,.06); color: #dbe5ec; }
+body.public-home .welcome-audio-actions .welcome-audio-button { border-radius: 50%; width: 34px; padding: 0; }
+body.public-home .welcome-audio-status { display: inline-flex; margin: 8px 0 0 auto; padding: 4px 9px; border-radius: 999px; background: rgba(0, 180, 92, .16); color: #30d985; font-size: .68rem; }
+body.public-home .welcome-audio-note { margin: 7px 0 0; color: #94a3b8; font-size: .7rem; }
+body.public-home .welcome-audio-panel details { margin-top: 8px; border-top: 1px solid rgba(148,163,184,.16); padding-top: 8px; }
+body.public-home .welcome-audio-panel summary { color: #a8d8ef; font-size: .75rem; }
+body.app-page.has-audio-center > .audio-center-shell .audio-center-panel { width: min(430px, calc(100vw - 24px)); border-radius: 18px; padding: 16px 18px; }
+body.app-page.has-audio-center .audio-center-header { padding-bottom: 14px; }
+body.app-page.has-audio-center .audio-center-section-heading { align-items: center; }
+body.app-page.has-audio-center .audio-center-section-heading > div:first-child { display: flex; align-items: center; gap: 10px; }
+body.app-page.has-audio-center .audio-center-track-art { display: grid; width: 44px; height: 44px; flex: 0 0 auto; place-items: center; border-radius: 10px; background: #b9924a; color: #17120b; }
+body.app-page.has-audio-center .audio-center-track-art svg { width: 21px; height: 21px; }
+body.app-page.has-audio-center .audio-center-section-heading strong { font-size: .98rem; }
+body.app-page.has-audio-center .audio-center-section-heading span[data-track-category] { color: #c4d0d8; font-size: .7rem; }
+body.app-page.has-audio-center .audio-center-section-heading > span[data-music-status] { padding: 4px 9px; border-radius: 999px; background: rgba(0, 180, 92, .16); color: #30d985; font-size: .68rem; }
+body.app-page.has-audio-center .audio-center-mood { margin: 10px 0 0; font-size: .72rem; }
+body.app-page.has-audio-center .audio-center-progress { height: 4px; margin: 12px 0 4px; accent-color: #b9924a; }
+body.app-page.has-audio-center .audio-center-controls { justify-content: center; margin: 18px 0 12px; padding-top: 13px; border-top: 1px solid rgba(148,163,184,.15); }
+body.app-page.has-audio-center .audio-center-controls .is-primary { width: 36px; height: 36px; border-radius: 50%; }
+body.app-page.has-audio-center .audio-center-volume { width: 100%; margin: 8px 0 0; padding-top: 12px; border-top: 1px solid rgba(148,163,184,.15); }
+body.app-page.has-audio-center .audio-center-volume input { flex: 1; accent-color: #b9924a; }
+html[data-theme="light"] body.public-home .welcome-audio-panel { background: #fff; border-color: #d8e1e7; }
+html[data-theme="light"] body.public-home .welcome-audio-copy { border-color: #e2e8ee; }
+html[data-theme="light"] body.public-home .welcome-audio-copy h2, html[data-theme="light"] body.public-home .welcome-audio-kicker { color: #163247; }
+html[data-theme="light"] body.public-home .welcome-audio-copy p, html[data-theme="light"] body.public-home .welcome-audio-note { color: #5c7484; }
+html[data-theme="light"] body.public-home .welcome-audio-panel .audio-center-languages button { background: #eef4f7; color: #345367; }
+html[data-theme="light"] body.public-home .welcome-audio-panel .audio-center-languages button.is-active { background: #dceff8; color: #0b5b80; }
+html[data-theme="light"] body.public-home .welcome-audio-actions .button { background: #f5f8fa; color: #25465a; border-color: #d9e3e8; }
+
 /* Final Study Music placement: independent viewport control, never part of page art. */
 body.app-page.has-audio-center > .audio-center-shell {
   position: fixed !important;
@@ -998,7 +1047,7 @@ html[data-theme="light"] body.app-page.has-audio-center > .audio-center-shell .a
   body.app-page.has-audio-center { padding-bottom: 84px; }
   body.app-page.has-audio-center > .audio-center-shell { inset: auto max(12px, env(safe-area-inset-right)) max(12px, env(safe-area-inset-bottom)) auto !important; }
   body.app-page.has-audio-center > .audio-center-shell .audio-center-trigger { width: 50px; height: 50px; min-height: 50px; }
-  body.app-page.has-audio-center > .audio-center-shell .audio-center-panel { right: -1px; bottom: 62px; width: calc(100vw - 24px); max-height: 70vh; }
+  body.app-page.has-audio-center > .audio-center-shell .audio-center-panel { right: -1px; bottom: 62px; width: calc(100vw - 48px); max-height: min(70vh, calc(100dvh - 90px)); }
 }
 
 /* Unified Audio Center */
