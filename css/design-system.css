@@ -761,6 +761,198 @@ body.public-home .closing-section {
   body.public-home .primary-navigation a::after { transition: none; }
 }
 
+/* Reading-first questions and a more intentional footer system. */
+body.app-page :is(.quiz-prompt, .question-text, .passage-text, .option-main,
+  .reading-question-card .quiz-prompt-compact, .notes-analogy-prompt) {
+  font-size: clamp(1.32rem, 1.95vw, 1.62rem);
+  line-height: 1.68;
+  letter-spacing: -0.012em;
+}
+
+body.app-page :is(.quiz-prompt, .reading-question-card .quiz-prompt-compact) {
+  max-width: 60ch;
+  font-weight: 760;
+}
+
+body.app-page :is(.option-btn, .answer-option, .conversation-answer-option) {
+  min-height: 68px;
+  padding: 16px 18px;
+  font-size: clamp(1.12rem, 1.55vw, 1.28rem);
+  line-height: 1.5;
+}
+
+body.app-page .option-key {
+  width: 34px;
+  height: 34px;
+  font-size: 1rem;
+}
+
+body.app-page .arena-shell > footer[aria-label="About English Arena"] {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  margin-top: 32px;
+  padding: clamp(22px, 3vw, 34px);
+  border: 1px solid color-mix(in srgb, var(--border-subtle) 72%, var(--primary) 28%);
+  border-radius: 26px;
+  background:
+    radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--primary) 14%, transparent), transparent 32%),
+    linear-gradient(135deg, color-mix(in srgb, var(--bg-surface) 94%, var(--primary) 6%), var(--bg-surface-2));
+  box-shadow: 0 18px 50px rgba(15, 23, 42, 0.12);
+}
+
+body.app-page .arena-shell > footer[aria-label="About English Arena"]::before {
+  position: absolute;
+  z-index: -1;
+  top: -70px;
+  right: 7%;
+  width: 180px;
+  height: 180px;
+  border: 1px solid color-mix(in srgb, var(--primary) 22%, transparent);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+body.app-page > .arena-shell > footer[aria-label="About English Arena"] .section-header {
+  align-items: flex-end;
+  padding-bottom: 22px;
+  border-bottom: 1px solid color-mix(in srgb, var(--border-subtle) 80%, transparent);
+}
+
+body.app-page > .arena-shell > footer[aria-label="About English Arena"] .section-header h3 {
+  margin-bottom: 6px;
+  font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+  letter-spacing: -0.025em;
+}
+
+body.app-page > .arena-shell > footer[aria-label="About English Arena"] .section-sub {
+  max-width: 42ch;
+  font-size: 1rem;
+}
+
+body.app-page > .arena-shell > footer[aria-label="About English Arena"] .hero-actions {
+  justify-content: flex-end;
+}
+
+body.app-page > .arena-shell > footer[aria-label="About English Arena"] .credits-grid {
+  gap: 18px;
+  margin-top: 22px;
+}
+
+body.app-page > .arena-shell > footer[aria-label="About English Arena"] .credit-item {
+  min-height: 150px;
+  padding: 20px;
+  border-color: color-mix(in srgb, var(--border-subtle) 75%, var(--primary) 25%);
+  background: color-mix(in srgb, var(--bg-surface) 88%, transparent);
+}
+
+body.app-page > .arena-shell > footer[aria-label="About English Arena"] .credit-value {
+  font-size: 1.08rem;
+}
+
+body.public-home .site-footer {
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid color-mix(in srgb, var(--landing-border) 70%, var(--landing-blue) 30%);
+  background:
+    radial-gradient(circle at 8% 0%, rgba(44, 196, 143, 0.16), transparent 28%),
+    linear-gradient(145deg, var(--landing-surface), color-mix(in srgb, var(--landing-surface) 82%, #081017));
+}
+
+body.public-home .site-footer::after {
+  position: absolute;
+  right: 6%;
+  bottom: -110px;
+  width: 230px;
+  height: 230px;
+  border: 1px solid rgba(130, 224, 190, 0.18);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+body.public-home .site-footer .footer-main {
+  position: relative;
+  z-index: 1;
+  padding-block: 68px 52px;
+}
+
+body.public-home .site-footer .footer-brand-block,
+body.public-home .site-footer .footer-column {
+  padding: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+body.public-home .site-footer .footer-brand-block {
+  padding: 22px;
+}
+
+body.public-home .site-footer .footer-column a {
+  padding-block: 3px;
+  transition: color 160ms ease, transform 160ms ease;
+}
+
+body.public-home .site-footer .footer-column a:hover,
+body.public-home .site-footer .footer-column a:focus-visible {
+  transform: translateX(4px);
+}
+
+body.public-home .site-footer .footer-bottom {
+  position: relative;
+  z-index: 1;
+  min-height: 72px;
+  border-top-color: rgba(255, 255, 255, 0.1);
+  font-size: 0.78rem;
+}
+
+@media (max-width: 720px) {
+  body.app-page :is(.quiz-prompt, .question-text, .passage-text, .option-main,
+    .reading-question-card .quiz-prompt-compact, .notes-analogy-prompt) {
+    font-size: 1.28rem;
+    line-height: 1.62;
+  }
+
+  body.app-page :is(.option-btn, .answer-option, .conversation-answer-option) {
+    min-height: 64px;
+    padding: 14px;
+    font-size: 1.08rem;
+  }
+
+  body.app-page > .arena-shell > footer[aria-label="About English Arena"] {
+    padding: 20px 16px;
+    border-radius: 20px;
+  }
+
+  body.app-page > .arena-shell > footer[aria-label="About English Arena"] .section-header {
+    align-items: stretch;
+    gap: 18px;
+  }
+
+  body.app-page > .arena-shell > footer[aria-label="About English Arena"] .hero-actions {
+    justify-content: flex-start;
+  }
+
+  body.public-home .site-footer .footer-main {
+    gap: 14px;
+    padding-block: 42px 28px;
+  }
+
+  body.public-home .site-footer .footer-brand-block,
+  body.public-home .site-footer .footer-column {
+    padding: 16px;
+  }
+
+  body.public-home .site-footer .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    padding-block: 18px;
+  }
+}
+
 /* Final light-mode clarity pass.
    The legacy card layer is intentionally kept for compatibility, but it
    contains older color declarations. These final, explicit rules make the
@@ -3414,4 +3606,126 @@ body.app-page .btn { min-height: 44px; padding-inline: 16px; font-size: 0.98rem;
   body.app-page :is(.hero-actions, .quiz-actions, .arena-modal-actions) { align-items: stretch; flex-direction: column; }
   body.app-page :is(.hero-actions, .quiz-actions, .arena-modal-actions) > * { width: 100%; }
   body.app-page .option-btn { min-height: 58px; text-align: left; }
+}
+
+/* Final reading and footer refinements. */
+body.app-page :is(.quiz-prompt, .question-text, .passage-text, .option-main,
+  .reading-question-card .quiz-prompt-compact, .notes-analogy-prompt) {
+  font-size: clamp(1.32rem, 1.95vw, 1.62rem) !important;
+  line-height: 1.68;
+  letter-spacing: -0.012em;
+}
+
+body.app-page :is(.quiz-prompt, .reading-question-card .quiz-prompt-compact) {
+  max-width: 60ch;
+  font-weight: 760;
+}
+
+body.app-page :is(.option-btn, .answer-option, .conversation-answer-option) {
+  min-height: 68px !important;
+  padding: 16px 18px;
+  font-size: clamp(1.12rem, 1.55vw, 1.28rem) !important;
+  line-height: 1.5;
+}
+
+body.app-page .option-key { width: 34px; height: 34px; font-size: 1rem; }
+
+body.app-page .arena-shell > footer[aria-label="About English Arena"] {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  margin-top: 32px;
+  padding: clamp(22px, 3vw, 34px);
+  border: 1px solid color-mix(in srgb, var(--border-subtle) 72%, var(--primary) 28%);
+  border-radius: 26px !important;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--bg-surface) 94%, var(--primary) 6%), var(--bg-surface-2));
+  box-shadow: 0 18px 50px rgba(15, 23, 42, 0.12) !important;
+}
+
+body.app-page .arena-shell > footer[aria-label="About English Arena"]::before {
+  position: absolute;
+  z-index: -1;
+  top: -70px;
+  right: 7%;
+  width: 180px;
+  height: 180px;
+  border: 1px solid color-mix(in srgb, var(--primary) 22%, transparent);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+body.app-page .arena-shell > footer[aria-label="About English Arena"] .section-header {
+  align-items: flex-end;
+  padding-bottom: 22px;
+  border-bottom: 1px solid color-mix(in srgb, var(--border-subtle) 80%, transparent);
+}
+
+body.app-page .arena-shell > footer[aria-label="About English Arena"] .section-header h3 {
+  margin-bottom: 6px;
+  font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+  letter-spacing: -0.025em;
+}
+
+body.app-page .arena-shell > footer[aria-label="About English Arena"] .section-sub { max-width: 42ch; font-size: 1rem; }
+body.app-page .arena-shell > footer[aria-label="About English Arena"] .hero-actions { justify-content: flex-end; }
+body.app-page .arena-shell > footer[aria-label="About English Arena"] .credits-grid { gap: 18px; margin-top: 22px; }
+
+body.app-page .arena-shell > footer[aria-label="About English Arena"] .credit-item {
+  min-height: 150px;
+  padding: 20px;
+  border-color: color-mix(in srgb, var(--border-subtle) 75%, var(--primary) 25%);
+  background: color-mix(in srgb, var(--bg-surface) 88%, transparent);
+}
+
+body.app-page .arena-shell > footer[aria-label="About English Arena"] .credit-value { font-size: 1.08rem; }
+
+body.public-home .site-footer {
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid color-mix(in srgb, var(--landing-border) 70%, var(--landing-blue) 30%);
+  background: linear-gradient(145deg, var(--landing-surface), #081017);
+}
+
+html[data-theme] body.public-home .site-footer {
+  background: linear-gradient(145deg, var(--landing-surface), #081017) !important;
+}
+
+body.public-home .site-footer::after {
+  position: absolute;
+  right: 6%;
+  bottom: -110px;
+  width: 230px;
+  height: 230px;
+  border: 1px solid rgba(130, 224, 190, 0.18);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+body.public-home .site-footer .footer-main { position: relative; z-index: 1; padding-block: 68px 52px; }
+body.public-home .site-footer .footer-brand-block,
+body.public-home .site-footer .footer-column {
+  padding: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.035);
+}
+body.public-home .site-footer .footer-brand-block { padding: 22px; }
+body.public-home .site-footer .footer-column a { padding-block: 3px; transition: color 160ms ease, transform 160ms ease; }
+body.public-home .site-footer .footer-column a:hover,
+body.public-home .site-footer .footer-column a:focus-visible { transform: translateX(4px); }
+body.public-home .site-footer .footer-bottom { position: relative; z-index: 1; min-height: 72px; border-top-color: rgba(255, 255, 255, 0.1); font-size: 0.78rem; }
+
+@media (max-width: 720px) {
+  body.app-page :is(.quiz-prompt, .question-text, .passage-text, .option-main,
+    .reading-question-card .quiz-prompt-compact, .notes-analogy-prompt) { font-size: 1.28rem !important; line-height: 1.62; }
+  body.app-page :is(.option-btn, .answer-option, .conversation-answer-option) { min-height: 64px !important; padding: 14px; font-size: 1.08rem !important; }
+  body.app-page .arena-shell > footer[aria-label="About English Arena"] { padding: 20px 16px; border-radius: 20px !important; }
+  body.app-page .arena-shell > footer[aria-label="About English Arena"] .section-header { align-items: stretch; gap: 18px; }
+  body.app-page .arena-shell > footer[aria-label="About English Arena"] .hero-actions { justify-content: flex-start; }
+  body.public-home .site-footer .footer-main { gap: 14px; padding-block: 42px 28px; }
+  body.public-home .site-footer .footer-brand-block,
+  body.public-home .site-footer .footer-column { padding: 16px; }
+  body.public-home .site-footer .footer-bottom { align-items: flex-start; flex-direction: column; justify-content: center; padding-block: 18px; }
 }
