@@ -3601,3 +3601,91 @@ html[data-theme] body.public-home .hero .button-outline {
     padding: 56px 24px 64px !important;
   }
 }
+/* Final landing-page polish: editorial spacing and touch-friendly controls. */
+body.public-home {
+  background: var(--landing-bg);
+}
+
+body.public-home .site-header {
+  backdrop-filter: blur(18px);
+  background: color-mix(in srgb, var(--landing-surface) 86%, transparent);
+  border-bottom-color: var(--landing-border);
+}
+
+body.public-home .hero-content,
+body.public-home .section-wrap {
+  width: min(1180px, calc(100% - 40px));
+}
+
+body.public-home .hero h1 {
+  letter-spacing: -0.045em;
+}
+
+body.public-home .button,
+body.public-home .contribution-button,
+body.public-home .login-btn {
+  min-height: 48px;
+}
+
+@media (max-width: 700px) {
+  body.public-home .hero-content,
+  body.public-home .section-wrap { width: min(100% - 32px, 1180px); }
+  body.public-home .hero-actions { width: 100%; }
+  body.public-home .hero-actions > * { width: 100%; justify-content: center; }
+  body.public-home .site-header-inner { min-height: 68px; }
+}
+
+/* Fourth leadership profile: use the same card language as the existing
+   voices while keeping the institutional message calm and respectful. */
+body.public-home .contribution-card-institutional {
+  border-color: rgba(151, 205, 224, 0.38);
+  background:
+    radial-gradient(ellipse at 90% 0%, rgba(80, 155, 190, 0.25), transparent 42%),
+    linear-gradient(148deg, #183247, #1c4a54 100%);
+}
+
+body.public-home .contribution-card-institutional .contribution-label,
+body.public-home .contribution-card-institutional h4,
+body.public-home .contribution-dialog-institutional .contribution-dialog-label,
+body.public-home .contribution-dialog-institutional .contribution-message-emphasis {
+  color: #b9e6ed;
+}
+
+body.public-home .contribution-card-institutional:hover {
+  border-color: rgba(185, 230, 237, 0.78);
+}
+
+body.public-home .contribution-portrait-tsegaye {
+  object-position: center 28%;
+}
+
+body.public-home .contribution-dialog-institutional {
+  border-color: rgba(151, 205, 224, 0.48);
+  color: #f2fbfc;
+  background: #173544;
+}
+
+body.public-home .contribution-draft-note {
+  margin-bottom: 22px !important;
+  padding: 12px 14px;
+  border: 1px solid rgba(185, 230, 237, 0.32);
+  border-radius: 10px;
+  color: #d7f2f4 !important;
+  background: rgba(185, 230, 237, 0.1);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+@media (min-width: 1100px) {
+  body.public-home .contribution-grid { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+}
+
+@media (min-width: 561px) and (max-width: 1099px) {
+  body.public-home .contribution-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  body.public-home .contribution-card,
+  body.public-home .contribution-card-community { width: auto; grid-column: auto; }
+}
+
+@media (max-width: 560px) {
+  body.public-home .contribution-card-institutional { width: 100%; grid-column: auto; }
+}

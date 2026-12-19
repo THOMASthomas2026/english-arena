@@ -444,6 +444,119 @@ body.app-page .arena-modal { border-radius: var(--ds-radius-modal); }
     .conversation-answer-option) { transition: none; }
 }
 
+/* Competition polish: stronger hierarchy, generous reading scale, and a
+   resilient layout for small screens. This final layer intentionally sits
+   after legacy page rules so every logged-in page receives the same contract. */
+body.app-page {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  background:
+    radial-gradient(circle at 92% 0%, color-mix(in srgb, var(--ds-brand) 8%, transparent), transparent 28rem),
+    var(--card-page-bg) !important;
+}
+
+body.app-page .app-sidebar {
+  flex-basis: 264px;
+  width: 264px;
+  padding: 22px 16px;
+  background: linear-gradient(180deg, var(--card-surface), color-mix(in srgb, var(--card-surface) 92%, var(--ds-brand))) !important;
+}
+
+body.app-page .sidebar-link {
+  min-height: 46px;
+  padding-inline: 13px;
+  font-size: 1rem;
+}
+
+body.app-page .sidebar-group-label {
+  margin-top: 18px;
+  font-size: 0.76rem;
+}
+
+body.app-page .mobile-topbar {
+  min-height: 64px;
+  padding: 10px 14px;
+  border-radius: 0 0 var(--card-radius) var(--card-radius);
+}
+
+body.app-page .page-header {
+  min-height: 176px;
+  padding: clamp(22px, 4vw, 36px);
+  background: linear-gradient(135deg, var(--card-surface), color-mix(in srgb, var(--ds-brand-soft) 36%, var(--card-surface))) !important;
+}
+
+body.app-page .page-header h1 {
+  font-size: clamp(2rem, 4vw, 3rem) !important;
+  line-height: 1.08;
+}
+
+body.app-page .page-header p,
+body.app-page .section-sub,
+body.app-page .topic-meta,
+body.app-page .list-row-sub {
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+body.app-page :is(.feature-card, .stat-card, .module-card, .badge-card,
+  .list-row, .review-item, .notes-card, .reading-question-card,
+  .conversation-card-shell, .aptitude-feature-card, .results-summary,
+  .quiz-setup, .practice-setup, .vocab-card, .empty-state) {
+  padding: clamp(18px, 2.4vw, 28px);
+}
+
+body.app-page :is(.quiz-prompt, .question-text, .passage-text, .option-main) {
+  font-size: clamp(1.16rem, 1.7vw, 1.35rem);
+  line-height: 1.72;
+}
+
+body.app-page .option-btn {
+  min-height: 62px;
+  padding: 14px 16px;
+  font-size: 1.05rem;
+}
+
+body.app-page :is(input, select, textarea) {
+  min-height: 48px;
+  font-size: 1rem;
+}
+
+body.app-page .btn {
+  min-height: 44px;
+  padding-inline: 16px;
+  font-size: 0.98rem;
+}
+
+@media (max-width: 1024px) {
+  body.app-page .app-sidebar {
+    width: min(320px, 88vw);
+    flex-basis: min(320px, 88vw);
+    padding: 18px 14px;
+    box-shadow: 18px 0 40px rgba(0, 0, 0, 0.22);
+  }
+
+  body.app-page .app-layout > .arena-shell {
+    padding-inline: clamp(18px, 4vw, 32px);
+  }
+}
+
+@media (max-width: 640px) {
+  body.app-page { font-size: 1rem; }
+  body.app-page .app-layout > .arena-shell { padding-inline: 14px; }
+  body.app-page .page-header { min-height: 0; padding: 22px 18px; }
+  body.app-page .page-header h1 { font-size: 2rem !important; }
+  body.app-page :is(.feature-card, .stat-card, .module-card, .badge-card,
+    .list-row, .review-item, .notes-card, .reading-question-card,
+    .conversation-card-shell, .aptitude-feature-card, .results-summary,
+    .quiz-setup, .practice-setup, .vocab-card, .empty-state) { padding: 16px; }
+  body.app-page :is(.hero-actions, .quiz-actions, .arena-modal-actions) {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  body.app-page :is(.hero-actions, .quiz-actions, .arena-modal-actions) > * { width: 100%; }
+  body.app-page .option-btn { min-height: 58px; text-align: left; }
+}
+
 /* Final light-mode clarity pass.
    The legacy card layer is intentionally kept for compatibility, but it
    contains older color declarations. These final, explicit rules make the
@@ -3070,4 +3183,31 @@ body.public-home .hero-cattle-addition img {
     width: 145px;
     height: 190px;
   }
+}
+
+/* Final shared readability and responsive overrides. */
+body.app-page { font-size: 1.0625rem; line-height: 1.6; }
+body.app-page .app-sidebar { width: 264px; flex-basis: 264px; padding: 22px 16px; }
+body.app-page .sidebar-link { min-height: 46px; padding-inline: 13px; font-size: 1rem; }
+body.app-page .page-header { min-height: 176px; padding: clamp(22px, 4vw, 36px); }
+body.app-page .page-header h1 { font-size: clamp(2rem, 4vw, 3rem) !important; line-height: 1.08; }
+body.app-page :is(.page-header p, .section-sub, .topic-meta, .list-row-sub) { font-size: 1rem; line-height: 1.65; }
+body.app-page :is(.quiz-prompt, .question-text, .passage-text, .option-main) { font-size: clamp(1.16rem, 1.7vw, 1.35rem); line-height: 1.72; }
+body.app-page .option-btn { min-height: 62px; padding: 14px 16px; font-size: 1.05rem; }
+body.app-page :is(input, select, textarea) { min-height: 48px; font-size: 1rem; }
+body.app-page .btn { min-height: 44px; padding-inline: 16px; font-size: 0.98rem; }
+
+@media (max-width: 1024px) {
+  body.app-page .app-sidebar { width: min(320px, 88vw); flex-basis: min(320px, 88vw); padding: 18px 14px; }
+  body.app-page .app-layout > .arena-shell { padding-inline: clamp(18px, 4vw, 32px); }
+}
+
+@media (max-width: 640px) {
+  body.app-page { font-size: 1rem; }
+  body.app-page .app-layout > .arena-shell { padding-inline: 14px; }
+  body.app-page .page-header { min-height: 0; padding: 22px 18px; }
+  body.app-page .page-header h1 { font-size: 2rem !important; }
+  body.app-page :is(.hero-actions, .quiz-actions, .arena-modal-actions) { align-items: stretch; flex-direction: column; }
+  body.app-page :is(.hero-actions, .quiz-actions, .arena-modal-actions) > * { width: 100%; }
+  body.app-page .option-btn { min-height: 58px; text-align: left; }
 }

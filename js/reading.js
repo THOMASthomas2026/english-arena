@@ -99,7 +99,7 @@ document.addEventListener("DOMContentLoaded", async () => {
                 <span>${isSaved ? "Saved" : "Save"}</span>
               </button>
             </div>
-            <p class="quiz-prompt quiz-prompt-compact">${escapeHtml(q.question)}</p>
+            <p class="quiz-prompt quiz-prompt-compact">${escapeHtml(nav.formatQuestionText(q.question))}</p>
             <div class="options-list">${optionsHtml}</div>
             ${feedbackHtml}
           </article>

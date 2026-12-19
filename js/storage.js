@@ -449,8 +449,9 @@ window.EnglishArena.storage = (() => {
     try {
       localStorage.setItem(KEYS.FONT_SIZE, "large");
     } catch (e) {
-      return "large";
+      // Keep the app readable even when storage is unavailable.
     }
+    return "large";
   }
 
   function applyReadingSize(size) {

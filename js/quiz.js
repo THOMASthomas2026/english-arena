@@ -424,7 +424,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       passageBox.hidden = true;
     }
 
-    promptEl.textContent = q.question;
+    promptEl.textContent = nav.formatQuestionText(q.question);
 
     // Render options (supports 4 or 5 choices dynamically)
     optionsListEl.innerHTML = "";
@@ -718,7 +718,7 @@ document.addEventListener("DOMContentLoaded", async () => {
             <span class="badge ${badgeClass}">${statusText}</span>
           </div>
         </div>
-        <p class="review-question">${escapeHtml(q.question)}</p>
+        <p class="review-question">${escapeHtml(nav.formatQuestionText(q.question))}</p>
         ${session.scratchpad[q.id] ? `<div class="exam-review-note"><strong>Scratchpad:</strong> ${escapeHtml(session.scratchpad[q.id])}</div>` : ""}
         <div><strong>Your answer:</strong> ${escapeHtml(chosenDisplay)}</div>
         ${nav.renderExplanationHtml(q)}

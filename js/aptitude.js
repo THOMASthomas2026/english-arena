@@ -300,7 +300,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       `${(Object.keys(session.answers).length / total) * 100}%`;
     document.getElementById("unanswered-count").textContent =
       `${total - Object.keys(session.answers).length} unanswered`;
-    document.getElementById("quiz-prompt").textContent = q.question;
+    document.getElementById("quiz-prompt").textContent = nav.formatQuestionText(q.question);
     const scratchpad = document.getElementById("aptitude-scratchpad");
     if (scratchpad) scratchpad.value = session.scratchpad[q.id] || "";
 
@@ -473,7 +473,7 @@ document.addEventListener("DOMContentLoaded", async () => {
           <span><strong>Q${index + 1}</strong> · ${escapeHtml(q.category)}</span>
           <span class="badge ${badge}">${status}</span>
         </div>
-        <p class="review-question">${escapeHtml(q.question)}</p>
+        <p class="review-question">${escapeHtml(nav.formatQuestionText(q.question))}</p>
         ${session.scratchpad[q.id] ? `<div class="exam-review-note"><strong>Scratchpad:</strong> ${escapeHtml(session.scratchpad[q.id])}</div>` : ""}
         <div><strong>Your answer:</strong> ${chosen ? `${chosen}. ${escapeHtml(q.options[chosen])}` : "No answer selected"}</div>
         <div><strong>${isUnscored ? "Answer key:" : "Correct answer:"}</strong> ${isUnscored ? "Not scored; the source does not establish one verified answer." : `${q.correctAnswer}. ${escapeHtml(q.options[q.correctAnswer])}`}</div>

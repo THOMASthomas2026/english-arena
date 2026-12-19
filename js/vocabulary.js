@@ -366,7 +366,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     examCounter.textContent = `Question ${examSession.currentIndex + 1} of ${examSession.questions.length}`;
     examProgress.style.width = `${((examSession.currentIndex + 1) / examSession.questions.length) * 100}%`;
     examType.textContent = `${question.grade === 11 ? "Grade 11" : "Grade 12"} · ${question.type} challenge`;
-    examQuestion.textContent = question.question;
+    examQuestion.textContent = nav.formatQuestionText(question.question);
     if (examFlag) {
       examFlag.hidden = !(examSession.mode === "exam" || examMode?.value === "exam");
       examFlag.textContent = examSession.flagged[question.id] ? "Unflag question" : "Flag question";
@@ -427,7 +427,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     examSession.questions.forEach((question) => storage.recordVocabularyReview(question.vocabularyId, examSession.answers[question.id] === question.correctAnswer));
     examResultsScore.textContent = `${correct} / ${examSession.questions.length} · ${percentage}%`;
     examResultsSummary.textContent = `${answered} answered · ${examSession.questions.length - answered} unanswered · ${autoSubmitted ? "Time expired and the exam was submitted automatically. " : ""}Review each item to strengthen your vocabulary.`;
-    examReview.innerHTML = examSession.questions.filter((question) => examSession.answers[question.id] !== question.correctAnswer).slice(0, 12).map((question) => `<div class="list-row"><strong>${esc(question.question)}</strong><p>Correct answer: ${esc(question.correctAnswer)}</p></div>`).join("") || `<p class="topic-meta">Excellent work. Every answer was correct.</p>`;
+    examReview.innerHTML = examSession.questions.filter((question) => examSession.answers[question.id] !== question.correctAnswer).slice(0, 12).map((question) => `<div class="list-row"><strong>${esc(nav.formatQuestionText(question.question))}</strong><p>Correct answer: ${esc(question.correctAnswer)}</p></div>`).join("") || `<p class="topic-meta">Excellent work. Every answer was correct.</p>`;
     renderExamQuestion();
     examResults.hidden = false;
     examResults.scrollIntoView({ behavior: "smooth", block: "start" });

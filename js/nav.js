@@ -124,7 +124,7 @@ window.EnglishArena.nav = (() => {
           ${ICONS.menu}
         </button>
         <a class="brand" href="dashboard.html">
-          <img class="brand-logo" src="../assets/images/english-arena-logo.png" alt="English Arena">
+          <img class="brand-logo" src="../assets/images/english-arena-mark.svg" alt="English Arena">
           <div class="brand-text">
             <span class="brand-sub">${escapeHtml(subtitle)}</span>
           </div>
@@ -174,7 +174,7 @@ window.EnglishArena.nav = (() => {
     sidebar.innerHTML = `
       <div class="sidebar-header">
         <a class="brand" href="dashboard.html">
-          <img class="brand-logo" src="../assets/images/english-arena-logo.png" alt="English Arena">
+          <img class="brand-logo" src="../assets/images/english-arena-mark.svg" alt="English Arena">
           <div class="brand-text">
             <span class="brand-sub">Grade 12 Exam Prep</span>
           </div>
@@ -329,6 +329,17 @@ window.EnglishArena.nav = (() => {
       .replace(/\s*\/\s*/g, " or ")
       .replace(/["'`*#]/g, "")
       .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  // Keep fill-in-the-blank prompts visually consistent across every question
+  // surface. Some source files use underscores, dot leaders, or a lone
+  // ellipsis for the missing answer; all of those become a clear answer line.
+  function formatQuestionText(text) {
+    return String(text || "")
+      .replace(/_{2,}/g, "________")
+      .replace(/[.…·]{4,}/g, "________")
+      .replace(/\s{2,}/g, " ")
       .trim();
   }
 
@@ -500,6 +511,7 @@ window.EnglishArena.nav = (() => {
     renderExplanationHtml,
     buildExplanationSpeechText,
     cleanSpeechText,
+    formatQuestionText,
     TELEGRAM_URL,
     CREDITS,
     ICONS

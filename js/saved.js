@@ -108,7 +108,7 @@ document.addEventListener("DOMContentLoaded", async () => {
             </button>
           </div>
         </div>
-        <p class="review-question">${idx + 1}. ${escapeHtml(q.question)}</p>
+        <p class="review-question">${idx + 1}. ${escapeHtml(nav.formatQuestionText(q.question))}</p>
         <div class="stack-list">${optionsHtml}</div>
         ${
           isRevealed
