@@ -351,6 +351,8 @@ document.addEventListener("DOMContentLoaded", async () => {
       quizMode === "exam" ? "Exam Mode (Timed)" : "Learning Mode";
     flagBtn.hidden = quizMode !== "exam";
 
+    if (quizMode === "exam") document.dispatchEvent(new CustomEvent("english-arena:timed-exam-start"));
+
     startTimer();
     renderQuestion();
     saveDraft();

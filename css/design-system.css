@@ -953,6 +953,44 @@ body.public-home .site-footer .footer-bottom {
   }
 }
 
+/* Unified Audio Center */
+.audio-center-shell { position: fixed; right: max(18px, env(safe-area-inset-right)); bottom: max(18px, env(safe-area-inset-bottom)); z-index: 1100; font-size: 0.875rem; }
+.audio-center-trigger { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 16px; border: 1px solid rgba(72,224,170,.36); border-radius: 999px; background: #10283a; color: #f7fbff; box-shadow: 0 14px 34px rgba(4,15,27,.28); cursor: pointer; font: inherit; font-weight: 700; }
+.audio-center-trigger:hover, .audio-center-trigger:focus-visible { background: #173b52; transform: translateY(-2px); outline: 3px solid rgba(72,224,170,.22); }
+.audio-center-trigger svg { width: 19px; height: 19px; }
+.audio-center-panel { position: absolute; right: 0; bottom: 60px; width: min(390px, calc(100vw - 24px)); max-height: min(78vh, 650px); overflow: auto; border: 1px solid rgba(148,163,184,.28); border-radius: 22px; background: #10283a; color: #f7fbff; box-shadow: 0 22px 60px rgba(4,15,27,.34); padding: 14px; animation: audio-center-in 160ms ease-out; }
+.audio-center-header, .audio-center-section-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.audio-center-header { padding: 2px 2px 12px; border-bottom: 1px solid rgba(148,163,184,.2); }
+.audio-center-header strong, .audio-center-section-heading strong { display: block; font-size: 1rem; }
+.audio-center-header span, .audio-center-section-heading span, .audio-center-mood { display: block; margin-top: 3px; color: #a9bac8; font-size: .8rem; }
+.audio-center-header button, .audio-center-controls button { display: inline-grid; place-items: center; width: 38px; height: 38px; border: 1px solid rgba(148,163,184,.26); border-radius: 12px; background: rgba(255,255,255,.06); color: inherit; cursor: pointer; }
+.audio-center-header button:hover, .audio-center-controls button:hover, .audio-center-controls button:focus-visible { border-color: #48e0aa; background: rgba(72,224,170,.14); outline: none; }
+.audio-center-section { padding: 14px 2px 4px; border-bottom: 1px solid rgba(148,163,184,.18); }
+.audio-center-section:last-child { border-bottom: 0; }
+.audio-center-controls { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 10px 0; }
+.audio-center-controls .is-primary { border-color: #48e0aa; background: #48e0aa; color: #06283a; }
+.audio-center-volume { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; color: #b9c9d5; }
+.audio-center-volume svg { width: 16px; height: 16px; }
+.audio-center-progress, .audio-center-volume input { accent-color: #48e0aa; cursor: pointer; }
+.audio-center-progress { display: block; width: 100%; margin: 12px 0 2px; }
+.audio-center-languages { display: flex; gap: 7px; margin-top: 12px; }
+.audio-center-languages button { min-height: 34px; padding: 0 12px; border: 1px solid rgba(148,163,184,.28); border-radius: 999px; background: transparent; color: inherit; cursor: pointer; font: inherit; }
+.audio-center-languages button.is-active { border-color: #48e0aa; background: rgba(72,224,170,.15); color: #9af2d1; font-weight: 700; }
+.audio-center-voice-note { margin: 7px 0; color: #a9bac8; font-size: .78rem; line-height: 1.45; }
+.audio-center-section details { border-top: 1px solid rgba(148,163,184,.18); padding-top: 8px; }
+.audio-center-section summary { cursor: pointer; color: #9af2d1; font-weight: 700; }
+.audio-center-transcript { max-height: 190px; overflow: auto; margin: 10px 0 4px; white-space: pre-line; color: #dce8ef; font-size: .9rem; line-height: 1.65; }
+.audio-center-panel button:disabled { cursor: not-allowed; opacity: .42; }
+body.app-page.has-audio-center { padding-bottom: 112px; }
+html[data-theme="light"] .audio-center-trigger { background: #0b4561; }
+html[data-theme="light"] .audio-center-panel { background: #ffffff; color: #163247; box-shadow: 0 22px 60px rgba(15,23,42,.2); }
+html[data-theme="light"] .audio-center-header span, html[data-theme="light"] .audio-center-section-heading span, html[data-theme="light"] .audio-center-mood, html[data-theme="light"] .audio-center-voice-note { color: #5c7484; }
+html[data-theme="light"] .audio-center-header, html[data-theme="light"] .audio-center-section, html[data-theme="light"] .audio-center-section details { border-color: #dce7ed; }
+html[data-theme="light"] .audio-center-transcript { color: #28465a; }
+@keyframes audio-center-in { from { opacity: 0; transform: translateY(8px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@media (max-width: 640px) { .audio-center-shell { right: max(12px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); } .audio-center-trigger { min-height: 46px; padding: 0 13px; } .audio-center-panel { right: -2px; bottom: 57px; width: calc(100vw - 24px); max-height: 76vh; border-radius: 18px; padding: 12px; } body.app-page.has-audio-center { padding-bottom: 96px; } .audio-center-volume { width: 100%; margin-left: 0; } .audio-center-volume input { flex: 1; } }
+@media (prefers-reduced-motion: reduce) { .audio-center-panel, .audio-center-trigger { animation: none; transition: none; } }
+
 /* Final light-mode clarity pass.
    The legacy card layer is intentionally kept for compatibility, but it
    contains older color declarations. These final, explicit rules make the

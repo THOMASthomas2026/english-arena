@@ -284,6 +284,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     document.getElementById("quiz-mode-badge").textContent =
       session.mode === "exam" ? "Exam Mode (Timed)" : "Learning Mode";
     document.getElementById("flag-btn").hidden = session.mode !== "exam";
+    if (session.mode === "exam") document.dispatchEvent(new CustomEvent("english-arena:timed-exam-start"));
     startTimer();
     renderQuestion();
     saveDraft();
