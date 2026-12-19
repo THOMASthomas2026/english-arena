@@ -953,6 +953,54 @@ body.public-home .site-footer .footer-bottom {
   }
 }
 
+/* Final Study Music placement: independent viewport control, never part of page art. */
+body.app-page.has-audio-center > .audio-center-shell {
+  position: fixed !important;
+  inset: auto max(18px, env(safe-area-inset-right)) max(18px, env(safe-area-inset-bottom)) auto !important;
+  z-index: 2147483000 !important;
+  width: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+  transform: none !important;
+}
+body.app-page.has-audio-center > .audio-center-shell .audio-center-trigger {
+  width: 54px;
+  height: 54px;
+  min-height: 54px;
+  padding: 0;
+  justify-content: center;
+  border-radius: 50%;
+  background: #12364a;
+  color: #f7fbff;
+  box-shadow: 0 14px 30px rgba(4, 15, 27, 0.3);
+}
+body.app-page.has-audio-center > .audio-center-shell .audio-center-trigger span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+body.app-page.has-audio-center > .audio-center-shell .audio-center-trigger svg { width: 22px; height: 22px; }
+body.app-page.has-audio-center > .audio-center-shell .audio-center-panel {
+  right: 0;
+  bottom: 66px;
+  width: min(390px, calc(100vw - 24px));
+  max-height: min(72vh, 620px);
+  background: #10283a;
+  opacity: 1;
+  visibility: visible;
+}
+html[data-theme="light"] body.app-page.has-audio-center > .audio-center-shell .audio-center-trigger { background: #0b4561; }
+html[data-theme="light"] body.app-page.has-audio-center > .audio-center-shell .audio-center-panel { background: #fff; }
+@media (max-width: 640px) {
+  body.app-page.has-audio-center { padding-bottom: 84px; }
+  body.app-page.has-audio-center > .audio-center-shell { inset: auto max(12px, env(safe-area-inset-right)) max(12px, env(safe-area-inset-bottom)) auto !important; }
+  body.app-page.has-audio-center > .audio-center-shell .audio-center-trigger { width: 50px; height: 50px; min-height: 50px; }
+  body.app-page.has-audio-center > .audio-center-shell .audio-center-panel { right: -1px; bottom: 62px; width: calc(100vw - 24px); max-height: 70vh; }
+}
+
 /* Unified Audio Center */
 .audio-center-shell { position: fixed; right: max(18px, env(safe-area-inset-right)); bottom: max(18px, env(safe-area-inset-bottom)); z-index: 1100; font-size: 0.875rem; }
 .audio-center-trigger { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 16px; border: 1px solid rgba(72,224,170,.36); border-radius: 999px; background: #10283a; color: #f7fbff; box-shadow: 0 14px 34px rgba(4,15,27,.28); cursor: pointer; font: inherit; font-weight: 700; }
