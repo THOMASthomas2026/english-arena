@@ -557,6 +557,210 @@ body.app-page .btn {
   body.app-page .option-btn { min-height: 58px; text-align: left; }
 }
 
+/* Premium UI layer: a quiet, editorial system with consistent surfaces,
+   stronger hierarchy, and touch-friendly controls across every app page. */
+:root {
+  --premium-shadow: 0 18px 48px rgba(15, 23, 42, 0.08);
+  --premium-shadow-hover: 0 24px 64px rgba(15, 23, 42, 0.14);
+  --premium-radius: 18px;
+  --premium-radius-sm: 12px;
+  --premium-accent: #176b4a;
+  --premium-accent-bright: #20b87b;
+}
+
+[data-theme="dark"] {
+  --premium-shadow: 0 20px 56px rgba(0, 0, 0, 0.28);
+  --premium-shadow-hover: 0 26px 72px rgba(0, 0, 0, 0.38);
+  --premium-accent: #65d49c;
+  --premium-accent-bright: #8ce8ba;
+}
+
+body.app-page {
+  background:
+    radial-gradient(circle at 100% 0, color-mix(in srgb, var(--premium-accent-bright) 9%, transparent), transparent 30rem),
+    var(--card-page-bg) !important;
+}
+
+body.app-page .app-layout > .arena-shell {
+  padding-top: clamp(22px, 3vw, 42px);
+  padding-bottom: 72px;
+}
+
+body.app-page .app-sidebar {
+  border-right: 0 !important;
+  box-shadow: 8px 0 32px rgba(15, 23, 42, 0.06) !important;
+}
+
+body.app-page .sidebar-header {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--card-border) !important;
+}
+
+body.app-page .sidebar-link {
+  margin: 4px 0;
+  border-radius: 12px;
+}
+
+body.app-page .sidebar-link.is-active {
+  box-shadow: inset 3px 0 0 var(--premium-accent), 0 8px 22px color-mix(in srgb, var(--premium-accent) 12%, transparent);
+}
+
+body.app-page .mobile-topbar {
+  margin-bottom: 18px;
+  box-shadow: var(--premium-shadow);
+}
+
+body.app-page .page-header {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--card-border) !important;
+  border-left: 4px solid var(--premium-accent) !important;
+  border-radius: var(--premium-radius) !important;
+  background:
+    linear-gradient(135deg, color-mix(in srgb, var(--premium-accent) 7%, var(--card-surface)), var(--card-surface)) !important;
+  box-shadow: var(--premium-shadow);
+}
+
+body.app-page .page-header::after {
+  position: absolute;
+  right: -80px;
+  bottom: -110px;
+  width: 280px;
+  height: 280px;
+  border: 1px solid color-mix(in srgb, var(--premium-accent) 20%, transparent);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+body.app-page :is(.surface-card, .glass-card, .feature-card, .module-card,
+  .stat-card, .list-row, .review-item, .notes-card, .reading-question-card,
+  .conversation-card-shell, .aptitude-feature-card, .results-summary,
+  .quiz-setup, .practice-setup, .vocab-card, .empty-state) {
+  border-radius: var(--premium-radius) !important;
+  box-shadow: var(--premium-shadow) !important;
+}
+
+body.app-page .stat-card {
+  position: relative;
+  overflow: hidden;
+  padding: 22px !important;
+}
+
+body.app-page .stat-card::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--premium-accent), var(--premium-accent-bright));
+  content: "";
+}
+
+body.app-page :is(.feature-card, .module-card, .vocab-card, .list-row) {
+  border-color: color-mix(in srgb, var(--card-border) 80%, var(--premium-accent)) !important;
+}
+
+body.app-page :is(.feature-card, .module-card, .vocab-card):hover {
+  box-shadow: var(--premium-shadow-hover) !important;
+  transform: translateY(-4px);
+}
+
+body.app-page .section-header {
+  margin-bottom: 18px;
+}
+
+body.app-page .section-header h2,
+body.app-page .section-header h3 {
+  letter-spacing: -0.035em;
+}
+
+body.app-page :is(.btn, button) {
+  border-radius: 12px;
+  letter-spacing: -0.01em;
+}
+
+body.app-page .btn-primary,
+body.app-page .button-primary {
+  background: linear-gradient(135deg, var(--premium-accent), var(--premium-accent-bright)) !important;
+  box-shadow: 0 10px 22px color-mix(in srgb, var(--premium-accent) 24%, transparent);
+}
+
+body.app-page :is(input, select, textarea) {
+  border-radius: var(--premium-radius-sm) !important;
+  box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+body.public-home .site-header {
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+}
+
+body.public-home .primary-navigation a {
+  position: relative;
+  padding-block: 8px;
+}
+
+body.public-home .primary-navigation a::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  border-radius: 99px;
+  background: var(--landing-blue);
+  content: "";
+  opacity: 0;
+  transform: scaleX(0.4);
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+body.public-home .primary-navigation a:hover::after,
+body.public-home .primary-navigation a:focus-visible::after {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+body.public-home :is(.resource-stat-card, .pathway-card, .feature-preview,
+  .contribution-card) {
+  box-shadow: 0 18px 48px rgba(15, 23, 42, 0.1) !important;
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+
+body.public-home :is(.resource-stat-card, .pathway-card, .feature-preview,
+  .contribution-card):hover {
+  box-shadow: 0 26px 64px rgba(15, 23, 42, 0.16) !important;
+  transform: translateY(-4px);
+}
+
+body.public-home .hero-actions .button {
+  border-radius: 14px;
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.1);
+}
+
+body.public-home .closing-section {
+  position: relative;
+  overflow: hidden;
+}
+
+@media (max-width: 1024px) {
+  body.app-page .app-layout > .arena-shell { padding-top: 18px; }
+  body.app-page .dashboard-split { gap: 24px; }
+}
+
+@media (max-width: 640px) {
+  body.app-page .app-layout > .arena-shell { padding-top: 12px; padding-bottom: 44px; }
+  body.app-page .page-header { border-left-width: 3px !important; }
+  body.app-page :is(.surface-card, .feature-card, .module-card, .stat-card,
+    .list-row, .review-item, .notes-card, .reading-question-card,
+    .conversation-card-shell, .vocab-card, .empty-state) { border-radius: 14px !important; }
+  body.public-home :is(.resource-stat-card, .pathway-card, .feature-preview,
+    .contribution-card):hover { transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.public-home .primary-navigation a::after { transition: none; }
+}
+
 /* Final light-mode clarity pass.
    The legacy card layer is intentionally kept for compatibility, but it
    contains older color declarations. These final, explicit rules make the
