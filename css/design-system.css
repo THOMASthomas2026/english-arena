@@ -4405,3 +4405,272 @@ body.app-page :is(.notes-card, .lesson-prose, .callout, .feedback-box,
     padding-inline: .85rem;
   }
 }
+
+/* ==========================================================================\n+   Light-theme contrast lock\n+   ========================================================================== */
+html[data-theme="light"] body.public-home {
+  color: #173438 !important;
+  background-color: #F4F6F2 !important;
+}
+
+html[data-theme="light"] body.public-home :is(h1, h2, h3, h4, h5, h6,
+  .hero-message-title, .hero-supporting, .contribution-card h3,
+  .contribution-card h4, .resource-stat-value) {
+  color: #173438 !important;
+}
+
+html[data-theme="light"] body.public-home :is(p, li, dt, dd,
+  .hero-description, .hero-note, .hero-message-support,
+  .contribution-role, .contribution-description, .about-copy,
+  .section-heading-note, .resource-stat-copy p, .pathway-card p,
+  .pathway-feature-list, .footer-brand-block > p) {
+  color: #405448 !important;
+}
+
+html[data-theme="light"] body.public-home :is(a, .primary-navigation a,
+  .site-footer .footer-column a, .site-footer .footer-bottom a) {
+  color: #176B4A !important;
+}
+
+html[data-theme="light"] body.public-home :is(.site-header,
+  .contribution-section, .about-section, .learning-section,
+  .features-section, .site-footer) {
+  background-color: #F4F6F2 !important;
+  color: #173438 !important;
+}
+
+html[data-theme="light"] body.public-home .site-footer {
+  background: #F4F6F2 !important;
+  border-top-color: #C9D8CD !important;
+}
+
+html[data-theme="light"] body.public-home .site-footer :is(.footer-brand-block,
+  .footer-column) {
+  background: #FFFFFF !important;
+  border-color: #C9D8CD !important;
+  color: #173438 !important;
+}
+
+html[data-theme="light"] body.public-home .site-footer .footer-column h2 {
+  color: #176B4A !important;
+}
+
+html[data-theme="light"] body.public-home .site-footer .footer-column a,
+html[data-theme="light"] body.public-home .site-footer .footer-bottom,
+html[data-theme="light"] body.public-home .site-footer .footer-brand-block > p,
+html[data-theme="light"] body.public-home .site-footer .footer-bottom p {
+  color: #405448 !important;
+}
+
+html[data-theme="light"] body.public-home .site-footer .footer-column a::after {
+  color: #176B4A !important;
+}
+
+html[data-theme="light"] body.public-home .site-footer .footer-bottom {
+  border-top-color: #C9D8CD !important;
+}
+
+html[data-theme="light"] body.public-home :is(.contribution-card,
+  .pathway-card, .resource-stat-card, .feature-preview,
+  .feature-example-card) {
+  background-color: #FFFFFF !important;
+  border-color: #C9D8CD !important;
+  color: #173438 !important;
+}
+
+html[data-theme="light"] body.public-home :is(.button-outline,
+  .header-login, .button-secondary) {
+  color: #176B4A !important;
+  background-color: #FFFFFF !important;
+  border-color: #176B4A !important;
+}
+
+html[data-theme="light"] body.public-home .welcome-audio-nav-controls :is(button,
+  .welcome-audio-nav-language) {
+  color: #176B4A !important;
+  background-color: #FFFFFF !important;
+  border-color: #B7C9BB !important;
+}
+
+html[data-theme="light"] body.public-home .welcome-audio-nav-controls
+  .welcome-audio-nav-language.is-active {
+  color: #FFFFFF !important;
+  background-color: #176B4A !important;
+  border-color: #176B4A !important;
+}
+
+html[data-theme="light"] body.public-home .welcome-audio-nav-controls
+  button:disabled {
+  color: #52665A !important;
+  background-color: #E8EFEB !important;
+  border-color: #C9D8CD !important;
+}
+
+/* These selectors match the older landing overrides exactly, so the final
+   readable light-theme values are not lost to a later-specificity tie. */
+html[data-theme="light"] body.public-home .hero :is(.hero-description,
+  .hero-note),
+html[data-theme="light"] body.public-home :is(.hero-message-support,
+  .contribution-role, .contribution-description, .about-copy,
+  .section-heading-note, .resource-stat-copy p, .pathway-card p,
+  .pathway-feature-list) {
+  color: #405448 !important;
+}
+
+html[data-theme="light"] body.public-home .hero-message-title,
+html[data-theme="light"] body.public-home .hero-message-title span,
+html[data-theme="light"] body.public-home :is(.contribution-card h3,
+  .contribution-card h4, .contribution-intro h2, .about-section h2,
+  .learning-section h2, .features-section h2, .closing-section h2) {
+  color: #173438 !important;
+}
+
+html[data-theme="light"] body.app-page {
+  color: #17231D !important;
+  background-color: #F5F8F5 !important;
+}
+
+html[data-theme="light"] body.app-page .arena-shell :is(h1, h2, h3, h4, h5, h6,
+  legend, strong, .quiz-prompt, .question-text, .passage-text,
+  .option-main, .option-btn, .answer-option, .conversation-answer-option) {
+  color: #17231D !important;
+}
+
+html[data-theme="light"] body.app-page .arena-shell :is(p, li, dt, dd, label,
+  small, .page-header p, .section-subtitle, .feature-card p, .stat-sub,
+  .stat-label, .list-row-sub, .topic-meta, .notes-topic-intro,
+  .notes-card p, .notes-card li, .callout p, .callout li, .setup-help,
+  .results-meta, .empty-state, .helper-text, .muted, .text-muted) {
+  color: #405448 !important;
+}
+
+html[data-theme="light"] body.app-page .arena-shell :is(a,
+  .list-row-title, .topic-meta a, .notes-toc a, .lesson-nav-btn) {
+  color: #176B4A !important;
+}
+
+html[data-theme="light"] body.app-page .arena-shell :is(input, select, textarea) {
+  color: #17231D !important;
+  background-color: #FFFFFF !important;
+  border-color: #9FBAA6 !important;
+}
+
+html[data-theme="light"] body.app-page .arena-shell :is(input, select, textarea)::placeholder {
+  color: #52665A !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="light"] body.app-page .arena-shell :is(.btn-secondary,
+  .btn-ghost, .btn-outline, .lesson-nav-btn, .filter-pill, .qnav-btn) {
+  color: #176B4A !important;
+  background-color: #FFFFFF !important;
+  border-color: #9FBAA6 !important;
+}
+
+html[data-theme="light"] body.app-page .arena-shell :is(.btn-primary,
+  .primary-action) {
+  color: #FFFFFF !important;
+  background-color: #176B4A !important;
+  border-color: #176B4A !important;
+}
+
+html[data-theme="light"] body.app-page .arena-shell :is(.feedback-box.is-correct,
+  .feedback-box.is-correct p) {
+  color: #166534 !important;
+}
+
+html[data-theme="light"] body.app-page .arena-shell :is(.feedback-box.is-wrong,
+  .feedback-box.is-wrong p) {
+  color: #991B1B !important;
+}
+
+/* Vocabulary Center light-mode tokens: the editorial dark-theme palette must
+   not be reused on white/light surfaces. */
+html[data-theme="light"] body.app-page .vocabulary-shell {
+  --vocab-ink: #17231D;
+  --vocab-muted: #405448;
+  --vocab-rule: #C9D8CD;
+  --vocab-emerald: #176B4A;
+  --vocab-blue: #245E8C;
+}
+
+html[data-theme="light"] body.app-page .vocabulary-shell :is(.vocab-kicker,
+  .vocab-meta-grade, .vocab-pos, .vocab-day-label,
+  #vocab-word-of-day strong, #vocab-details .list-row strong) {
+  color: #176B4A !important;
+}
+
+html[data-theme="light"] body.app-page .vocabulary-shell :is(.vocab-summary,
+  .vocab-card > p, .vocab-card details, .vocab-practice-panel > p,
+  #vocab-word-of-day p, #vocab-details .list-row p, #vocab-details ul,
+  .quiz-setup-grid label) {
+  color: #405448 !important;
+}
+
+html[data-theme="light"] body.app-page .vocabulary-shell :is(.vocab-card,
+  .vocab-library-panel, .vocab-practice-panel, #vocab-details,
+  #vocab-word-of-day, .vocab-word-day) {
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+  border-color: #C9D8CD !important;
+}
+
+html[data-theme="light"] body.app-page .vocabulary-shell :is(.filter-pill,
+  .vocab-card .btn, #vocab-practice .btn, .vocab-listen-btn) {
+  color: #176B4A !important;
+}
+
+/* Audio Center light mode: keep the floating control and status pills
+   readable against their own compact surfaces. */
+html[data-theme="light"] body.app-page.has-audio-center > .audio-center-shell
+  .audio-center-trigger {
+  color: #FFFFFF !important;
+  background: #0B4561 !important;
+  border-color: #0B4561 !important;
+}
+
+html[data-theme="light"] body.app-page .audio-center-panel {
+  color: #163247 !important;
+  background: #FFFFFF !important;
+  border-color: #C9D8CD !important;
+}
+
+html[data-theme="light"] body.app-page .audio-center-panel
+  .audio-center-section-heading span[data-track-category],
+html[data-theme="light"] body.app-page .audio-center-panel
+  .audio-center-header span {
+  color: #405D6D !important;
+}
+
+html[data-theme="light"] body.app-page .audio-center-panel
+  span[data-music-status] {
+  color: #12613C !important;
+  background: #DDF4E7 !important;
+}
+
+/* Keep the public landing navigation available while visitors scroll. The
+   header is intentionally independent from the hero artwork, while the main
+   content receives matching clearance so the first heading is never covered. */
+body.public-home .site-header {
+  position: fixed !important;
+  inset: 0 0 auto !important;
+  z-index: 1000 !important;
+  width: 100% !important;
+  margin-bottom: 0 !important;
+  backdrop-filter: blur(16px);
+}
+
+body.public-home > main {
+  padding-top: 88px;
+}
+
+@media (max-width: 740px) {
+  body.public-home > main {
+    padding-top: 88px;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  body.public-home .site-header {
+    backdrop-filter: none;
+  }
+}
