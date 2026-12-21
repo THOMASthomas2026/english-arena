@@ -22,7 +22,7 @@ window.EnglishArena.data = (() => {
         if (window.location.protocol === "file:") {
           throw new Error("Local file protocol uses fallback bundle");
         }
-        const [contentMap, flagsDoc, lessonsDoc, readingDoc, pdf1Doc, pdf2Doc, selectiveEnglishDoc, vocabularyDoc] =
+        const [contentMap, flagsDoc, lessonsDoc, readingDoc, pdf1Doc, pdf2Doc, selectiveEnglishDoc, vocabularyDoc, teacherAnalogiesDoc] =
           await Promise.all([
             fetchJSON(`${basePath}/data/content-map.json`),
             fetchJSON(`${basePath}/data/source-flags.json`),
@@ -31,7 +31,8 @@ window.EnglishArena.data = (() => {
             fetchJSON(`${basePath}/data/questions-exam-pdf1.json`),
             fetchJSON(`${basePath}/data/questions-grammar-pdf2.json`),
             fetchJSON(`${basePath}/data/questions-selective-english.json`),
-            fetchJSON(`${basePath}/data/vocabulary.json`)
+            fetchJSON(`${basePath}/data/vocabulary.json`),
+            fetchJSON(`${basePath}/data/grade12-verbal-analogies.json`)
           ]);
 
         cache = normalize({
@@ -42,6 +43,7 @@ window.EnglishArena.data = (() => {
           examPdf1: pdf1Doc.questions || [],
           grammarPdf2: pdf2Doc.questions || [],
           selectiveEnglish: selectiveEnglishDoc.questions || [],
+          teacherAnalogies: teacherAnalogiesDoc.questions || [],
           vocabulary: vocabularyDoc
         });
       } catch (err) {
@@ -58,6 +60,15 @@ window.EnglishArena.data = (() => {
   }
 
   function normalize(raw) {
+    const teacherAnalogies = (raw.teacherAnalogies || []).map((q) => ({
+      ...q,
+      id: q.id || `teacher_analogy_${q.number}`,
+      source: q.source || "For-grade-12-Note.docx",
+      originalQuestionNumber: q.originalQuestionNumber || q.number,
+      category: q.category || "Teacher Note · Verbal Analogies",
+      topic: q.topic || q.type || "Verbal Analogies",
+      correctAnswer: q.correctAnswer || q.answer
+    }));
     const allQuestions = [
       ...(raw.examPdf1 || []),
       ...(raw.grammarPdf2 || []),
@@ -83,6 +94,7 @@ window.EnglishArena.data = (() => {
       examPdf1: raw.examPdf1 || [],
       grammarPdf2: raw.grammarPdf2 || [],
       selectiveEnglish: raw.selectiveEnglish || [],
+      teacherAnalogies,
       vocabulary: Array.isArray(raw.vocabulary)
         ? raw.vocabulary
         : [
