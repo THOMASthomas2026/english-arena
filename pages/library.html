@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Arena - Study Library</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/app.css">
+  <link rel="stylesheet" href="../css/design-system.css?v=theme-consistency-14">
+  <link rel="stylesheet" href="../css/library.css">
+</head>
+<body class="app-page library-page">
+  <div class="arena-shell library-shell">
+    <header id="app-topbar"></header>
+
+    <section class="library-hero library-hero-advanced" aria-labelledby="library-title">
+      <div>
+        <span class="library-eyebrow">YOUR ENGLISH LEARNING SPACE</span>
+        <h1 id="library-title">Study Library</h1>
+        <p>Master English, strengthen your reasoning skills, and prepare confidently for entrance examinations through structured lessons and interactive practice.</p>
+      </div>
+      <div class="library-hero-actions">
+        <a class="btn btn-primary" href="quiz.html">Start a practice session</a>
+        <a class="btn btn-secondary" href="progress.html">View progress</a>
+      </div>
+    </section>
+
+    <section class="library-continue surface-card" aria-labelledby="continue-title">
+      <div>
+        <span class="library-eyebrow">CONTINUE LEARNING</span>
+        <h2 id="continue-title">Ready for your next step?</h2>
+        <p id="library-continue-copy">Choose a learning path to begin your first session.</p>
+      </div>
+      <a id="library-continue-action" class="btn btn-primary" href="quiz.html">Start learning</a>
+    </section>
+
+    <section class="library-stat-strip" aria-label="Study Library statistics">
+      <div><strong id="library-stat-lessons">0</strong><span>Lessons completed</span></div>
+      <div><strong id="library-stat-questions">0</strong><span>Questions attempted</span></div>
+      <div><strong id="library-stat-accuracy">0%</strong><span>Accuracy</span></div>
+      <div><strong id="library-stat-topics">0</strong><span>Topics completed</span></div>
+      <div><strong id="library-stat-streak">0</strong><span>Day learning streak</span></div>
+    </section>
+
+    <section class="library-paths" aria-labelledby="paths-title">
+      <div class="section-header library-section-heading">
+        <div><span class="library-eyebrow">LEARNING PATHS</span><h2 id="paths-title">What would you like to learn?</h2></div>
+        <span class="topic-meta">Choose a focused route or explore everything.</span>
+      </div>
+      <div id="library-path-grid" class="library-path-grid"></div>
+    </section>
+
+    <section id="library-learning-view" class="library-learning-view" hidden aria-labelledby="library-learning-title">
+      <div class="library-local-nav"><button id="library-learning-back" type="button" class="btn btn-ghost">← Back to learning paths</button><span id="library-learning-breadcrumb">Study Library / Practice</span></div>
+      <div class="library-learning-config surface-card">
+        <div class="section-header"><div><span class="library-eyebrow">SESSION BUILDER</span><h2 id="library-learning-title">Build a focused learning session</h2><p id="library-learning-description">Choose real questions from the English Arena question bank.</p></div></div>
+        <div class="library-session-grid">
+          <label>Learning path<select id="library-session-path" class="app-select"></select></label>
+          <label>Topic(s)<select id="library-session-topics" class="app-select" multiple size="5"></select><small>Use Ctrl/Cmd to select more than one.</small></label>
+          <label>Mode<select id="library-session-mode" class="app-select"><option value="learn">Learn Mode</option><option value="practice">Practice Mode</option><option value="exam">Exam Mode</option><option value="revision">Revision Mode</option><option value="listening">Listening Mode</option></select></label>
+          <label>Question order<select id="library-session-order" class="app-select"><option value="original">Original order</option><option value="random">Random order</option><option value="incorrect">Previously incorrect</option><option value="flagged">Flagged questions</option><option value="unattempted">Unattempted questions</option></select></label>
+          <label>Question quantity<select id="library-session-count" class="app-select"><option value="5">5 questions</option><option value="10">10 questions</option><option value="15">15 questions</option><option value="20">20 questions</option><option value="30">30 questions</option><option value="50">50 questions</option><option value="all">All available</option><option value="custom">Custom quantity</option></select><input id="library-session-custom-count" class="app-input" type="number" min="1" max="500" placeholder="Enter quantity" hidden></label>
+          <label id="library-session-timer-wrap" hidden>Exam time<select id="library-session-duration" class="app-select"><option value="15">15 minutes</option><option value="30">30 minutes</option><option value="45">45 minutes</option><option value="60">60 minutes</option></select></label>
+        </div>
+        <div class="library-session-summary"><strong id="library-session-availability">Loading available questions…</strong><span id="library-session-breakdown"></span></div>
+        <div class="library-session-actions"><button id="library-session-generate" type="button" class="btn btn-primary">Generate session</button><button id="library-session-open-notes" type="button" class="btn btn-secondary" hidden>Read related notes</button></div>
+      </div>
+
+      <section id="library-session-workspace" class="library-session-workspace" hidden>
+        <div class="library-session-main surface-card">
+          <div class="library-session-topline"><span id="library-session-mode-badge" class="badge">Learn Mode</span><span id="library-session-counter">Question 1 of 5</span><span id="library-session-timer" class="timer-pill" hidden>00:00</span></div>
+          <div class="progress-track"><div id="library-session-progress" class="progress-fill"></div></div>
+          <div class="library-session-question-meta"><span id="library-session-source"></span><div><button id="library-session-listen" type="button" class="btn btn-ghost btn-sm">Listen</button><button id="library-session-save" type="button" class="btn btn-ghost btn-sm">Save</button><button id="library-session-flag" type="button" class="btn btn-ghost btn-sm">Flag</button></div></div>
+          <h3 id="library-session-question">Loading question…</h3>
+          <div id="library-session-options" class="options-list"></div>
+          <div id="library-session-feedback" class="feedback-box" hidden></div>
+          <div class="library-session-navigation"><button id="library-session-previous" type="button" class="btn btn-secondary">Previous</button><button id="library-session-next" type="button" class="btn btn-primary">Next</button><button id="library-session-submit" type="button" class="btn btn-primary" hidden>Submit session</button></div>
+        </div>
+        <aside class="library-session-nav surface-card"><div class="section-header"><h3>Questions</h3><span id="library-session-unanswered" class="topic-meta"></span></div><div class="qnav-legend"><span>Blue answered</span><span>Amber flagged</span><span>Slate unanswered</span></div><div id="library-session-qnav" class="qnav-grid"></div></aside>
+      </section>
+      <section id="library-session-results" class="library-session-results surface-card" hidden><span class="library-eyebrow">SESSION COMPLETE</span><h2 id="library-results-heading">Your results</h2><div class="library-results-score" id="library-results-score"></div><div class="library-results-stats" id="library-results-stats"></div><div id="library-results-breakdown"></div><div class="library-session-actions"><button id="library-results-retry" type="button" class="btn btn-primary">Retry session</button><button id="library-results-home" type="button" class="btn btn-secondary">Back to learning paths</button></div></section>
+    </section>
+
+    <details class="library-source-materials">
+      <summary>Original teacher materials and document readers</summary>
+      <section class="library-toolbar surface-card" aria-label="Library filters">
+      <label class="library-search-label">
+        <span>Search materials</span>
+        <input id="library-search" class="app-input" type="search" placeholder="Search by title, topic, or format">
+      </label>
+      <div id="library-filters" class="library-filters" role="group" aria-label="Filter library category"></div>
+      </section>
+
+      <main>
+        <div id="library-status" class="library-status" role="status" aria-live="polite"></div>
+        <section id="library-grid" class="library-grid" aria-label="Study materials"></section>
+      </main>
+    </details>
+
+    <div id="library-reader" class="library-reader" hidden>
+      <div class="library-reader-backdrop" data-close-reader></div>
+      <section class="library-reader-panel" role="dialog" aria-modal="true" aria-labelledby="reader-title">
+        <header class="library-reader-header">
+          <div><span class="library-eyebrow">ORIGINAL RESOURCE</span><h2 id="reader-title">Resource reader</h2></div>
+          <button class="icon-btn" type="button" data-close-reader aria-label="Close resource reader">&times;</button>
+        </header>
+        <div id="reader-content" class="library-reader-content"></div>
+      </section>
+    </div>
+  </div>
+  <script src="../js/storage.js" defer></script>
+  <script src="../js/sound.js" defer></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/nav.js" defer></script>
+  <script src="../js/library.js" defer></script>
+</body>
+</html>
