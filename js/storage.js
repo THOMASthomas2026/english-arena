@@ -22,7 +22,18 @@ window.EnglishArena.storage = (() => {
     masteredMistakesCount: 0,
     lessonsCompleted: [],
     bookmarks: [],
+    flaggedQuestions: [],
     vocabularyStats: {},
+    libraryActivity: {
+      openedResources: [],
+      completedTopics: [],
+      practiceSessions: 0,
+      questionsAnswered: 0,
+      questionsCorrect: 0,
+      conversationsPracticed: 0,
+      lastResourceId: "",
+      lastTopicId: ""
+    },
     lastActivity: null
   };
 
@@ -126,10 +137,30 @@ window.EnglishArena.storage = (() => {
     base.bookmarks = Array.isArray(raw.bookmarks)
       ? Array.from(new Set(raw.bookmarks.filter((id) => typeof id === "string")))
       : [];
+    base.flaggedQuestions = Array.isArray(raw.flaggedQuestions)
+      ? Array.from(new Set(raw.flaggedQuestions.filter((id) => typeof id === "string")))
+      : [];
     base.vocabularyStats =
       raw.vocabularyStats && typeof raw.vocabularyStats === "object" && !Array.isArray(raw.vocabularyStats)
         ? raw.vocabularyStats
         : {};
+    base.libraryActivity =
+      raw.libraryActivity && typeof raw.libraryActivity === "object" && !Array.isArray(raw.libraryActivity)
+        ? {
+            openedResources: Array.isArray(raw.libraryActivity.openedResources)
+              ? Array.from(new Set(raw.libraryActivity.openedResources.filter((id) => typeof id === "string")))
+              : [],
+            completedTopics: Array.isArray(raw.libraryActivity.completedTopics)
+              ? Array.from(new Set(raw.libraryActivity.completedTopics.filter((id) => typeof id === "string")))
+              : [],
+            practiceSessions: Math.max(0, Number(raw.libraryActivity.practiceSessions) || 0),
+            questionsAnswered: Math.max(0, Number(raw.libraryActivity.questionsAnswered) || 0),
+            questionsCorrect: Math.max(0, Number(raw.libraryActivity.questionsCorrect) || 0),
+            conversationsPracticed: Math.max(0, Number(raw.libraryActivity.conversationsPracticed) || 0),
+            lastResourceId: typeof raw.libraryActivity.lastResourceId === "string" ? raw.libraryActivity.lastResourceId : "",
+            lastTopicId: typeof raw.libraryActivity.lastTopicId === "string" ? raw.libraryActivity.lastTopicId : ""
+          }
+        : { ...DEFAULT_PROGRESS.libraryActivity };
     base.lastActivity =
       raw.lastActivity && typeof raw.lastActivity === "object" ? raw.lastActivity : null;
     base.masteredMistakesCount = Number.isFinite(Number(raw.masteredMistakesCount))
@@ -303,6 +334,33 @@ window.EnglishArena.storage = (() => {
     saveProgress(progress);
   }
 
+  function recordLibraryActivity({ resourceId, topicId, type = "opened", correct = null } = {}) {
+    const progress = getProgress();
+    const activity = progress.libraryActivity || { ...DEFAULT_PROGRESS.libraryActivity };
+    if (resourceId && !activity.openedResources.includes(resourceId)) activity.openedResources.push(resourceId);
+    if (resourceId) activity.lastResourceId = resourceId;
+    if (topicId) activity.lastTopicId = topicId;
+    if (topicId && type === "topic-complete" && !activity.completedTopics.includes(topicId)) {
+      activity.completedTopics.push(topicId);
+    }
+    if (type === "practice-start") activity.practiceSessions += 1;
+    if (type === "question-answer") {
+      activity.questionsAnswered += 1;
+      if (correct === true) activity.questionsCorrect += 1;
+    }
+    if (type === "conversation-practice") activity.conversationsPracticed += 1;
+    progress.libraryActivity = activity;
+    progress.lastActivity = {
+      type: "library",
+      id: resourceId || topicId || "study-library",
+      label: resourceId || topicId || "Study Library",
+      href: "library.html",
+      at: new Date().toISOString()
+    };
+    saveProgress(progress);
+    return progress;
+  }
+
   function recordVocabularyReview(entryId, correct) {
     if (!entryId) return getProgress();
     const progress = getProgress();
@@ -349,6 +407,7 @@ window.EnglishArena.storage = (() => {
       unansweredCount: attempt.unansweredCount,
       percentage: attempt.percentage,
       timeSpentSeconds: attempt.timeSpentSeconds,
+      questionIds: attempt.questionIds || [],
       incorrectQuestionIds: attempt.incorrectQuestionIds || [],
       xpEarned
     };
@@ -502,6 +561,29 @@ window.EnglishArena.storage = (() => {
     return { bookmarked, bookmarks: progress.bookmarks };
   }
 
+  function getFlaggedQuestions() {
+    return getProgress().flaggedQuestions;
+  }
+
+  function isFlagged(questionId) {
+    return Boolean(questionId) && getFlaggedQuestions().includes(questionId);
+  }
+
+  function toggleFlag(questionId) {
+    if (!questionId) return { flagged: false, flaggedQuestions: getFlaggedQuestions() };
+    const progress = getProgress();
+    const idx = progress.flaggedQuestions.indexOf(questionId);
+    let flagged = false;
+    if (idx === -1) {
+      progress.flaggedQuestions.unshift(questionId);
+      flagged = true;
+    } else {
+      progress.flaggedQuestions.splice(idx, 1);
+    }
+    saveProgress(progress);
+    return { flagged, flaggedQuestions: progress.flaggedQuestions };
+  }
+
   // Feedback / Issue reports (frontend localStorage persistence)
   function getFeedbackList() {
     const parsed = safeParse(localStorage.getItem(KEYS.FEEDBACK), []);
@@ -636,6 +718,7 @@ window.EnglishArena.storage = (() => {
     setDailyGoal,
     toggleLessonCompleted,
     setLastActivity,
+    recordLibraryActivity,
     recordVocabularyReview,
     getVocabularyStats,
     recordQuizAttempt,
@@ -653,6 +736,9 @@ window.EnglishArena.storage = (() => {
     getBookmarks,
     isBookmarked,
     toggleBookmark,
+    getFlaggedQuestions,
+    isFlagged,
+    toggleFlag,
     getFeedbackList,
     addFeedback,
     clearFeedbackHistory
