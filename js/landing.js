@@ -4,6 +4,22 @@ document.addEventListener("DOMContentLoaded", () => {
   const themeToggle = document.querySelector(".theme-toggle");
   const menuToggle = document.querySelector(".mobile-menu-toggle");
   const navigation = document.getElementById("primary-navigation");
+  const minimalFooter = document.querySelector("[data-minimal-footer]");
+
+  if (minimalFooter) {
+    minimalFooter.innerHTML = `
+      <div class="app-footer-brand">
+        <img src="assets/images/english-arena-mark.svg" alt="English Arena logo" class="app-footer-logo">
+        <span>English Arena</span>
+      </div>
+      <p class="app-footer-tagline">Learn. Practice. Achieve.</p>
+      <div class="app-footer-meta">
+        <span>© 2026 English Arena. All rights reserved.</span>
+        <a href="https://thomi.pages.dev/" target="_blank" rel="noopener noreferrer">Designed &amp; Developed by Thomas Tadege Eshibel</a>
+        <a href="#about">About &amp; Feedback</a>
+      </div>
+    `;
+  }
 
   function syncThemeButton() {
     const dark = storage.getTheme() === "dark";

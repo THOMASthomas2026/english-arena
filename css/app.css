@@ -4099,7 +4099,8 @@ body.app-page {
 .vocabulary-shell .filter-pill.is-active { color: var(--vocab-ink); background: color-mix(in srgb, var(--vocab-emerald) 17%, transparent); box-shadow: inset 0 -2px var(--vocab-emerald); }
 .vocabulary-shell .quiz-setup-grid { grid-template-columns: minmax(260px, 2fr) minmax(170px, 1fr) auto; align-items: end; gap: 1rem; padding: 1.25rem 0; }
 .vocabulary-shell .quiz-setup-grid label { color: var(--vocab-muted); font-size: .8rem; font-weight: 700; letter-spacing: .03em; }
-.vocabulary-shell .app-input, .vocabulary-shell .app-select { min-height: 3rem; margin-top: .45rem; border: 1px solid var(--vocab-rule); border-radius: 5px; background: color-mix(in srgb, var(--bg-canvas) 75%, transparent); }
+.vocabulary-shell .quiz-setup-grid label { min-width: 0; }
+.vocabulary-shell .app-input, .vocabulary-shell .app-select { width: 100%; max-width: 100%; box-sizing: border-box; min-height: 3rem; margin-top: .45rem; border: 1px solid var(--vocab-rule); border-radius: 5px; background: color-mix(in srgb, var(--bg-canvas) 75%, transparent); }
 .vocabulary-shell #vocab-search { font-size: 1rem; }
 .vocab-summary { color: var(--vocab-muted); font-size: .83rem; letter-spacing: .02em; }
 .vocabulary-shell .callout { border: 0; border-left: 3px solid var(--vocab-emerald); border-radius: 0; background: color-mix(in srgb, var(--vocab-emerald) 7%, var(--bg-surface)); }
@@ -4647,6 +4648,13 @@ body.app-page ::placeholder { font-weight: 450; }
 .notes-page .arena-shell {
   width: min(100% - 32px, 1600px) !important;
   max-width: 1600px !important;
+}
+
+/* The authenticated shell is already sized by the sidebar flex layout.
+   Do not reapply a viewport-based width to the Notes flex item. */
+body.notes-page .app-layout > .arena-shell {
+  width: auto !important;
+  max-width: none !important;
 }
 
 .notes-page .notes-layout,

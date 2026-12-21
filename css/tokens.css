@@ -37,6 +37,16 @@
   --ease-base: 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
 
   --focus-ring: 0 0 0 3px color-mix(in srgb, #55C58B 34%, transparent);
+
+  /* Shared question-status contract. Status colors are intentionally
+     identical across themes; only their supporting surface is theme-aware. */
+  --status-answered: #2563EB;
+  --status-flagged: #D97706;
+  --status-unanswered: #64748B;
+  --status-answered-bg: color-mix(in srgb, #2563EB 11%, var(--bg-surface));
+  --status-flagged-bg: color-mix(in srgb, #D97706 12%, var(--bg-surface));
+  --status-unanswered-bg: color-mix(in srgb, #64748B 10%, var(--bg-surface));
+  --status-current-ring: color-mix(in srgb, #2563EB 42%, transparent);
 }
 
 [data-theme="light"] {

@@ -503,6 +503,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (!flagBtn.hidden) {
       const isFlagged = session.flagged.has(q.id);
       flagBtn.textContent = isFlagged ? "Unflag Question" : "Flag Question";
+      flagBtn.classList.toggle("is-flagged", isFlagged);
+      flagBtn.setAttribute("aria-pressed", isFlagged ? "true" : "false");
+      flagBtn.title = isFlagged ? "Remove review flag from this question" : "Flag this question for review";
     }
 
     renderQuestionNav();
@@ -515,10 +518,15 @@ document.addEventListener("DOMContentLoaded", async () => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "qnav-btn";
-      btn.textContent = String(idx + 1);
-      if (session.answers[q.id]) btn.classList.add("is-answered");
-      if (session.flagged.has(q.id)) btn.classList.add("is-flagged");
-      if (idx === session.currentIndex) btn.classList.add("is-current");
+      const isAnswered = Boolean(session.answers[q.id]);
+      const isFlagged = session.flagged.has(q.id);
+      const isCurrent = idx === session.currentIndex;
+      btn.setAttribute("aria-label", `Question ${idx + 1}: ${isAnswered ? "answered" : "unanswered"}${isFlagged ? ", flagged for review" : ""}${isCurrent ? ", current question" : ""}`);
+      btn.title = btn.getAttribute("aria-label");
+      btn.innerHTML = `<span class="qnav-number">${idx + 1}</span>${isFlagged ? '<span class="qnav-flag-indicator" aria-label="Flagged for review">⚑</span>' : ""}`;
+      if (isAnswered) btn.classList.add("is-answered");
+      if (isFlagged) btn.classList.add("is-flagged");
+      if (isCurrent) btn.classList.add("is-current");
 
       btn.addEventListener("click", () => {
         goToQuestion(idx);

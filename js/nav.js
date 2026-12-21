@@ -105,6 +105,25 @@ window.EnglishArena.nav = (() => {
     return source;
   }
 
+  function createGlobalFooter() {
+    const footer = document.createElement("footer");
+    footer.className = "app-global-footer";
+    footer.setAttribute("aria-label", "English Arena footer");
+    footer.innerHTML = `
+      <div class="app-footer-brand">
+        <img src="../assets/images/english-arena-mark.svg" alt="English Arena logo" class="app-footer-logo">
+        <span>English Arena</span>
+      </div>
+      <p class="app-footer-tagline">Learn. Practice. Achieve.</p>
+      <div class="app-footer-meta">
+        <span>© 2026 English Arena. All rights reserved.</span>
+        <a href="https://thomi.pages.dev/" target="_blank" rel="noopener noreferrer">Designed &amp; Developed by Thomas Tadege Eshibel</a>
+        <a href="about.html">About &amp; Feedback</a>
+      </div>
+    `;
+    return footer;
+  }
+
   function init(activeId, subtitle = "Grade 12 Exam Prep") {
     const { storage, sound } = window.EnglishArena;
     const user = storage.requireAuth("../index.html");
@@ -228,6 +247,7 @@ window.EnglishArena.nav = (() => {
     layout.appendChild(backdrop);
     layout.appendChild(sidebar);
     layout.appendChild(shell);
+    shell.appendChild(createGlobalFooter());
 
     function setDrawerOpen(open) {
       sidebar.classList.toggle("is-open", open);
