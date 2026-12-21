@@ -56,25 +56,26 @@ window.EnglishArena.nav = (() => {
 
   const NAV_GROUPS = [
     {
-      label: "English",
+      label: "Main",
       items: [
-        { id: "dashboard", label: "Dashboard", href: "dashboard.html", icon: ICONS.dashboard },
-        { id: "grammar", label: "Grammar Academy", href: "grammar.html", icon: ICONS.grammar },
-        { id: "vocabulary", label: "Vocabulary", href: "vocabulary.html", icon: ICONS.vocabulary },
-        { id: "reading", label: "Reading", href: "reading.html", icon: ICONS.reading },
-        { id: "conversation", label: "Conversation", href: "conversation.html", icon: ICONS.conversation }
+        { id: "dashboard", label: "Dashboard", href: "dashboard.html", icon: ICONS.dashboard }
       ]
     },
     {
-      label: "Aptitude",
+      label: "Learn",
       items: [
+        { id: "grammar", label: "Grammar Academy", href: "grammar.html", icon: ICONS.grammar },
+        { id: "vocabulary", label: "Vocabulary", href: "vocabulary.html", icon: ICONS.vocabulary },
+        { id: "reading", label: "Reading", href: "reading.html", icon: ICONS.reading },
+        { id: "conversation", label: "Conversation", href: "conversation.html", icon: ICONS.conversation },
         { id: "aptitude", label: "Aptitude Academy", href: "aptitude.html", icon: ICONS.quiz }
       ]
     },
     {
       label: "Study Resources",
       items: [
-        { id: "notes", label: "Grade 12 Notes", href: "notes.html", icon: ICONS.reading }
+        { id: "notes", label: "Grade 12 Notes", href: "notes.html", icon: ICONS.reading },
+        { id: "library", label: "Study Library", href: "library.html", icon: ICONS.reading }
       ]
     },
     {
@@ -82,8 +83,14 @@ window.EnglishArena.nav = (() => {
       items: [
         { id: "quiz", label: "Exam Arena", href: "quiz.html", icon: ICONS.quiz },
         { id: "saved", label: "Saved Questions", href: "saved.html", icon: ICONS.saved },
-        { id: "progress", label: "My Progress", href: "progress.html", icon: ICONS.progress },
-        { id: "about", label: "About & Feedback", href: "about.html", icon: ICONS.about }
+        { id: "progress", label: "My Progress", href: "progress.html", icon: ICONS.progress }
+      ]
+    },
+    {
+      label: "Support",
+      items: [
+        { id: "about", label: "About & Feedback", href: "about.html", icon: ICONS.about },
+        { id: "contact", label: "Contact Me", href: TELEGRAM_URL, icon: ICONS.telegram, external: true }
       ]
     }
   ];
@@ -175,7 +182,7 @@ window.EnglishArena.nav = (() => {
         .map((link) => {
           const activeClass = link.id === activeId ? "is-active" : "";
           return `
-            <a class="sidebar-link ${activeClass}" href="${link.href}">
+            <a class="sidebar-link ${activeClass}" href="${link.href}"${link.external ? ' target="_blank" rel="noopener noreferrer"' : ""}>
               <span class="sidebar-icon">${link.icon}</span>
               <span>${link.label}</span>
             </a>
@@ -212,11 +219,6 @@ window.EnglishArena.nav = (() => {
           ${soundEnabled ? ICONS.soundOn : ICONS.soundOff}
           <span>${soundEnabled ? "Sound: On" : "Sound: Off"}</span>
         </button>
-
-        <a href="${TELEGRAM_URL}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm sidebar-action-btn telegram-link-btn">
-          ${ICONS.telegram}
-          <span>Contact Me</span>
-        </a>
 
         <button id="logout-btn" type="button" class="btn btn-ghost btn-sm sidebar-action-btn">
           ${ICONS.logout}
