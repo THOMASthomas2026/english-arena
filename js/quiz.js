@@ -16,6 +16,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const setupRandomCountControl = document.getElementById("setup-random-count-control");
   const setupRandomCount = document.getElementById("setup-random-count");
   const setupRandomCountHelp = document.getElementById("setup-random-count-help");
+  const setupQuestionCount = document.getElementById("setup-question-count");
   const setupAvailability = document.getElementById("setup-availability");
   const startQuizBtn = document.getElementById("start-quiz-btn");
   const launchFullExamBtn = document.getElementById("launch-full-exam-btn");
@@ -192,6 +193,13 @@ document.addEventListener("DOMContentLoaded", async () => {
       opt.value = "all_selective";
       opt.textContent = "All 108 Selective English Questions";
       setupFilterValue.appendChild(opt);
+    } else if (scope === "teacher_analogies") {
+      setupFilterLabel.textContent = "3. Practice Set";
+      setupFilterValue.disabled = true;
+      const opt = document.createElement("option");
+      opt.value = "teacher_analogies";
+      opt.textContent = "Grade 12 Note · 50 Verbal Analogies";
+      setupFilterValue.appendChild(opt);
     } else if (scope === "full_all") {
       setupFilterLabel.textContent = "3. Question Set";
       setupFilterValue.disabled = true;
@@ -236,6 +244,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (scope === "full_exam") {
       return [...dataset.examPdf1];
     }
+    if (scope === "teacher_analogies") {
+      return [...dataset.teacherAnalogies];
+    }
     if (scope === "full_selective") {
       return [...dataset.selectiveEnglish];
     }
@@ -277,6 +288,14 @@ document.addEventListener("DOMContentLoaded", async () => {
         setupQuizMode.value === "exam"
           ? `${pool.length} ${questionLabel} ready · Exam countdown: ${mins} min`
           : `${pool.length} ${questionLabel} ready · Untimed Learning Mode`;
+      if (setupQuestionCount) {
+        Array.from(setupQuestionCount.options).forEach((option) => {
+          option.disabled = option.value !== "all" && Number(option.value) > pool.length;
+        });
+        if (setupQuestionCount.value !== "all" && Number(setupQuestionCount.value) > pool.length) {
+          setupQuestionCount.value = "all";
+        }
+      }
       startQuizBtn.disabled = false;
     }
   }
@@ -349,7 +368,8 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     modeBadge.textContent =
       quizMode === "exam" ? "Exam Mode (Timed)" : "Learning Mode";
-    flagBtn.hidden = quizMode !== "exam";
+    // Review flags are useful in learning and exam sessions; exam drafts additionally persist them.
+    flagBtn.hidden = false;
 
     if (quizMode === "exam") document.dispatchEvent(new CustomEvent("english-arena:timed-exam-start"));
 
@@ -756,12 +776,16 @@ document.addEventListener("DOMContentLoaded", async () => {
   setupQuizMode.addEventListener("change", updateAvailabilityPreview);
   setupFilterValue.addEventListener("change", updateAvailabilityPreview);
   setupRandomCount.addEventListener("input", updateAvailabilityPreview);
+  setupQuestionCount?.addEventListener("change", updateAvailabilityPreview);
 
   startQuizBtn.addEventListener("click", () => {
     const scope = setupScope.value;
     const filterVal = setupFilterValue.value;
     const quizMode = setupQuizMode.value;
-    const pool = buildQuestionPool(scope, filterVal);
+    let pool = buildQuestionPool(scope, filterVal);
+    if (setupQuestionCount && scope !== "random" && setupQuestionCount.value !== "all") {
+      pool = shuffle(pool).slice(0, Number(setupQuestionCount.value));
+    }
 
     let quizName = "Practice Quiz";
     let subject = "Mixed Topics";
@@ -783,6 +807,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     } else if (scope === "full_selective") {
       quizName = "Selective English Practice (108 Questions)";
       subject = "Selective English Practice";
+    } else if (scope === "teacher_analogies") {
+      quizName = `Grade 12 Verbal Analogies (${pool.length} Questions)`;
+      subject = "Verbal Analogies";
     } else if (scope === "full_all") {
       quizName = `All English Questions (${pool.length})`;
       subject = "All English Questions";
@@ -828,6 +855,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     } else {
       session.flagged.add(q.id);
     }
+    storage.toggleFlag(q.id);
     renderQuestion();
     saveDraft();
   });
@@ -945,6 +973,15 @@ document.addEventListener("DOMContentLoaded", async () => {
       scopeMode: "full_selective",
       questions: [...dataset.selectiveEnglish],
       resumeHref: "quiz.html?preset=selective_english"
+    });
+  } else if (preset === "teacher_analogies") {
+    beginSession({
+      quizName: "Grade 12 Note · Verbal Analogies",
+      subject: "Verbal Analogies",
+      quizMode: "learning",
+      scopeMode: "teacher_analogies",
+      questions: [...dataset.teacherAnalogies],
+      resumeHref: "quiz.html?preset=teacher_analogies"
     });
   } else if (preset === "learning_tenses") {
     beginSession({
