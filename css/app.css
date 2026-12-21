@@ -1072,6 +1072,15 @@ body.app-page :is(a, button, input, select, textarea):focus-visible {
   max-width: 100%;
 }
 
+.setup-count-control {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
 .random-count-control {
   display: flex;
   flex-direction: column;
