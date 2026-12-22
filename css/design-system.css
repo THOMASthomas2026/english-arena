@@ -4715,14 +4715,25 @@ body.app-page .page-theme-controls .theme-chip {
   font-size: .78rem;
 }
 
-@media (max-width: 640px) {
+@media (min-width: 769px) {
+  body.app-page .page-theme-host .page-header-copy {
+    padding-right: 168px;
+  }
+}
+
+@media (max-width: 768px) {
   body.app-page .page-theme-host {
-    padding-top: 64px !important;
+    display: flex !important;
+    flex-direction: column;
+    align-items: stretch;
   }
 
   body.app-page .page-theme-controls {
-    top: 12px;
-    right: 12px;
+    position: static;
+    order: -1;
+    width: 100%;
+    justify-content: flex-end;
+    margin-bottom: 10px;
   }
 }
 
