@@ -1,0 +1,4384 @@
+{
+  "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+  "totalPages": 76,
+  "summary": {
+    "2025 English Entrance Exam": {
+      "pages": "2-33",
+      "parsed": 92,
+      "uniqueKept": 92
+    },
+    "2024 English Entrance Exam": {
+      "pages": "34-50",
+      "parsed": 60,
+      "uniqueKept": 60
+    },
+    "2022 English Entrance Exam": {
+      "pages": "51-65",
+      "parsed": 48,
+      "uniqueKept": 48
+    },
+    "DBU SAT Verbal Reasoning": {
+      "pages": "66-76",
+      "parsed": 42,
+      "uniqueKept": 42
+    }
+  },
+  "questions": [
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 3,
+      "originalQuestionNumber": 1,
+      "question": "You should not be so to these late comers, once punished, they should be allowed to attend class.",
+      "options": {
+        "A": "generous",
+        "B": "cruel",
+        "C": "modest",
+        "D": "kind"
+      },
+      "correctAnswer": "B",
+      "explanation": "The context implies that after punishment, latecomers should be treated fairly. \"Cruel\" (excessively harsh) contrasts with the expectation of leniency post-punishment. Generous\" or \"kind\" would encourage leniency without punishment, while \"modest\" is irrelevant.",
+      "id": "lib_sat_001",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 3,
+      "originalQuestionNumber": 2,
+      "question": "Ethiopia will enjoy a period of peace and in the next few years, this happens if the country ensures law and gives priority to science, technology and innovation.",
+      "options": {
+        "A": "prosperity",
+        "B": "nationality",
+        "C": "protest",
+        "D": "disparity"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"Peace and prosperity\" is a standard collocation meaning economic success and stability. Prioritizing innovation aligns with prosperity (wealth/well-being). \"Nationality\" (citizenship), \"protest\" (objection), and \"disparity\" (inequality) are illogical.",
+      "id": "lib_sat_002",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 3,
+      "originalQuestionNumber": 3,
+      "question": "The weather in Addis Ababa is these days. You cannot tell whether it rains in the morning or in the afternoon.",
+      "options": {
+        "A": "invisible",
+        "B": "immaterial",
+        "C": "unpredictable",
+        "D": "unimaginable"
+      },
+      "correctAnswer": "B",
+      "explanation": "The inability to forecast rain indicates unpredictability. \"Invisible\" (cannot be seen), \"immaterial\" (unimportant), and \"unimaginable\" (unthinkable) do not fit.",
+      "id": "lib_sat_003",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 3,
+      "originalQuestionNumber": 4,
+      "question": "By the speech of the new leader, all the people of the Zone elected him to be Member of Parliament.",
+      "options": {
+        "A": "Offended",
+        "B": "Demotivated",
+        "C": "Discouraged",
+        "D": "Inspired"
+      },
+      "correctAnswer": "D",
+      "explanation": "Positive influence from a speech leads to election. \"Inspired\" (motivated) fits, while negative options (A, B, C) would discourage support.",
+      "id": "lib_sat_004",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 4,
+      "originalQuestionNumber": 5,
+      "question": "On my way home from office, there was high traffic __ It took me two hours to get home.",
+      "options": {
+        "A": "congestion",
+        "B": "freeway",
+        "C": "path way",
+        "D": "speed"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"Traffic congestion\" means overcrowding on roads, causing delays. \"Freeway\" (highway), \"path way\" (path), and \"speed\" (velocity) do not explain the delay.",
+      "id": "lib_sat_005",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 4,
+      "originalQuestionNumber": 6,
+      "question": "In the annual festival they hold, the villagers in my area always to fight against the criminals that disturb the people.",
+      "options": {
+        "A": "meditate",
+        "B": "resolve",
+        "C": "remember",
+        "D": "think"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Resolve\" means to make a firm decision (to fight criminals). \"Meditate\" (reflect), \"remember\" (recall), and \"think\" (consider) lack the connotation of committed action. B. SUBSTITUTION",
+      "id": "lib_sat_006",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 4,
+      "originalQuestionNumber": 7,
+      "question": "Houses in cities are not affordable for the great majority of the people in Ethiopia.",
+      "options": {
+        "A": "comfortable",
+        "B": "cheap",
+        "C": "available",
+        "D": "suitable"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Affordable\" means low-cost, so \"cheap\" is the closest synonym. \"Comfortable\" (cozy), \"available\" (accessible), and \"suitable\" (appropriate) are unrelated to cost.",
+      "id": "lib_sat_007",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 4,
+      "originalQuestionNumber": 8,
+      "question": "He asked her to turn round several times before he gave her his opinion of her new dress.",
+      "options": {
+        "A": "rotate",
+        "B": "display",
+        "C": "hold on",
+        "D": "pose"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"Turn round\" means to spin or revolve. \"Rotate\" is a direct synonym. \"Display\" (show), \"hold on\" (wait), and \"pose\" (position) are incorrect.",
+      "id": "lib_sat_008",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 5,
+      "originalQuestionNumber": 9,
+      "question": "Thanks to science and technology, many of our organs are replaceable.",
+      "options": {
+        "A": "removable",
+        "B": "curable",
+        "C": "exchangeable",
+        "D": "avoidable"
+      },
+      "correctAnswer": "C",
+      "explanation": "\"Replaceable\" means substitutable, so \"exchangeable\" fits best. \"Removable\" (detachable), \"curable\" (healable), and \"avoidable\" (preventable) are unrelated.",
+      "id": "lib_sat_009",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 5,
+      "originalQuestionNumber": 10,
+      "question": "The teacher announced that the mathematics examination has been put off for next week.",
+      "options": {
+        "A": "forgotten",
+        "B": "postponed",
+        "C": "prepared",
+        "D": "cancelled"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Put off\" means delayed, so \"postponed\" is correct. \"Cancelled\" (terminated) is incorrect, and \"forgotten\" or \"prepared\" are illogical.",
+      "id": "lib_sat_010",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 5,
+      "originalQuestionNumber": 11,
+      "question": "If you go to a new place, your behavior and manner should harmonize with that of the people you meet there.",
+      "options": {
+        "A": "go against",
+        "B": "consider",
+        "C": "contradict",
+        "D": "integrate"
+      },
+      "correctAnswer": "D",
+      "explanation": "\"Harmonize with\" means to blend in or match. \"Integrate\" (combine smoothly) is synonymous. \"Go against\" and \"contradict\" are antonyms, while \"consider\" (think about) is unrelated.",
+      "id": "lib_sat_011",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 5,
+      "originalQuestionNumber": 12,
+      "question": "Tensions between the two countries are rising quickly. We cannot rule out the possibility that war breaks out.",
+      "options": {
+        "A": "assume",
+        "B": "exclude",
+        "C": "predict",
+        "D": "imagine"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Rule out\" means to eliminate or disregard. \"Exclude\" is the closest synonym. \"Assume\" (presume), \"predict\" (forecast), and \"imagine\" (visualize) do not fit. C. ANALOGY",
+      "id": "lib_sat_012",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 6,
+      "originalQuestionNumber": 13,
+      "question": "Mouse is to computer as steering wheel is to ______________",
+      "options": {
+        "A": "thermo-flask",
+        "B": "refrigerator",
+        "C": "vehicle",
+        "D": "television"
+      },
+      "correctAnswer": "C",
+      "explanation": "A mouse is a tool to control a computer. Similarly, a steering wheel controls a vehicle. Thermo-flasks, refrigerators, and televisions lack this control-device relationship.",
+      "id": "lib_sat_013",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 6,
+      "originalQuestionNumber": 14,
+      "question": "Bed: Sleep:: Stove: _________",
+      "options": {
+        "A": "Clean",
+        "B": "Wash",
+        "C": "Cook",
+        "D": "Utensil"
+      },
+      "correctAnswer": "C",
+      "explanation": "A bed is used for sleeping. A stove is used for cooking. \"Cook\" (verb) matches the function-based relationship. \"Utensil\" (noun) is a tool, not an action, while \"clean\" or \"wash\" are unrelated functions.",
+      "id": "lib_sat_014",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 6,
+      "originalQuestionNumber": 15,
+      "question": "All students but one got above average marks in English.",
+      "options": {
+        "A": "Only one student failed to get above average marks in English.",
+        "B": "Only one student got the above average mark in English.",
+        "C": "All students did not get above average marks in English.",
+        "D": "Everybody got above average mark in English."
+      },
+      "correctAnswer": "A",
+      "explanation": "\"All students but one\" means \"all except one.\" Thus, one student did NOT get above average marks. Option A correctly states this. Option B reverses the meaning, while C and D contradict the original.",
+      "id": "lib_sat_015",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 7,
+      "originalQuestionNumber": 16,
+      "question": "Addis Ababa University, which is the oldest university in the country, has changed its admission policy.",
+      "options": {
+        "A": "Addis Ababa University admits students based on new rules and regulations.",
+        "B": "Addis Ababa University has grown old with its admission policy.",
+        "C": "Addis Ababa University has a conducive learning atmosphere.",
+        "D": "Joining Addis Ababa University has now become easy."
+      },
+      "correctAnswer": "A",
+      "explanation": "The head sentence focuses on a change in admission policy. Option A directly reflects this by mentioning \"new rules and regulations.\" Options B, C, and D introduce unrelated ideas. II. LANGUAGE FOCUS Directions: Questions from 17-44 are incomplete sentences. Choose the word or phrase that best completes the sentence accurately and blacken the letter of your choice on the separate answer sheet provided.",
+      "id": "lib_sat_016",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 7,
+      "originalQuestionNumber": 17,
+      "question": "At first, the suspect did not realize during the interview. Later on, he saw the voice recorder and refused to continue the interview.",
+      "options": {
+        "A": "he was being recording",
+        "B": "he was recording",
+        "C": "he had recorded",
+        "D": "he was being recorded"
+      },
+      "correctAnswer": "D",
+      "explanation": "Passive voice (\"was being recorded\") is needed because the suspect was the object of recording. Options A (grammatically incorrect), B (active voice), and C (past perfect) do not fit.",
+      "id": "lib_sat_017",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 7,
+      "originalQuestionNumber": 18,
+      "question": "Unlike last year, only students needed extra help this year last year we helped almost everyone in the class.",
+      "options": {
+        "A": "many",
+        "B": "most",
+        "C": "a few",
+        "D": "a little"
+      },
+      "correctAnswer": "C",
+      "explanation": "\"A few\" indicates a small number (for countable nouns like \"students\"), contrasting with \"almost everyone\" last year. \"A little\" is for uncountable nouns, while \"many\" and \"most\" imply a large number.",
+      "id": "lib_sat_018",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 7,
+      "originalQuestionNumber": 19,
+      "question": "We should be involved in sports activities to keep fit and healthy.",
+      "options": {
+        "A": "oneself",
+        "B": "ourselves",
+        "C": "yourselves",
+        "D": "ourself"
+      },
+      "correctAnswer": "B",
+      "explanation": "The reflexive pronoun \"ourselves\" agrees with the subject \"we.\" \"Oneself\" is impersonal, \"yourselves\" is for \"you,\" and \"ourself\" is non-standard.",
+      "id": "lib_sat_019",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 8,
+      "originalQuestionNumber": 20,
+      "question": "I my homework when you knocked at the door.",
+      "options": {
+        "A": "had been",
+        "B": "have been doing",
+        "C": "have done",
+        "D": "was doing"
+      },
+      "correctAnswer": "D",
+      "explanation": "Past continuous (\"was doing\") describes an action in progress (doing homework) interrupted by another action (knocking). Other options misuse tenses.",
+      "id": "lib_sat_020",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 8,
+      "originalQuestionNumber": 21,
+      "question": "I do not complain much; my friends often take me for a fool.",
+      "options": {
+        "A": "As a result of",
+        "B": "Because of",
+        "C": "In spite of",
+        "D": "Because"
+      },
+      "correctAnswer": "D",
+      "explanation": "\"In spite of\" introduces contrast: despite not complaining, friends mistake the speaker for a fool. Other options imply causation, not contrast.",
+      "id": "lib_sat_021",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 8,
+      "originalQuestionNumber": 22,
+      "question": "My English is not good, I advised to study English when I was younger.",
+      "options": {
+        "A": "wish I had been",
+        "B": "wished I was",
+        "C": "wished I had been",
+        "D": "wish I have been"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"Wish + past perfect\" (had been) expresses regret about the past. \"Wish\" (present) is used for current feelings. Other options misuse tense or structure.",
+      "id": "lib_sat_022",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 8,
+      "originalQuestionNumber": 23,
+      "question": "I much today if I had learned about money management at my young/age.",
+      "options": {
+        "A": "did not worry",
+        "B": "would not worry",
+        "C": "will not worry",
+        "D": "would not have worried"
+      },
+      "correctAnswer": "D",
+      "explanation": "Third conditional (\"would not have worried\") is used for unreal past conditions. The if-clause (\"had learned\") is past perfect, so the main clause must match.",
+      "id": "lib_sat_023",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 8,
+      "originalQuestionNumber": 24,
+      "question": "you ever a chance to visit any historical site in Ethiopia?",
+      "options": {
+        "A": "Had/have",
+        "B": "Did/have",
+        "C": "Have/had",
+        "D": "Have/have"
+      },
+      "correctAnswer": "C",
+      "explanation": "Present perfect (\"Have you ever had\") asks about life experiences. \"Had\" is the past participle of \"have.\" Other options are grammatically incorrect.",
+      "id": "lib_sat_024",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 9,
+      "originalQuestionNumber": 25,
+      "question": "The road project by the construction company next year.",
+      "options": {
+        "A": "will be completing",
+        "B": "was completed",
+        "C": "will completed",
+        "D": "will be complete"
+      },
+      "correctAnswer": "D",
+      "explanation": "Future passive (\"will be complete\") is correct. \"Complete\" is an adjective meaning \"finished.\" Option A is grammatically wrong, B is past tense, and C is incomplete.",
+      "id": "lib_sat_025",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 9,
+      "originalQuestionNumber": 26,
+      "question": "If I had enough money, I schools with elevators for visually impaired children.",
+      "options": {
+        "A": "will have built",
+        "B": "would build",
+        "C": "would have built",
+        "D": "will build"
+      },
+      "correctAnswer": "D",
+      "explanation": "Second conditional (\"would build\") describes a hypothetical present/future situation. The if-clause (\"had\") is simple past, so the main clause uses \"would + base verb.\"",
+      "id": "lib_sat_026",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 9,
+      "originalQuestionNumber": 27,
+      "question": "Next year this time, I the freshman program.",
+      "options": {
+        "A": "will have almost completed",
+        "B": "had nearly completed",
+        "C": "will be nearly complete",
+        "D": "would have nearly completed"
+      },
+      "correctAnswer": "A",
+      "explanation": "Future perfect (\"will have almost completed\") indicates an action finished by a specific future time (\"next year this time\"). Other options misuse tenses.",
+      "id": "lib_sat_027",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 9,
+      "originalQuestionNumber": 28,
+      "question": "This year's examination is as good as the one given last year, _______________?",
+      "options": {
+        "A": "hasn't it",
+        "B": "doesn't it",
+        "C": "isn't it",
+        "D": "wasn't it"
+      },
+      "correctAnswer": "C",
+      "explanation": "Question tags mirror the main verb (\"is\"). \"Isn't it?\" matches the present tense. Other options mismatch the verb tense.",
+      "id": "lib_sat_028",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 9,
+      "originalQuestionNumber": 29,
+      "question": "I met the girl phone number I was asking for.",
+      "options": {
+        "A": "whom",
+        "B": "whose",
+        "C": "that",
+        "D": "which"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Whose\" shows possession (the girl's phone number). \"Whom\" is for objects, \"that/which\" for things.",
+      "id": "lib_sat_029",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 9,
+      "originalQuestionNumber": 30,
+      "question": "When you acknowledge people's contribution to your work, you need not refer ___his/her name.",
+      "options": {
+        "A": "to",
+        "B": "for",
+        "C": "with",
+        "D": "at"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"Refer to\" is a fixed phrase meaning \"mention.\" Other prepositions do not collocate with \"refer.\"",
+      "id": "lib_sat_030",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 10,
+      "originalQuestionNumber": 31,
+      "question": "listening reading are important academic skills students need to develop.",
+      "options": {
+        "A": "Neither/nor",
+        "B": "Either/nor",
+        "C": "Both/and",
+        "D": "Either/or"
+      },
+      "correctAnswer": "C",
+      "explanation": "\"Both/and\" includes both skills. \"Neither/nor\" excludes, \"either/or\" offers a choice, and \"either/nor\" is non-standard.",
+      "id": "lib_sat_031",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 10,
+      "originalQuestionNumber": 32,
+      "question": "He his children to school five days a week.",
+      "options": {
+        "A": "drives",
+        "B": "has driven",
+        "C": "drove",
+        "D": "drive"
+      },
+      "correctAnswer": "A",
+      "explanation": "Present simple (\"drives\") describes habitual actions. Other options misuse tenses: B (present perfect) implies duration, C (past) is not habitual, D (base form) lacks subject-verb agreement.",
+      "id": "lib_sat_032",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 10,
+      "originalQuestionNumber": 33,
+      "question": "My father is not old yours; he is only 53 years old.",
+      "options": {
+        "A": "such...as",
+        "B": "such...so",
+        "C": "as...so",
+        "D": "as...as"
+      },
+      "correctAnswer": "D",
+      "explanation": "\"As...as\" compares equality (\"not as old as yours\"). Other options are not used for comparisons.",
+      "id": "lib_sat_033",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 10,
+      "originalQuestionNumber": 34,
+      "question": "Lojo is tall girl she can easily touch the ceiling of her classroom.",
+      "options": {
+        "A": "such...as",
+        "B": "such a...that",
+        "C": "as such...that",
+        "D": "so...that"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Such a...that\" shows result (\"such a tall girl that\"). \"So...that\" would require \"so tall a girl that,\" but the structure here fits B best.",
+      "id": "lib_sat_034",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 10,
+      "originalQuestionNumber": 35,
+      "question": "Some students did well on the last week's English test, others scored unsatisfactory marks. I am designing an action research to study the case.",
+      "options": {
+        "A": "when",
+        "B": "despite",
+        "C": "whereas",
+        "D": "if"
+      },
+      "correctAnswer": "C",
+      "explanation": "\"Whereas\" contrasts two groups. \"When\" indicates time, \"despite\" is a preposition (not a conjunction), and \"if\" introduces a condition.",
+      "id": "lib_sat_035",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 11,
+      "originalQuestionNumber": 36,
+      "question": "My English teacher me repeat the correct answer ten times.",
+      "options": {
+        "A": "wanted",
+        "B": "forced",
+        "C": "told",
+        "D": "made"
+      },
+      "correctAnswer": "D",
+      "explanation": "\"Made\" + base verb (\"repeat\") means \"compelled.\" Other options require \"to\" (e.g., \"wanted/told/forced me to repeat\").",
+      "id": "lib_sat_036",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 11,
+      "originalQuestionNumber": 37,
+      "question": "My history teacher asked me _______________",
+      "options": {
+        "A": "what my nationality is",
+        "B": "what is my nationality.",
+        "C": "what is your nationality?",
+        "D": "what was my nationality?"
+      },
+      "correctAnswer": "A",
+      "explanation": "Reported speech uses statement word order (\"what my nationality is\") and changes \"your\" to \"my\" from the teacher's perspective. Tense remains present for permanent facts.",
+      "id": "lib_sat_037",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 11,
+      "originalQuestionNumber": 38,
+      "question": "You go to bed before midnight if you have the habit of getting up late.",
+      "options": {
+        "A": "will not",
+        "B": "may not",
+        "C": "must not",
+        "D": "cannot"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"Will not\" implies a natural consequence: if you get up late, you will not go to bed early. \"May not\" (possibility) is less direct, while \"must not\" (prohibition) and \"cannot\" (inability) are illogical.",
+      "id": "lib_sat_038",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 11,
+      "originalQuestionNumber": 39,
+      "question": "You will start running the bell rings. Otherwise, you will be disqualified from the competition.",
+      "options": {
+        "A": "till",
+        "B": "while",
+        "C": "during",
+        "D": "after"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"While\" means \"at the same time as.\" The action (running) starts precisely when the bell rings. \"Till,\" \"during,\" and \"after\" do not convey immediacy.",
+      "id": "lib_sat_039",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 11,
+      "originalQuestionNumber": 40,
+      "question": "The afternoon sun is hot for school children play outside. They had better stay in their class.",
+      "options": {
+        "A": "such/for",
+        "B": "too/to",
+        "C": "very/for",
+        "D": "to/to"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Too + adjective + for someone + to verb\" (\"too hot for children to play\") shows excessive heat preventing the action. \"Very\" does not fit this structure.",
+      "id": "lib_sat_040",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 12,
+      "originalQuestionNumber": 41,
+      "question": "The lady next to our English teacher is my mother's close friend.",
+      "options": {
+        "A": "sitting",
+        "B": "sit",
+        "C": "sat",
+        "D": "sits"
+      },
+      "correctAnswer": "A",
+      "explanation": "A reduced relative clause (\"sitting\") replaces \"who is sitting.\" Other options misuse verb forms.",
+      "id": "lib_sat_041",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 12,
+      "originalQuestionNumber": 42,
+      "question": "Unlike my friends, who dislike drinking coffee, I go to bed at night without coffee.",
+      "options": {
+        "A": "never",
+        "B": "mostly",
+        "C": "always",
+        "D": "ever"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"Never\" emphasizes contrast: friends dislike coffee, but the speaker never goes to bed without it (i.e., always drinks it). \"Always\" would align with friends, not contrasting.",
+      "id": "lib_sat_042",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 12,
+      "originalQuestionNumber": 43,
+      "question": "Committing corruption life imprisonment in several countries in the world.",
+      "options": {
+        "A": "impacts",
+        "B": "arises from",
+        "C": "affects",
+        "D": "leads to"
+      },
+      "correctAnswer": "D",
+      "explanation": "\"Leads to\" means \"results in.\" Corruption causes imprisonment. \"Impacts/affects\" mean \"influences,\" while \"arises from\" implies the opposite causation.",
+      "id": "lib_sat_043",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 12,
+      "originalQuestionNumber": 44,
+      "question": "I always have much work to do; that is why I have time to listen to music.",
+      "options": {
+        "A": "definitely",
+        "B": "mainly",
+        "C": "scarcely",
+        "D": "exactly"
+      },
+      "correctAnswer": "C",
+      "explanation": "\"Scarcely\" (hardly any) indicates a near-total lack of time due to busyness. Other options are positive and contradict the context. III. WRITING Directions: Questions from 45-62 are related to different types of writing. Read each of them very carefully and choose the best answer from the given alternatives. Then, blacken the letter of your choice on the separate answer sheet provided.",
+      "id": "lib_sat_044",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 14,
+      "originalQuestionNumber": 50,
+      "question": "am/as/think/l/not/l/you/stupid/am/as.",
+      "options": {
+        "A": "I am not as I think am stupid as you.",
+        "B": "As you think I am not stupid as I am.",
+        "C": "I am not as you think as I am.",
+        "D": "I am not as stupid as you think I am."
+      },
+      "correctAnswer": "D",
+      "explanation": "Correct comparative structure: \"not as [adjective] as [clause].\" Other options are grammatically incoherent.",
+      "id": "lib_sat_045",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 15,
+      "originalQuestionNumber": 51,
+      "question": "who/a/clever/ teacher /in/school/our/Ato Tadesse/got /has /a/ scholarship/is.",
+      "options": {
+        "A": "Ato Tadesse, in our school, has got a scholarship who is a clever teacher.",
+        "B": "Ato Tadesse, who is a clever teacher in our school, has got a scholarship.",
+        "C": "Ato Tadesse is a clever teacher in school who has got our a scholarship.",
+        "D": "Ato Tadesse has got a scholarship, who is a clever teacher, in our school."
+      },
+      "correctAnswer": "B",
+      "explanation": "Relative clause (\"who is...\") correctly modifies \"Ato Tadesse\"; main clause (\"has got...\") is clear. Other options misplace clauses.",
+      "id": "lib_sat_046",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 15,
+      "originalQuestionNumber": 52,
+      "question": "in/ the/ science/ laboratory/teacher/ and/ students/both/together/working the/are/the.",
+      "options": {
+        "A": "The students and the teacher together are both working in the science laboratory.",
+        "B": "The students are working and both the teacher together in the science laboratory.",
+        "C": "Both in the science laboratory are working together the teacher and the students.",
+        "D": "Both the teacher and the students are working together in the science laboratory."
+      },
+      "correctAnswer": "D",
+      "explanation": "\"Both...and\" pairs subjects correctly; word order is logical. Other options have fragmented/illogical structures.",
+      "id": "lib_sat_047",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 16,
+      "originalQuestionNumber": 53,
+      "question": "a. Arable farming refers to growing crops. b. This farming type refers to keeping sheep and cattle. c. The second farming type is pastoral farming. d. Arable and pastoral farming are commonly known farming types.",
+      "options": {
+        "A": "a d c b",
+        "B": "b a d c",
+        "C": "c b a d",
+        "D": "d c d a"
+      },
+      "correctAnswer": "D",
+      "explanation": "Logical flow: (d) Introduces farming types. (a) Defines arable farming. (c) Introduces pastoral farming. (b) Defines pastoral farming. Order: d → a → c → b.",
+      "id": "lib_sat_048",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 16,
+      "originalQuestionNumber": 54,
+      "question": "a. Hanna is a very charming and sociable girl whom everybody likes. b. Finally, she works in an international supermarket as a saleswoman. She is always smiling and appears to be happy with her job. c. She is only in her late twenties. She usually wears jeans that visibly show the shape of her body. Above her waist, she wears a white nylon T-shirt that makes her breasts appear more visible and attractive. d. To begin with, she is tall and has a slim waist that makes her quite attractive.",
+      "options": {
+        "A": "a d c b",
+        "B": "a c d b",
+        "C": "d a b c",
+        "D": "d a c b"
+      },
+      "correctAnswer": "A",
+      "explanation": "Logical flow: (a) General introduction to Hanna. (d) Starts physical description (\"To begin with\"). (c) Continues description (clothing/age). (b) Concludes with job (\"Finally\"). Order: a → d → c → b.",
+      "id": "lib_sat_049",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 16,
+      "originalQuestionNumber": 55,
+      "question": "a. Many people believe education is the key to success in life. b. These people list names of several intellectuals who struggle to make in the end to breathe on their salaries c. As examples, they mention highly educated people who have become rich. d. Others contend that education only leads people to poverty.",
+      "options": {
+        "A": "a b c d",
+        "B": "a c b d",
+        "C": "c b d a",
+        "D": "c b a d"
+      },
+      "correctAnswer": "B",
+      "explanation": "Logical flow: (a) Presents viewpoint 1 (education = success). (c) Supports viewpoint 1 (examples of rich educated people). (b) Supports viewpoint 1 (counterargument: struggling intellectuals). (d) Presents opposing viewpoint (education = poverty). Order: a → c → b → d.",
+      "id": "lib_sat_050",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 17,
+      "originalQuestionNumber": 57,
+      "question": "―First of all, the death penalty should be only resort to killing people and spend the rest of their lives in jail. Moreover, if the death penalty committed against them would like to take revenge on the criminal and this makes chaos in society\". This is what paragraph writing that is most likely:",
+      "options": {
+        "A": "argumentative",
+        "B": "expository",
+        "C": "descriptive",
+        "D": "narrative"
+      },
+      "correctAnswer": "A",
+      "explanation": "The paragraph argues against the death penalty with reasoning (revenge, chaos), aiming to persuade.",
+      "id": "lib_sat_051",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 18,
+      "originalQuestionNumber": 58,
+      "question": "Digestion begins in the mouth. This is called mechanical digestion as there is not any kind of chemical involved in the process. It is simply as the saliva is broken down into smaller pieces and the food is swallowed. The other type of digestion is chemical digestion. It is in the stomach that this digestion takes place. This above paragraph are most likely taken from:",
+      "options": {
+        "A": "argumentative",
+        "B": "descriptive",
+        "C": "expository",
+        "D": "narrative"
+      },
+      "correctAnswer": "C",
+      "explanation": "The paragraph explains a process (digestion) factually without persuasion or description.",
+      "id": "lib_sat_052",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 18,
+      "originalQuestionNumber": 59,
+      "question": "Eden is in her late twenties. She is of medium height. She has an average weight that fits her height. She respects people, and she is very polite and friendly. From which of the following paragraph writing types is the above sentences most likely?",
+      "options": {
+        "A": "Descriptive",
+        "B": "Argumentative",
+        "C": "Expository",
+        "D": "Narrative"
+      },
+      "correctAnswer": "A",
+      "explanation": "The paragraph describes Eden's physical traits and personality (height, weight, politeness).",
+      "id": "lib_sat_053",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 19,
+      "originalQuestionNumber": 60,
+      "question": "The part indicated by number 3 is:",
+      "options": {
+        "A": "a greeting",
+        "B": "closing statement",
+        "C": "salutation",
+        "D": "body of the letter"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"I am looking forward to hearing from you\" is a standard closing line before the sign-off.",
+      "id": "lib_sat_054",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 19,
+      "originalQuestionNumber": 61,
+      "question": "The part indicated by number 2 is :",
+      "options": {
+        "A": "greeting",
+        "B": "closing statement",
+        "C": "salutation",
+        "D": "body of the letter"
+      },
+      "correctAnswer": "D",
+      "explanation": "This section contains the main content (qualifications, experience, job application).",
+      "id": "lib_sat_055",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 19,
+      "originalQuestionNumber": 62,
+      "question": "The part indicated by number 1 is:",
+      "options": {
+        "A": "closing statement",
+        "B": "salutation",
+        "C": "body of the letter",
+        "D": "subject"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Dear sir,\" is the greeting addressing the recipient. IV. COMMUNICATIVE ACTIVITIES Directions: Questions from 63-82 are presented in the form of conversations. The part said by one of the speakers is given, and a blank space is left for the other. Choose the alternative that is most appropriate to complete the dialogue and blacken the letter of your choice on the separate answer sheet provided.",
+      "id": "lib_sat_056",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 19,
+      "originalQuestionNumber": 63,
+      "question": "Lensa: My spoken English is really horrible; ________________? Zemzem: Practice speaking every day in front of your friends.",
+      "options": {
+        "A": "why you learn English",
+        "B": "do you like English",
+        "C": "what is yours like",
+        "D": "what should I do"
+      },
+      "correctAnswer": "D",
+      "explanation": "Lensa expresses a problem (\"My spoken English is horrible\") and seeks advice. Zemzem responds with a solution (\"Practice speaking...\"). Option D directly asks for actionable advice, fitting the context. Other options (A, B, C) ask unrelated questions (e.g., reasons for learning English or others' abilities).",
+      "id": "lib_sat_057",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 19,
+      "originalQuestionNumber": 64,
+      "question": "Student: ______________________________ Teacher: Yes. This will be our tomorrow's lesson.",
+      "options": {
+        "A": "Could you explain to me about active and passive voices?",
+        "B": "When do you teach us about active and passive voices?",
+        "C": "Who knows about active and passive voices?",
+        "D": "You could learn active and passive voices."
+      },
+      "correctAnswer": "B",
+      "explanation": "The teacher confirms the topic will be covered tomorrow. Option B asks about timing, aligning with the response. Options A, C, and D request immediate explanation, ask about knowledge, or state an opinion—none match the teacher's answer.",
+      "id": "lib_sat_058",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 20,
+      "originalQuestionNumber": 65,
+      "question": "Friend: What do you think unemployment will be like in the future? You: ___________________________________",
+      "options": {
+        "A": "I am sure today‘s children won‘t expect a job from the government",
+        "B": "In my opinion, none of a working age will be unemployed",
+        "C": "I think unemployment is a universal problem these days",
+        "D": "Think about today; tomorrow is another day"
+      },
+      "correctAnswer": "B",
+      "explanation": "The friend asks about the future of unemployment. Option B gives a direct, optimistic prediction about the future (\"none will be unemployed\"). Other options discuss the present (C), avoid the question (D), or mention unrelated expectations (A).",
+      "id": "lib_sat_059",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 20,
+      "originalQuestionNumber": 66,
+      "question": "Teacher: ________________________________________________ Parent: You are right, wearing a uniform should be compulsory for class attendance.",
+      "options": {
+        "A": "Isn't it very disappointing to see students in the classroom without their uniform?",
+        "B": "Is it very disappointing to see students in the classroom without their uniform?",
+        "C": "When do we see students in the classroom without their uniform?",
+        "D": "Why do we see students in the classroom without their uniform?"
+      },
+      "correctAnswer": "A",
+      "explanation": "The parent agrees with the teacher (\"You are right\"). Option A uses a rhetorical question to express disapproval, prompting agreement. Options B, C, and D ask factual questions (e.g., \"Is it disappointing?\" or \"Why?\") that don't invite agreement.",
+      "id": "lib_sat_060",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 20,
+      "originalQuestionNumber": 67,
+      "question": "Husband: Six people died and three were injured in a car accident today. Wife: Has the cause been known?",
+      "options": {
+        "A": "Look after yourself on the road.",
+        "B": "Never trust a car driver.",
+        "C": "I am sorry to say this.",
+        "D": "What a terrible news!"
+      },
+      "correctAnswer": "D",
+      "explanation": "The wife reacts to tragic news and asks for details. Option D shows shock/sympathy (\"What terrible news!\"), fitting the context. Options A, B, and C give irrelevant advice or apologies.",
+      "id": "lib_sat_061",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 21,
+      "originalQuestionNumber": 68,
+      "question": "Abeya: I think that education is the only way to live a better life? Temesgen: True, but I should say _______________",
+      "options": {
+        "A": "going to college is not mandatory",
+        "B": "perhaps we need to learn further",
+        "C": "perhaps it is one among the few",
+        "D": "going to college is simple"
+      },
+      "correctAnswer": "C",
+      "explanation": "Temessen agrees (\"True\") but challenges Abeya's claim that education is the \"only\" way. Option C suggests there are multiple paths (\"one among the few\"), contrasting with \"only.\" Other options don't counter this key point.",
+      "id": "lib_sat_062",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 21,
+      "originalQuestionNumber": 69,
+      "question": "Neighbor: Today's youths have a much wider access to information than those who lived in the past. Father: Yes, but",
+      "options": {
+        "A": "it's good to remember those who lived in the past were less intelligent",
+        "B": "the trouble is they are indiscriminate in their choice of information",
+        "C": "we should appreciate the unlimited interest of today's youth",
+        "D": "the main point is they do not read all that comes their way"
+      },
+      "correctAnswer": "B",
+      "explanation": "The father agrees (\"Yes\") but adds a drawback (\"but...\"). Option B criticizes youths' lack of discernment, balancing the neighbor‘s praise. Options A, C, and D are irrelevant or positive.",
+      "id": "lib_sat_063",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 21,
+      "originalQuestionNumber": 70,
+      "question": "Teacher: Tell me the reasons why learning English is important to you. Student: ____________________________________________",
+      "options": {
+        "A": "To begin with, English is a compulsory school subject",
+        "B": "As a matter of fact, we learn English five days a week",
+        "C": "Believe it or not, my written English is very good",
+        "D": "Firstly, English is not my favorite school subject"
+      },
+      "correctAnswer": "A",
+      "explanation": "The teacher asks for reasons. Option A starts a logical list (\"To begin with...\") and gives a valid reason (compulsory subject). Other options discuss frequency (B), ability (C), or negativity (D).",
+      "id": "lib_sat_064",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 21,
+      "originalQuestionNumber": 71,
+      "question": "Mother: Why are you going so early today? Daughter: Mom.",
+      "options": {
+        "A": "Nobody said it is early",
+        "B": "Mind your own business",
+        "C": "In order to get a front seat",
+        "D": "It is not very early"
+      },
+      "correctAnswer": "C",
+      "explanation": "The mother asks for a reason (\"Why...?\"). Option C explains the purpose (\"In order to...\"). Other options are defensive (A, D) or rude (B).",
+      "id": "lib_sat_065",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 22,
+      "originalQuestionNumber": 72,
+      "question": "Husband: Where would you like us to go for dinner? Wife: I like their French toast.",
+      "options": {
+        "A": "How about trying Haile Grand Hotel?",
+        "B": "I do not have enough money for dinner.",
+        "C": "I do not care about dinner tonight.",
+        "D": "Is your sister going with us?"
+      },
+      "correctAnswer": "A",
+      "explanation": "The wife suggests a place and mentions liking their French toast (\"their\" implies a specific venue). Option A proposes a hotel, fitting her follow-up comment. Other options avoid suggesting a location.",
+      "id": "lib_sat_066",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 22,
+      "originalQuestionNumber": 73,
+      "question": "Ararso: What is your opinion about the need for college education? Jirata: ____________________________________________",
+      "options": {
+        "A": "What is the requirement to join college?",
+        "B": "I feel certain that it's absolutely necessary.",
+        "C": "None of my children joined college.",
+        "D": "I think I've a good idea about it."
+      },
+      "correctAnswer": "B",
+      "explanation": "Ararso asks for an opinion. Option B gives a clear, confident view (\"absolutely necessary\"). Other options ask a question (A), share unrelated facts (C), or dodge the question (D).",
+      "id": "lib_sat_067",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 22,
+      "originalQuestionNumber": 74,
+      "question": "Mother: Tell me why schools are closed in Kiremt in Ethiopia. Daughter: _________________",
+      "options": {
+        "A": "Did you learn year-long yourself?",
+        "B": "Nobody likes going to school.",
+        "C": "I hate Kiremt, Mom.",
+        "D": "I haven't any clue, Mom."
+      },
+      "correctAnswer": "D",
+      "explanation": "The mother asks for a reason. Option D honestly admits lack of knowledge. Other options are irrelevant (A, B, C).",
+      "id": "lib_sat_068",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 23,
+      "originalQuestionNumber": 75,
+      "question": "Ahmed: _______________________________________ Samson: You know why? He is such a funny boy that he makes everyone laugh.",
+      "options": {
+        "A": "Do you like to sit next to Solomon in the classroom?",
+        "B": "Where do many students like to sit in the classroom?",
+        "C": "Why do many students like to sit next to Solomon?",
+        "D": "Is Solomon a funny boy"
+      },
+      "correctAnswer": "C",
+      "explanation": "Samson explains why students sit next to Solomon (\"he makes everyone laugh\"). Option C asks for the reason (\"Why?\"), matching the response. Other options ask about location (B) or personal preference (A, D).",
+      "id": "lib_sat_069",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 23,
+      "originalQuestionNumber": 76,
+      "question": "Kidist: _____________ Hana: With sugar, please.",
+      "options": {
+        "A": "Would you prefer your coffee with or without sugar",
+        "B": "How much sugar do you like in your coffee",
+        "C": "Is it good to drink coffee without sugar",
+        "D": "Do you like your coffee with sugar"
+      },
+      "correctAnswer": "A",
+      "explanation": "Hana chooses an option (\"With sugar\"). Option A offers a choice (\"with or without\"), fitting her response. Options B, C, and D ask about quantity or preference but don't present a clear choice.",
+      "id": "lib_sat_070",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 23,
+      "originalQuestionNumber": 77,
+      "question": "Student: Today, I'm interviewing Business Managers to give me some idea about the field. Let me begin by _____ Manager: To put it simply, I joined the department because I wanted to learn how to run my own business.",
+      "options": {
+        "A": "asking you how you decided to study business management",
+        "B": "telling you the history of the field in our context",
+        "C": "telling you a few important things about the field",
+        "D": "explaining job opportunities in the field"
+      },
+      "correctAnswer": "A",
+      "explanation": "The manager explains their personal reason for joining the field (\"I joined because...\"). Option A asks about their decision, aligning with the response. Other options would prompt different answers (e.g., history or job opportunities).",
+      "id": "lib_sat_071",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 24,
+      "originalQuestionNumber": 78,
+      "question": "Father: _________________________________ ? Mother: He did not get full mark on his English exam.",
+      "options": {
+        "A": "Why is Zena crying",
+        "B": "How is Zena crying",
+        "C": "Who is crying Zena",
+        "D": "When is Zena crying"
+      },
+      "correctAnswer": "A",
+      "explanation": "The mother gives a reason (\"He did not get full marks\"). Option A asks for a reason (\"Why?\"). Other options ask about manner (B), identity (C), or time (D).",
+      "id": "lib_sat_072",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 24,
+      "originalQuestionNumber": 79,
+      "question": "Lilu: ________________________ Maria: I'm sorry; I'm a stranger too.",
+      "options": {
+        "A": "Could you tell me where the director's office is?",
+        "B": "Hi, you know the director's office, don't you?",
+        "C": "Where is the director's office, if I may ask?",
+        "D": "I am sorry to say that, but I got lost."
+      },
+      "correctAnswer": "A",
+      "explanation": "Maria cannot help because she is a \"stranger.\" Option A is a polite request for directions, justifying her apologetic response. Options B and C are less formal/direct, while D is not a question.",
+      "id": "lib_sat_073",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 24,
+      "originalQuestionNumber": 80,
+      "question": "Nuru: Well done, Daniel! You got an A grade on your Maths: Daniel: Really? ________________",
+      "options": {
+        "A": "A good achievement, isn't it",
+        "B": "Thank you for the good news.",
+        "C": "I'm glad you liked it.",
+        "D": "Nice work, isn't it?"
+      },
+      "correctAnswer": "B",
+      "explanation": "Daniel reacts to praise and good news. Option B thanks Nuru appropriately. Options A, C, and D are self-focused or irrelevant.",
+      "id": "lib_sat_074",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 24,
+      "originalQuestionNumber": 81,
+      "question": "Friend: I'm almost blind in the dark. You: Don't worry about it.",
+      "options": {
+        "A": "Will you forgive me for stepping on your foot?",
+        "B": "I shouldn't have stepped on your foot.",
+        "C": "Excuse me for stepping on your foot.",
+        "D": "Did I step on your foot?"
+      },
+      "correctAnswer": "C",
+      "explanation": "The friend apologizes for an accident (stepping on a foot) and explains (\"blind in the dark\"). Option C is a direct apology. \"Don‘t worry\" accepts this. Options A, B, and D are less natural for minor accidents.",
+      "id": "lib_sat_075",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 25,
+      "originalQuestionNumber": 82,
+      "question": "Daughter: I think brilliant students should be exempted from cost-sharing. Mother: money shouldn't be a reward for good work.",
+      "options": {
+        "A": "No, I don't accept this foolish idea",
+        "B": "I am afraid I can't agree",
+        "C": "This is stupid",
+        "D": "Shut up"
+      },
+      "correctAnswer": "B",
+      "explanation": "The mother disagrees politely and gives a reason (\"money shouldn't be a reward\"). Option B is respectful disagreement. Options A, C, and D are rude/aggressive. I. COMPREHENSION Directions: There are two passages in this section. Read each of them carefully and answer questions 83 - 100 according to the information given. From the four choices A-D given for each question, choose the correct answer and blacken the letter of your choice on the separate answer sheet provided.",
+      "id": "lib_sat_076",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 26,
+      "originalQuestionNumber": 1,
+      "question": "Homeless people are everywhere-on the street, in public buildings, on the evening news and at the corner parking lot. You can hardly step out of your house these days without meeting some haggard character who asks you for a cigarette or begs for \"a little change\". The homeless are not just constant symbols of wasted lives and social programs-they have become a danger to public safety. 2. What is the root of the homeless problem? Everyone seems to have a scapegoat. Advocates of the homeless blame government policy; politicians blame the legal system; the courts blame the bureaucratic infrastructure; the Democrats blame the Republicans and the Republicans blame the Democrats. The public also blames the economy, drugs, the \"poverty cycle\", and \"the breakdown of society\". With all this finger-pointing, the group most responsible for the homeless being the way they are received the least blame. That group is the homeless themselves. 3. How can I say this? For the past two years I have worked with the homeless, volunteering at the Salvation Army and at a soup kitchen in Austin, Texas. I have led a weekly chapel service, served food, listened, counseled, given time and money, and shared their struggles. I have seen their response to troubles, and though I would rather report otherwise, many of them seem to have chosen the life styles they lead. They are unwilling to do the things necessary to overcome their circumstances. They must bear the greatest part of the blame for their manifold troubles. 4. Let me qualify what I just said. Not everyone who finds himself out of a job and in the street is there because he/she wants to be. Some are victims of tragic circumstances. I met many exhausted, sensible people during my time working with Austin's homeless: the single father struggling to earn his working his Austin's homeless: the single father struggling to earn his bread and be a role model for his children; the woman who fled a good job in another city to escape an abusive husband; the well- educated young man who had his world turned upside down by divorce and a layoff. These people deserve every effort to help them back on their feet. 5. But they are not the real problem. They are usually off the streets and resuming normal lives within a period of weeks or months. Even while \"down on their luck\", they are responsible citizens, working in the shelters and applying for jobs. They are homeless, true but only temporarily, because they are eager to reorganize their lives. 6. For every person temporarily homeless, though there are many who are chronically so. Whether because of mental illness, alcoholism, poor education, drug addiction, or simply laziness, these homeless are content to remain as they are. In many cases they choose the streets. They enjoy the freedom and consider begging a minor inconvenience. They know they can always get a job for a day or two for food, cigarettes and alcohol. The sophisticated among them have learned to use the system for what it is worth and figure out that a trip through the welfare line is less trouble than a steady job. In a society that has mastered a dodging responsibility, these homeless prefer a life of no responsibility at all. (Source: Critical Thinking, Thoughtful Writing: A Rhetoric with Readings by Chaffee, J. U.S.A (1999) (P.374-375). 83. Which one of the following statements is true according to paragraph 4?",
+      "options": {
+        "A": "Some homeless who are victims of circumstances deserve help to recognize their lives again.",
+        "B": "None of those in the street deserves any effort to help them back on their feet.",
+        "C": "A woman fleeing an abusive husband is right away homeless.",
+        "D": "Everyone who finds themselves out of a job is homeless."
+      },
+      "correctAnswer": "A",
+      "explanation": "Paragraph 4 states that some homeless people are victims of tragic circumstances (e.g., abusive spouses, layoffs) and \"deserve every effort to help them back on their feet.\" Option A directly reflects this. Option B is false (the writer supports helping some). Option C is unsupported (fleeing abuse doesn't automatically make one homeless). Option D is incorrect (not all jobless people are homeless).",
+      "id": "lib_sat_077",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 27,
+      "originalQuestionNumber": 84,
+      "question": "Which of the following best describes this passage writer's tone?",
+      "options": {
+        "A": "Appreciation",
+        "B": "Appeasement",
+        "C": "Praise",
+        "D": "Criticism"
+      },
+      "correctAnswer": "D",
+      "explanation": "The writer criticizes chronically homeless people for choosing their lifestyle (Paragraphs 3, 6) and blames them for their situation. Words like \"unwilling,\" \"content to remain,\" and \"prefer a life of no responsibility\" show disapproval, not appreciation (A), appeasement (B), or praise (C).",
+      "id": "lib_sat_078",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 28,
+      "originalQuestionNumber": 85,
+      "question": "What does the expression 'I would rather report otherwise' indicate in the context it is used in paragraph 3?",
+      "options": {
+        "A": "The need to tell the public about the homeless",
+        "B": "The fear to hide the true cause of homelessness",
+        "C": "The need to explain the troubles facing the homeless",
+        "D": "The fear to condemn the government for the problem"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"I would rather report otherwise\" (Paragraph 3) expresses the writer‘s reluctance to admit an uncomfortable truth: many homeless choose their lifestyle. It implies fear of revealing this unpopular cause (B). It does not relate to explaining troubles (C), condemning government (D), or informing the public (A).",
+      "id": "lib_sat_079",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 28,
+      "originalQuestionNumber": 86,
+      "question": "What purpose does the writer's reference to personal experience in paragraph 3 serve?",
+      "options": {
+        "A": "It served as evidence for political involvement.",
+        "B": "It clarified the actual cause of homelessness.",
+        "C": "It served as evidence of social disintegration.",
+        "D": "It showed the ugly lifestyle of the homeless."
+      },
+      "correctAnswer": "B",
+      "explanation": "The writer uses personal volunteering experience (Paragraph 3) as evidence to support their claim that many homeless people are responsible for their own plight. It clarifies the root cause (B), not political involvement (A), social disintegration (C), or showcasing \"ugly\" lifestyles (D).",
+      "id": "lib_sat_080",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 28,
+      "originalQuestionNumber": 87,
+      "question": "Which of the following words is closest in meaning to haggard as used in paragraph 1?",
+      "options": {
+        "A": "a person who looks trustful",
+        "B": "a person who commits crime",
+        "C": "a person with no home",
+        "D": "a person who looks suspicious"
+      },
+      "correctAnswer": "D",
+      "explanation": "\"Haggard\" (Paragraph 1) describes someone appearing exhausted, disheveled, or unwell—often perceived as suspicious or untrustworthy. Options A (trustful) and B (criminal) are incorrect. Option C (homeless) is circular and not a definition.",
+      "id": "lib_sat_081",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 29,
+      "originalQuestionNumber": 89,
+      "question": "What does the word there in paragraph 4, refer to?",
+      "options": {
+        "A": "at a soup kitchen",
+        "B": "in the street",
+        "C": "at the Salvation Army",
+        "D": "in the court"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"There\" in Paragraph 4 refers to \"in the street\" from the previous sentence: \"Not everyone who finds himself out of a job and in the street is there because he wants to be.\"",
+      "id": "lib_sat_082",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 29,
+      "originalQuestionNumber": 90,
+      "question": "What does the word 'so' in paragraph 6, refer to?",
+      "options": {
+        "A": "beggar",
+        "B": "every person",
+        "C": "drug addict",
+        "D": "homeless"
+      },
+      "correctAnswer": "D",
+      "explanation": "\"So\" in Paragraph 6 refers to \"homeless\" from the first sentence: \"For every person temporarily homeless, though, there are many who are chronically so [homeless].\"",
+      "id": "lib_sat_083",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 30,
+      "originalQuestionNumber": 1,
+      "question": "The preservation of forest areas, wildlife and soil should be of a vital concern to all Ethiopians, since its neglect means a destruction of replaceable natural resources, a serious loss of revenue and then gradual desolation of the land until it becomes unfit for cultivation. According to a UNESCO survey in 1963, the consequences will be disastrous unless drastic measures are adopted. An example of this neglect is the present and past treatments of forests. In the good old days, the Ethiopian highlands were covered with virgin forests, which have since been largely used for construction and fuel. Along with the introduction of the eucalyptus tree, this has prevented the country from becoming a desert; however, the few remaining forest areas are not being preserved. The Ethiopian custom grants a man ownership of any land he clears off trees, and he is presented with forested tracts as a reward for his service to the government. The next twenty or thirty years will see the last remnants of virgin forests destroyed unless strong measures are taken. 2. Soil degradation has been aggravated by poor agricultural practices. These include improper terracing, the cultivation of steep and easily eroded hillsides, failure to rotate crops (with the consequent loss of valuable nutrients), and the burning of manure instead of returning it to the soil as fertilizer. The destruction of trees and the lack of modern farming methods are not themselves as bad as the erosion of the soil which may follow them. Several generations may be able to live off the land, but gradually the soil is washed away to Egypt, making the land increasingly poor in quality and yielding less and less. Unfortunately, it is almost impossible to reclaim land that has deteriorated beyond a certain point. Trees cannot be planted to suck up water and hold the soil, because the earth is no longer deep enough to support long roots. (Source: College Writing Skills; A Reference and Practice Book, (2019), pp.61-63) 92. What does 'These' in paragraph 2 refer to?",
+      "options": {
+        "A": "soil conservation",
+        "B": "improper terracing",
+        "C": "preservation of forests",
+        "D": "poor agricultural practices"
+      },
+      "correctAnswer": "D",
+      "explanation": "In Paragraph 2, the sentence begins: \"Soil degradation has been aggravated by poor agricultural practices. These include improper terracing, the cultivation of steep and easily eroded hillsides...\" The word \"These\" directly refers back to \"poor agricultural practices,\" listing examples of such practices. Options A, B, and C are either outcomes (A) or specific examples (B) but not the overarching subject.",
+      "id": "lib_sat_084",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 31,
+      "originalQuestionNumber": 93,
+      "question": "What does the word 'desolation' mean in paragraph 1?",
+      "options": {
+        "A": "disappearance",
+        "B": "destruction",
+        "C": "desertion",
+        "D": "enrichment"
+      },
+      "correctAnswer": "C",
+      "explanation": "In Paragraph 1, \"desolation\" describes land becoming \"unfit for cultivation\" due to neglect. \"Desertion\" implies abandonment and barrenness, fitting the context of land rendered useless. Options A (\"disappearance\") and D (\"enrichment\") contradict the meaning, while B (\"destruction\") is too broad and not context-specific.",
+      "id": "lib_sat_085",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 31,
+      "originalQuestionNumber": 94,
+      "question": "Which of the following best replaces the word 'aggravated' in paragraph 2?",
+      "options": {
+        "A": "worsened",
+        "B": "supplemented",
+        "C": "regulated",
+        "D": "improved"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"Aggravated\" means made more severe. In Paragraph 2, soil degradation is \"aggravated by poor agricultural practices,\" meaning these practices worsened the problem. Options C (\"regulated\") and D (\"improved\") imply control or betterment, opposite to the context. B (\"supplemented\") suggests addition, not intensification.",
+      "id": "lib_sat_086",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 31,
+      "originalQuestionNumber": 95,
+      "question": "The prolonged erosion of the soil is followed by",
+      "options": {
+        "A": "rapid reproduction of wild animals.",
+        "B": "enrichment of the soil by various nutrients.",
+        "C": "the total absence of plants.",
+        "D": "the leveling of the mountains."
+      },
+      "correctAnswer": "C",
+      "explanation": "Paragraph 2 states that severe erosion causes soil to be \"washed away,\" making land \"increasingly poor in quality\" and impossible to reclaim. Trees cannot survive because the soil is too shallow for roots, leading to a complete loss of vegetation. Options A and B are contradicted (wildlife reproduction and soil enrichment require healthy land), and D is never mentioned.",
+      "id": "lib_sat_087",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 31,
+      "originalQuestionNumber": 96,
+      "question": "In highly eroded and desolated areas, trees fail to survive because",
+      "options": {
+        "A": "their roots are too short to suck up water from the ground.",
+        "B": "the sun will be too scorching for them to survive.",
+        "C": "they do not get nutrients from the soil.",
+        "D": "they do not get sufficient sunshine."
+      },
+      "correctAnswer": "A",
+      "explanation": "Paragraph 2 explicitly states: \"Trees cannot be planted... because the earth is no longer deep enough to support long roots.\" Shallow soil prevents roots from accessing water/nutrients. Options B, C, and D are unsupported (the passage mentions no issues with sun, nutrients, or sunshine).",
+      "id": "lib_sat_088",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 32,
+      "originalQuestionNumber": 97,
+      "question": "Which of the following, according to paragraph 1, is a result of preserving forest areas?",
+      "options": {
+        "A": "Devastation of irreplaceable natural resources",
+        "B": "Ruins of the land through processes",
+        "C": "Reproduction of wildlife",
+        "D": "Serious loss of income"
+      },
+      "correctAnswer": "C",
+      "explanation": "Paragraph 1 emphasizes that preserving forests, wildlife, and soil prevents \"destruction of replaceable natural resources\" and \"desolation.\" Preserving forests directly supports wildlife habitats and reproduction. Options A, B, and D describe outcomes of neglect (e.g., devastation, ruin, income loss), not preservation.",
+      "id": "lib_sat_089",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 32,
+      "originalQuestionNumber": 98,
+      "question": "Which of the following, according to paragraph 2, can be a cause of soil erosion?",
+      "options": {
+        "A": "Planting trees and using modern farming",
+        "B": "Cultivating easily eroded hillsides",
+        "C": "Using poor quality of fertilizer",
+        "D": "Losing valuable nutrients"
+      },
+      "correctAnswer": "B",
+      "explanation": "Paragraph 2 lists \"cultivation of steep and easily eroded hillsides\" as a poor agricultural practice that aggravates soil erosion. Options A (planting trees) prevents erosion, while C and D (poor fertilizer/lost nutrients) are consequences, not direct causes.",
+      "id": "lib_sat_090",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 32,
+      "originalQuestionNumber": 99,
+      "question": "According to paragraph 2, which of the following is true?",
+      "options": {
+        "A": "Plants can be planted to suck up water and hold soil even if the earth is too shallow to",
+        "B": "When the soil is washed away to neighboring countries, land productivity increases.",
+        "C": "The preservation of forest areas is not the concern of Ethiopians.",
+        "D": "Erosion of the soil is worse than destruction of trees."
+      },
+      "correctAnswer": "D",
+      "explanation": "Paragraph 2 states: \"The destruction of trees... is not themselves as bad as the erosion of the soil which may follow them.\" Erosion is explicitly called worse. Option A contradicts the passage (trees cannot survive in shallow soil). B and C are false (productivity decreases, and preservation is vital for Ethiopians).",
+      "id": "lib_sat_091",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2025 English Entrance Exam",
+      "topic": "English Entrance 2025",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 32,
+      "originalQuestionNumber": 100,
+      "question": "What does 'its' in paragraph 1 refer to?",
+      "options": {
+        "A": "preservation of natural resources",
+        "B": "destruction of natural resources",
+        "C": "the wild life and soil",
+        "D": "the forest areas"
+      },
+      "correctAnswer": "A",
+      "explanation": "The sentence reads: \"The preservation of forest areas, wildlife and soil... since its neglect means...\" \"Its\" refers to the noun phrase \"preservation of forest areas, wildlife and soil,\" which collectively constitute \"natural resources.\" Options B, C, and D are incomplete (B is an outcome, C/D are subsets of the resources). SERVICE (EAES) ETHIOPIAN SECONDARY SCHOOL LEAVING CERTIFICATE EXAMINATION (ESSLCE) English, 2016 E.C./June/July, 2023 G.C.",
+      "id": "lib_sat_092",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 35,
+      "originalQuestionNumber": 5,
+      "question": "Teacher: I don't know why but I am feeling very dizzy. Friend: ______ see your doctor immediately. Right now!",
+      "options": {
+        "A": "You had better",
+        "B": "It may be good to",
+        "C": "You might",
+        "D": "Oh! Perhaps"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"You had better\" is used for strong advice, almost a warning. B and D are weaker. C (\"You might\") suggests possibility, not urgency.",
+      "id": "lib_sat_093",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 35,
+      "originalQuestionNumber": 6,
+      "question": "Tutu: I am leaving for US on Monday. US, California. Titi: Could you repeat that, please? ______",
+      "options": {
+        "A": "Sorry, I didn't catch that.",
+        "B": "Are you leaving on Monday?",
+        "C": "Are you trying to fool me?",
+        "D": "That is too good to be true."
+      },
+      "correctAnswer": "A",
+      "explanation": "\"Could you repeat that, please?\" asks for repetition. \"Sorry, I didn't catch that\" is a natural preface to such a request. B questions content, not asking for repetition. C and D are inappropriate.",
+      "id": "lib_sat_094",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 35,
+      "originalQuestionNumber": 8,
+      "question": "You: Why should they go at this time of the year? Friend: ______ the weather is great now. Business is also recovering.",
+      "options": {
+        "A": "You may not take it",
+        "B": "The convincing reason",
+        "C": "To be certain",
+        "D": "To give you an idea"
+      },
+      "correctAnswer": "D",
+      "explanation": "The friend gives reasons why they might go. \"To give you an idea\" introduces examples/reasons. A and C don't fit. B is incomplete (\"The convincing reason is...\" needed).",
+      "id": "lib_sat_095",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 36,
+      "originalQuestionNumber": 9,
+      "question": "Mamusha: You've got a nice car. It looks great. Yaya: Sure, but _________________________",
+      "options": {
+        "A": "It is not very good, I'm afraid.",
+        "B": "It is brand new straight from Japan.",
+        "C": "it is as fast as yours.",
+        "D": "it is not as fast as yours."
+      },
+      "correctAnswer": "A",
+      "explanation": "\"Sure, but\" implies a modest or negative follow-up. A shows modesty/negative point. B would be positive, contradicting \"but.\" C and D compare speed unnecessarily.",
+      "id": "lib_sat_096",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 36,
+      "originalQuestionNumber": 10,
+      "question": "Mom: Why don't you buy yourself better shoes, son? Son: ________________ I'll buy top-quality ones.",
+      "options": {
+        "A": "If Dad gives me more money,",
+        "B": "All shoes in the town are bad, but",
+        "C": "I like these shoes, Mom",
+        "D": "These ones are fine, but"
+      },
+      "correctAnswer": "A",
+      "explanation": "The son says he'll buy top-quality ones if a condition is met. Only A provides a condition: \"If Dad gives me more money.\" B and D don't lead logically to buying top-quality shoes. C contradicts the idea of buying new ones.",
+      "id": "lib_sat_097",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 36,
+      "originalQuestionNumber": 11,
+      "question": "Keman: I've been to five different countries and they're all in Europe. Robel: __________________, is that true and why did you go?",
+      "options": {
+        "A": "Let me see",
+        "B": "Please wait",
+        "C": "Pardon",
+        "D": "I'm sorry"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"Let me see\" is used when thinking/considering something said. B is for asking someone to wait. C asks for repetition. D apologizes.",
+      "id": "lib_sat_098",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 36,
+      "originalQuestionNumber": 13,
+      "question": "Tourist: _______________ in your country? Tour guide: You know, the altitude here is not very high.",
+      "options": {
+        "A": "Why is it so warm",
+        "B": "Could it be very warm",
+        "C": "What is the altitude",
+        "D": "What is the weather"
+      },
+      "correctAnswer": "A",
+      "explanation": "The guide's response mentions altitude affecting temperature. The tourist likely asked about warmth: \"Why is it so warm in your country?\" C (\"What is the altitude\") would get a direct number answer, not \"not very high\" as explanation.",
+      "id": "lib_sat_099",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 37,
+      "originalQuestionNumber": 14,
+      "question": "Bultum: _________________ think of taking a break? Hagos: I was just about to say that. Let‘s go.",
+      "options": {
+        "A": "When do you",
+        "B": "Would you like to",
+        "C": "What do you",
+        "D": "How do you"
+      },
+      "correctAnswer": "C",
+      "explanation": "\"What do you think of...\" is a common way to suggest something. B would be \"Would you like to take a break?\" but here \"think of\" is used, so C fits.",
+      "id": "lib_sat_100",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 37,
+      "originalQuestionNumber": 16,
+      "question": "Chief: I think we should leave. I didn't like the atmosphere. Yared: _________________ things seem to be changing for positive. Let‘s wait a bit.",
+      "options": {
+        "A": "On the one hand, however",
+        "B": "Even though that is the case",
+        "C": "If you think that way",
+        "D": "I agree up to a point, but"
+      },
+      "correctAnswer": "D",
+      "explanation": "Yared partially agrees but suggests waiting. \"I agree up to a point, but...\" is perfect for partial agreement. A is redundant (\"On the one hand, however\"). B doesn't show agreement.",
+      "id": "lib_sat_101",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 37,
+      "originalQuestionNumber": 17,
+      "question": "Tadesse: Why is the roof leaking? Carpenter: _____________ it hasn't been serviced for long.",
+      "options": {
+        "A": "The reason as a fact is that",
+        "B": "Yes, it is because of the reason that",
+        "C": "I think because of",
+        "D": "This is due to the fact that"
+      },
+      "correctAnswer": "D",
+      "explanation": "\"This is due to the fact that\" is formal but correct. A and B are wordy/awkward. C is incomplete (\"I think because of\" needs a noun).",
+      "id": "lib_sat_102",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 38,
+      "originalQuestionNumber": 18,
+      "question": "Manager: What do you think of buying a new vehicle for our office? Deputy: _________________ we are short of budget. Besides, there is no need for one.",
+      "options": {
+        "A": "To begin with",
+        "B": "If you ask me",
+        "C": "I really feel",
+        "D": "What I think is"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"To begin with\" introduces the first reason in a list. Here, the deputy gives two reasons: budget and no need. A fits as an opener.",
+      "id": "lib_sat_103",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 38,
+      "originalQuestionNumber": 19,
+      "question": "Biru: ____________ going for a walk? Mamitu: A walk? You should be crazy. It's going to rain soon.",
+      "options": {
+        "A": "Did I hear you like",
+        "B": "How do you feel about",
+        "C": "Why are you",
+        "D": "Do you enjoy"
+      },
+      "correctAnswer": "B",
+      "explanation": "Mamitu reacts as if the suggestion is crazy, so Biru likely suggested a walk. \"How do you feel about going for a walk?\" is a suggestion phrased as a question. A and D assume she likes walks. C (\"Why are you going\") assumes she is already going.",
+      "id": "lib_sat_104",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 38,
+      "originalQuestionNumber": 21,
+      "question": "We all failed in the recruitment exam, ______, they accepted none of us. I think another round of advertisement is inevitable.",
+      "options": {
+        "A": "Which means",
+        "B": "Consequently",
+        "C": "In effect",
+        "D": "Accordingly"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Consequently\" shows result: failure → no one accepted. A (\"Which means\") needs a comma before it and refers back to whole clause awkwardly. C and D are less direct for cause-effect.",
+      "id": "lib_sat_105",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 38,
+      "originalQuestionNumber": 22,
+      "question": "Let me go and check if the car is ready. It ______ when I came this morning.",
+      "options": {
+        "A": "was being fixed",
+        "B": "will have to be fixed",
+        "C": "might be fixed",
+        "D": "intended to be fixed"
+      },
+      "correctAnswer": "A",
+      "explanation": "Past continuous passive: \"was being fixed\" indicates an ongoing action in the past. Others don't match the time frame \"when I came this morning.\"",
+      "id": "lib_sat_106",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 39,
+      "originalQuestionNumber": 23,
+      "question": "We need an immediate restocking. Did you know we were left with ______ food in the fridge?",
+      "options": {
+        "A": "some",
+        "B": "scarce",
+        "C": "little",
+        "D": "a little"
+      },
+      "correctAnswer": "C",
+      "explanation": "\"Little\" means \"not much\" (negative implication). \"A little\" means \"some\" (positive). Here, \"immediate restocking\" suggests almost no food → \"little.\" \"Scarce\" is an adjective, not used with \"food\" like this.",
+      "id": "lib_sat_107",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 39,
+      "originalQuestionNumber": 24,
+      "question": "They had to get together at six in the morning and when we got up at 5:45 a.m., we thought we wouldn't make it. However, we _________________ to get there before they left.",
+      "options": {
+        "A": "must be able",
+        "B": "could be able",
+        "C": "are able",
+        "D": "were able"
+      },
+      "correctAnswer": "D",
+      "explanation": "Past ability: \"were able to\" is correct for a specific past achievement. \"Could\" is for general ability, not specific past accomplishment here.",
+      "id": "lib_sat_108",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 39,
+      "originalQuestionNumber": 25,
+      "question": "We are going to use this room ____________ a kitchen for the time being. Once the painting is done, however, we will get back there. For it is bigger and more comfortable.",
+      "options": {
+        "A": "for",
+        "B": "like",
+        "C": "in",
+        "D": "as"
+      },
+      "correctAnswer": "D",
+      "explanation": "\"Use as\" means \"in the role of.\" \"For\" would need \"for use as.\" \"Like\" is for comparison, not function.",
+      "id": "lib_sat_109",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 39,
+      "originalQuestionNumber": 26,
+      "question": "When we were in Gambella every day after work, we __________ sit by the river watching fishers caught the big fish called 'gur' and made a lot of money out of it.",
+      "options": {
+        "A": "used to",
+        "B": "have used to",
+        "C": "are used to",
+        "D": "were used to"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"Used to\" for past habits. \"Were used to\" means \"accustomed to,\" not correct here.",
+      "id": "lib_sat_110",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 39,
+      "originalQuestionNumber": 27,
+      "question": "These are all ______ people. They don't even know what is good and what is not for them. First, give them a thorough explanation and then call me.",
+      "options": {
+        "A": "confuse",
+        "B": "confusion",
+        "C": "confused",
+        "D": "confusing"
+      },
+      "correctAnswer": "C",
+      "explanation": "\"Confused\" describes people (they are confused). \"Confusing\" describes things that cause confusion.",
+      "id": "lib_sat_111",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 40,
+      "originalQuestionNumber": 28,
+      "question": "I would like _______________ her before she leaves. There is a big secret she didn't want to tell the family.",
+      "options": {
+        "A": "see",
+        "B": "to be seeing",
+        "C": "seeing",
+        "D": "to see"
+      },
+      "correctAnswer": "D",
+      "explanation": "\"Would like to + verb\" is correct structure.",
+      "id": "lib_sat_112",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 40,
+      "originalQuestionNumber": 29,
+      "question": "I would have married her ____________ I had known her dad was one of the wealthiest in the town. I was just unlucky.",
+      "options": {
+        "A": "unless",
+        "B": "because",
+        "C": "before",
+        "D": "if only"
+      },
+      "correctAnswer": "D",
+      "explanation": "\"If only\" expresses regret about past unreal condition. \"If only I had known\" = I didn't know, but wish I had.",
+      "id": "lib_sat_113",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 40,
+      "originalQuestionNumber": 30,
+      "question": "Neither staff members nor the police _______________ on the premise when the gangs robbed everything I guess it wouldn‘t be easy to arrest them.",
+      "options": {
+        "A": "is",
+        "B": "were",
+        "C": "are",
+        "D": "was"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Neither...nor\" – verb agrees with closest subject (\"police\" – plural). Past tense needed (\"were\").",
+      "id": "lib_sat_114",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 40,
+      "originalQuestionNumber": 31,
+      "question": "We haven't done the job ___________, but I know we will finish it by Monday next week.",
+      "options": {
+        "A": "still",
+        "B": "up till",
+        "C": "now",
+        "D": "yet"
+      },
+      "correctAnswer": "D",
+      "explanation": "\"Yet\" in negative sentences means \"up to now.\" \"Still\" would be \"we still haven't done.",
+      "id": "lib_sat_115",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 40,
+      "originalQuestionNumber": 32,
+      "question": "I ____________ to that hotel so many times although I always get disappointed with their service.",
+      "options": {
+        "A": "had been",
+        "B": "have been",
+        "C": "was",
+        "D": "like being"
+      },
+      "correctAnswer": "B",
+      "explanation": "Present perfect \"have been\" for experiences up to present.",
+      "id": "lib_sat_116",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 41,
+      "originalQuestionNumber": 33,
+      "question": "Are you telling me he is ill? Sorry about that. I ____________ see him right after class.",
+      "options": {
+        "A": "might",
+        "B": "am going to",
+        "C": "will",
+        "D": "could"
+      },
+      "correctAnswer": "C",
+      "explanation": "Instant decision: \"will\" for spontaneous offer/decision.",
+      "id": "lib_sat_117",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 41,
+      "originalQuestionNumber": 34,
+      "question": "The movie was _________ boring _________ I fell asleep while I was watching it.",
+      "options": {
+        "A": "so...that",
+        "B": "so...as",
+        "C": "such...that",
+        "D": "such a...that"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"So + adjective + that\" for result. \"Such\" is for noun phrases.",
+      "id": "lib_sat_118",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 41,
+      "originalQuestionNumber": 36,
+      "question": "His suit is ______ mine but the color is boring. I wouldn't take it even for free.",
+      "options": {
+        "A": "rather expensive as",
+        "B": "not as much costly as",
+        "C": "almost the same as",
+        "D": "very different from"
+      },
+      "correctAnswer": "C",
+      "explanation": "\"Almost the same as\" fits \"but\" contrast about color.",
+      "id": "lib_sat_119",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 41,
+      "originalQuestionNumber": 37,
+      "question": "When I met her at the party, she told me she ___________ her salary for the previous month. I just couldn't believe her.",
+      "options": {
+        "A": "has collected",
+        "B": "had collected",
+        "C": "collected",
+        "D": "did collect"
+      },
+      "correctAnswer": "B",
+      "explanation": "Past perfect for action before another past action (told).",
+      "id": "lib_sat_120",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 41,
+      "originalQuestionNumber": 38,
+      "question": "You ____________ speak to him like that. After all, he is your elder brother and deserves some respect.",
+      "options": {
+        "A": "ought not to",
+        "B": "will rather not",
+        "C": "will not",
+        "D": "might not"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"Ought not to\" = moral obligation not to do something.",
+      "id": "lib_sat_121",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 42,
+      "originalQuestionNumber": 39,
+      "question": "They are talking about _____________ artist we saw as we were coming here. What he was doing tells that he was definitely mentally unstable.",
+      "options": {
+        "A": "which",
+        "B": "whom",
+        "C": "an",
+        "D": "the"
+      },
+      "correctAnswer": "D",
+      "explanation": "Definite article \"the\" for specific artist we both saw.",
+      "id": "lib_sat_122",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 42,
+      "originalQuestionNumber": 40,
+      "question": "Your wife ______________ since 9:00 am but you don't even call and apologize for not being able to arrive until now. What excuse do you have for this?",
+      "options": {
+        "A": "has been waiting",
+        "B": "would have been waiting",
+        "C": "is waiting",
+        "D": "was waiting"
+      },
+      "correctAnswer": "A",
+      "explanation": "Present perfect continuous: started in past, continues to now.",
+      "id": "lib_sat_123",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 42,
+      "originalQuestionNumber": 41,
+      "question": "We wish we __________ her home, but her mom is not in the country. Perhaps we can do that when she gets back next month.",
+      "options": {
+        "A": "will send",
+        "B": "would send",
+        "C": "send",
+        "D": "have sent"
+      },
+      "correctAnswer": "B",
+      "explanation": "Wish + would for future desire (present/future unreal).",
+      "id": "lib_sat_124",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 42,
+      "originalQuestionNumber": 42,
+      "question": "Originally, the book ______ in Spanish, and a few years ago, it ______ into English.",
+      "options": {
+        "A": "were written / were translated",
+        "B": "are written / are translated",
+        "C": "was written / was translated",
+        "D": "is written / is translated"
+      },
+      "correctAnswer": "C",
+      "explanation": "Past passive for both verbs.",
+      "id": "lib_sat_125",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 42,
+      "originalQuestionNumber": 43,
+      "question": "It is ________________ hot to toil in this room. I suggest that we leave or switch the air conditioner on and work for an hour.",
+      "options": {
+        "A": "too",
+        "B": "pretty",
+        "C": "very",
+        "D": "quite"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"Too hot to toil\" = excessively hot, can't work.",
+      "id": "lib_sat_126",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 42,
+      "originalQuestionNumber": 44,
+      "question": "I ____________ come but it all depends on whether or not it rains. My advice is that you start right on time with whatever number of attendees you happen to have.",
+      "options": {
+        "A": "shall",
+        "B": "must",
+        "C": "will",
+        "D": "may"
+      },
+      "correctAnswer": "D",
+      "explanation": "\"May\" for possibility (depending on rain).",
+      "id": "lib_sat_127",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 43,
+      "originalQuestionNumber": 45,
+      "question": "Don't give them time. ______________ their plane arrives, have them under arrest and the rest of the process will continue.",
+      "options": {
+        "A": "Soon before",
+        "B": "Sooner after",
+        "C": "As soon as",
+        "D": "Immediately soon"
+      },
+      "correctAnswer": "C",
+      "explanation": "\"As soon as\" = immediately when.",
+      "id": "lib_sat_128",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 43,
+      "originalQuestionNumber": 47,
+      "question": "If you are not sure of how much he earns, ___________ do you need to make a guess? After all, that will hurt his feelings.",
+      "options": {
+        "A": "or what",
+        "B": "what reason",
+        "C": "why",
+        "D": "when"
+      },
+      "correctAnswer": "C",
+      "explanation": "\"Why\" questions the reason for guessing.",
+      "id": "lib_sat_129",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 43,
+      "originalQuestionNumber": 48,
+      "question": "Despite ______ all the questions in this exam correctly, he is not one of my top students. He is just an average.",
+      "options": {
+        "A": "Answering",
+        "B": "has answered",
+        "C": "answer",
+        "D": "answered"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"Despite or in spite of + gerund\" is correct structure",
+      "id": "lib_sat_130",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 44,
+      "originalQuestionNumber": 49,
+      "question": "Original: Whether you go this time of the year is your decision but the weather is anything but sunny.",
+      "options": {
+        "A": "The weather is very sunny and could be warm.",
+        "B": "You can go there this year and enjoy the weather",
+        "C": "The weather this time is terrible.",
+        "D": "The weather this time is not sunny at all."
+      },
+      "correctAnswer": "D",
+      "explanation": "The phrase \"anything but sunny\" means \"definitely not sunny.\" Option D captures this exact meaning. Option C says \"terrible,\" which is too strong – it might be cloudy but not necessarily terrible. A and B are opposite meanings.",
+      "id": "lib_sat_131",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 44,
+      "originalQuestionNumber": 50,
+      "question": "Original: Had we met him when he came, we could have convinced him.",
+      "options": {
+        "A": "I am happy we didn't meet him.",
+        "B": "Unfortunately we didn't meet him.",
+        "C": "We were away when he came,",
+        "D": "We were able to convince him."
+      },
+      "correctAnswer": "B",
+      "explanation": "The sentence is a third conditional (past unreal): \"If we had met him, we could have convinced him.\" This implies we did not meet him, and that's regrettable. B expresses regret: \"Unfortunately we didn't meet him.\" A is opposite. C gives a reason but not the main meaning. D is contrary to what actually happened. VOCABULARY SECTION Substitution Questions",
+      "id": "lib_sat_132",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 44,
+      "originalQuestionNumber": 51,
+      "question": "They kept trying hard to bring him to the position of chairmanship.",
+      "options": {
+        "A": "manipulating",
+        "B": "propagating",
+        "C": "working",
+        "D": "struggling"
+      },
+      "correctAnswer": "D",
+      "explanation": "\"Trying hard\" = making great effort = struggling. Manipulating = controlling unfairly. Propagating = spreading. Working = too general.",
+      "id": "lib_sat_133",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 44,
+      "originalQuestionNumber": 52,
+      "question": "The troop opened an attack on the enemy in a bid to capture the garrison.",
+      "options": {
+        "A": "dropped",
+        "B": "designed",
+        "C": "launched",
+        "D": "realized"
+      },
+      "correctAnswer": "C",
+      "explanation": "\"Opened an attack\" = began an attack = launched an attack. Dropped an attack would mean stopped. Designed = planned. Realized = became aware.",
+      "id": "lib_sat_134",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 45,
+      "originalQuestionNumber": 53,
+      "question": "The AU meeting to be held next month is expected to pass resolutions...",
+      "options": {
+        "A": "summit",
+        "B": "cluster",
+        "C": "mediation",
+        "D": "seminar"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"AU meeting\" of high-level officials = summit. Cluster = group. Mediation = conflict resolution process. Seminar = educational meeting.",
+      "id": "lib_sat_135",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 45,
+      "originalQuestionNumber": 54,
+      "question": "AIDS patients used to be alienated for having HIV in their blood.",
+      "options": {
+        "A": "disappointed",
+        "B": "involved",
+        "C": "preserved",
+        "D": "stigmatized"
+      },
+      "correctAnswer": "D",
+      "explanation": "Alienated = socially isolated/rejected = stigmatized. Disappointed = let down. Involved = included. Preserved = kept.",
+      "id": "lib_sat_136",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 45,
+      "originalQuestionNumber": 55,
+      "question": "It appears the combined effort exerted by the team significantly contributed to their success.",
+      "options": {
+        "A": "synergy",
+        "B": "dismay",
+        "C": "disarray",
+        "D": "power"
+      },
+      "correctAnswer": "A",
+      "explanation": "Combined effort = working together effectively = synergy. Dismay = distress. Disarray = disorder. Power = strength.",
+      "id": "lib_sat_137",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 45,
+      "originalQuestionNumber": 56,
+      "question": "Unless viable solutions are sought for our development problems, the people will keep suffering under poverty.",
+      "options": {
+        "A": "Promotable",
+        "B": "sustainable",
+        "C": "sensible",
+        "D": "productive"
+      },
+      "correctAnswer": "B",
+      "explanation": "Viable = workable, capable of succeeding = sustainable. Promotable = can be promoted. Sensible = reasonable. Productive = yielding results. ANALOGY QUESTIONS",
+      "id": "lib_sat_138",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 46,
+      "originalQuestionNumber": 57,
+      "question": "Clean : Dirty :: Controlled : ________________",
+      "options": {
+        "A": "Extended",
+        "B": "Expanded",
+        "C": "Rampant",
+        "D": "Stagnant"
+      },
+      "correctAnswer": "C",
+      "explanation": "Relationship: antonyms (opposites). Controlled ↔ Rampant (uncontrolled). Extended/Expanded are not opposites. Stagnant = not moving.",
+      "id": "lib_sat_139",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 46,
+      "originalQuestionNumber": 58,
+      "question": "Pen : Write :: Rubber : ______________________",
+      "options": {
+        "A": "Erase",
+        "B": "Sweep",
+        "C": "Remove",
+        "D": "Eliminate"
+      },
+      "correctAnswer": "A",
+      "explanation": "Relationship: tool and its primary function. Pen is for writing. Rubber (eraser) is for erasing. Sweep is for broom. Remove/eliminate are too general. COMPLETION QUESTIONS",
+      "id": "lib_sat_140",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 46,
+      "originalQuestionNumber": 59,
+      "question": "Nowadays, many vehicles are _________ in Ethiopia by importing parts from Europe or Asia.",
+      "options": {
+        "A": "purchased",
+        "B": "assembled",
+        "C": "prepared",
+        "D": "organized"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Importing parts\" then putting them together = assembled. Purchased = bought. Prepared = made ready. Organized = arranged.",
+      "id": "lib_sat_141",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 46,
+      "originalQuestionNumber": 60,
+      "question": "We tolerate no ___________ of any kind on our premise. Everybody is treated equally as a human being.",
+      "options": {
+        "A": "condemnation",
+        "B": "discrimination",
+        "C": "nepotism",
+        "D": "entertainment"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Treated equally\" → opposite is discrimination. Condemnation = criticism. Nepotism = favoritism to relatives. Entertainment = amusement.",
+      "id": "lib_sat_142",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 46,
+      "originalQuestionNumber": 61,
+      "question": "The noise made by a group of revolting students ________________ our discussion and we had to call the police.",
+      "options": {
+        "A": "stifled",
+        "B": "blocked",
+        "C": "disrupted",
+        "D": "endangered"
+      },
+      "correctAnswer": "C",
+      "explanation": "Noise interfering with discussion = disrupted. Stifled = suppressed. Blocked = obstructed completely. Endangered = put at risk.",
+      "id": "lib_sat_143",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 47,
+      "originalQuestionNumber": 62,
+      "question": "The government should take measures on companies that_____________ children under 18 by allowing their employment with them.",
+      "options": {
+        "A": "exploit",
+        "B": "absorb",
+        "C": "entertain",
+        "D": "sympathize"
+      },
+      "correctAnswer": "A",
+      "explanation": "Employing underage children unfairly = exploit. Absorb = take in. Entertain = amuse. Sympathize = feel sorry for.",
+      "id": "lib_sat_144",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 47,
+      "originalQuestionNumber": 63,
+      "question": "My friends are ___________ all over the country and I don't have any problem wherever I go.",
+      "options": {
+        "A": "disarrayed",
+        "B": "concentrated",
+        "C": "located",
+        "D": "scattered"
+      },
+      "correctAnswer": "D",
+      "explanation": "\"All over the country\" = spread out = scattered. Disarrayed = in disorder. Concentrated = gathered in one place. Located = situated.",
+      "id": "lib_sat_145",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 47,
+      "originalQuestionNumber": 64,
+      "question": "We hardly have any ____________ courses in our curriculum. This college, after all, trains spiritual leaders...",
+      "options": {
+        "A": "divine",
+        "B": "specialty",
+        "C": "secular",
+        "D": "science"
+      },
+      "correctAnswer": "C",
+      "explanation": "Trains spiritual leaders → likely religious curriculum. \"Hardly have any ______ courses\" implies non-religious = secular. Divine = religious. Specialty = specialized. Science = scientific.",
+      "id": "lib_sat_146",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 49,
+      "originalQuestionNumber": 68,
+      "question": "Which one could be the right opening to a letter to your close friend?",
+      "options": {
+        "A": "I am writing this letter to express my greetings and …",
+        "B": "First of all, I would like to apologize for not being able to …",
+        "C": "Hi, it's been a long time since you wrote.",
+        "D": "I would like to send you this letter hopping that everything is …"
+      },
+      "correctAnswer": "C",
+      "explanation": "Informal, friendly opening for close friend. A and D too formal. B slightly formal/stilted.",
+      "id": "lib_sat_147",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 49,
+      "originalQuestionNumber": 69,
+      "question": "Which one could be an ending to your job application letter?",
+      "options": {
+        "A": "Warmly,",
+        "B": "Yours truly,",
+        "C": "Best,",
+        "D": "Best wishes,"
+      },
+      "correctAnswer": "B",
+      "explanation": "Standard formal closing for business/job letters. A and D too informal. C (\"Best,\") is semi-formal.",
+      "id": "lib_sat_148",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 49,
+      "originalQuestionNumber": 70,
+      "question": "Which one is an appropriate ending to your letter of complaint to a company?",
+      "options": {
+        "A": "Sincerely",
+        "B": "Best wishes,",
+        "C": "All the best",
+        "D": "Many thanks,"
+      },
+      "correctAnswer": "A",
+      "explanation": "Formal but polite closing for complaint letter. B and D too friendly. C (\"Best wishes,\") semi-formal. TYPES OF PARAGRAPH WRITING",
+      "id": "lib_sat_149",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 50,
+      "originalQuestionNumber": 71,
+      "question": "Which sentence is most likely from an argumentative piece of writing?",
+      "options": {
+        "A": "Whether right or wrong, it is up to you to decide.",
+        "B": "We all enjoyed the scene, particularly, the greenery.",
+        "C": "Better stick to that old-fashioned view. It saves.",
+        "D": "This is for producing a new type of medicine for acne."
+      },
+      "correctAnswer": "C",
+      "explanation": "Argumentative writing tries to persuade. C gives advice/persuasion (\"Better stick to...\"). A descriptive. B explanatory. D neutral.",
+      "id": "lib_sat_150",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 50,
+      "originalQuestionNumber": 72,
+      "question": "Which sentence is most likely from an expository piece?",
+      "options": {
+        "A": "Computers are machines used to key in and save information.",
+        "B": "I have this old but properly functioning computer in my office.",
+        "C": "As soon as I get to the office, I turn my computer on.",
+        "D": "This kind of computer appears to better in many ways."
+      },
+      "correctAnswer": "A",
+      "explanation": "Expository = explaining/informing. A defines/explains what computers are. B personal experience (narrative). C narrative. D comparative/argumentative.",
+      "id": "lib_sat_151",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2024 English Entrance Exam",
+      "topic": "English Entrance 2024",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 50,
+      "originalQuestionNumber": 73,
+      "question": "You would think you are dreaming when this strange creature, a real human being, walks right on front of your eyes. He has a broad chest and shoulders out of which two competing necks and heads emerge. This is __________ kind of essay.",
+      "options": {
+        "A": "descriptive",
+        "B": "narrative",
+        "C": "expository",
+        "D": "argumentative"
+      },
+      "correctAnswer": "A",
+      "explanation": "Vivid details about appearance (\"broad chest,\" \"four eyes\") = descriptive writing. Narrative tells a story. Expository explains. Argumentative persuades. The End",
+      "id": "lib_sat_152",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 52,
+      "originalQuestionNumber": 2,
+      "question": "Eyob: What is your grandma like? Sisu: __________________",
+      "options": {
+        "A": "She had a checkup yesterday. Right move!",
+        "B": "She's very old and weak. She is 92.",
+        "C": "She's now been ill for a year.",
+        "D": "She likes eating Shiro Wot."
+      },
+      "correctAnswer": "B",
+      "explanation": "The question \"What is your grandma like?\" asks about her characteristics or general condition, not specific actions or preferences. The selected answer appropriately describes her general physical condition and age, directly addressing the question.",
+      "id": "lib_sat_153",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 52,
+      "originalQuestionNumber": 3,
+      "question": "Teacher: Where is the boy sitting over there? Fola: _______________________________",
+      "options": {
+        "A": "His name is Zekarias. I don't know his father's name.",
+        "B": "He is very intelligent. You don't know that, do you?",
+        "C": "He always fights with people and no one likes him.",
+        "D": "He is locked up. What I mean is, ... he is jailed."
+      },
+      "correctAnswer": "D",
+      "explanation": "The question \"Where is the boy sitting over there?\" is asking about the boy's current location or situation. The correct response addresses the boy's absence by explaining why he isn't there (he's locked up or jailed), which directly answers the teacher's question about location.",
+      "id": "lib_sat_154",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 53,
+      "originalQuestionNumber": 4,
+      "question": "Telila: Why didn't you come to my party? Aster: _________________________________",
+      "options": {
+        "A": "Did everyone else come?",
+        "B": "I could imagine it was so lavish.",
+        "C": "Was it held at your home or ...?",
+        "D": "I apologize for that. I was on-duty."
+      },
+      "correctAnswer": "D",
+      "explanation": "Telila is asking why Aster didn't attend the party, and the appropriate response is one that directly gives a reason or explanation for absence. The selected response clearly addresses this, providing both an apology and the specific reason (being on-duty), making the conversation logical and polite.",
+      "id": "lib_sat_155",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 53,
+      "originalQuestionNumber": 6,
+      "question": "Mimi: I guess our driver was thrown out. Anyway, it was predictable. Kuku: __________________________________________",
+      "options": {
+        "A": "It was a serious accident and he lost a hand.",
+        "B": "I think he and his boss were great friends.",
+        "C": "I'm sorry I didn't follow what you said.",
+        "D": "I don't understand what he threw out"
+      },
+      "correctAnswer": "C",
+      "explanation": "It‘s the most versatile and appropriate given the ambiguity of \"thrown out\" (fired? ejected?). It keeps the dialogue open, aligns with Mimi‘s casual tone, and sensibly seeks clarification without assuming too much, unlike the other options.",
+      "id": "lib_sat_156",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 57,
+      "originalQuestionNumber": 19,
+      "question": "Abusing drugs can only provide a temporary escape from reality.",
+      "options": {
+        "A": "Drug abuse avoids unpleasant facts of life.",
+        "B": "Drug abuse creates a worry-free world.",
+        "C": "Drug abuse creates a worry-free world.",
+        "D": "Drug abuse solves temporary problems."
+      },
+      "correctAnswer": "A",
+      "explanation": "Temporary escape means avoidance, not solutions.",
+      "id": "lib_sat_157",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 57,
+      "originalQuestionNumber": 20,
+      "question": "HIV/AIDS spreads because of denial and stigma.",
+      "options": {
+        "A": "Existence and disgrace worsen spread.",
+        "B": "Denial and alienation worsen spread.",
+        "C": "Denial leads to disgrace.",
+        "D": "Denial and disgrace are the main cause."
+      },
+      "correctAnswer": "B",
+      "explanation": "Denial and stigma increase transmission. LETTER WRITING",
+      "id": "lib_sat_158",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 58,
+      "originalQuestionNumber": 21,
+      "question": "What should the opening sentence do?",
+      "options": {
+        "A": "Give your address",
+        "B": "Introduce yourself",
+        "C": "Greet the reader",
+        "D": "State the purpose"
+      },
+      "correctAnswer": "D",
+      "explanation": "Formal letters begin with purpose.",
+      "id": "lib_sat_159",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 58,
+      "originalQuestionNumber": 22,
+      "question": "When do we use ―Dear Sir/Madam‖?",
+      "options": {
+        "A": "Writing to a boss",
+        "B": "Name unknown",
+        "C": "Showing respect",
+        "D": "Writing serious matters"
+      },
+      "correctAnswer": "B",
+      "explanation": "Used when the recipient‘s name is unknown.",
+      "id": "lib_sat_160",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 58,
+      "originalQuestionNumber": 23,
+      "question": "Ending for a complaint letter",
+      "options": {
+        "A": "Yours faithfully,",
+        "B": "Kind regards,",
+        "C": "Many thanks,",
+        "D": "Yours truly"
+      },
+      "correctAnswer": "A",
+      "explanation": "Formal closing with unknown recipient. PARAGRAPH DEVELOPMENT",
+      "id": "lib_sat_161",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 58,
+      "originalQuestionNumber": 24,
+      "question": "Cause–effect sentence",
+      "options": {
+        "A": "Every morning, we clean the compound.",
+        "B": "Robots are amazing inventions.",
+        "C": "I calm her when she‘s nervous.",
+        "D": "Many things make life difficult."
+      },
+      "correctAnswer": "D",
+      "explanation": "Shows causes leading to effects.",
+      "id": "lib_sat_162",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 58,
+      "originalQuestionNumber": 25,
+      "question": "Descriptive sentence",
+      "options": {
+        "A": "Injustice should be eliminated.",
+        "B": "Paul decided to rebel.",
+        "C": "Paul was very quiet.",
+        "D": "Injustice kills motivation."
+      },
+      "correctAnswer": "C",
+      "explanation": "Describes a person‘s character. IV. LANGUAGE FOCUS",
+      "id": "lib_sat_163",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 59,
+      "originalQuestionNumber": 26,
+      "question": "There are thousands of displaced people… Don‘t you think we __________ help them?",
+      "options": {
+        "A": "could",
+        "B": "might",
+        "C": "ought to",
+        "D": "shall"
+      },
+      "correctAnswer": "C",
+      "explanation": "Ought to expresses moral duty or obligation, which fits charity/help.",
+      "id": "lib_sat_164",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 59,
+      "originalQuestionNumber": 27,
+      "question": "Thanks God, he now is __________ walk around in the house.",
+      "options": {
+        "A": "turning able to",
+        "B": "feeling able to",
+        "C": "interested to",
+        "D": "able to"
+      },
+      "correctAnswer": "D",
+      "explanation": "Able to is the correct structure after is.",
+      "id": "lib_sat_165",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 59,
+      "originalQuestionNumber": 29,
+      "question": "__________ gentleman we saw at the gate is the new director.",
+      "options": {
+        "A": "The",
+        "B": "A",
+        "C": "Which",
+        "D": "Some"
+      },
+      "correctAnswer": "A",
+      "explanation": "The refers to a specific known person.",
+      "id": "lib_sat_166",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 59,
+      "originalQuestionNumber": 30,
+      "question": "__________ it gets late, give me a call.",
+      "options": {
+        "A": "Unless",
+        "B": "In case",
+        "C": "But for",
+        "D": "Probably"
+      },
+      "correctAnswer": "B",
+      "explanation": "In case means if it happens that.",
+      "id": "lib_sat_167",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 59,
+      "originalQuestionNumber": 31,
+      "question": "When Debela arrived, she __________ Doro Wot.",
+      "options": {
+        "A": "was making",
+        "B": "is making",
+        "C": "had been making",
+        "D": "has been making"
+      },
+      "correctAnswer": "A",
+      "explanation": "Past continuous fits an action in progress at arrival.",
+      "id": "lib_sat_168",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 60,
+      "originalQuestionNumber": 32,
+      "question": "They took off early morning __________ make it in time.",
+      "options": {
+        "A": "with the intention of",
+        "B": "in the interest of to",
+        "C": "in order that",
+        "D": "so as to"
+      },
+      "correctAnswer": "D",
+      "explanation": "So as to + verb expresses purpose.",
+      "id": "lib_sat_169",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 60,
+      "originalQuestionNumber": 33,
+      "question": "You‘ve been coughing all afternoon. __________ ?",
+      "options": {
+        "A": "Is that problem very common",
+        "B": "Why don‘t you see your doctor",
+        "C": "Is syrup good for that",
+        "D": "Why do you do that"
+      },
+      "correctAnswer": "B",
+      "explanation": "This is a natural suggestion.",
+      "id": "lib_sat_170",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 60,
+      "originalQuestionNumber": 34,
+      "question": "They‘ve been clearing the forest… __________ intervened.",
+      "options": {
+        "A": "How about you",
+        "B": "I wish someone",
+        "C": "Someone need",
+        "D": "I want someone"
+      },
+      "correctAnswer": "B",
+      "explanation": "I wish someone expresses regret or concern.",
+      "id": "lib_sat_171",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 60,
+      "originalQuestionNumber": 35,
+      "question": "We don‘t have to __________ them make off with it.",
+      "options": {
+        "A": "concede",
+        "B": "permit",
+        "C": "allow",
+        "D": "let"
+      },
+      "correctAnswer": "D",
+      "explanation": "Let + object + verb is the correct structure.",
+      "id": "lib_sat_172",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 60,
+      "originalQuestionNumber": 36,
+      "question": "The creature __________ I told you about",
+      "options": {
+        "A": "whom",
+        "B": "which",
+        "C": "one",
+        "D": "who"
+      },
+      "correctAnswer": "B",
+      "explanation": "Which is used for animals/things.",
+      "id": "lib_sat_173",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 60,
+      "originalQuestionNumber": 37,
+      "question": "The more we help him, __________ sense of dependency he develops.",
+      "options": {
+        "A": "the most",
+        "B": "the more",
+        "C": "more",
+        "D": "less"
+      },
+      "correctAnswer": "B",
+      "explanation": "Comparative pattern: the more…, the more…",
+      "id": "lib_sat_174",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 60,
+      "originalQuestionNumber": 38,
+      "question": "The __________ Toyota car",
+      "options": {
+        "A": "ugly old small red",
+        "B": "small red ugly old",
+        "C": "red ugly old small",
+        "D": "old small red ugly"
+      },
+      "correctAnswer": "A",
+      "explanation": "Correct adjective order: opinion–age–size–color.",
+      "id": "lib_sat_175",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 61,
+      "originalQuestionNumber": 39,
+      "question": "If one doesn‘t sleep for days, one __________ disturbed.",
+      "options": {
+        "A": "is going to start",
+        "B": "may start",
+        "C": "will start",
+        "D": "starts"
+      },
+      "correctAnswer": "B",
+      "explanation": "May shows possibility, not certainty.",
+      "id": "lib_sat_176",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 61,
+      "originalQuestionNumber": 40,
+      "question": "__________ the pilot and his crew recognized the problem.",
+      "options": {
+        "A": "All",
+        "B": "Both",
+        "C": "Together",
+        "D": "Either"
+      },
+      "correctAnswer": "B",
+      "explanation": "Both refers to two parties.",
+      "id": "lib_sat_177",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 61,
+      "originalQuestionNumber": 41,
+      "question": "They asked us to __________ them a favour.",
+      "options": {
+        "A": "make",
+        "B": "do",
+        "C": "bestow",
+        "D": "give"
+      },
+      "correctAnswer": "B",
+      "explanation": "Correct collocation: do a favour.",
+      "id": "lib_sat_178",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 61,
+      "originalQuestionNumber": 42,
+      "question": "If you enjoy __________, you can register.",
+      "options": {
+        "A": "to have a walk",
+        "B": "to be walking",
+        "C": "walking",
+        "D": "to walk"
+      },
+      "correctAnswer": "C",
+      "explanation": "Enjoy is followed by -ing form.",
+      "id": "lib_sat_179",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 61,
+      "originalQuestionNumber": 43,
+      "question": "When police arrived, burglars __________ away.",
+      "options": {
+        "A": "have already made",
+        "B": "had already made",
+        "C": "are already",
+        "D": "have been making"
+      },
+      "correctAnswer": "B",
+      "explanation": "Past perfect shows an action before another past action.",
+      "id": "lib_sat_180",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 61,
+      "originalQuestionNumber": 44,
+      "question": "If it __________ during the last three years…",
+      "options": {
+        "A": "had been raining",
+        "B": "did rain",
+        "C": "has rained",
+        "D": "had rained"
+      },
+      "correctAnswer": "A",
+      "explanation": "Third conditional → had been + -ing.",
+      "id": "lib_sat_181",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 62,
+      "originalQuestionNumber": 45,
+      "question": "__________ prices are still rising, we hope they fall.",
+      "options": {
+        "A": "Nevertheless",
+        "B": "In contrast",
+        "C": "Although",
+        "D": "Even if"
+      },
+      "correctAnswer": "C",
+      "explanation": "Although introduces contrast.",
+      "id": "lib_sat_182",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 62,
+      "originalQuestionNumber": 46,
+      "question": "I wish we __________ today.",
+      "options": {
+        "A": "will not need to work",
+        "B": "are not working",
+        "C": "didn‘t need to work",
+        "D": "have not worked"
+      },
+      "correctAnswer": "C",
+      "explanation": "Wish + past simple = regret about present.",
+      "id": "lib_sat_183",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 62,
+      "originalQuestionNumber": 47,
+      "question": "Her father walks very __________.",
+      "options": {
+        "A": "fastly",
+        "B": "fast",
+        "C": "urgently",
+        "D": "quick"
+      },
+      "correctAnswer": "B",
+      "explanation": "Fast works as both adjective and adverb.",
+      "id": "lib_sat_184",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 62,
+      "originalQuestionNumber": 48,
+      "question": "__________ she came home, I made her coffee.",
+      "options": {
+        "A": "Suddenly",
+        "B": "Prior",
+        "C": "While",
+        "D": "When"
+      },
+      "correctAnswer": "D",
+      "explanation": "When shows time sequence.",
+      "id": "lib_sat_185",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 62,
+      "originalQuestionNumber": 49,
+      "question": "I was offered __________ reasonable fund.",
+      "options": {
+        "A": "an",
+        "B": "a",
+        "C": "much",
+        "D": "the"
+      },
+      "correctAnswer": "B",
+      "explanation": "Fund is countable → a.",
+      "id": "lib_sat_186",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 62,
+      "originalQuestionNumber": 50,
+      "question": "She likes chatting with children and __________.",
+      "options": {
+        "A": "also do I",
+        "B": "also I like",
+        "C": "so do I",
+        "D": "I too like"
+      },
+      "correctAnswer": "C",
+      "explanation": "So do I agrees with a positive statement.",
+      "id": "lib_sat_187",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 62,
+      "originalQuestionNumber": 51,
+      "question": "Can anyone tell me __________ book this is?",
+      "options": {
+        "A": "what about",
+        "B": "whose",
+        "C": "of who",
+        "D": "which"
+      },
+      "correctAnswer": "B",
+      "explanation": "Whose asks about ownership.",
+      "id": "lib_sat_188",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 63,
+      "originalQuestionNumber": 52,
+      "question": "He was washing up __________ she was cleaning.",
+      "options": {
+        "A": "since",
+        "B": "while",
+        "C": "during",
+        "D": "before"
+      },
+      "correctAnswer": "B",
+      "explanation": "While shows simultaneous actions.",
+      "id": "lib_sat_189",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 63,
+      "originalQuestionNumber": 53,
+      "question": "Your sister __________ to tell you.",
+      "options": {
+        "A": "forgot",
+        "B": "forgets",
+        "C": "is forgetting",
+        "D": "has forgot"
+      },
+      "correctAnswer": "A",
+      "explanation": "Past simple of forget = forgot.",
+      "id": "lib_sat_190",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 63,
+      "originalQuestionNumber": 54,
+      "question": "__________, her husband was arranging things.",
+      "options": {
+        "A": "What is more",
+        "B": "Supposedly",
+        "C": "Contrarily",
+        "D": "Meanwhile"
+      },
+      "correctAnswer": "D",
+      "explanation": "Meanwhile shows actions happening at the same time.",
+      "id": "lib_sat_191",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 63,
+      "originalQuestionNumber": 55,
+      "question": "The house __________ into last night.",
+      "options": {
+        "A": "has broken",
+        "B": "was broken",
+        "C": "was being broken",
+        "D": "has been broken"
+      },
+      "correctAnswer": "D",
+      "explanation": "Present perfect passive fits recent unknown actor.",
+      "id": "lib_sat_192",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 63,
+      "originalQuestionNumber": 56,
+      "question": "They‘ll __________ you pay back double.",
+      "options": {
+        "A": "force",
+        "B": "let",
+        "C": "make",
+        "D": "do"
+      },
+      "correctAnswer": "C",
+      "explanation": "Make + object + verb = force.",
+      "id": "lib_sat_193",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 63,
+      "originalQuestionNumber": 57,
+      "question": "__________ modernization has changed the world positively…",
+      "options": {
+        "A": "In comparison",
+        "B": "Despite the fact that",
+        "C": "However",
+        "D": "In spite of"
+      },
+      "correctAnswer": "B",
+      "explanation": "Followed by a full clause, not a noun.",
+      "id": "lib_sat_194",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 64,
+      "originalQuestionNumber": 58,
+      "question": "Then she __________ burst into tears.",
+      "options": {
+        "A": "suddenly",
+        "B": "silently",
+        "C": "sensibly",
+        "D": "romantically"
+      },
+      "correctAnswer": "A",
+      "explanation": "Crying happens unexpectedly.",
+      "id": "lib_sat_195",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 64,
+      "originalQuestionNumber": 59,
+      "question": "We __________ make it, but we might be late.",
+      "options": {
+        "A": "could",
+        "B": "can",
+        "C": "shall",
+        "D": "must"
+      },
+      "correctAnswer": "A",
+      "explanation": "Could shows possibility, not certainty.",
+      "id": "lib_sat_196",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 64,
+      "originalQuestionNumber": 60,
+      "question": "You worked hard __________ you would pass.",
+      "options": {
+        "A": "as a result of which",
+        "B": "which means",
+        "C": "despite",
+        "D": "so that"
+      },
+      "correctAnswer": "D",
+      "explanation": "So that expresses purpose.",
+      "id": "lib_sat_197",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 64,
+      "originalQuestionNumber": 61,
+      "question": "Had she arrived earlier, she __________ met him.",
+      "options": {
+        "A": "could have",
+        "B": "should have",
+        "C": "must have",
+        "D": "will have"
+      },
+      "correctAnswer": "A",
+      "explanation": "Third conditional result.",
+      "id": "lib_sat_198",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 64,
+      "originalQuestionNumber": 62,
+      "question": "You __________ submit the assignment now.",
+      "options": {
+        "A": "would",
+        "B": "might",
+        "C": "had better",
+        "D": "ought to"
+      },
+      "correctAnswer": "C",
+      "explanation": "Had better gives strong advice/warning.",
+      "id": "lib_sat_199",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "2022 English Entrance Exam",
+      "topic": "English Entrance 2022",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 64,
+      "originalQuestionNumber": 63,
+      "question": "If this is true, I __________ straight away.",
+      "options": {
+        "A": "am going to go",
+        "B": "am going",
+        "C": "will go",
+        "D": "must go"
+      },
+      "correctAnswer": "C",
+      "explanation": "Will shows a decision made at the moment. The End Selective Scholastic Aptitude Test Questions with detail Explanations S A T",
+      "id": "lib_sat_200",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 66,
+      "originalQuestionNumber": 1,
+      "question": "Few farmers in the rural area are not volunteer to send their daughters to secondary school because of their traditional _____________.",
+      "options": {
+        "A": "verity",
+        "B": "fallacy",
+        "C": "happiness",
+        "D": "truth"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Fallacy\" means a mistaken belief, often one based on unsound reasoning. The sentence implies that a traditional mistaken belief (not truth or happiness) is preventing farmers from sending daughters to school. \"Verity\" and \"truth\" would contradict the negative tone.",
+      "id": "lib_sat_201",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 66,
+      "originalQuestionNumber": 2,
+      "question": "A few grade 12 students at each secondary school in North Shoa are able to do exams________. Even, these students were observed while they were struggling to stop cheating in exam rooms.",
+      "options": {
+        "A": "dependently",
+        "B": "autonomously",
+        "C": "promptly",
+        "D": "mischievously"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Autonomously\" means independently, without cheating. The context contrasts these students with others who cheat, highlighting their ability to work on their own.",
+      "id": "lib_sat_202",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 66,
+      "originalQuestionNumber": 3,
+      "question": "I work as a night watchman so as to __________ my salary. My family could not survive without this supplementary income.",
+      "options": {
+        "A": "acquire",
+        "B": "deposit",
+        "C": "supplement",
+        "D": "increase"
+      },
+      "correctAnswer": "C",
+      "explanation": "The sentence explicitly mentions \"supplementary income,\" meaning extra income added to the main salary. \"Supplement\" fits perfectly.",
+      "id": "lib_sat_203",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 66,
+      "originalQuestionNumber": 4,
+      "question": "The cost-of-living condition in our country is getting worse and worse as the civil war has --- _______________ the economy growth.",
+      "options": {
+        "A": "compressed",
+        "B": "diminished",
+        "C": "increased",
+        "D": "fostered"
+      },
+      "correctAnswer": "B",
+      "explanation": "A civil war would harm economic growth, making it smaller or reduced. \"Diminished\" means reduced in size or importance, fitting the negative impact.",
+      "id": "lib_sat_204",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 67,
+      "originalQuestionNumber": 5,
+      "question": "Several students from countryside are__________. Thus, they are not capable to make new friends at secondary school.",
+      "options": {
+        "A": "aloof",
+        "B": "sociable",
+        "C": "interested",
+        "D": "friendly"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"Aloof\" means distant, not friendly, which explains why they struggle to make friends. The other options are positive and contradict the second sentence.",
+      "id": "lib_sat_205",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 67,
+      "originalQuestionNumber": 6,
+      "question": "Statement: The old order changed yielding place to new. Conclusions: I: Discard old ideas because they are old. II: Change is the law of nature.",
+      "options": {
+        "A": "Only conclusion I follow.",
+        "B": "Neither I nor II follows",
+        "C": "Either I or II follows",
+        "D": "Only conclusion II follows E. Both I and II follow"
+      },
+      "correctAnswer": "D",
+      "explanation": "The statement says old order gives way to new, indicating change is natural. Conclusion I is not necessarily implied (discarding old ideas just because they are old is not stated). Only II logically follows.",
+      "id": "lib_sat_206",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 67,
+      "originalQuestionNumber": 7,
+      "question": "Statements: Any student who does not behave properly while in school brings bad name to himself and also for the school. Conclusions: I. Such students should be removed from the school. II. Discipline will not improve behavior of the students.",
+      "options": {
+        "A": "Only conclusion I follow",
+        "B": "Either I or II follows",
+        "C": "Only conclusion II follows",
+        "D": "Neither I nor II follow E. Both I and II follow"
+      },
+      "correctAnswer": "D",
+      "explanation": "Statement only says misbehavior brings bad name; it does not suggest removal (I) nor that discipline won't work (II). Both conclusions go beyond given information.",
+      "id": "lib_sat_207",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 68,
+      "originalQuestionNumber": 8,
+      "question": "Mouse: Scamper; Bird: Fly.",
+      "options": {
+        "A": "Animals & their movement",
+        "B": "Individuals & group",
+        "C": "Animals & their young",
+        "D": "Quantity & unit"
+      },
+      "correctAnswer": "A",
+      "explanation": "Scamper is how a mouse moves; fly is how a bird moves. The relationship is animal and its characteristic movement.",
+      "id": "lib_sat_208",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 68,
+      "originalQuestionNumber": 9,
+      "question": "Spider: Web; Monk: Monastery.",
+      "options": {
+        "A": "Workers & Tools",
+        "B": "Cause & effect",
+        "C": "Workers & their product",
+        "D": "Individuals & their dwelling place"
+      },
+      "correctAnswer": "D",
+      "explanation": "A spider lives in a web; a monk lives in a monastery. It's about where they typically reside.",
+      "id": "lib_sat_209",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 68,
+      "originalQuestionNumber": 10,
+      "question": "Pathology: Diseases; Taxonomy: Classification.",
+      "options": {
+        "A": "Word & Synonym",
+        "B": "Study & Topics",
+        "C": "Word & Antonym",
+        "D": "Instrument & measurement"
+      },
+      "correctAnswer": "B",
+      "explanation": "Pathology is the study of diseases; taxonomy is the study of classification. Both are fields of study and their subject matter.",
+      "id": "lib_sat_210",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 68,
+      "originalQuestionNumber": 11,
+      "question": "Which word does not belong with the others?",
+      "options": {
+        "A": "index",
+        "B": "glossary",
+        "C": "chapter",
+        "D": "book"
+      },
+      "correctAnswer": "D",
+      "explanation": "Index, glossary, and chapter are all parts of a book. The book is the whole, not a part.",
+      "id": "lib_sat_211",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 68,
+      "originalQuestionNumber": 12,
+      "question": "Which word is the odd man out?",
+      "options": {
+        "A": "hate",
+        "B": "fondness",
+        "C": "liking",
+        "D": "attachment"
+      },
+      "correctAnswer": "A",
+      "explanation": "Hate is negative; fondness, liking, attachment are positive emotions.",
+      "id": "lib_sat_212",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 68,
+      "originalQuestionNumber": 13,
+      "question": "Statements: Standard of living among middle class society is constantly going up since part of few years. Ethiopia economy shows remarkable growth.",
+      "options": {
+        "A": "Statement II is the cause and statement I is its effect.",
+        "B": "Both Statements I and II are independent causes.",
+        "C": "Statement I is the cause and statement II is its effect.",
+        "D": "Both the Statements I and II are effect of independent causes."
+      },
+      "correctAnswer": "A",
+      "explanation": "Economic growth (II) leads to improved standard of living (I), not the other way around.",
+      "id": "lib_sat_213",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 69,
+      "originalQuestionNumber": 14,
+      "question": "An informal gathering occurs when a group of people get together in a casual, relaxed manner. Which situation below is the best example of an informal gathering?",
+      "options": {
+        "A": "Debating club meets on the first Sunday morning of every month.",
+        "B": "Whenever Aster eats at a Chinese restaurant; Mamuye seems to run into Ayele.",
+        "C": "Aster sends out ten invitations for a bachelorette party. She is giving for her elder sister.",
+        "D": "After finding out about his salary raise, Abebe and a few his colleagues go out for a"
+      },
+      "correctAnswer": "D",
+      "explanation": "This is spontaneous, casual, and relaxed. The others are either planned events (A, C) or coincidental meetings (B) not necessarily a \"gathering.\"",
+      "id": "lib_sat_214",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 69,
+      "originalQuestionNumber": 15,
+      "question": "TEACHER: CLASSROOM:",
+      "options": {
+        "A": "Pilot: Airplane",
+        "B": "Chef: Kitchen",
+        "C": "Author: Book",
+        "D": "Lawyer: Court"
+      },
+      "correctAnswer": "D",
+      "explanation": "A teacher typically works in a classroom; a lawyer typically works in a court. Both are professionals in their primary workplace.",
+      "id": "lib_sat_215",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 69,
+      "originalQuestionNumber": 17,
+      "question": "PHOTOGRAPHER: CAMERA:",
+      "options": {
+        "A": "Painter: Brush",
+        "B": "Musician: Instrument",
+        "C": "Writer: Pen",
+        "D": "Gardener: Spade"
+      },
+      "correctAnswer": "A",
+      "explanation": "A photographer's main tool is a camera; a painter's main tool is a brush. It's a professional and their primary tool.",
+      "id": "lib_sat_216",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 69,
+      "originalQuestionNumber": 18,
+      "question": "PARENT: CHILD:",
+      "options": {
+        "A": "Teacher: Student",
+        "B": "Doctor: Patient",
+        "C": "Mentor: Protégé",
+        "D": "Officer: Cadet"
+      },
+      "correctAnswer": "C",
+      "explanation": "A parent guides a child; a mentor guides a protégé. It's a nurturing/guiding relationship, not just formal roles.",
+      "id": "lib_sat_217",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 70,
+      "originalQuestionNumber": 20,
+      "question": "VICTORY: WIN:",
+      "options": {
+        "A": "Defeat: Lose",
+        "B": "Gain: Lose",
+        "C": "Achievement: Fail",
+        "D": "Success: Fail"
+      },
+      "correctAnswer": "A",
+      "explanation": "Victory is the result of winning; defeat is the result of losing. It's a synonymous relationship.",
+      "id": "lib_sat_218",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 70,
+      "originalQuestionNumber": 21,
+      "question": "The manager was astute in negotiating the contract.",
+      "options": {
+        "A": "Clever",
+        "B": "Foolish",
+        "C": "Honest",
+        "D": "Lazy"
+      },
+      "correctAnswer": "A",
+      "explanation": "\"Astute\" means shrewd, intelligent, or clever, especially in practical matters.",
+      "id": "lib_sat_219",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 70,
+      "originalQuestionNumber": 22,
+      "question": "The disheveled room needed immediate cleaning.",
+      "options": {
+        "A": "Neat",
+        "B": "Messy",
+        "C": "Large",
+        "D": "Small"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Disheveled\" means untidy, disordered, messy.",
+      "id": "lib_sat_220",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 70,
+      "originalQuestionNumber": 23,
+      "question": "The athlete was resilient after the injury.",
+      "options": {
+        "A": "Fragile",
+        "B": "Strong",
+        "C": "Lazy",
+        "D": "Timid"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Resilient\" means able to recover quickly from difficulties, strong in character.",
+      "id": "lib_sat_221",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 71,
+      "originalQuestionNumber": 24,
+      "question": "The elusive concept was hard to grasp.",
+      "options": {
+        "A": "Simple",
+        "B": "Obvious",
+        "C": "Difficult",
+        "D": "Clear"
+      },
+      "correctAnswer": "C",
+      "explanation": "\"Elusive\" means hard to catch, find, or understand, hence difficult.",
+      "id": "lib_sat_222",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 71,
+      "originalQuestionNumber": 25,
+      "question": "She was elated by the good news.",
+      "options": {
+        "A": "Sad",
+        "B": "Angry",
+        "C": "Thrilled",
+        "D": "Confused"
+      },
+      "correctAnswer": "C",
+      "explanation": "\"Elated\" means extremely happy, thrilled.",
+      "id": "lib_sat_223",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 71,
+      "originalQuestionNumber": 29,
+      "question": "ENTHUSIASTIC",
+      "options": {
+        "A": "Eager",
+        "B": "Indifferent",
+        "C": "Passionate",
+        "D": "Zealous"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Enthusiastic\" means eager, passionate; opposite is indifferent.",
+      "id": "lib_sat_224",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 72,
+      "originalQuestionNumber": 31,
+      "question": "Statement: The Bank of England moved to auction 25 metric tons of gold which drew plenty of bidders looking for a bargain, but was criticized by major gold producers worldwide. Conclusions: I. The Bank of England should not auction gold to keep steady international prices. II. Bidders should quote higher gold prices to retain the present value of gold.",
+      "options": {
+        "A": "Only conclusion I follows",
+        "B": "Only conclusion II follows",
+        "C": "Either I or II follows",
+        "D": "Neither I nor II follows"
+      },
+      "correctAnswer": "D",
+      "explanation": "The statement only reports facts: auction happened, bidders sought bargains, producers criticized. It doesn't imply what should or shouldn't be done (I) or what bidders should do (II).",
+      "id": "lib_sat_225",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 72,
+      "originalQuestionNumber": 32,
+      "question": "Statement: The use of non-conventional sources of energy will eliminate the energy crisis in the world. Conclusions: I. Modern technology is gradually replacing conventional sources of energy. II. The excessive exploitation of the environment has led to the depletion of conventional sources of energy.",
+      "options": {
+        "A": "Only conclusion I follows",
+        "B": "Only conclusion II follows",
+        "C": "Either I or II follows",
+        "D": "Neither I nor II follows"
+      },
+      "correctAnswer": "D",
+      "explanation": "The statement is about a future possibility (non-conventional sources solving crisis). It doesn't state that technology is currently replacing conventional sources (I) or that depletion is due to exploitation (II).",
+      "id": "lib_sat_226",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 72,
+      "originalQuestionNumber": 33,
+      "question": "Statement: The new company policy states that employees must not use social media during working hours to improve productivity. Conclusions: I. Some employees use social media during working hours. II. Social media usage negatively impacts productivity.",
+      "options": {
+        "A": "Only conclusion I follows",
+        "B": "Only conclusion II follows",
+        "C": "Both I and II follow",
+        "D": "Neither I nor II follows"
+      },
+      "correctAnswer": "C",
+      "explanation": "If a policy is made to ban something, it implies the thing was happening (I). The reason given (to improve productivity) implies social media usage negatively affects it (II).",
+      "id": "lib_sat_227",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 72,
+      "originalQuestionNumber": 34,
+      "question": "Statement: \"If it does not rain tomorrow, we will go for a picnic,\" said Jane. Conclusions: I. Jane wants to go for a picnic. II. Jane will not go for a picnic if it rains.",
+      "options": {
+        "A": "Only conclusion I follows",
+        "B": "Only conclusion II follows",
+        "C": "Both I and II follow",
+        "D": "Neither I nor II follows"
+      },
+      "correctAnswer": "C",
+      "explanation": "I follow because she plans to go if weather permits. II directly follows from the conditional statement.",
+      "id": "lib_sat_228",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 73,
+      "originalQuestionNumber": 35,
+      "question": "Statement: Many graduates are unable to find jobs due to lack of relevant skills. Conclusions: I. Education system is not adequately preparing graduates. II. Job market requires specific skills that graduates do not possess.",
+      "options": {
+        "A": "Only conclusion I follows",
+        "B": "Only conclusion II follows",
+        "C": "Both I and II follow",
+        "D": "Neither I nor II follows"
+      },
+      "correctAnswer": "C",
+      "explanation": "If graduates lack skills, it suggests the education system may not be preparing them well (I). Also, the job market requires skills they don't have (II).",
+      "id": "lib_sat_229",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 73,
+      "originalQuestionNumber": 36,
+      "question": "ACCEPT: REJECT:",
+      "options": {
+        "A": "Arrive: Depart",
+        "B": "Understand: Ignore",
+        "C": "Love: Hate",
+        "D": "Build: Destroy"
+      },
+      "correctAnswer": "A",
+      "explanation": "Accept and reject are direct opposites in terms of receiving/refusing. Arrive and depart are direct opposites in movement.",
+      "id": "lib_sat_230",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 73,
+      "originalQuestionNumber": 37,
+      "question": "ABUNDANCE: SCARCITY:",
+      "options": {
+        "A": "Plenty: Shortage",
+        "B": "Wealth: Poverty",
+        "C": "Happiness: Sadness",
+        "D": "Strength: Weakness"
+      },
+      "correctAnswer": "A",
+      "explanation": "Abundance means plenty; scarcity means shortage. It's a direct antonym pair about quantity.",
+      "id": "lib_sat_231",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 73,
+      "originalQuestionNumber": 38,
+      "question": "LETHAL: DEADLY:",
+      "options": {
+        "A": "Happy: Joyful",
+        "B": "Dangerous: Safe",
+        "C": "Sad: Joyful",
+        "D": "Bright: Dark"
+      },
+      "correctAnswer": "A",
+      "explanation": "Lethal and deadly are synonyms; happy and joyful are synonyms.",
+      "id": "lib_sat_232",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 73,
+      "originalQuestionNumber": 39,
+      "question": "MOUNT: HORSE:",
+      "options": {
+        "A": "Drive: Car",
+        "B": "Board: Train",
+        "C": "Fly: Plane",
+        "D": "Sail: Boat"
+      },
+      "correctAnswer": "A",
+      "explanation": "Mount is the action for getting onto a horse; drive is the action for operating a car. It's verb and typical object.",
+      "id": "lib_sat_233",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 74,
+      "originalQuestionNumber": 40,
+      "question": "REPAIR: FIX:",
+      "options": {
+        "A": "Clean: Dirty",
+        "B": "Eat: Starve",
+        "C": "Mend: Break",
+        "D": "Build: Construct"
+      },
+      "correctAnswer": "D",
+      "explanation": "Repair and fix are synonyms; build and construct are synonyms.",
+      "id": "lib_sat_234",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 74,
+      "originalQuestionNumber": 41,
+      "question": "If David finishes ahead of John, and John finishes before Mary, who finishes last?",
+      "options": {
+        "A": "David",
+        "B": "John",
+        "C": "Mary",
+        "D": "None of these"
+      },
+      "correctAnswer": "C",
+      "explanation": "Order: David → John → Mary. Mary is last.",
+      "id": "lib_sat_235",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 74,
+      "originalQuestionNumber": 42,
+      "question": "Which of the following statements are true?",
+      "options": {
+        "A": "All birds can fly.",
+        "B": "Some birds can swim.",
+        "C": "Penguins are birds that can swim",
+        "D": "All birds build nests."
+      },
+      "correctAnswer": "C",
+      "explanation": "This is factually true. A and D are false (some birds can't fly/build nests). B is also true, but the question likely expects one best answer, and C is more specific and true.",
+      "id": "lib_sat_236",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 74,
+      "originalQuestionNumber": 43,
+      "question": "Which of the following statements proves that \"Helen and Michael are siblings\"?",
+      "options": {
+        "A": "Helen and Michael live in the same house.",
+        "B": "Helen and Michael have the same parents.",
+        "C": "Michael and Helen share a common family name.",
+        "D": "Helen and Michael are in the same grade at school."
+      },
+      "correctAnswer": "B",
+      "explanation": "Having the same parents is the definition of siblings. Other options could be true without them being siblings.",
+      "id": "lib_sat_237",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 74,
+      "originalQuestionNumber": 44,
+      "question": "If all roses are flowers and some flowers fade quickly, which of the following is true?",
+      "options": {
+        "A": "All roses fade quickly.",
+        "B": "Some roses fade quickly.",
+        "C": "No roses fade quickly.",
+        "D": "All flowers fade quickly."
+      },
+      "correctAnswer": "B",
+      "explanation": "Since roses are a subset of flowers and some flowers fade quickly, it's possible some roses are among those flowers. We cannot say all (A), none (C), or all flowers (D).",
+      "id": "lib_sat_238",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 75,
+      "originalQuestionNumber": 45,
+      "question": "Which of the following statements prove that John is a doctor?",
+      "options": {
+        "A": "John went to medical school.",
+        "B": "John treats patients.",
+        "C": "John's parents are doctors.",
+        "D": "John works at a hospital"
+      },
+      "correctAnswer": "B",
+      "explanation": "Treating patients is a direct action of a doctor. Others (A, C, D) don't necessarily prove he is a doctor (could be a nurse, administrator, etc.). iii. Verbal Question and Answer",
+      "id": "lib_sat_239",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 75,
+      "originalQuestionNumber": 47,
+      "question": "Book is to Author as Painting is to ______",
+      "options": {
+        "A": "Canvas",
+        "B": "Brush",
+        "C": "Gallery",
+        "D": "Artist E. Color"
+      },
+      "correctAnswer": "D",
+      "explanation": "The relationship in the first part is that an author creates a book. Similarly, an artist creates a painting. The other options are tools or places associated with painting but don‘t complete the analogy correctly.",
+      "id": "lib_sat_240",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 75,
+      "originalQuestionNumber": 49,
+      "question": "Despite his ______ manner, he was actually quite insecure and uncertain.",
+      "options": {
+        "A": "Timid",
+        "B": "Brusque",
+        "C": "Affable",
+        "D": "Imperious E. Diffident"
+      },
+      "correctAnswer": "D",
+      "explanation": "The sentence suggests a contrast between appearance and reality. ―Imperious‖ means domineering or commanding, which would contrast with being insecure and uncertain. ―Timid‖ and ―Diffident‖ are synonymous with insecure, so they don‘t fit the contrast. ―Brusque‖ (abrupt in manner) and ―Affable‖ (friendly) don‘t provide a strong enough contrast with insecurity.",
+      "id": "lib_sat_241",
+      "category": "Study Library · Entrance & SAT"
+    },
+    {
+      "section": "DBU SAT Verbal Reasoning",
+      "topic": "SAT Verbal Reasoning",
+      "source": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "sourcePage": 76,
+      "originalQuestionNumber": 51,
+      "question": "If ‗PQRS‘ stands for ‗move,‘ which of the following stands for ‗stone‘?",
+      "options": {
+        "A": "OPRS",
+        "B": "OQST",
+        "C": "RUVW",
+        "D": "TUVW"
+      },
+      "correctAnswer": "D",
+      "explanation": "We can see that ‗PQRS‘ is a sequence of four consecutive letters in the alphabet. To get ‗stone,‘ we need to find a similar sequence that‘s shifted in the alphabet. ‗TUVW‘ is the only option that follows this pattern, as four consecutive letters are shifted forward in the alphabet from ‗PQRS The End",
+      "id": "lib_sat_242",
+      "category": "Study Library · Entrance & SAT"
+    }
+  ]
+}

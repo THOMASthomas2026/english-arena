@@ -39,9 +39,23 @@ test("Study Library publishes five source records and connected learning experie
     "160 Basic English conversations.pdf",
     "Basic English for Beginners 2019.pdf"
   ]);
-  assert.ok(studyLibrary.materials.every((material) => Array.isArray(material.actions) && material.actions.length > 0));
   assert.ok(studyLibrary.materials.every((material) => !material.file && !material.sourceFiles && !material.reader));
+  assert.ok(studyLibrary.materials.every((material) => ["exam", "notes", "grammar", "vocabulary", "reading", "conversation", "aptitude"].includes(material.categoryId)));
   assert.equal(studyLibrary.learningPaths.length, 7);
-  assert.deepEqual(studyLibrary.learningPaths.map((path) => path.id), ["exam", "notes", "grammar", "vocabulary", "reading", "conversation", "aptitude"]);
-  assert.ok(studyLibrary.learningPaths.every((path) => path.actions.every((action) => /^[-a-z]+\.html(?:\?|$)/.test(action.href))));
+  assert.deepEqual(studyLibrary.learningPaths.map((p) => p.id), ["exam", "notes", "grammar", "vocabulary", "reading", "conversation", "aptitude"]);
+  assert.ok(studyLibrary.learningPaths.every((p) => !p.actions && typeof p.actionLabel === "string" && p.actionLabel.length > 0));
+});
+
+test("Extracted Entrance & SAT bank contains 242 valid unique questions", () => {
+  const sat = JSON.parse(fs.readFileSync(path.join(root, "data", "library-sat-entrance-2015-2017.json"), "utf8"));
+  assert.equal(sat.questions.length, 242);
+  const ids = new Set();
+  for (const q of sat.questions) {
+    assert.ok(q.id && !ids.has(q.id), `Duplicate or missing id: ${q.id}`);
+    ids.add(q.id);
+    assert.ok(typeof q.question === "string" && q.question.length >= 12);
+    assert.ok(["A", "B", "C", "D"].includes(q.correctAnswer));
+    assert.ok(q.options && ["A", "B", "C", "D"].every((k) => typeof q.options[k] === "string" && q.options[k].length >= 1));
+    assert.ok(typeof q.explanation === "string" && q.explanation.length >= 10);
+  }
 });

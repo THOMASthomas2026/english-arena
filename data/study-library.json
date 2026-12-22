@@ -3,51 +3,124 @@
     {
       "id": "grade12-333",
       "title": "333.pdf",
+      "pages": 40,
       "mark": "33",
-      "description": "Grade 12 selective English, grammar, communication, writing, and entrance-exam source material.",
-      "topics": ["Grammar", "Communication", "Writing", "SAT verbal"],
-      "actions": [{ "label": "Study grammar", "href": "grammar.html" }, { "label": "Practise exam questions", "href": "quiz.html?preset=full_exam" }, { "label": "Read Grade 12 lessons", "href": "notes.html" }]
+      "description": "Grade 12 selective English, grammar, communication, writing, and entrance-exam source material (108 questions integrated).",
+      "topics": ["Tenses", "Voices", "Clauses", "Communication", "Writing"],
+      "categoryId": "exam",
+      "preset": "selective"
     },
     {
       "id": "grade12-11",
       "title": "11.pdf",
+      "pages": 21,
       "mark": "11",
-      "description": "Grade 12 English notes with grammar, spoken English, writing, and verbal analogy material.",
-      "topics": ["Grade 12 English", "Spoken English", "Writing", "Analogies"],
-      "actions": [{ "label": "Read lessons", "href": "notes.html" }, { "label": "Practise analogies", "href": "quiz.html?preset=teacher_analogies" }]
+      "description": "Grade 12 English notes with grammar, spoken English, writing, and verbal analogy material (17 note topics, 41 sections, 50 analogies).",
+      "topics": ["Grade 12 Notes", "Spoken English", "Writing", "Analogies"],
+      "categoryId": "notes",
+      "preset": "all"
     },
     {
       "id": "sat-entrance-2015-2017",
       "title": "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      "pages": 76,
       "mark": "SAT",
-      "description": "Entrance-exam source material covering vocabulary, grammar, reading, writing, punctuation, and analogies.",
-      "topics": ["Vocabulary", "Grammar", "Reading", "Writing", "Punctuation", "Analogies"],
-      "actions": [{ "label": "Start selective practice", "href": "quiz.html?preset=selective_english" }, { "label": "Practise vocabulary", "href": "vocabulary.html" }, { "label": "Practise reading", "href": "reading.html" }]
+      "description": "Ethiopian ESSLCE English & SAT entrance exams (2022–2025) with teacher explanations (242 newly extracted unique questions).",
+      "topics": ["Entrance 2025", "Entrance 2024", "Entrance 2022", "SAT Verbal"],
+      "categoryId": "exam",
+      "preset": "sat_2025"
     },
     {
       "id": "basic-conversations",
       "title": "160 Basic English conversations.pdf",
+      "pages": 2,
       "mark": "↔",
-      "description": "Everyday question-and-answer material for introductions, jobs, shopping, directions, food, and opinions.",
+      "description": "Everyday question-and-answer dialogues for introductions, jobs, shopping, directions, food, and opinions (61 prompts).",
       "topics": ["Introductions", "Jobs", "Shopping", "Directions", "Food", "Opinions"],
-      "actions": [{ "label": "Practise conversations", "href": "conversation.html" }]
+      "categoryId": "conversation",
+      "preset": "dialogues"
     },
     {
       "id": "basic-beginners-2019",
       "title": "Basic English for Beginners 2019.pdf",
+      "pages": 2,
       "mark": "1",
-      "description": "Beginner-to-advanced speaking prompts for personal introductions, family, education, daily life, and future plans.",
+      "description": "Beginner-to-advanced speaking warm-up prompts for personal introductions, family, education, daily life, and future plans.",
       "topics": ["Personal introduction", "Family", "Education", "Daily life", "Future plans"],
-      "actions": [{ "label": "Practise beginner speaking", "href": "conversation-library.html" }, { "label": "Practise conversations", "href": "conversation.html" }]
+      "categoryId": "conversation",
+      "preset": "beginner"
     }
   ],
   "learningPaths": [
-    { "id": "exam", "type": "practice", "typeLabel": "Assessment", "icon": "EA", "title": "Exam Arena", "description": "Use the established question engine for answer choices, numbering, navigation, flags, timers, submission, explanations, results, review, and retry.", "tags": ["exam", "questions", "assessment", "timer", "review"], "actions": [{ "label": "Full English exam", "href": "quiz.html?preset=full_exam", "primary": true }, { "label": "Selective practice", "href": "quiz.html?preset=selective_english" }] },
-    { "id": "notes", "type": "lesson", "typeLabel": "Lessons", "icon": "12", "title": "Grade 12 Notes", "description": "Read structured lessons with topic navigation, explanations, examples, worked analogies, and saved reading progress.", "tags": ["notes", "lessons", "grade 12", "analogies", "writing"], "actions": [{ "label": "Open Grade 12 Notes", "href": "notes.html", "primary": true }, { "label": "Verbal analogies", "href": "quiz.html?preset=teacher_analogies" }] },
-    { "id": "grammar", "type": "lesson", "typeLabel": "Lessons", "icon": "Aa", "title": "Grammar Academy", "description": "Study grammar rules and examples, move between topics, mark lessons complete, and practise from the same platform data.", "tags": ["grammar", "rules", "examples", "tenses", "clauses"], "actions": [{ "label": "Open Grammar Academy", "href": "grammar.html", "primary": true }, { "label": "Tenses practice", "href": "quiz.html?preset=learning_tenses" }] },
-    { "id": "vocabulary", "type": "practice", "typeLabel": "Practice", "icon": "W", "title": "Vocabulary Center", "description": "Study meanings, synonyms, antonyms, examples, pronunciation, practice modes, feedback, review, and vocabulary exams.", "tags": ["vocabulary", "synonym", "antonym", "meaning", "pronunciation"], "actions": [{ "label": "Open Vocabulary Center", "href": "vocabulary.html", "primary": true }] },
-    { "id": "reading", "type": "practice", "typeLabel": "Practice", "icon": "R", "title": "Reading Comprehension", "description": "Read complete passages with linked questions, answer selection, explanations, listening, bookmarks, and review.", "tags": ["reading", "passages", "comprehension", "evidence"], "actions": [{ "label": "Open Reading Practice", "href": "reading.html", "primary": true }] },
-    { "id": "conversation", "type": "speaking", "typeLabel": "Speaking", "icon": "↔", "title": "Conversation Studio", "description": "Listen to dialogue prompts and model responses, move through topics, mark practice, and write or speak role-play responses.", "tags": ["conversation", "speaking", "listening", "dialogue", "role play"], "actions": [{ "label": "Open Conversation Studio", "href": "conversation-library.html", "primary": true }, { "label": "Spoken English", "href": "conversation.html" }] },
-    { "id": "aptitude", "type": "practice", "typeLabel": "Practice", "icon": "∑", "title": "Aptitude Academy", "description": "Use the established quantitative and logical reasoning question flow with answer selection, navigation, feedback, results, and retry.", "tags": ["aptitude", "mathematics", "reasoning", "quantitative", "logic"], "actions": [{ "label": "Open Aptitude Academy", "href": "aptitude.html", "primary": true }] }
+    {
+      "id": "exam",
+      "type": "practice",
+      "typeLabel": "Assessment",
+      "icon": "EA",
+      "title": "English & Entrance Exam Arena",
+      "description": "Practise 559 verified English & SAT entrance questions in untimed Learning Mode or timed Exam Mode with flags, bookmarks, explanations, and review.",
+      "tags": ["exam", "entrance", "sat", "2025", "2024", "2022", "selective", "analogies"],
+      "actionLabel": "Start Exam Practice"
+    },
+    {
+      "id": "notes",
+      "type": "lesson",
+      "typeLabel": "Lessons",
+      "icon": "12",
+      "title": "Grade 12 Notes",
+      "description": "Read all 17 structured Grade 12 topics (41 sections) extracted from the teacher notes with search, audio narration, and reading progress.",
+      "tags": ["notes", "lessons", "grade 12", "analogies", "writing"],
+      "actionLabel": "Open Notes"
+    },
+    {
+      "id": "grammar",
+      "type": "lesson",
+      "typeLabel": "Lessons",
+      "icon": "Aa",
+      "title": "Grammar Academy",
+      "description": "Study all 16 grammar lessons with clear rules, examples, audio support, and completion tracking saved to your student profile.",
+      "tags": ["grammar", "rules", "examples", "tenses", "clauses"],
+      "actionLabel": "Study Grammar"
+    },
+    {
+      "id": "vocabulary",
+      "type": "practice",
+      "typeLabel": "Practice",
+      "icon": "W",
+      "title": "Vocabulary Center",
+      "description": "Search 363 Grade 11 & 12 vocabulary entries with meanings, synonyms, antonyms, pronunciation, and instant Meaning Challenge practice.",
+      "tags": ["vocabulary", "synonym", "antonym", "meaning", "pronunciation"],
+      "actionLabel": "Practise Vocabulary"
+    },
+    {
+      "id": "reading",
+      "type": "practice",
+      "typeLabel": "Practice",
+      "icon": "R",
+      "title": "Reading Comprehension",
+      "description": "Read complete comprehension passages side-by-side with linked interactive exam questions, audio listening, and instant explanations.",
+      "tags": ["reading", "passages", "comprehension", "evidence"],
+      "actionLabel": "Open Reading"
+    },
+    {
+      "id": "conversation",
+      "type": "speaking",
+      "typeLabel": "Speaking",
+      "icon": "↔",
+      "title": "Conversation Studio",
+      "description": "Practise 61 everyday Q&A dialogues and 24 beginner speaking prompts with audio models, role-play notes, and saved progress.",
+      "tags": ["conversation", "speaking", "listening", "dialogue", "role play", "beginner"],
+      "actionLabel": "Open Studio"
+    },
+    {
+      "id": "aptitude",
+      "type": "practice",
+      "typeLabel": "Practice",
+      "icon": "∑",
+      "title": "Aptitude & Reasoning",
+      "description": "Practise 100 quantitative and logical reasoning questions across 10 topics with Learning Mode, Exam Mode, timer, and step-by-step solutions.",
+      "tags": ["aptitude", "mathematics", "reasoning", "quantitative", "logic"],
+      "actionLabel": "Start Aptitude"
+    }
   ]
 }

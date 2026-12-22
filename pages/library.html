@@ -3,31 +3,85 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>English Arena - Study Library</title>
+  <title>English Arena — Study Library</title>
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="../css/tokens.css">
   <link rel="stylesheet" href="../css/app.css">
   <link rel="stylesheet" href="../css/design-system.css?v=theme-consistency-15">
-  <link rel="stylesheet" href="../css/library.css">
+  <link rel="stylesheet" href="../css/library.css?v=integrated-2">
   <link rel="stylesheet" href="../css/enhancements.css?v=1">
 </head>
 <body class="app-page library-page">
   <div class="arena-shell library-shell">
     <header id="app-topbar"></header>
-    <section class="library-hero" aria-labelledby="library-title">
-      <div><span class="library-eyebrow">ENGLISH ARENA · LEARNING HUB</span><h1 id="library-title">Study Library</h1><p>Study the five supplied resources through the learning experiences already used across English Arena.</p><div id="library-progress-strip" class="library-progress-strip" aria-label="Your Study Library progress"></div></div>
-      <a class="btn btn-primary" href="quiz.html?preset=full_exam">Start Exam Arena</a>
-    </section>
-    <section class="library-continue surface-card" aria-labelledby="continue-title"><div><span class="library-eyebrow">ONE PLATFORM, ONE WORKFLOW</span><h2 id="continue-title">Learn directly inside English Arena</h2><p>Choose a learning mode. Your answers, explanations, lesson progress, bookmarks, and practice history stay in the platform.</p></div><a class="btn btn-secondary" href="dashboard.html">Back to dashboard</a></section>
 
-    <section class="library-paths" aria-labelledby="paths-title">
-      <div class="section-header library-section-heading"><div><span class="library-eyebrow">EXISTING LEARNING EXPERIENCES</span><h2 id="paths-title">Choose how you want to study</h2></div><span id="library-path-count" class="topic-meta"></span></div>
-      <div class="library-toolbar surface-card" aria-label="Search learning experiences"><label class="library-search-label"><span>Search learning experiences</span><input id="library-search" class="app-input" type="search" placeholder="Try grammar, vocabulary, reading, or speaking"></label><label class="library-category-filter"><span>Experience type</span><select id="library-category-filter" class="app-select" aria-label="Filter learning experiences"></select></label></div>
-      <div id="library-status" class="library-status" role="status" aria-live="polite"></div><div id="library-path-grid" class="library-path-grid"></div>
+    <section class="page-header library-hero" aria-labelledby="library-title">
+      <div class="page-header-copy">
+        <span class="library-eyebrow">ENGLISH ARENA · INTEGRATED LEARNING HUB</span>
+        <h1 id="library-title">Study Library</h1>
+        <p>All five educational source files organized inside one integrated workspace using English Arena's real interactive learning engines.</p>
+        <div id="library-progress-strip" class="library-progress-strip" aria-label="Your Study Library progress"></div>
+      </div>
+      <div class="hero-actions">
+        <button id="library-quick-exam-btn" type="button" class="btn btn-primary">Start 2025 Entrance Set</button>
+      </div>
     </section>
 
-    <section class="library-source-coverage surface-card" aria-labelledby="coverage-title"><div class="section-header"><div><span class="library-eyebrow">SOURCE COVERAGE</span><h2 id="coverage-title">All five supplied sources are represented</h2><p class="list-row-sub">These are content origins, not documents students need to open. Use the learning actions to work with the material in the appropriate Arena experience.</p></div></div><div id="library-source-grid" class="library-source-grid"></div></section>
+    <nav id="library-nav-tabs" class="surface-card library-nav-tabs" aria-label="Study Library sections" role="tablist">
+      <button type="button" class="library-tab-btn is-active" role="tab" aria-selected="true" data-lib-tab="overview">Overview</button>
+      <button type="button" class="library-tab-btn" role="tab" aria-selected="false" data-lib-tab="exam">Exam &amp; Entrance</button>
+      <button type="button" class="library-tab-btn" role="tab" aria-selected="false" data-lib-tab="notes">Grade 12 Notes</button>
+      <button type="button" class="library-tab-btn" role="tab" aria-selected="false" data-lib-tab="grammar">Grammar</button>
+      <button type="button" class="library-tab-btn" role="tab" aria-selected="false" data-lib-tab="vocabulary">Vocabulary</button>
+      <button type="button" class="library-tab-btn" role="tab" aria-selected="false" data-lib-tab="reading">Reading</button>
+      <button type="button" class="library-tab-btn" role="tab" aria-selected="false" data-lib-tab="conversation">Conversations</button>
+      <button type="button" class="library-tab-btn" role="tab" aria-selected="false" data-lib-tab="aptitude">Aptitude</button>
+    </nav>
+
+    <!-- Overview View -->
+    <div id="library-overview-view" class="library-workspace-body">
+      <section class="library-paths" aria-labelledby="paths-title">
+        <div class="section-header library-section-heading">
+          <div><span class="library-eyebrow">SEVEN INTEGRATED EXPERIENCES</span><h2 id="paths-title">Choose how you want to study</h2></div>
+          <span id="library-path-count" class="topic-meta"></span>
+        </div>
+        <div class="library-toolbar surface-card" aria-label="Search learning experiences">
+          <label class="library-search-label"><span>Search learning experiences</span><input id="library-search" class="app-input" type="search" placeholder="Try entrance, grammar, vocabulary, reading, or speaking"></label>
+          <label class="library-category-filter"><span>Experience type</span><select id="library-category-filter" class="app-select" aria-label="Filter learning experiences"></select></label>
+        </div>
+        <div id="library-status" class="library-status" role="status" aria-live="polite"></div>
+        <div id="library-path-grid" class="library-path-grid"></div>
+      </section>
+
+      <section class="library-source-coverage surface-card" aria-labelledby="coverage-title">
+        <div class="section-header">
+          <div>
+            <span class="library-eyebrow">SOURCE TRACEABILITY</span>
+            <h2 id="coverage-title">All five source files integrated directly inside English Arena</h2>
+            <p class="list-row-sub">Every source has been structured into interactive practice and lessons — no PDF downloads or external viewers needed.</p>
+          </div>
+        </div>
+        <div id="library-source-grid" class="library-source-grid"></div>
+      </section>
+    </div>
+
+    <!-- Active Embedded Learning Workspace -->
+    <div id="library-active-view" class="library-workspace-body" hidden>
+      <div class="surface-card library-workspace-bar">
+        <button id="library-back-btn" type="button" class="btn btn-secondary btn-sm">← Back to Overview</button>
+        <h2 id="library-active-title">Learning Workspace</h2>
+        <span id="library-active-meta" class="badge">Inside Study Library</span>
+      </div>
+      <div id="library-active-mount" class="library-workspace-body"></div>
+    </div>
   </div>
-  <script src="../js/storage.js" defer></script><script src="../js/nav.js" defer></script><script src="../js/library.js" defer></script>
+
+  <script src="../js/data-bundle.js" defer></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/storage.js" defer></script>
+  <script src="../js/sound.js" defer></script>
+  <script src="../js/nav.js" defer></script>
+  <script src="../js/audio-experience.js?v=audio-compact-welcome-1" defer></script>
+  <script src="../js/library.js?v=integrated-2" defer></script>
 </body>
 </html>
