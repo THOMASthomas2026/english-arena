@@ -5,7 +5,6 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   const grid = document.getElementById("library-grid");
   const search = document.getElementById("library-search");
-  const filters = document.getElementById("library-filters");
   const categoryFilter = document.getElementById("library-category-filter");
   const status = document.getElementById("library-status");
   const reader = document.getElementById("library-reader");
@@ -452,7 +451,6 @@ document.addEventListener("DOMContentLoaded", async () => {
       categoryFilter.value = activeCategory;
       categoryFilter.onchange = () => { activeCategory = categoryFilter.value; renderMaterials(); };
     }
-    if (filters) filters.hidden = true;
   }
 
   function matches(material, query) {
@@ -482,7 +480,9 @@ document.addEventListener("DOMContentLoaded", async () => {
         </div>
         <div class="library-card-actions">
           <button type="button" class="btn btn-primary" data-read-material="${material.id}">${material.reader === "download" ? "View details" : "Read resource"}</button>
-          <a class="btn btn-secondary" href="${material.file}" download>Download original</a>
+          <div class="library-source-links" aria-label="Original source files">
+            ${(material.sourceFiles || [{ label: `Download original ${material.format}`, file: material.file }]).map((source) => `<a class="btn btn-secondary" href="${escapeHtml(source.file)}" download>${escapeHtml(source.label)}</a>`).join("")}
+          </div>
           ${material.practiceHref ? `<a class="library-practice-link" href="${material.practiceHref}">Practice in English Arena <span aria-hidden="true">→</span></a>` : ""}
         </div>
       </article>
@@ -589,8 +589,8 @@ document.addEventListener("DOMContentLoaded", async () => {
       openConversationView();
       return;
     }
-    if (path.dataset.libraryPath === "beginner" || path.dataset.libraryPath === "conversation") {
-      const material = library.materials.find((item) => item.id === (path.dataset.libraryPath === "beginner" ? "beginners" : "conversations"));
+    if (path.dataset.libraryPath === "beginner") {
+      const material = library.materials.find((item) => item.id === "beginners");
       if (material) {
         openReader(material);
         return;

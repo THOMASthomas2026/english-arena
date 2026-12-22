@@ -20,6 +20,7 @@
       "answers": "Answers, explanations, justifications, and solutions are included throughout the resource.",
       "availability": "The cover references 2025/2017, 2024/2016, and 2023/2015; an internal section is labelled 2015 E.C. / July 2022 G.C. The year mapping should be confirmed with the teacher.",
       "file": "../assets/library/eng-sat-entrance-2015-2017.pdf",
+      "sourceFiles": [{ "label": "Eng ans SAT Entrance Exam 2015-2017.pdf", "file": "../assets/library/eng-sat-entrance-2015-2017.pdf" }],
       "reader": "pdf",
       "practiceHref": "quiz.html?preset=selective_english"
     },
@@ -36,6 +37,7 @@
       "answers": "Answers are present for many items; explanatory depth is not uniform.",
       "availability": "Original DOCX available for download.",
       "file": "../assets/library/english-150.docx",
+      "sourceFiles": [{ "label": "English Entrance Exam Focus Areas.docx", "file": "../assets/library/english-150.docx" }],
       "reader": "text",
       "textFile": "../data/english-150-extracted.txt",
       "practiceHref": "quiz.html"
@@ -43,17 +45,21 @@
     {
       "id": "grade12-note",
       "category": "notes",
-      "format": "DOCX",
+      "format": "PDF",
       "title": "Grade 12 English Note",
-      "sourceTitle": "For-grade-12-Note",
+      "sourceTitle": "For-grade-12-Note (PDF exports)",
       "author": "Derese Getaneh Woldemariam",
       "description": "A broad Grade 12 reference covering grammar foundations, spoken English, writing, and SAT verbal preparation.",
       "topics": ["Gender nouns", "Extreme adjectives", "Participles", "Clauses", "Quantifiers", "Gerunds", "Spoken English", "Directions", "Essay writing", "SAT verbal"],
-      "counts": "Full original DOCX note; topic guide is available in Grade 12 Notes.",
+      "counts": "21-page PDF note; 22.pdf and 11.pdf are duplicate exports of the same source.",
       "answers": "Mixed answers and explanations are included, but not in a single uniform answer-key format.",
-      "availability": "Use the guided browser notes for structured reading and download the original DOCX for the complete source.",
-      "file": "../assets/library/grade-12-note-original.docx",
-      "reader": "text",
+      "availability": "Use the guided browser notes for structured reading. Both supplied PDF exports are kept as source variants, with 22.pdf as the canonical download.",
+      "file": "../assets/library/grade-12-note-22.pdf",
+      "sourceFiles": [
+        { "label": "22.pdf (canonical export)", "file": "../assets/library/grade-12-note-22.pdf" },
+        { "label": "11.pdf (duplicate export)", "file": "../assets/library/grade-12-note-11.pdf" }
+      ],
+      "reader": "pdf",
       "textFile": "../data/grade12-note.txt",
       "practiceHref": "quiz.html?preset=teacher_analogies"
     },
@@ -70,6 +76,7 @@
       "answers": "Model self-introduction and final speaking advice are included; no formal answer key or detailed explanations were identified.",
       "availability": "Best used as a browser/PDF speaking prompt sheet.",
       "file": "../assets/library/basic-english-beginners-2019.pdf",
+      "sourceFiles": [{ "label": "Basic English for Beginners 2019.pdf", "file": "../assets/library/basic-english-beginners-2019.pdf" }],
       "reader": "text",
       "textFile": "../data/basic-english-beginners-extracted.txt"
     },
@@ -86,6 +93,7 @@
       "answers": "Model answers are included; the resource does not provide separate explanations.",
       "availability": "Read aloud, shadow the model answers, then adapt them to your own context.",
       "file": "../assets/library/160-basic-english-conversations.pdf",
+      "sourceFiles": [{ "label": "160 Basic English conversations.pdf", "file": "../assets/library/160-basic-english-conversations.pdf" }],
       "reader": "text",
       "textFile": "../data/basic-conversations-extracted.txt",
       "practiceHref": "conversation-library.html"

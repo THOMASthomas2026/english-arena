@@ -29,11 +29,27 @@ test("published question banks contain no invalid or duplicate records", () => {
   }
 });
 
-test("Study Library publishes all five original teacher files", () => {
+test("Study Library publishes five canonical resources and all supplied source files", () => {
   assert.equal(studyLibrary.materials.length, 5);
+  assert.equal(new Set(studyLibrary.materials.map((material) => material.id)).size, 5);
+  const sourceLabels = studyLibrary.materials
+    .flatMap((material) => material.sourceFiles || [])
+    .map((source) => source.label);
+  for (const filename of [
+    "22.pdf",
+    "11.pdf",
+    "160 Basic English conversations.pdf",
+    "Eng ans SAT Entrance Exam 2015-2017.pdf",
+    "Basic English for Beginners 2019.pdf"
+  ]) {
+    assert.ok(sourceLabels.some((label) => label.includes(filename)), `${filename} should be represented in the library`);
+  }
   for (const material of studyLibrary.materials) {
     assert.ok(material.file, `${material.id} should have an original file link`);
     const absoluteFile = path.resolve(root, "pages", material.file);
     assert.ok(fs.existsSync(absoluteFile), `${material.id} file should exist: ${absoluteFile}`);
+    for (const source of material.sourceFiles || []) {
+      assert.ok(fs.existsSync(path.resolve(root, "pages", source.file)), `${source.label} should exist`);
+    }
   }
 });
