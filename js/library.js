@@ -129,30 +129,30 @@ document.addEventListener("DOMContentLoaded", async () => {
     .filter((line) => line.includes("?") && line.length < 180)
     .slice(0, 24);
   const beginnerAnswers = [
-    "People usually call me [nickname].",
-    "My name means [meaning].",
-    "My hometown is [town or city].",
-    "I come from [country or region].",
-    "I am living in [city or town] now.",
-    "I have lived there for [length of time].",
-    "I can speak [languages].",
-    "My mother tongue is [language].",
-    "Yes, I am an only child. / No, I have [number] brothers and sisters.",
-    "I have [number] brothers and [number] sisters.",
-    "My father's name is [name].",
-    "My mother's name is [name].",
-    "My father is a [job].",
-    "My mother is a [job].",
-    "There are [number] people in my family.",
-    "I am the eldest / youngest child in my family.",
-    "My best friend is [name].",
-    "My role model is [person] because [reason].",
-    "[Person] inspires me most because [reason].",
-    "I help my family by [helpful activity].",
-    "My favorite subject is [subject] because [reason].",
-    "I find [subject] difficult, but I am working hard to improve.",
-    "My favorite teacher is [teacher's name] because [reason].",
-    "I like my school because it helps me learn and make good friends."
+    "People usually call me Dagi.",
+    "My name is Dagim, and it means rising or growing.",
+    "My hometown is Addis Ababa.",
+    "I come from Ethiopia.",
+    "I am living in Addis Ababa now.",
+    "I have lived there for five years.",
+    "I can speak Amharic and English.",
+    "My mother tongue is Amharic.",
+    "No, I am not an only child; I have one brother.",
+    "I have one brother and no sisters.",
+    "My father's name is Bekele.",
+    "My mother's name is Almaz.",
+    "My father is a teacher.",
+    "My mother is a nurse.",
+    "There are four people in my family.",
+    "I am the youngest child in my family.",
+    "My best friend is Yonatan because he is kind and helpful.",
+    "My role model is my father because he works hard and supports our family.",
+    "My mother inspires me most because she is patient and dedicated.",
+    "I help my family by cleaning the house and helping my younger brother study.",
+    "My favorite subject is English because I enjoy communicating with people.",
+    "I find mathematics difficult, but I am working hard to improve.",
+    "My favorite teacher is Mrs. Hana because she explains lessons clearly.",
+    "I like my school because it helps me learn, build confidence, and make good friends."
   ];
 
   const ENGLISH_SETS = [
@@ -485,6 +485,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         <article class="surface-card library-lesson-card">
           <span class="library-eyebrow">Topic ${idx + 1} of ${allNotesTopics.length}${topic.pageRange ? ` · Pages ${escapeHtml(topic.pageRange)}` : ""}</span>
           <h3>${escapeHtml(topic.title)}</h3>
+          ${topic.unit ? `<p class="topic-meta">${escapeHtml(topic.unit)}</p>` : ""}
           ${topic.intro ? `<p class="library-note-intro">${escapeHtml(topic.intro)}</p>` : ""}
           ${Array.isArray(topic.objectives) && topic.objectives.length ? `<section class="library-lesson-section"><h4>Learning objectives</h4><ul>${topic.objectives.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul></section>` : ""}
           ${topic.prerequisites ? `<section class="library-lesson-section"><h4>Before you begin</h4><p>${escapeHtml(topic.prerequisites)}</p></section>` : ""}
@@ -523,7 +524,12 @@ document.addEventListener("DOMContentLoaded", async () => {
   // Embedded Grammar Academy view
   function mountGrammar() {
     stopActiveTimer();
-    const lessons = dataset.lessons || [];
+    const lessons = (Array.isArray(dataset.lessons) ? dataset.lessons : []).map((lesson) => ({
+      ...lesson,
+      title: lesson.title || lesson.topicTitle || lesson.category || "Grammar lesson",
+      summary: lesson.summary || lesson.explanation || "",
+      sections: Array.isArray(lesson.sections) ? lesson.sections : []
+    }));
     activeTitle.textContent = "Grammar Academy";
     activeMeta.textContent = `${lessons.length} lessons`;
     let idx = 0;
@@ -532,6 +538,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       const lesson = lessons[idx];
       if (!lesson) return;
       const done = (storage.getProgress().lessonsCompleted || []).includes(lesson.id);
+      const lessonSpeech = [lesson.title, lesson.grammarRule, lesson.explanation, ...(lesson.examples || []), ...(lesson.importantNotes || [])].filter(Boolean).join(". ");
       activeMount.innerHTML = `
         <section class="surface-card library-module-controls">
           <label>Choose a grammar topic
@@ -545,9 +552,11 @@ document.addEventListener("DOMContentLoaded", async () => {
           </div>
         </section>
         <article class="surface-card library-lesson-card">
-          <span class="library-eyebrow">Lesson ${idx + 1} of ${lessons.length}</span>
+          <span class="library-eyebrow">Lesson ${idx + 1} of ${lessons.length}${lesson.pages ? ` · Source pages ${escapeHtml(lesson.pages)}` : ""}</span>
           <h3>${escapeHtml(lesson.title)}</h3>
-          ${lesson.summary ? `<p>${escapeHtml(lesson.summary)}</p>` : ""}
+          ${lesson.category ? `<p class="topic-meta">${escapeHtml(lesson.category)}${lesson.source ? ` · ${escapeHtml(lesson.source)}` : ""}</p>` : ""}
+          ${lesson.grammarRule ? `<section class="library-lesson-section"><h4>Grammar rule</h4><p>${escapeHtml(lesson.grammarRule)}</p></section>` : ""}
+          ${lesson.explanation ? `<section class="library-lesson-section"><h4>Explanation</h4><p>${escapeHtml(lesson.explanation)}</p></section>` : ""}
           ${(lesson.sections || []).map((s) => `
             <section class="library-lesson-section">
               <h4>${escapeHtml(s.heading || s.title || "Rule")}</h4>
@@ -556,6 +565,9 @@ document.addEventListener("DOMContentLoaded", async () => {
               ${Array.isArray(s.examples) ? `<ul>${s.examples.map((ex) => `<li><strong>Example:</strong> ${escapeHtml(ex)}</li>`).join("")}</ul>` : ""}
             </section>
           `).join("")}
+          ${Array.isArray(lesson.examples) && lesson.examples.length ? `<section class="library-lesson-section"><h4>Examples</h4><ul>${lesson.examples.map((example) => `<li>${escapeHtml(example)}</li>`).join("")}</ul></section>` : ""}
+          ${Array.isArray(lesson.importantNotes) && lesson.importantNotes.length ? `<section class="library-lesson-section"><h4>Important notes</h4><ul>${lesson.importantNotes.map((note) => `<li>${escapeHtml(note)}</li>`).join("")}</ul></section>` : ""}
+          ${Array.isArray(lesson.tags) && lesson.tags.length ? `<p class="topic-meta">Topics: ${lesson.tags.map((tag) => escapeHtml(tag)).join(" · ")}</p>` : ""}
           <div class="library-inline-actions">
             <button id="lib-gram-prev" type="button" class="btn btn-ghost btn-sm" ${idx === 0 ? "disabled" : ""}>Previous</button>
             <button id="lib-gram-next" type="button" class="btn btn-secondary btn-sm" ${idx >= lessons.length - 1 ? "disabled" : ""}>Next</button>
@@ -568,7 +580,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         renderProgressStrip();
         renderLesson();
       });
-      document.getElementById("lib-gram-listen").addEventListener("click", () => speakText(`${lesson.title}. ${lesson.summary || ""}`));
+      document.getElementById("lib-gram-listen").addEventListener("click", () => speakText(lessonSpeech));
       document.getElementById("lib-gram-prev").addEventListener("click", () => { if (idx > 0) { idx -= 1; renderLesson(); } });
       document.getElementById("lib-gram-next").addEventListener("click", () => { if (idx < lessons.length - 1) { idx += 1; renderLesson(); } });
     }

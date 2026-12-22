@@ -92,4 +92,7 @@ test("Study Library Notes and Reading sources have real structured content", () 
   assert.match(libraryScript, /const beginnerAnswers = \[/);
   assert.match(libraryScript, /data-bp-answer/);
   assert.match(libraryScript, /Show answer/);
+  assert.doesNotMatch(libraryScript, /\[meaning\]|\[nickname\]|\[teacher's name\]|\[subject\]|\[reason\]/);
+  assert.match(libraryScript, /lesson\.grammarRule/);
+  assert.match(libraryScript, /lesson\.importantNotes/);
 });
