@@ -3822,9 +3822,6 @@ body.public-home .hero-supporting { max-width: 16ch; margin-top: 22px; color: va
 body.public-home .hero-description { max-width: 48ch; margin-top: 24px; color: #52627e !important; font-size: 1.08rem; text-shadow: none !important; }
 body.public-home .hero-actions { margin-top: 30px; }
 body.public-home .hero-note { margin-top: 34px; color: #667895 !important; border-left-color: var(--arena-blue) !important; text-shadow: none !important; }
-body.public-home .hero-photo { position: relative; min-height: 640px; background: linear-gradient(180deg, rgba(219,233,255,.1), rgba(219,233,255,.5)); }
-body.public-home .hero-student-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 74% center; mix-blend-mode: multiply; }
-body.public-home .hero-photo::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, #eef4ff 0%, rgba(238,244,255,.1) 31%, transparent 56%), linear-gradient(180deg, rgba(238,244,255,.06), rgba(6,22,57,.08)); pointer-events: none; }
 body.public-home .hero-cattle-addition { display: none; }
 body.public-home .hero-message-band { background: var(--arena-ink) !important; color: white; }
 body.public-home .hero-message-band-inner { display: flex; justify-content: space-between; gap: 24px; align-items: center; padding-block: 24px; }
@@ -3851,4 +3848,14 @@ body.public-home .closing-section { background: linear-gradient(135deg, #071225,
   body.public-home .hero-copy { padding: 54px 0 64px; }
   body.public-home .hero-message-band-inner { display: block; }
   body.public-home .hero-message-support { margin-top: 8px; }
+}
+
+/* The landing hero is intentionally text-led after removing the portrait
+   artwork; keep the composition balanced at every viewport width. */
+body.public-home .hero {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+
+body.public-home .hero-copy-band {
+  grid-column: 1;
 }
