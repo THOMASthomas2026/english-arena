@@ -32,6 +32,7 @@
   --ds-transition: 180ms ease;
 }
 
+
 [data-theme="light"] {
   --ds-page: #F5F8F5;
   --ds-surface: #FFFFFF;
@@ -1357,6 +1358,30 @@ body.app-page.dashboard-page .page-header {
 @media (max-width: 390px) {
   .dashboard-page .stats-grid { grid-template-columns: 1fr; }
 }
+
+/* Shared dashboard card contract: every module uses the same geometry and
+   lets content, not legacy color variants, provide the hierarchy. */
+.dashboard-page .modules-grid .feature-card,
+.dashboard-page .dashboard-aside > section,
+.dashboard-page .stat-card,
+.dashboard-page .dashboard-library-card,
+.dashboard-page .dashboard-guidance {
+  box-sizing: border-box;
+  min-width: 0;
+  border-radius: 16px !important;
+}
+.dashboard-page .modules-grid .feature-card {
+  min-height: 176px;
+  height: 100%;
+  border: 1px solid var(--ds-border) !important;
+  border-top-width: 3px !important;
+  padding: 20px !important;
+}
+.dashboard-page .modules-grid .feature-card .feature-card-body { min-height: 96px; }
+.dashboard-page .dashboard-library-card,
+.dashboard-page .dashboard-guidance { padding: 20px 22px !important; }
+.dashboard-page .stats-grid { align-items: stretch; }
+.dashboard-page .stat-card { min-height: 96px; height: 100%; }
 
 /* Dashboard card refinement: more breathing room, softer geometry, and fewer
    competing containers. Activity sections use one shared list surface rather
@@ -4411,6 +4436,7 @@ body.app-page :is(.notes-card, .lesson-prose, .callout, .feedback-box,
   }
 }
 
+
 /* Premium footer finish: a quiet signature with a stronger brand hierarchy. */
 body.app-page .app-global-footer,
 body.public-home .app-minimal-site-footer {
@@ -4542,6 +4568,75 @@ body.public-home .app-minimal-site-footer .app-footer-meta a[href*="thomi"]:focu
   body.public-home .app-minimal-site-footer .app-footer-meta {
     gap: 7px;
   }
+}
+
+/* Final dashboard module alignment layer. */
+body.app-page.dashboard-page .modules-grid { align-items: stretch; }
+body.app-page.dashboard-page .modules-grid .feature-card {
+  min-height: 220px !important;
+  border: 1px solid var(--ds-border) !important;
+  border-top: 3px solid var(--ds-brand) !important;
+  border-radius: 16px !important;
+  background: var(--ds-surface) !important;
+  box-shadow: var(--ds-shadow-card) !important;
+}
+body.app-page.dashboard-page .modules-grid .feature-card:hover {
+  border-color: var(--ds-brand) !important;
+  border-top-color: var(--ds-brand) !important;
+}
+
+/* Premium blue-and-gold learning surfaces shared by the study experiences. */
+body.app-page.library-page,
+body.app-page.notes-page,
+body.app-page.conversation-library-page {
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --accent: #f2b632;
+  --accent-soft: #fff4cf;
+  --primary-soft: #eaf1ff;
+  --border-subtle: #dbe5f5;
+  --border-strong: #b9cbed;
+}
+body.app-page.library-page .library-hero,
+body.app-page.notes-page .page-header,
+body.app-page.conversation-library-page .library-hero {
+  border-radius: 20px;
+  background: linear-gradient(135deg, #0b1b3a, #123d88) !important;
+  color: #fff !important;
+  box-shadow: 0 18px 40px rgba(15, 57, 132, .18);
+}
+body.app-page.library-page .library-hero p,
+body.app-page.notes-page .page-header p,
+body.app-page.conversation-library-page .library-hero p { color: #d9e7ff !important; }
+body.app-page.library-page .library-card,
+body.app-page.library-page .library-learning-config,
+body.app-page.library-page .library-session-main,
+body.app-page.library-page .library-session-nav,
+body.app-page.notes-page .notes-content,
+body.app-page.notes-page .notes-toolbar,
+body.app-page.conversation-library-page .conversation-studio,
+body.app-page.conversation-library-page .conversation-roleplay,
+body.app-page.conversation-library-page .conversation-beginner {
+  border-radius: 16px;
+  border-color: var(--border-subtle) !important;
+  box-shadow: 0 12px 30px rgba(20, 55, 110, .07);
+}
+body.app-page.library-page .library-eyebrow,
+body.app-page.notes-page .notes-card-eyebrow,
+body.app-page.conversation-library-page .library-eyebrow { color: #2563eb !important; }
+body.app-page.notes-page .page-header .badge,
+body.app-page.library-page .library-hero .library-eyebrow,
+body.app-page.conversation-library-page .library-hero .library-eyebrow { color: #f8c94d !important; }
+[data-theme="dark"] body.app-page.library-page,
+[data-theme="dark"] body.app-page.notes-page,
+[data-theme="dark"] body.app-page.conversation-library-page {
+  --primary: #60a5fa;
+  --primary-hover: #93c5fd;
+  --accent: #f5c451;
+  --accent-soft: #3a3019;
+  --primary-soft: #122b58;
+  --border-subtle: #263c64;
+  --border-strong: #36568a;
 }
 
 /* ==========================================================================\n+   Light-theme contrast lock\n+   ========================================================================== */

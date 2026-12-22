@@ -6,6 +6,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const grid = document.getElementById("library-grid");
   const search = document.getElementById("library-search");
   const filters = document.getElementById("library-filters");
+  const categoryFilter = document.getElementById("library-category-filter");
   const status = document.getElementById("library-status");
   const reader = document.getElementById("library-reader");
   const readerTitle = document.getElementById("reader-title");
@@ -34,6 +35,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const sessionWorkspace = document.getElementById("library-session-workspace");
   const sessionResults = document.getElementById("library-session-results");
   const sessionQuestion = document.getElementById("library-session-question");
+  const sessionQuestionNumber = document.getElementById("library-session-question-number");
   const sessionOptions = document.getElementById("library-session-options");
   const sessionFeedback = document.getElementById("library-session-feedback");
   const sessionCounter = document.getElementById("library-session-counter");
@@ -82,7 +84,12 @@ document.addEventListener("DOMContentLoaded", async () => {
   dataset = await data.load("..");
   try {
     const conversationResponseData = await fetch("../data/basic-conversations.json", { cache: "no-cache" });
-    if (conversationResponseData.ok) conversations = await conversationResponseData.json();
+    if (conversationResponseData.ok) {
+      const rawConversations = await conversationResponseData.json();
+      conversations = rawConversations
+        .filter((item) => !/source item|answer line/i.test(`${item.prompt} ${item.response}`))
+        .map((item) => ({ ...item, responseParts: conversationResponseParts(item.response) }));
+    }
   } catch (error) {
     conversations = [];
   }
@@ -91,6 +98,13 @@ document.addEventListener("DOMContentLoaded", async () => {
   const escapeHtml = (value) => repairText(value).replace(/[&<>"']/g, (char) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   }[char]));
+  const questionAnswer = (question) => question.correctAnswer || question.answer || "";
+  function conversationResponseParts(value) {
+    return String(value || "")
+      .split(/\s*\/\/\s*|\s{2,}/)
+      .map((part) => part.replace(/\s+/g, " ").trim())
+      .filter(Boolean);
+  }
 
   const learningPaths = [
     { id: "entrance", label: "Entrance Exam Preparation", description: "Build confidence with timed self-test and selective English practice.", icon: "quiz", href: "#library-learning", cta: "Practice exam questions" },
@@ -100,7 +114,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     { id: "reasoning", label: "Verbal Reasoning and Analogies", description: "Train relationships, patterns, and analogy reasoning from Grade 12 notes.", icon: "progress", href: "#library-learning", cta: "Practice analogies" },
     { id: "reading", label: "Reading Comprehension", description: "Improve main-idea, inference, detail, and vocabulary-in-context skills.", icon: "reading", href: "#library-learning", cta: "Read and practice" },
     { id: "beginner", label: "Beginner English", description: "Use guided introductions and everyday prompts to build speaking confidence.", icon: "conversation", href: "#library-learning", cta: "Open beginner material" },
-    { id: "conversation", label: "Everyday Conversations", description: "Listen, repeat, adapt model responses, and practise natural dialogue.", icon: "conversation", href: "#library-learning", cta: "Open Conversation Studio" }
+    { id: "conversation", label: "Everyday Conversations", description: "Listen, repeat, adapt natural answer examples, and practise real dialogue.", icon: "conversation", href: "#library-learning", cta: "Open Conversation Studio" }
   ];
 
   function renderLearningPaths() {
@@ -180,7 +194,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     : Object.entries(question.options || {}).map(([key, value]) => ({ key, value }));
 
   function selectedTopics() {
-    return Array.from(topicsSelect?.selectedOptions || []).map((option) => option.value);
+    return topicsSelect?.value ? [topicsSelect.value] : [];
   }
 
   function renderSessionTopics() {
@@ -273,9 +287,11 @@ document.addEventListener("DOMContentLoaded", async () => {
     const key = `${item.topic}-${item.number}`;
     conversationKicker.textContent = `${item.topic || "Conversation"} · Source prompt ${item.number || conversationSession.index + 1}`;
     conversationPrompt.textContent = item.prompt || "No prompt available.";
-    conversationResponse.textContent = item.response || "No model response was printed for this item.";
+    conversationResponse.innerHTML = item.responseParts?.length > 1
+      ? `<ul class="conversation-model-list">${item.responseParts.map((part) => `<li>${escapeHtml(part)}</li>`).join("")}</ul>`
+      : `<p>${escapeHtml(item.responseParts?.[0] || item.response || "No natural answer example is available for this prompt.")}</p>`;
     conversationResponse.hidden = false;
-    conversationToggleResponse.textContent = "Hide model";
+    conversationToggleResponse.textContent = "Hide examples";
     conversationToggleResponse.setAttribute("aria-pressed", "false");
     conversationProgress.style.width = `${((conversationSession.index + 1) / list.length) * 100}%`;
     conversationStatus.textContent = conversationSession.practiced.has(key) ? "Practiced in this session" : `Prompt ${conversationSession.index + 1} of ${list.length}`;
@@ -320,10 +336,12 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   function renderSessionQuestion() {
     const question = session.questions[session.currentIndex];
-    const entries = optionEntries(question);
+    const entries = optionEntries(question).sort((left, right) => left.key.localeCompare(right.key));
     const chosen = session.answers[question.id];
+    const answerKey = questionAnswer(question);
     const learningMode = session.mode !== "exam";
     sessionCounter.textContent = `Question ${session.currentIndex + 1} of ${session.questions.length}`;
+    sessionQuestionNumber.textContent = `Question ${session.currentIndex + 1} · ${question.topic || question.category || "English Arena"}`;
     sessionProgress.style.width = `${((session.currentIndex + 1) / session.questions.length) * 100}%`;
     sessionQuestion.textContent = question.question;
     sessionSource.textContent = `${question.source || question.category || "English Arena"}${question.originalQuestionNumber ? ` · #${question.originalQuestionNumber}` : ""}`;
@@ -337,10 +355,41 @@ document.addEventListener("DOMContentLoaded", async () => {
     }));
     sessionFeedback.hidden = !(learningMode && chosen);
     if (learningMode && chosen) {
-      const correct = chosen === question.correctAnswer;
-      const answerLabel = correct ? "Correct" : `Review: ${escapeHtml(question.correctAnswer || "See explanation")}`;
+      const correct = chosen === answerKey;
+      const details = question.explanationDetails || {};
+      const correctEntry = entries.find((entry) => entry.key === answerKey);
+      const correctText = correctEntry ? `${correctEntry.key}. ${correctEntry.value}` : answerKey || "the correct option";
+      const whyCorrect = details.whyCorrect || question.explanation || `Option ${correctText} follows the rule tested by this question.`;
+      const categoryText = `${question.category || ""} ${question.topic || ""}`.toLowerCase();
+      const wrongReason = /quantitative|aptitude|reasoning/.test(categoryText)
+        ? "does not produce the result shown by the worked calculation"
+        : /vocab|meaning|completion/.test(categoryText)
+          ? "does not match the meaning required by the sentence"
+          : /reading|passage|comprehension/.test(categoryText)
+            ? "is not supported by the evidence or main idea in the passage"
+            : /analogy/.test(categoryText)
+              ? "does not preserve the relationship in the stem"
+              : "does not fit the grammar or meaning of the complete sentence";
+      const whyOthersWrong = details.whyOthersWrong || entries
+        .filter((entry) => entry.key !== answerKey)
+        .map((entry) => `${entry.key} (${entry.value}) ${wrongReason}. The correct choice is ${answerKey}.`)
+        .join(" ");
+      const concept = details.ruleOrConcept || (/quantitative|aptitude|reasoning/.test(categoryText)
+        ? "Solve the relationship or calculation step by step, then check the result against every option."
+        : /vocab|meaning|completion/.test(categoryText)
+          ? "Use the meaning and grammar of the complete sentence to choose the word that fits in context."
+          : /reading|passage|comprehension/.test(categoryText)
+            ? "Base the answer on evidence in the passage rather than on a detail that is only implied."
+            : /analogy/.test(categoryText)
+              ? "Name the relationship between the two words first, then find the option with the same relationship."
+              : "Read the whole sentence and apply the grammar pattern before selecting an answer.");
+      const rule = `<div class="explanation-detail"><strong>Concept to remember</strong><p>${escapeHtml(concept)}</p></div>`;
+      const example = Array.isArray(details.examples) && details.examples.length
+        ? `<div class="explanation-detail"><strong>Example</strong><p>${escapeHtml(details.examples[0])}</p></div>`
+        : "";
+      const answerLabel = correct ? "Correct answer" : `Review the correct answer: ${escapeHtml(answerKey || "See explanation")}`;
       sessionFeedback.className = `feedback-box ${correct ? "is-correct" : "is-wrong"}`;
-      sessionFeedback.innerHTML = `<strong>${answerLabel}</strong><p>${escapeHtml(question.explanation || "Review the source material and compare each option carefully.")}</p>`;
+      sessionFeedback.innerHTML = `<strong>${answerLabel}</strong><p class="explanation-answer"><b>${escapeHtml(correctText)}</b></p><div class="explanation-detail"><strong>Why this answer is correct</strong><p>${escapeHtml(whyCorrect)}</p></div><div class="explanation-detail explanation-distractors"><strong>Why the other choices are not correct</strong><p>${escapeHtml(whyOthersWrong)}</p></div>${rule}${example}`;
     }
     sessionPrevious.disabled = session.currentIndex === 0;
     sessionNext.hidden = session.currentIndex === session.questions.length - 1;
@@ -359,8 +408,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     session.questions.forEach((question) => {
       const answer = session.answers[question.id];
       if (!answer) return;
-      storage.recordLibraryActivity({ resourceId: `session-${session.path}`, topicId: question.topic || question.category || "General", type: "question-answer", correct: answer === question.correctAnswer });
-      if (answer === question.correctAnswer) { correct += 1; correctIds.push(question.id); } else { incorrect += 1; incorrectIds.push(question.id); }
+      const answerKey = questionAnswer(question);
+      storage.recordLibraryActivity({ resourceId: `session-${session.path}`, topicId: question.topic || question.category || "General", type: "question-answer", correct: answer === answerKey });
+      if (answer === answerKey) { correct += 1; correctIds.push(question.id); } else { incorrect += 1; incorrectIds.push(question.id); }
     });
     selectedTopics().forEach((topic) => storage.recordLibraryActivity({ resourceId: `session-${session.path}`, topicId: topic, type: "topic-complete" }));
     const unanswered = session.questions.length - correct - incorrect;
@@ -396,18 +446,13 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
 
   function renderFilters() {
-    filters.innerHTML = library.categories.map((category) => `
-      <button type="button" class="filter-pill ${category.id === activeCategory ? "is-active" : ""}" data-library-category="${category.id}">
-        ${escapeHtml(category.label)}
-      </button>
-    `).join("");
-    filters.querySelectorAll("[data-library-category]").forEach((button) => {
-      button.addEventListener("click", () => {
-        activeCategory = button.dataset.libraryCategory;
-        renderFilters();
-        renderMaterials();
-      });
-    });
+    const categories = [{ id: "all", label: "All materials" }, ...library.categories.filter((category) => category.id !== "all")];
+    if (categoryFilter) {
+      categoryFilter.innerHTML = categories.map((category) => `<option value="${escapeHtml(category.id)}">${escapeHtml(category.label)}</option>`).join("");
+      categoryFilter.value = activeCategory;
+      categoryFilter.onchange = () => { activeCategory = categoryFilter.value; renderMaterials(); };
+    }
+    if (filters) filters.hidden = true;
   }
 
   function matches(material, query) {
@@ -595,7 +640,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     renderConversation();
   });
   document.getElementById("library-conversation-listen-prompt").addEventListener("click", () => speakConversation(conversationPrompt.textContent));
-  document.getElementById("library-conversation-listen-response").addEventListener("click", () => speakConversation(conversationResponse.textContent));
+    document.getElementById("library-conversation-listen-response").addEventListener("click", () => speakConversation((item.responseParts || [item.response]).join(". ")));
   conversationToggleResponse.addEventListener("click", () => {
     conversationResponse.hidden = !conversationResponse.hidden;
     conversationToggleResponse.textContent = conversationResponse.hidden ? "Show model" : "Hide model";

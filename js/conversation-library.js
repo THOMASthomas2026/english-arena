@@ -19,6 +19,10 @@ document.addEventListener("DOMContentLoaded", async () => {
   const escapeHtml = (value) => repairText(value).replace(/[&<>"']/g, (char) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   }[char]));
+  const responseParts = (value) => String(value || "")
+    .split(/\s*\/\/\s*|\s{2,}/)
+    .map((part) => part.replace(/\s+/g, " ").trim())
+    .filter(Boolean);
   const speak = (text) => {
     if (!("speechSynthesis" in window)) return;
     window.speechSynthesis.cancel();
@@ -35,7 +39,10 @@ document.addEventListener("DOMContentLoaded", async () => {
       fetch("../data/basic-conversations.json"),
       fetch("../data/basic-english-beginners-extracted.txt")
     ]);
-    conversations = await conversationResponse.json();
+    const rawConversations = await conversationResponse.json();
+    conversations = rawConversations
+      .filter((item) => !/source item|answer line/i.test(`${item.prompt} ${item.response}`))
+      .map((item) => ({ ...item, responseParts: responseParts(item.response) }));
     beginnerText = await beginnerResponse.text();
   } catch (error) {
     card.innerHTML = "<p>Conversation materials could not be loaded. Please refresh and try again.</p>";
@@ -68,11 +75,11 @@ document.addEventListener("DOMContentLoaded", async () => {
     card.innerHTML = `
       <div class="conversation-card-kicker">${escapeHtml(item.topic)} · Source prompt ${item.number}</div>
       <div class="conversation-turn conversation-turn-prompt"><span>Student prompt</span><p>${escapeHtml(item.prompt)}</p><button class="btn btn-ghost btn-sm" type="button" data-speak="prompt">Listen</button></div>
-      <div class="conversation-turn conversation-turn-response"><span>Teacher-provided model response</span><p data-model-response>${escapeHtml(item.response || "No model response was printed for this numbered item.")}</p><div class="conversation-turn-actions"><button class="btn btn-ghost btn-sm" type="button" data-toggle-response aria-pressed="false">Hide model</button><button class="btn btn-ghost btn-sm" type="button" data-speak="response">Listen</button></div></div>
+      <div class="conversation-turn conversation-turn-response"><span>Natural answer examples</span><div data-model-response><ul class="conversation-model-list">${(item.responseParts || [item.response]).map((part) => `<li>${escapeHtml(part)}</li>`).join("")}</ul></div><div class="conversation-turn-actions"><button class="btn btn-ghost btn-sm" type="button" data-toggle-response aria-pressed="false">Hide examples</button><button class="btn btn-ghost btn-sm" type="button" data-speak="response">Listen</button></div></div>
       <div class="conversation-coaching"><strong>Practice cue</strong><span>Answer first in your own words. Then listen to the model and notice the useful expression.</span></div>
       <div class="conversation-practice-state" aria-live="polite">${practiced.has(key) ? "Practiced in this session" : "Not marked yet"}</div>`;
     card.querySelector('[data-speak="prompt"]').addEventListener("click", () => speak(item.prompt));
-    card.querySelector('[data-speak="response"]').addEventListener("click", () => speak(item.response));
+    card.querySelector('[data-speak="response"]').addEventListener("click", () => speak((item.responseParts || [item.response]).join(". ")));
     card.querySelector("[data-toggle-response]").addEventListener("click", (event) => {
       const response = card.querySelector("[data-model-response]");
       response.hidden = !response.hidden;
@@ -80,7 +87,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       event.currentTarget.setAttribute("aria-pressed", String(response.hidden));
     });
     if (listenAll) {
-      listenAll.onclick = () => speak(`${item.prompt}. ${item.response}`);
+      listenAll.onclick = () => speak(`${item.prompt}. ${(item.responseParts || [item.response]).join(". ")}`);
     }
     practice.textContent = practiced.has(key) ? "Practiced" : "Mark practiced";
     practice.disabled = practiced.has(key);

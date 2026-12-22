@@ -57,7 +57,7 @@
         <div class="section-header"><div><span class="library-eyebrow">SESSION BUILDER</span><h2 id="library-learning-title">Build a focused learning session</h2><p id="library-learning-description">Choose real questions from the English Arena question bank.</p></div></div>
         <div class="library-session-grid">
           <label>Learning path<select id="library-session-path" class="app-select"></select></label>
-          <label>Topic(s)<select id="library-session-topics" class="app-select" multiple size="5"></select><small>Use Ctrl/Cmd to select more than one.</small></label>
+          <label>Topic<select id="library-session-topics" class="app-select"></select><small>Choose one focused topic for this session.</small></label>
           <label>Mode<select id="library-session-mode" class="app-select"><option value="learn">Learn Mode</option><option value="practice">Practice Mode</option><option value="exam">Exam Mode</option><option value="revision">Revision Mode</option><option value="listening">Listening Mode</option></select></label>
           <label>Question order<select id="library-session-order" class="app-select"><option value="original">Original order</option><option value="random">Random order</option><option value="incorrect">Previously incorrect</option><option value="flagged">Flagged questions</option><option value="unattempted">Unattempted questions</option></select></label>
           <label>Question quantity<select id="library-session-count" class="app-select"><option value="5">5 questions</option><option value="10">10 questions</option><option value="15">15 questions</option><option value="20">20 questions</option><option value="30">30 questions</option><option value="50">50 questions</option><option value="all">All available</option><option value="custom">Custom quantity</option></select><input id="library-session-custom-count" class="app-input" type="number" min="1" max="500" placeholder="Enter quantity" hidden></label>
@@ -69,14 +69,14 @@
 
       <section id="library-conversation-workspace" class="library-conversation-workspace surface-card" hidden aria-labelledby="library-conversation-title">
         <div class="section-header">
-          <div><span class="library-eyebrow">CONVERSATION PRACTICE</span><h2 id="library-conversation-title">Everyday Conversations</h2><p>Answer the student prompt in your own words, then compare it with the teacher-provided model.</p></div>
+          <div><span class="library-eyebrow">CONVERSATION PRACTICE</span><h2 id="library-conversation-title">Everyday Conversations</h2><p>Answer the student prompt in your own words, then compare it with a natural answer example.</p></div>
           <label class="library-conversation-topic-label">Topic<select id="library-conversation-topic" class="app-select"></select></label>
         </div>
         <div class="conversation-progress" aria-label="Conversation progress"><span id="library-conversation-progress"></span></div>
         <div class="library-conversation-card">
           <div class="conversation-card-kicker" id="library-conversation-kicker"></div>
           <div class="conversation-turn conversation-turn-prompt"><span>Student prompt</span><p id="library-conversation-prompt"></p><button id="library-conversation-listen-prompt" class="btn btn-ghost btn-sm" type="button">Listen</button></div>
-          <div class="conversation-turn conversation-turn-response"><span>Teacher-provided model response</span><p id="library-conversation-response"></p><div class="conversation-turn-actions"><button id="library-conversation-toggle-response" class="btn btn-ghost btn-sm" type="button" aria-pressed="false">Hide model</button><button id="library-conversation-listen-response" class="btn btn-ghost btn-sm" type="button">Listen</button></div></div>
+          <div class="conversation-turn conversation-turn-response"><span>Natural answer examples</span><div id="library-conversation-response"></div><div class="conversation-turn-actions"><button id="library-conversation-toggle-response" class="btn btn-ghost btn-sm" type="button" aria-pressed="false">Hide examples</button><button id="library-conversation-listen-response" class="btn btn-ghost btn-sm" type="button">Listen</button></div></div>
           <div class="conversation-coaching"><strong>Practice cue</strong><span>Speak first in your own words. Then compare the useful expression and try again.</span></div>
           <label class="library-roleplay-label">Your response<textarea id="library-conversation-response-input" class="app-textarea" rows="4" placeholder="Write or speak your own response here..."></textarea></label>
           <div class="library-conversation-status" id="library-conversation-status" aria-live="polite">Not marked yet</div>
@@ -90,6 +90,7 @@
           <div class="progress-track"><div id="library-session-progress" class="progress-fill"></div></div>
           <div class="library-session-question-meta"><span id="library-session-source"></span><div><button id="library-session-listen" type="button" class="btn btn-ghost btn-sm">Listen</button><button id="library-session-save" type="button" class="btn btn-ghost btn-sm">Save</button><button id="library-session-flag" type="button" class="btn btn-ghost btn-sm">Flag</button></div></div>
           <h3 id="library-session-question">Loading question…</h3>
+          <div id="library-session-question-number" class="library-question-number">Question 1</div>
           <div id="library-session-options" class="options-list"></div>
           <div id="library-session-feedback" class="feedback-box" hidden></div>
           <div class="library-session-navigation"><button id="library-session-previous" type="button" class="btn btn-secondary">Previous</button><button id="library-session-next" type="button" class="btn btn-primary">Next</button><button id="library-session-submit" type="button" class="btn btn-primary" hidden>Submit session</button></div>
@@ -106,7 +107,10 @@
         <span>Search materials</span>
         <input id="library-search" class="app-input" type="search" placeholder="Search by title, topic, or format">
       </label>
-      <div id="library-filters" class="library-filters" role="group" aria-label="Filter library category"></div>
+      <label class="library-category-filter">
+        <span>Material type</span>
+        <select id="library-category-filter" class="app-select" aria-label="Filter library category"></select>
+      </label>
       </section>
 
       <main>
