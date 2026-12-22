@@ -2,20 +2,13 @@ document.addEventListener("DOMContentLoaded", async () => {
   const { nav, storage } = window.EnglishArena;
   const user = nav.init("library", "Study Library");
   if (!user) return;
-
-  const grid = document.getElementById("library-grid");
+  const pathGrid = document.getElementById("library-path-grid");
+  const sourceGrid = document.getElementById("library-source-grid");
   const search = document.getElementById("library-search");
-  const categoryFilter = document.getElementById("library-category-filter");
+  const filter = document.getElementById("library-category-filter");
   const status = document.getElementById("library-status");
-  const reader = document.getElementById("library-reader");
-  const readerTitle = document.getElementById("reader-title");
-  const readerContent = document.getElementById("reader-content");
+  const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char]));
   let library;
-  let activeCategory = "all";
-
-  const escapeHtml = (value) => String(value || "").replace(/[&<>"']/g, (char) => ({
-    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-  }[char]));
 
   try {
     const response = await fetch("../data/study-library.json", { cache: "no-cache" });
@@ -26,69 +19,40 @@ document.addEventListener("DOMContentLoaded", async () => {
     return;
   }
 
-  function renderFilters() {
-    categoryFilter.innerHTML = library.categories.map((category) =>
-      `<option value="${escapeHtml(category.id)}">${escapeHtml(category.label)}</option>`
-    ).join("");
-    categoryFilter.value = activeCategory;
-  }
+  const paths = library.learningPaths || [];
+  const categories = [{ id: "all", label: "All experiences" }, ...new Map(paths.map((path) => [path.type, { id: path.type, label: path.typeLabel }])).values()];
+  filter.innerHTML = categories.map((category) => `<option value="${escapeHtml(category.id)}">${escapeHtml(category.label)}</option>`).join("");
 
-  function matches(material, query) {
-    const haystack = [material.title, material.sourceTitle, material.description, ...(material.topics || [])]
-      .join(" ").toLowerCase();
-    return haystack.includes(query.toLowerCase());
-  }
-
-  function renderMaterials() {
-    const query = search.value.trim();
-    const materials = library.materials.filter((material) =>
-      (activeCategory === "all" || material.category === activeCategory) && (!query || matches(material, query))
-    );
-    status.textContent = `${materials.length} of ${library.materials.length} supplied PDF resources shown`;
-    grid.innerHTML = materials.length ? materials.map((material) => `
-      <article class="library-card surface-card">
-        <div class="library-card-topline"><span class="badge">${escapeHtml(material.format)}</span><span>Original source</span></div>
-        <h2>${escapeHtml(material.title)}</h2>
-        <p>${escapeHtml(material.description)}</p>
-        <div class="library-topic-list">${material.topics.map((topic) => `<span>${escapeHtml(topic)}</span>`).join("")}</div>
-        <div class="library-card-actions">
-          <button type="button" class="btn btn-primary" data-read-material="${escapeHtml(material.id)}">Open PDF</button>
-          <a class="btn btn-secondary" href="${escapeHtml(material.file)}" download>${escapeHtml(material.sourceFiles[0].label)}</a>
-        </div>
-      </article>
-    `).join("") : `
-      <div class="library-empty surface-card"><strong>No supplied resource matches that search.</strong><span>Try another file name or group.</span></div>
-    `;
-    grid.querySelectorAll("[data-read-material]").forEach((button) => {
-      button.addEventListener("click", () => openReader(library.materials.find((item) => item.id === button.dataset.readMaterial)));
+  function renderPaths() {
+    const query = search.value.trim().toLowerCase();
+    const type = filter.value;
+    const visible = paths.filter((path) => {
+      const haystack = [path.title, path.description, path.typeLabel, ...(path.tags || [])].join(" ").toLowerCase();
+      return (type === "all" || path.type === type) && (!query || haystack.includes(query));
     });
+    pathGrid.innerHTML = visible.length ? visible.map((path) => `
+      <article class="library-path-card surface-card"><div class="library-path-topline"><span class="library-path-icon" aria-hidden="true">${escapeHtml(path.icon)}</span><span class="badge">${escapeHtml(path.typeLabel)}</span></div><h3>${escapeHtml(path.title)}</h3><p>${escapeHtml(path.description)}</p><div class="library-path-actions">${path.actions.map((action) => `<a class="btn ${action.primary ? "btn-primary" : "btn-secondary"} btn-sm" href="${escapeHtml(action.href)}">${escapeHtml(action.label)}</a>`).join("")}</div></article>`).join("") : `<div class="library-empty surface-card"><strong>No learning experience matches that search.</strong><span>Try another topic or choose all experiences.</span></div>`;
+    status.textContent = `${visible.length} of ${paths.length} learning experiences shown`;
+    document.getElementById("library-path-count").textContent = `${paths.length} connected experiences`;
   }
 
-  function openReader(material) {
-    if (!material) return;
-    storage.recordLibraryActivity({ resourceId: material.id, type: "resource-open" });
-    readerTitle.textContent = material.title;
-    readerContent.innerHTML = `
-      <div class="library-reader-tools">
-        <span>Use the PDF controls to navigate and zoom.</span>
-        <a href="${escapeHtml(material.file)}" target="_blank" rel="noopener noreferrer">Open in a new tab</a>
-        <a href="${escapeHtml(material.file)}" download>Download original</a>
-      </div>
-      <iframe title="${escapeHtml(material.title)}" src="${escapeHtml(material.file)}"></iframe>`;
-    reader.hidden = false;
-    document.body.classList.add("library-reader-open");
+  sourceGrid.innerHTML = library.materials.map((material) => `<article class="library-source-card"><div class="library-source-name"><span class="library-source-mark" aria-hidden="true">${escapeHtml(material.mark)}</span><div><h3>${escapeHtml(material.title)}</h3><p>${escapeHtml(material.description)}</p></div></div><div class="library-topic-list">${material.topics.map((topic) => `<span>${escapeHtml(topic)}</span>`).join("")}</div><div class="library-source-actions">${material.actions.map((action) => `<a class="btn btn-ghost btn-xs" href="${escapeHtml(action.href)}">${escapeHtml(action.label)}</a>`).join("")}</div></article>`).join("");
+  const progressStrip = document.getElementById("library-progress-strip");
+  if (progressStrip) {
+    const progress = storage.getProgress();
+    const lessonsDone = (progress.lessonsCompleted || []).length;
+    const quizzesDone = (progress.history || []).length;
+    const convPracticed = (progress.libraryActivity && progress.libraryActivity.conversationsPracticed) || 0;
+    const savedCount = (progress.bookmarks || []).length;
+    progressStrip.innerHTML = `
+      <span class="library-progress-chip"><strong>${lessonsDone}</strong> grammar lessons done</span>
+      <span class="library-progress-chip"><strong>${quizzesDone}</strong> quizzes completed</span>
+      <span class="library-progress-chip"><strong>${convPracticed}</strong> speaking prompts practiced</span>
+      <span class="library-progress-chip"><strong>${savedCount}</strong> saved questions</span>
+    `;
   }
-
-  function closeReader() {
-    reader.hidden = true;
-    readerContent.innerHTML = "";
-    document.body.classList.remove("library-reader-open");
-  }
-
-  categoryFilter.addEventListener("change", () => { activeCategory = categoryFilter.value; renderMaterials(); });
-  search.addEventListener("input", renderMaterials);
-  reader.querySelectorAll("[data-close-reader]").forEach((element) => element.addEventListener("click", closeReader));
-  document.addEventListener("keydown", (event) => { if (event.key === "Escape" && !reader.hidden) closeReader(); });
-  renderFilters();
-  renderMaterials();
+  search.addEventListener("input", renderPaths);
+  filter.addEventListener("change", renderPaths);
+  renderPaths();
+  storage.recordLibraryActivity({ resourceId: "study-library-hub", type: "resource-open" });
 });

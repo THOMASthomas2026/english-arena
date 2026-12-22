@@ -389,6 +389,33 @@
   .dashboard-guidance-actions > * {
     width: 100%;
   }
+
+  .settings-goal-row > * {
+    flex: 1 1 auto;
+  }
+}
+
+@media (max-width: 380px) {
+  .dashboard-stats-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-guidance-card,
+  .dashboard-shortcuts-card,
+  .dashboard-panel {
+    padding: 16px;
+  }
+}
+
+.dashboard-stat-tile,
+.dashboard-guidance-card,
+.dashboard-shortcuts-card,
+.dashboard-panel,
+.dashboard-result-row,
+.dashboard-badge-tile,
+.dashboard-shortcut-item {
+  min-width: 0;
+  overflow-wrap: break-word;
 }
 
 @media (prefers-reduced-motion: reduce) {

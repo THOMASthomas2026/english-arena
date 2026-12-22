@@ -4750,9 +4750,6 @@ body.app-page.library-page .library-hero p,
 body.app-page.notes-page .page-header p,
 body.app-page.conversation-library-page .library-hero p { color: #d9e7ff !important; }
 body.app-page.library-page .library-card,
-body.app-page.library-page .library-learning-config,
-body.app-page.library-page .library-session-main,
-body.app-page.library-page .library-session-nav,
 body.app-page.notes-page .notes-content,
 body.app-page.notes-page .notes-toolbar,
 body.app-page.conversation-library-page .conversation-studio,
@@ -5239,31 +5236,13 @@ html[data-theme="light"] body.app-page .conversation-card-kicker {
 }
 
 html[data-theme="light"] body.app-page :is(.library-hero p,
-  .library-continue p, .library-stat-strip span, .library-path-body span,
-  .library-session-summary span, .library-session-question-meta,
-  .library-session-nav .qnav-legend, .library-results-stats,
-  .library-conversation-workspace p, .library-conversation-status,
   .library-search-label, .library-status, .library-card-topline,
-  .library-card p, .library-topic-list span, .library-card-facts span,
-  .library-archive-note p, .library-empty span, .library-reader-tools,
-  .library-text-loading, .library-text-reader-toolbar label,
-  .library-text-toc span, .library-text-nav-btn,
-  .library-text-content .library-text-list-item, .library-doc-preview p) {
+  .library-card p, .library-topic-list span, .library-empty span) {
   color: var(--ivory-muted) !important;
 }
 
-html[data-theme="light"] body.app-page :is(.library-stat-strip strong,
-  .library-path-body strong, .library-session-main h3,
-  .library-card h2, .library-card-facts strong, .library-text-content h3,
-  .library-text-content p, .library-text-content li) {
+html[data-theme="light"] body.app-page :is(.library-card h2) {
   color: var(--ivory-ink) !important;
-}
-
-html[data-theme="light"] body.app-page :is(.library-path-icon,
-  .library-path-arrow, .library-source-materials > summary,
-  .library-results-score, .library-practice-link,
-  .library-reader-tools a, .library-text-reader a) {
-  color: var(--ivory-cobalt-dark) !important;
 }
 
 html[data-theme="light"] body.app-page :is(.notes-source-hint,
@@ -5547,10 +5526,6 @@ html[data-theme="light"] body.app-page .badge {
 html[data-theme="light"] body.app-page.grammar-page .badge,
 html[data-theme="light"] body.app-page.grammar-page .badge-ok {
   color: #3f36c6 !important;
-}
-
-html[data-theme="light"] body.app-page .library-conversation-workspace .conversation-turn > span {
-  color: #1d2028 !important;
 }
 
 html[data-theme="light"] body.app-page .badge-violet {

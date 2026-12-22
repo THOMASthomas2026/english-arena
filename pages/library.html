@@ -7,53 +7,27 @@
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="../css/tokens.css">
   <link rel="stylesheet" href="../css/app.css">
-  <link rel="stylesheet" href="../css/design-system.css?v=theme-consistency-14">
+  <link rel="stylesheet" href="../css/design-system.css?v=theme-consistency-15">
   <link rel="stylesheet" href="../css/library.css">
+  <link rel="stylesheet" href="../css/enhancements.css?v=1">
 </head>
 <body class="app-page library-page">
   <div class="arena-shell library-shell">
     <header id="app-topbar"></header>
-
     <section class="library-hero" aria-labelledby="library-title">
-      <div>
-        <span class="library-eyebrow">SOURCE MATERIALS</span>
-        <h1 id="library-title">Study Library</h1>
-        <p>Open the five teacher-provided PDF resources, read them in the browser, or download the original files.</p>
-      </div>
+      <div><span class="library-eyebrow">ENGLISH ARENA · LEARNING HUB</span><h1 id="library-title">Study Library</h1><p>Study the five supplied resources through the learning experiences already used across English Arena.</p><div id="library-progress-strip" class="library-progress-strip" aria-label="Your Study Library progress"></div></div>
+      <a class="btn btn-primary" href="quiz.html?preset=full_exam">Start Exam Arena</a>
+    </section>
+    <section class="library-continue surface-card" aria-labelledby="continue-title"><div><span class="library-eyebrow">ONE PLATFORM, ONE WORKFLOW</span><h2 id="continue-title">Learn directly inside English Arena</h2><p>Choose a learning mode. Your answers, explanations, lesson progress, bookmarks, and practice history stay in the platform.</p></div><a class="btn btn-secondary" href="dashboard.html">Back to dashboard</a></section>
+
+    <section class="library-paths" aria-labelledby="paths-title">
+      <div class="section-header library-section-heading"><div><span class="library-eyebrow">EXISTING LEARNING EXPERIENCES</span><h2 id="paths-title">Choose how you want to study</h2></div><span id="library-path-count" class="topic-meta"></span></div>
+      <div class="library-toolbar surface-card" aria-label="Search learning experiences"><label class="library-search-label"><span>Search learning experiences</span><input id="library-search" class="app-input" type="search" placeholder="Try grammar, vocabulary, reading, or speaking"></label><label class="library-category-filter"><span>Experience type</span><select id="library-category-filter" class="app-select" aria-label="Filter learning experiences"></select></label></div>
+      <div id="library-status" class="library-status" role="status" aria-live="polite"></div><div id="library-path-grid" class="library-path-grid"></div>
     </section>
 
-    <details class="library-source-materials" open>
-      <summary>Five supplied PDF resources</summary>
-      <section class="library-toolbar surface-card" aria-label="Library filters">
-        <label class="library-search-label">
-          <span>Search resources</span>
-          <input id="library-search" class="app-input" type="search" placeholder="Search by file name, title, or topic">
-        </label>
-        <label class="library-category-filter">
-          <span>Resource group</span>
-          <select id="library-category-filter" class="app-select" aria-label="Filter library category"></select>
-        </label>
-      </section>
-
-      <main>
-        <div id="library-status" class="library-status" role="status" aria-live="polite"></div>
-        <section id="library-grid" class="library-grid" aria-label="Five supplied PDF resources"></section>
-      </main>
-    </details>
-
-    <div id="library-reader" class="library-reader" hidden>
-      <div class="library-reader-backdrop" data-close-reader></div>
-      <section class="library-reader-panel" role="dialog" aria-modal="true" aria-labelledby="reader-title">
-        <header class="library-reader-header">
-          <div><span class="library-eyebrow">PDF RESOURCE</span><h2 id="reader-title">Resource reader</h2></div>
-          <button class="icon-btn" type="button" data-close-reader aria-label="Close resource reader">&times;</button>
-        </header>
-        <div id="reader-content" class="library-reader-content"></div>
-      </section>
-    </div>
+    <section class="library-source-coverage surface-card" aria-labelledby="coverage-title"><div class="section-header"><div><span class="library-eyebrow">SOURCE COVERAGE</span><h2 id="coverage-title">All five supplied sources are represented</h2><p class="list-row-sub">These are content origins, not documents students need to open. Use the learning actions to work with the material in the appropriate Arena experience.</p></div></div><div id="library-source-grid" class="library-source-grid"></div></section>
   </div>
-  <script src="../js/storage.js" defer></script>
-  <script src="../js/nav.js" defer></script>
-  <script src="../js/library.js" defer></script>
+  <script src="../js/storage.js" defer></script><script src="../js/nav.js" defer></script><script src="../js/library.js" defer></script>
 </body>
 </html>

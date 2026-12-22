@@ -1,71 +1,53 @@
 {
-  "categories": [
-    { "id": "all", "label": "All five resources" },
-    { "id": "grade12", "label": "Grade 12 notes" },
-    { "id": "conversation", "label": "Conversations" },
-    { "id": "beginner", "label": "Beginner English" },
-    { "id": "entrance", "label": "Entrance examination" }
-  ],
   "materials": [
     {
-      "id": "grade12-22",
-      "category": "grade12",
-      "format": "PDF",
-      "title": "22.pdf",
-      "sourceTitle": "Grade 12 English Note - 22.pdf",
-      "description": "The supplied Grade 12 English note PDF.",
-      "topics": ["Grade 12 English", "Grammar", "Spoken English", "Writing", "SAT verbal"],
-      "file": "../assets/library/grade-12-note-22.pdf",
-      "sourceFiles": [{ "label": "Download 22.pdf", "file": "../assets/library/grade-12-note-22.pdf" }],
-      "reader": "pdf"
+      "id": "grade12-333",
+      "title": "333.pdf",
+      "mark": "33",
+      "description": "Grade 12 selective English, grammar, communication, writing, and entrance-exam source material.",
+      "topics": ["Grammar", "Communication", "Writing", "SAT verbal"],
+      "actions": [{ "label": "Study grammar", "href": "grammar.html" }, { "label": "Practise exam questions", "href": "quiz.html?preset=full_exam" }, { "label": "Read Grade 12 lessons", "href": "notes.html" }]
     },
     {
       "id": "grade12-11",
-      "category": "grade12",
-      "format": "PDF",
       "title": "11.pdf",
-      "sourceTitle": "Grade 12 English Note - 11.pdf",
-      "description": "The second supplied Grade 12 English note PDF export.",
-      "topics": ["Grade 12 English", "Grammar", "Spoken English", "Writing", "SAT verbal"],
-      "file": "../assets/library/grade-12-note-11.pdf",
-      "sourceFiles": [{ "label": "Download 11.pdf", "file": "../assets/library/grade-12-note-11.pdf" }],
-      "reader": "pdf"
-    },
-    {
-      "id": "basic-conversations",
-      "category": "conversation",
-      "format": "PDF",
-      "title": "160 Basic English conversations.pdf",
-      "sourceTitle": "160 Basic English conversations",
-      "description": "The supplied everyday English conversation resource.",
-      "topics": ["Introductions", "Jobs", "Shopping", "Directions", "Food", "Opinions"],
-      "file": "../assets/library/160-basic-english-conversations.pdf",
-      "sourceFiles": [{ "label": "Download 160 Basic English conversations.pdf", "file": "../assets/library/160-basic-english-conversations.pdf" }],
-      "reader": "pdf"
-    },
-    {
-      "id": "basic-beginners-2019",
-      "category": "beginner",
-      "format": "PDF",
-      "title": "Basic English for Beginners 2019.pdf",
-      "sourceTitle": "Basic English for Beginners 2019",
-      "description": "The supplied beginner English speaking and introduction resource.",
-      "topics": ["Personal introduction", "Family", "Education", "Daily life", "Future plans"],
-      "file": "../assets/library/basic-english-beginners-2019.pdf",
-      "sourceFiles": [{ "label": "Download Basic English for Beginners 2019.pdf", "file": "../assets/library/basic-english-beginners-2019.pdf" }],
-      "reader": "pdf"
+      "mark": "11",
+      "description": "Grade 12 English notes with grammar, spoken English, writing, and verbal analogy material.",
+      "topics": ["Grade 12 English", "Spoken English", "Writing", "Analogies"],
+      "actions": [{ "label": "Read lessons", "href": "notes.html" }, { "label": "Practise analogies", "href": "quiz.html?preset=teacher_analogies" }]
     },
     {
       "id": "sat-entrance-2015-2017",
-      "category": "entrance",
-      "format": "PDF",
       "title": "Eng ans SAT Entrance Exam 2015-2017.pdf",
-      "sourceTitle": "English and SAT Entrance Exam 2015-2017",
-      "description": "The supplied English and SAT entrance-examination question resource.",
+      "mark": "SAT",
+      "description": "Entrance-exam source material covering vocabulary, grammar, reading, writing, punctuation, and analogies.",
       "topics": ["Vocabulary", "Grammar", "Reading", "Writing", "Punctuation", "Analogies"],
-      "file": "../assets/library/eng-sat-entrance-2015-2017.pdf",
-      "sourceFiles": [{ "label": "Download Eng ans SAT Entrance Exam 2015-2017.pdf", "file": "../assets/library/eng-sat-entrance-2015-2017.pdf" }],
-      "reader": "pdf"
+      "actions": [{ "label": "Start selective practice", "href": "quiz.html?preset=selective_english" }, { "label": "Practise vocabulary", "href": "vocabulary.html" }, { "label": "Practise reading", "href": "reading.html" }]
+    },
+    {
+      "id": "basic-conversations",
+      "title": "160 Basic English conversations.pdf",
+      "mark": "↔",
+      "description": "Everyday question-and-answer material for introductions, jobs, shopping, directions, food, and opinions.",
+      "topics": ["Introductions", "Jobs", "Shopping", "Directions", "Food", "Opinions"],
+      "actions": [{ "label": "Practise conversations", "href": "conversation.html" }]
+    },
+    {
+      "id": "basic-beginners-2019",
+      "title": "Basic English for Beginners 2019.pdf",
+      "mark": "1",
+      "description": "Beginner-to-advanced speaking prompts for personal introductions, family, education, daily life, and future plans.",
+      "topics": ["Personal introduction", "Family", "Education", "Daily life", "Future plans"],
+      "actions": [{ "label": "Practise beginner speaking", "href": "conversation-library.html" }, { "label": "Practise conversations", "href": "conversation.html" }]
     }
+  ],
+  "learningPaths": [
+    { "id": "exam", "type": "practice", "typeLabel": "Assessment", "icon": "EA", "title": "Exam Arena", "description": "Use the established question engine for answer choices, numbering, navigation, flags, timers, submission, explanations, results, review, and retry.", "tags": ["exam", "questions", "assessment", "timer", "review"], "actions": [{ "label": "Full English exam", "href": "quiz.html?preset=full_exam", "primary": true }, { "label": "Selective practice", "href": "quiz.html?preset=selective_english" }] },
+    { "id": "notes", "type": "lesson", "typeLabel": "Lessons", "icon": "12", "title": "Grade 12 Notes", "description": "Read structured lessons with topic navigation, explanations, examples, worked analogies, and saved reading progress.", "tags": ["notes", "lessons", "grade 12", "analogies", "writing"], "actions": [{ "label": "Open Grade 12 Notes", "href": "notes.html", "primary": true }, { "label": "Verbal analogies", "href": "quiz.html?preset=teacher_analogies" }] },
+    { "id": "grammar", "type": "lesson", "typeLabel": "Lessons", "icon": "Aa", "title": "Grammar Academy", "description": "Study grammar rules and examples, move between topics, mark lessons complete, and practise from the same platform data.", "tags": ["grammar", "rules", "examples", "tenses", "clauses"], "actions": [{ "label": "Open Grammar Academy", "href": "grammar.html", "primary": true }, { "label": "Tenses practice", "href": "quiz.html?preset=learning_tenses" }] },
+    { "id": "vocabulary", "type": "practice", "typeLabel": "Practice", "icon": "W", "title": "Vocabulary Center", "description": "Study meanings, synonyms, antonyms, examples, pronunciation, practice modes, feedback, review, and vocabulary exams.", "tags": ["vocabulary", "synonym", "antonym", "meaning", "pronunciation"], "actions": [{ "label": "Open Vocabulary Center", "href": "vocabulary.html", "primary": true }] },
+    { "id": "reading", "type": "practice", "typeLabel": "Practice", "icon": "R", "title": "Reading Comprehension", "description": "Read complete passages with linked questions, answer selection, explanations, listening, bookmarks, and review.", "tags": ["reading", "passages", "comprehension", "evidence"], "actions": [{ "label": "Open Reading Practice", "href": "reading.html", "primary": true }] },
+    { "id": "conversation", "type": "speaking", "typeLabel": "Speaking", "icon": "↔", "title": "Conversation Studio", "description": "Listen to dialogue prompts and model responses, move through topics, mark practice, and write or speak role-play responses.", "tags": ["conversation", "speaking", "listening", "dialogue", "role play"], "actions": [{ "label": "Open Conversation Studio", "href": "conversation-library.html", "primary": true }, { "label": "Spoken English", "href": "conversation.html" }] },
+    { "id": "aptitude", "type": "practice", "typeLabel": "Practice", "icon": "∑", "title": "Aptitude Academy", "description": "Use the established quantitative and logical reasoning question flow with answer selection, navigation, feedback, results, and retry.", "tags": ["aptitude", "mathematics", "reasoning", "quantitative", "logic"], "actions": [{ "label": "Open Aptitude Academy", "href": "aptitude.html", "primary": true }] }
   ]
 }
