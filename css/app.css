@@ -2331,6 +2331,10 @@ body.app-page :is(a, button, input, select, textarea):focus-visible {
 }
 
 @media (max-width: 640px) {
+  .beginner-prompt-grid {
+    grid-template-columns: 1fr;
+  }
+
   .two-col-grid,
   .modules-grid,
   .stats-grid,
@@ -2606,6 +2610,57 @@ body.app-page :is(a, button, input, select, textarea):focus-visible {
   font-size: var(--text-xl);
   font-weight: 700;
   line-height: 1.45;
+}
+
+.beginner-prompt-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.beginner-prompt-card {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface-2);
+}
+
+.beginner-prompt-heading {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+}
+
+.beginner-prompt-heading > span {
+  flex: 0 0 2rem;
+  display: grid;
+  place-items: center;
+  min-height: 2rem;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 800;
+}
+
+.beginner-prompt-heading strong {
+  line-height: 1.45;
+}
+
+.beginner-prompt-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.beginner-prompt-answer {
+  margin: 0;
+  padding: var(--space-3);
+  border-left: 3px solid var(--primary);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  line-height: 1.6;
 }
 
 .conversation-answer-panel {

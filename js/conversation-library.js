@@ -153,8 +153,50 @@ document.addEventListener("DOMContentLoaded", async () => {
     .map((line) => line.replace(/^[^A-Za-z?]+/, "").trim())
     .filter((line) => line.includes("?") && line.length < 180)
     .slice(0, 24);
-  beginnerPrompts.innerHTML = promptLines.map((prompt, promptIndex) => `<button type="button" class="beginner-prompt" data-beginner-prompt="${promptIndex}"><span>${promptIndex + 1}</span><strong>${escapeHtml(prompt)}</strong><em>Listen</em></button>`).join("");
-  beginnerPrompts.querySelectorAll("[data-beginner-prompt]").forEach((button) => button.addEventListener("click", () => speak(promptLines[Number(button.dataset.beginnerPrompt)])));
+  const beginnerAnswers = [
+    "My nickname is [your nickname].",
+    "My name means [explain the meaning of your name].",
+    "My hometown is [your hometown]. It is a [quiet/beautiful/growing] place.",
+    "I come from [your town or country].",
+    "I am living in [your current town or neighborhood] now.",
+    "I have lived there for [number] years.",
+    "I can speak [languages you speak].",
+    "My mother tongue is [your first language].",
+    "No, I am not an only child. I have [number] brothers and sisters.",
+    "I have [number] brothers and [number] sisters.",
+    "My father's name is [your father's name].",
+    "My mother's name is [your mother's name].",
+    "My father is a [job/profession].",
+    "My mother is a [job/profession].",
+    "There are [number] people in my family.",
+    "I am the [eldest/youngest/middle] child in my family.",
+    "My best friend is [name]. We enjoy [shared activity] together.",
+    "My role model is [person] because [reason].",
+    "[Person] inspires me most because [reason].",
+    "I help my family by [household task or responsibility].",
+    "My favorite subject is [subject] because [reason].",
+    "I find [subject] difficult, but I am improving by practising regularly.",
+    "My favorite teacher is [teacher's name] because [reason].",
+    "I like my school because it gives me a friendly place to learn and grow."
+  ];
+  beginnerPrompts.innerHTML = promptLines.map((prompt, promptIndex) => `
+    <article class="beginner-prompt-card">
+      <div class="beginner-prompt-heading"><span>${promptIndex + 1}</span><strong>${escapeHtml(prompt)}</strong></div>
+      <div class="beginner-prompt-actions">
+        <button type="button" class="btn btn-ghost btn-sm" data-beginner-listen="${promptIndex}">Listen</button>
+        <button type="button" class="btn btn-secondary btn-sm" data-beginner-answer="${promptIndex}" aria-expanded="false">Show answer</button>
+      </div>
+      <p class="beginner-prompt-answer" data-beginner-answer-text="${promptIndex}" hidden><strong>Model answer:</strong> ${escapeHtml(beginnerAnswers[promptIndex] || "Answer in your own words and include one supporting detail.")}</p>
+    </article>
+  `).join("");
+  beginnerPrompts.querySelectorAll("[data-beginner-listen]").forEach((button) => button.addEventListener("click", () => speak(promptLines[Number(button.dataset.beginnerListen)])));
+  beginnerPrompts.querySelectorAll("[data-beginner-answer]").forEach((button) => button.addEventListener("click", () => {
+    const answer = beginnerPrompts.querySelector(`[data-beginner-answer-text="${button.dataset.beginnerAnswer}"]`);
+    const isHidden = answer.hidden;
+    answer.hidden = !isHidden;
+    button.textContent = isHidden ? "Hide answer" : "Show answer";
+    button.setAttribute("aria-expanded", String(isHidden));
+  }));
 
   renderTopics();
   renderCard();
