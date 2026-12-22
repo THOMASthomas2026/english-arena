@@ -3881,7 +3881,14 @@ html[data-theme] body.public-home .hero {
 }
 
 html[data-theme="light"] body.public-home .hero {
-  background-image: linear-gradient(90deg, rgba(250, 249, 246, .58) 0%, rgba(250, 249, 246, .22) 42%, rgba(250, 249, 246, .03) 78%), url("../assets/images/north-shewa-farmer.png") !important;
+  background-image: url("../assets/images/north-shewa-farmer.png") !important;
+  background-blend-mode: normal !important;
+}
+
+html[data-theme="light"] body.public-home .hero::before,
+html[data-theme="light"] body.public-home .hero::after {
+  background: transparent !important;
+  opacity: 1 !important;
 }
 
 html[data-theme="dark"] body.public-home .hero {
@@ -3901,10 +3908,6 @@ html[data-theme="dark"] body.public-home .hero {
     min-height: 760px !important;
     background-position: 91% center !important;
     background-size: auto 100% !important;
-  }
-
-  html[data-theme="light"] body.public-home .hero::before {
-    background: linear-gradient(180deg, rgba(250, 249, 246, .58) 0%, rgba(250, 249, 246, .18) 48%, rgba(250, 249, 246, .03) 100%) !important;
   }
 
   html[data-theme="dark"] body.public-home .hero::before {
