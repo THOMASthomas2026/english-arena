@@ -1788,6 +1788,50 @@ body.app-page :is(.btn, .theme-chip, .filter-pill, select, input,
   .list-row-sub, .topic-meta, .feature-card p, .notes-card p,
   .notes-card li, .callout p) { font-size: 1.08rem; }
 
+/* Reading-size preference controls share the same compact, theme-aware
+   treatment on About/Settings and inside quiz explanations. */
+#settings-reading-size,
+#quiz-reading-size {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.reading-size-option {
+  display: inline-flex;
+  min-width: 112px;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  color: var(--text-secondary);
+  background: var(--bg-surface);
+  cursor: pointer;
+  text-align: left;
+  transition: border-color var(--ease-fast), background-color var(--ease-fast), color var(--ease-fast), transform var(--ease-fast);
+}
+
+.reading-size-option span {
+  color: var(--text-muted);
+  font-size: .72rem;
+}
+
+.reading-size-option:hover,
+.reading-size-option:focus-visible,
+.reading-size-option.is-active {
+  border-color: var(--primary);
+  color: var(--primary-text);
+  background: var(--primary-soft);
+}
+
+.reading-size-option:hover,
+.reading-size-option:focus-visible { transform: translateY(-1px); }
+
+@media (max-width: 520px) {
+  .reading-size-option { flex: 1 1 100px; min-width: 0; }
+}
+
 body.app-page .reading-size-bar {
   padding: 6px 8px;
   border: 1px solid var(--ds-border);

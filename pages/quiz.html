@@ -76,7 +76,14 @@
               <option value="15">15 questions</option>
               <option value="20">20 questions</option>
               <option value="30">30 questions</option>
+              <option value="custom">Custom count</option>
             </select>
+          </label>
+          <label id="setup-custom-count-control" class="setup-count-control" for="setup-custom-count" hidden>
+            <span>Custom questions</span>
+            <input id="setup-custom-count" class="app-input" type="number" min="1" step="1" inputmode="numeric"
+              aria-describedby="setup-custom-count-help" placeholder="e.g. 17">
+            <small id="setup-custom-count-help" class="setup-help">Choose any whole number available in this set.</small>
           </label>
         </div>
       </div>

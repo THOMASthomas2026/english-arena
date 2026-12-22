@@ -17,6 +17,8 @@ document.addEventListener("DOMContentLoaded", async () => {
   const setupRandomCount = document.getElementById("setup-random-count");
   const setupRandomCountHelp = document.getElementById("setup-random-count-help");
   const setupQuestionCount = document.getElementById("setup-question-count");
+  const setupCustomCountControl = document.getElementById("setup-custom-count-control");
+  const setupCustomCount = document.getElementById("setup-custom-count");
   const setupAvailability = document.getElementById("setup-availability");
   const startQuizBtn = document.getElementById("start-quiz-btn");
   const launchFullExamBtn = document.getElementById("launch-full-exam-btn");
@@ -292,8 +294,20 @@ document.addEventListener("DOMContentLoaded", async () => {
         Array.from(setupQuestionCount.options).forEach((option) => {
           option.disabled = option.value !== "all" && Number(option.value) > pool.length;
         });
-        if (setupQuestionCount.value !== "all" && Number(setupQuestionCount.value) > pool.length) {
+        if (setupQuestionCount.value !== "all" && setupQuestionCount.value !== "custom" && Number(setupQuestionCount.value) > pool.length) {
           setupQuestionCount.value = "all";
+        }
+        if (setupCustomCount) {
+          setupCustomCount.max = String(pool.length);
+          if (setupQuestionCount.value === "custom") {
+            setupCustomCountControl.hidden = false;
+            const customCount = Number(setupCustomCount.value);
+            if (Number.isSafeInteger(customCount) && customCount > pool.length) {
+              setupCustomCount.value = String(pool.length);
+            }
+          } else {
+            setupCustomCountControl.hidden = true;
+          }
         }
       }
       startQuizBtn.disabled = false;
@@ -786,6 +800,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   setupFilterValue.addEventListener("change", updateAvailabilityPreview);
   setupRandomCount.addEventListener("input", updateAvailabilityPreview);
   setupQuestionCount?.addEventListener("change", updateAvailabilityPreview);
+  setupCustomCount?.addEventListener("input", updateAvailabilityPreview);
 
   startQuizBtn.addEventListener("click", () => {
     const scope = setupScope.value;
@@ -793,7 +808,15 @@ document.addEventListener("DOMContentLoaded", async () => {
     const quizMode = setupQuizMode.value;
     let pool = buildQuestionPool(scope, filterVal);
     if (setupQuestionCount && scope !== "random" && setupQuestionCount.value !== "all") {
-      pool = shuffle(pool).slice(0, Number(setupQuestionCount.value));
+      const requestedCount = setupQuestionCount.value === "custom"
+        ? Number(setupCustomCount?.value)
+        : Number(setupQuestionCount.value);
+      if (!Number.isSafeInteger(requestedCount) || requestedCount < 1 || requestedCount > pool.length) {
+        setupAvailability.textContent = `Enter a whole number from 1 to ${pool.length}.`;
+        setupCustomCount?.focus();
+        return;
+      }
+      pool = shuffle(pool).slice(0, requestedCount);
     }
 
     let quizName = "Practice Quiz";

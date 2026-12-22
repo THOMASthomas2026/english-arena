@@ -343,8 +343,30 @@ window.EnglishArena.nav = (() => {
 
   // Apply the persistent large reading setting without per-page controls.
   function renderReadingControls(container) {
-    if (container) container.remove();
-    if (window.EnglishArena.storage) window.EnglishArena.storage.setReadingSize("large");
+    if (!container || !window.EnglishArena.storage) return;
+    const storage = window.EnglishArena.storage;
+    const current = storage.getReadingSize();
+    const options = [
+      { value: "small", label: "Small", description: "Compact reading" },
+      { value: "normal", label: "Normal", description: "Recommended" },
+      { value: "large", label: "Large", description: "Comfortable reading" }
+    ];
+    container.innerHTML = options.map((option) => `
+      <button type="button" class="reading-size-option${option.value === current ? " is-active" : ""}"
+        data-reading-size-option="${option.value}" aria-pressed="${option.value === current}">
+        <strong>${option.label}</strong><span>${option.description}</span>
+      </button>
+    `).join("");
+    container.querySelectorAll("[data-reading-size-option]").forEach((button) => {
+      button.addEventListener("click", () => {
+        const selected = storage.setReadingSize(button.dataset.readingSizeOption);
+        container.querySelectorAll("[data-reading-size-option]").forEach((item) => {
+          const active = item.dataset.readingSizeOption === selected;
+          item.classList.toggle("is-active", active);
+          item.setAttribute("aria-pressed", String(active));
+        });
+      });
+    });
   }
 
   function cleanSpeechText(text) {
