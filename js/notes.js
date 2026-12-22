@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", async () => {
-  const { nav, sound } = window.EnglishArena;
+  const { nav, data, storage, sound } = window.EnglishArena;
   const user = nav.init("notes", "Grade 12 English Notes");
   if (!user) return;
 
@@ -141,17 +141,21 @@ document.addEventListener("DOMContentLoaded", async () => {
   let sourceText = "";
   let guideTopics = [];
   let verbalAnalogies = [];
+  let readingContent = { passages: [], essayNotes: null };
   try {
-    const [noteResponse, guideResponse, analogyResponse] = await Promise.all([
+    const [noteResponse, guideResponse, analogyResponse, readingResponse] = await Promise.all([
       fetch("../data/grade12-note.txt"),
       fetch(lessonDataUrl),
-      fetch("../data/grade12-verbal-analogies.json")
+      fetch("../data/grade12-verbal-analogies.json"),
+      fetch("../data/reading-passages.json")
     ]);
     if (!noteResponse.ok) throw new Error(`Unable to load the note (${noteResponse.status})`);
     if (!guideResponse.ok) throw new Error(`Unable to load structured lesson content (${guideResponse.status})`);
     if (!analogyResponse.ok) throw new Error(`Unable to load verbal analogy practice (${analogyResponse.status})`);
+    if (!readingResponse.ok) throw new Error(`Unable to load reading comprehension content (${readingResponse.status})`);
     const guideData = await guideResponse.json();
     const analogyData = await analogyResponse.json();
+    const readingData = await readingResponse.json();
     if (!Array.isArray(guideData.topics)) throw new Error("The Grade 12 lesson data has an invalid format.");
     if (!Array.isArray(analogyData.questions) || analogyData.questions.length !== 50) {
       throw new Error("The verbal analogy bank must contain 50 questions.");
@@ -159,6 +163,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     sourceText = await noteResponse.text();
     guideTopics = guideData.topics;
     verbalAnalogies = analogyData.questions;
+    readingContent = readingData;
   } catch (error) {
     article.innerHTML = `<div class="empty-state">${nav.escapeHtml(error.message)}</div>`;
     progress.textContent = "Unavailable";
@@ -166,6 +171,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
 
   sourceText = String(sourceText || "");
+  const platformData = await data.load("..");
 
   const sections = [];
   let current = null;
@@ -268,6 +274,34 @@ document.addEventListener("DOMContentLoaded", async () => {
     items: []
   });
 
+  const readingPassages = Array.isArray(readingContent.passages) ? readingContent.passages : [];
+  if (readingPassages.length) {
+    sections.push({
+      id: "reading-comprehension",
+      title: "Reading comprehension",
+      unit: "Reading Comprehension",
+      pages: readingPassages.map((passage) => passage.pages).filter(Boolean).join(", "),
+      intro: "Read each passage carefully, identify evidence in the text, and answer the linked questions before checking the explanation.",
+      objectives: ["Locate explicit evidence in a passage.", "Infer meaning from context.", "Use the passage rather than outside knowledge to choose an answer."],
+      prerequisites: "Read the title and passage once for the main idea, then return to the relevant sentence when answering each question.",
+      sections: [],
+      workedExample: {
+        question: "What should you do before selecting an answer?",
+        given: "A reading question is linked to a specific passage.",
+        approach: "Return to the sentence or paragraph that supports the choice.",
+        steps: ["Read the question carefully.", "Find the supporting evidence in the passage.", "Reject options that are not supported by the text."],
+        answer: "Use evidence from the passage.",
+        lesson: "Reading comprehension answers should be grounded in the passage."
+      },
+      commonMistakes: ["Choosing an option because it is generally true but not stated in the passage.", "Reading only the question and not the surrounding paragraph."],
+      examTips: ["Read the passage for its main idea first.", "Underline or remember the sentence that supports each answer.", "Watch for answers that exaggerate or contradict the passage."],
+      summary: "Strong reading answers come from evidence, careful wording, and the relationship between the question and the passage.",
+      selfCheck: { question: "Where should the evidence for a reading answer come from?", answer: "From the passage.", explanation: "Use the passage text and its implications, not assumptions from outside the text." },
+      items: [],
+      readingPassages
+    });
+  }
+
   function formatItem(item) {
     const options = item.split(/\s+(?=[A-E][).]\s)/);
     if (options.length > 1 || /^[A-E][).]\s/.test(item)) {
@@ -305,6 +339,8 @@ document.addEventListener("DOMContentLoaded", async () => {
   let activeIndex = 0;
   let analogyIndex = 0;
   const analogyAnswers = {};
+  let readingPassageIndex = 0;
+  const readingAnswers = {};
 
   function updateProgressSummary() {
     progress.textContent = `${completedTopics.size} of ${sections.length} topics studied`;
@@ -349,7 +385,8 @@ document.addEventListener("DOMContentLoaded", async () => {
       section.selfCheck.answer,
       section.items.join(" "),
       (section.analogyTypes || []).map((item) => `${item.type} ${item.example} ${item.explanation}`).join(" "),
-      (section.practice || []).map((item) => `${item.question} ${item.type} ${item.explanation}`).join(" ")
+      (section.practice || []).map((item) => `${item.question} ${item.type} ${item.explanation}`).join(" "),
+      (section.readingPassages || []).map((passage) => `${passage.title} ${passage.text}`).join(" ")
     ].join(" ").toLowerCase();
   }
 
@@ -474,7 +511,8 @@ document.addEventListener("DOMContentLoaded", async () => {
       section.selfCheck.explanation,
       (section.analogyTypes || []).map((item) => `${item.type}. ${item.example}. ${item.explanation}`).join(". "),
       section.items.join(" "),
-      (section.practice || []).map((item) => `${item.question} ${item.explanation}`).join(" ")
+      (section.practice || []).map((item) => `${item.question} ${item.explanation}`).join(" "),
+      (section.readingPassages || []).map((passage) => `${passage.title} ${passage.text}`).join(" ")
     ].join(" ");
     return text.trim().split(/\s+/).filter(Boolean).length;
   }
@@ -523,8 +561,72 @@ document.addEventListener("DOMContentLoaded", async () => {
         `Question ${item.number}: ${item.question}.`,
         Object.entries(item.options).map(([letter, text]) => `Option ${letter}: ${text}.`).join(" "),
         `Correct answer: ${item.answer}. ${item.explanation}`
-      ])
+      ]),
+      ...(section.readingPassages || []).flatMap((passage) => [passage.title, passage.text])
     ].join(". "));
+  }
+
+  function renderReadingSection(section, index) {
+    const passage = section.readingPassages[readingPassageIndex] || section.readingPassages[0];
+    if (!passage) return;
+    const linkedQuestions = (passage.questionIds || [])
+      .map((id) => platformData.questionsById.get(id))
+      .filter(Boolean);
+    const complete = completedTopics.has(section.id);
+    const questionsHtml = linkedQuestions.map((question) => {
+      const chosen = readingAnswers[question.id];
+      const answered = Boolean(chosen);
+      const correct = answered && chosen === question.correctAnswer;
+      const options = Object.entries(question.options || {}).map(([letter, text]) => {
+        let state = "";
+        if (answered && letter === question.correctAnswer) state = "is-correct";
+        if (answered && letter === chosen && letter !== question.correctAnswer) state = "is-wrong";
+        return `<button type="button" class="option-btn ${state}" data-notes-reading-answer="${nav.escapeHtml(question.id)}" data-letter="${nav.escapeHtml(letter)}" ${answered ? "disabled" : ""}><span class="option-main"><span class="option-key">${nav.escapeHtml(letter)}</span><span>${nav.escapeHtml(text)}</span></span>${answered && letter === chosen ? `<span class="option-state-tag">${correct ? "Correct" : "Your answer"}</span>` : ""}</button>`;
+      }).join("");
+      return `<article class="notes-card reading-question-card"><div class="quiz-meta-row"><span class="badge">Question ${nav.escapeHtml(String(question.originalQuestionNumber || question.number || ""))}</span><div class="quiz-controls-group"><button type="button" class="btn btn-secondary btn-xs" data-notes-reading-listen="${nav.escapeHtml(question.id)}" ${sound && sound.canSpeak() ? "" : "disabled"}>Listen to Question</button><button type="button" class="btn btn-ghost btn-xs" data-notes-reading-bookmark="${nav.escapeHtml(question.id)}">${storage.isBookmarked(question.id) ? "Saved" : "Save"}</button></div></div><p class="quiz-prompt quiz-prompt-compact">${nav.escapeHtml(nav.formatQuestionText(question.question))}</p><div class="options-list">${options}</div>${answered ? `<div class="feedback-box ${correct ? "is-correct" : "is-wrong"}"><div class="feedback-title">${correct ? "Correct!" : `Incorrect — answer is ${nav.escapeHtml(question.correctAnswer)}`}</div>${nav.renderExplanationHtml(question)}<button type="button" class="btn btn-secondary btn-xs" data-notes-reading-explain="${nav.escapeHtml(question.id)}" ${sound && sound.canSpeak() ? "" : "disabled"}>Listen to Explanation</button></div>` : ""}</article>`;
+    }).join("");
+
+    activeIndex = index;
+    breadcrumb.textContent = `English / Grade 12 / ${section.unit} / ${section.title}`;
+    readingTime.textContent = `About ${Math.max(1, Math.ceil(readingWordCount(section) / 200))} min · Source pages ${section.pages}`;
+    renderTopicSelector();
+    article.innerHTML = `<article class="notes-topic-article notes-reading-topic"><header class="notes-topic-header"><div class="notes-article-meta"><span class="badge">${nav.escapeHtml(section.unit)}</span><span class="topic-meta">Source: Grade 12 reading passages</span></div><h2 class="lesson-title">${nav.escapeHtml(section.title)}</h2><p class="notes-topic-intro">${nav.escapeHtml(section.intro)}</p><div class="notes-topic-actions"><button type="button" class="btn btn-secondary btn-sm" data-notes-listen ${sound && sound.canSpeak() ? "" : "disabled"}>${sound && sound.canSpeak() ? "Listen to lesson" : "Speech unavailable"}</button><button type="button" class="btn btn-ghost btn-sm" data-notes-complete aria-pressed="${complete}">${complete ? "Studied · Mark again" : "Mark as studied"}</button></div></header><nav class="notes-toc" aria-label="Reading passages"><strong>Passages</strong>${section.readingPassages.map((item, passageIndex) => `<button type="button" class="btn btn-ghost btn-sm ${item.id === passage.id ? "is-active" : ""}" data-notes-reading-passage="${passageIndex}">Passage ${item.number}: ${nav.escapeHtml(item.title)}</button>`).join("")}</nav><section class="notes-card notes-reading-passage"><div class="notes-practice-header"><div><span class="notes-card-eyebrow">Passage ${passage.number}</span><h3>${nav.escapeHtml(passage.title)}</h3></div><button type="button" class="btn btn-secondary btn-sm" data-notes-reading-passage-listen ${sound && sound.canSpeak() ? "" : "disabled"}>Listen to Passage</button></div><p class="passage-text">${nav.escapeHtml(passage.text)}</p></section><div class="notes-reading-questions">${questionsHtml || '<p class="empty-state">No linked questions are available for this passage.</p>'}</div><nav class="notes-topic-navigation" aria-label="Lesson navigation"><button type="button" class="btn btn-secondary" data-notes-previous ${index === 0 ? "disabled" : ""}>Previous topic</button><span>Topic ${index + 1} of ${sections.length}</span><button type="button" class="btn btn-primary" data-notes-next ${index === sections.length - 1 ? "disabled" : ""}>Next topic</button></nav></article>`;
+
+    const completeButton = article.querySelector("[data-notes-complete]");
+    completeButton.addEventListener("click", () => {
+      if (!progressWritable) return;
+      const next = new Set(completedTopics);
+      if (next.has(section.id)) next.delete(section.id); else next.add(section.id);
+      localStorage.setItem(progressKey, JSON.stringify([...next]));
+      completedTopics = next;
+      updateProgressSummary();
+      renderReadingSection(section, index);
+    });
+    article.querySelectorAll("[data-notes-reading-passage]").forEach((button) => button.addEventListener("click", () => {
+      readingPassageIndex = Number(button.dataset.notesReadingPassage);
+      renderReadingSection(section, index);
+    }));
+    article.querySelectorAll("[data-notes-reading-answer]").forEach((button) => button.addEventListener("click", () => {
+      readingAnswers[button.dataset.notesReadingAnswer] = button.dataset.letter;
+      renderReadingSection(section, index);
+    }));
+    article.querySelectorAll("[data-notes-reading-bookmark]").forEach((button) => button.addEventListener("click", () => {
+      storage.toggleBookmark(button.dataset.notesReadingBookmark);
+      renderReadingSection(section, index);
+    }));
+    article.querySelectorAll("[data-notes-reading-listen]").forEach((button) => button.addEventListener("click", () => {
+      const question = platformData.questionsById.get(button.dataset.notesReadingListen);
+      if (question && sound) sound.speak(`${question.question}. ${Object.entries(question.options || {}).map(([letter, text]) => `Option ${letter}: ${text}`).join(". ")}`);
+    }));
+    article.querySelectorAll("[data-notes-reading-explain]").forEach((button) => button.addEventListener("click", () => {
+      const question = platformData.questionsById.get(button.dataset.notesReadingExplain);
+      if (question && sound) sound.speak(nav.buildExplanationSpeechText(question));
+    }));
+    article.querySelector("[data-notes-reading-passage-listen]")?.addEventListener("click", () => sound?.speak(`${passage.title}. ${passage.text}`));
+    article.querySelector("[data-notes-listen]")?.addEventListener("click", () => sound?.speak(`${section.title}. ${section.intro}. ${passage.text}`));
+    article.querySelector("[data-notes-previous]")?.addEventListener("click", () => { if (index > 0) renderSection(index - 1); });
+    article.querySelector("[data-notes-next]")?.addEventListener("click", () => { if (index < sections.length - 1) renderSection(index + 1); });
+    updateReadingProgress();
   }
 
   function toggleReadAloud(text, readingMessage) {
@@ -550,6 +652,10 @@ document.addEventListener("DOMContentLoaded", async () => {
       return;
     }
     if (sound) sound.stopSpeaking();
+    if (section.readingPassages) {
+      renderReadingSection(section, index);
+      return;
+    }
     const wordCount = readingWordCount(section);
     const estimatedMinutes = Math.max(1, Math.ceil(wordCount / 200));
     const complete = completedTopics.has(section.id);

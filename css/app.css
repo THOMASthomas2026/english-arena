@@ -1030,13 +1030,19 @@ body.app-page :is(a, button, input, select, textarea):focus-visible {
    ========================================================================== */
 .reading-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-5);
   align-items: start;
 }
 
 .reading-layout > div { min-width: 0; width: 100%; }
 .reading-layout .passage-text { max-width: none; }
+.reading-layout > div:nth-child(2) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+  align-items: start;
+}
 
 .passage-text {
   max-width: var(--measure-reading);
@@ -1048,6 +1054,17 @@ body.app-page :is(a, button, input, select, textarea):focus-visible {
   border-radius: var(--radius-md);
   padding: var(--space-6);
   margin-top: var(--space-3);
+}
+
+.notes-reading-questions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.notes-reading-passage .passage-text {
+  max-width: none;
 }
 
 .study-front {
@@ -2296,6 +2313,14 @@ body.app-page :is(a, button, input, select, textarea):focus-visible {
   .quiz-setup-grid,
   .credits-grid,
   .feedback-row-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reading-layout > div:nth-child(2) {
+    grid-template-columns: 1fr;
+  }
+
+  .notes-reading-questions {
     grid-template-columns: 1fr;
   }
 

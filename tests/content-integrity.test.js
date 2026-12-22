@@ -60,3 +60,20 @@ test("Extracted Entrance & SAT bank contains 242 valid unique questions", () => 
     assert.ok(typeof q.explanation === "string" && q.explanation.length >= 10);
   }
 });
+
+test("Grade 12 Notes includes the Reading Comprehension unit", () => {
+  const notesHtml = fs.readFileSync(path.join(root, "pages", "notes.html"), "utf8");
+  const notesScript = fs.readFileSync(path.join(root, "js", "notes.js"), "utf8");
+  assert.match(notesHtml, /js\/data\.js/);
+  assert.match(notesScript, /id: "reading-comprehension"/);
+  assert.match(notesScript, /data\/reading-passages\.json/);
+  assert.match(notesScript, /data-notes-reading-answer/);
+});
+
+test("temporarily unavailable review destinations are not exposed in the UI", () => {
+  const files = ["pages/dashboard.html", "pages/about.html", "pages/quiz.html", "js/nav.js", "js/dashboard.js"];
+  for (const file of files) {
+    const content = fs.readFileSync(path.join(root, file), "utf8").replace(/<!--[\s\S]*?-->/g, "");
+    assert.doesNotMatch(content, /Mistake Review|Saved Questions|quiz\.html\?mode=(mistakes|bookmarks)/);
+  }
+});

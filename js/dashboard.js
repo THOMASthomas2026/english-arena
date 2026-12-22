@@ -121,8 +121,10 @@ document.addEventListener("DOMContentLoaded", async () => {
         detail: firstWeakTopic && firstWeakTopic.activeMistakes > 0
           ? `${firstWeakTopic.topic} currently has ${firstWeakTopic.activeMistakes} active mistake${firstWeakTopic.activeMistakes === 1 ? "" : "s"}.`
           : "Clearing missed questions strengthens your accuracy before exam day.",
-        href: `quiz.html?mode=mistakes${firstWeakTopic ? `&topic=${encodeURIComponent(firstWeakTopic.topic)}` : ""}`,
-        action: "Open Mistake Review",
+        href: firstWeakTopic
+          ? `quiz.html?mode=topic&topic=${encodeURIComponent(firstWeakTopic.topic)}`
+          : "quiz.html",
+        action: firstWeakTopic ? "Practice Weak Topic" : "Open Exam Arena",
         secondaryHref: lastActivity && lastActivity.href ? lastActivity.href : "library.html",
         secondaryAction: lastActivity && lastActivity.label ? "Continue where you left off" : "Open Study Library"
       };
