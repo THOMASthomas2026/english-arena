@@ -145,11 +145,11 @@ document.addEventListener("DOMContentLoaded", async () => {
       continueAction.textContent = "Continue reading";
       continueAction.dataset.resourceId = lastResource.id;
       continueAction.href = "#source-materials";
-      continueAction.addEventListener("click", () => {
+      continueAction.onclick = () => {
         const sourceMaterials = document.querySelector(".library-source-materials");
         if (sourceMaterials) sourceMaterials.open = true;
         openReader(lastResource);
-      }, { once: true });
+      };
     } else if (progress.lastActivity?.href && progress.lastActivity.type !== "library") {
       const lastHref = String(progress.lastActivity.href);
       const isConversation = lastHref.includes("conversation");
@@ -158,7 +158,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       continueCopy.textContent = `Continue ${progress.lastActivity.label || "your last session"} from Study Library.`;
       continueAction.textContent = "Continue in Study Library";
       continueAction.href = "#library-learning";
-      continueAction.addEventListener("click", (event) => {
+      continueAction.onclick = (event) => {
         event.preventDefault();
         if (isConversation) {
           const material = library.materials.find((item) => item.id === "conversations");
@@ -166,7 +166,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         } else {
           openLearningView(isQuiz ? "entrance" : "grade12");
         }
-      }, { once: true });
+      };
     }
   }
 
@@ -640,7 +640,10 @@ document.addEventListener("DOMContentLoaded", async () => {
     renderConversation();
   });
   document.getElementById("library-conversation-listen-prompt").addEventListener("click", () => speakConversation(conversationPrompt.textContent));
-    document.getElementById("library-conversation-listen-response").addEventListener("click", () => speakConversation((item.responseParts || [item.response]).join(". ")));
+  document.getElementById("library-conversation-listen-response").addEventListener("click", () => {
+    const item = visibleConversations()[conversationSession.index];
+    if (item) speakConversation((item.responseParts || [item.response]).join(". "));
+  });
   conversationToggleResponse.addEventListener("click", () => {
     conversationResponse.hidden = !conversationResponse.hidden;
     conversationToggleResponse.textContent = conversationResponse.hidden ? "Show model" : "Hide model";
