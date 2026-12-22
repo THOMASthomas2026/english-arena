@@ -3839,6 +3839,71 @@ body.public-home .trust-strip { background: var(--arena-blue) !important; color:
 body.public-home .trust-strip-inner { color: rgba(255,255,255,.88); }
 body.public-home .features-section { background: white; }
 body.public-home .feature-preview { background: linear-gradient(145deg, #0a1733, #112c63) !important; color: white !important; }
+
+/* Final hero composition: keep the student visible in the central visual area,
+   leave the cattle and landscape readable to the right, and retain the source
+   image's detail in both themes. */
+body.public-home .hero {
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(680px, 78vh, 820px) !important;
+  grid-template-columns: minmax(0, 0.84fr) minmax(420px, 1.16fr) !important;
+  overflow: hidden;
+  background-color: var(--landing-bg) !important;
+  background-image: url("../assets/images/north-shewa-hero.png") !important;
+  background-position: 45% center !important;
+  background-size: 170% auto !important;
+  background-repeat: no-repeat !important;
+}
+
+body.public-home .hero::before {
+  display: block !important;
+  z-index: -1;
+  background: linear-gradient(90deg, var(--landing-bg) 0%, color-mix(in srgb, var(--landing-bg) 94%, transparent) 35%, color-mix(in srgb, var(--landing-bg) 18%, transparent) 69%, transparent 100%) !important;
+}
+
+body.public-home .hero::after {
+  display: block !important;
+  z-index: -1;
+  background: linear-gradient(180deg, transparent 62%, color-mix(in srgb, var(--landing-bg) 88%, transparent) 100%) !important;
+}
+
+body.public-home .hero-copy {
+  max-width: 560px !important;
+}
+
+body.public-home .hero h1 {
+  max-width: 10ch !important;
+}
+
+html[data-theme="light"] body.public-home .hero {
+  background-color: #faf9f6 !important;
+  background-image: url("../assets/images/north-shewa-hero.png") !important;
+  background-position: 45% center !important;
+  background-size: 170% auto !important;
+  filter: none !important;
+}
+
+html[data-theme="light"] body.public-home .hero::before {
+  background: linear-gradient(90deg, rgba(250, 249, 246, 0.99) 0%, rgba(250, 249, 246, 0.94) 34%, rgba(250, 249, 246, 0.18) 70%, transparent 100%) !important;
+}
+
+@media (max-width: 760px) {
+  body.public-home .hero {
+    min-height: 760px !important;
+    grid-template-columns: 1fr !important;
+    background-position: 6% center !important;
+    background-size: 300% auto !important;
+  }
+
+  body.public-home .hero::before {
+    background: linear-gradient(180deg, color-mix(in srgb, var(--landing-bg) 98%, transparent) 0%, color-mix(in srgb, var(--landing-bg) 84%, transparent) 47%, color-mix(in srgb, var(--landing-bg) 18%, transparent) 100%) !important;
+  }
+
+  html[data-theme="light"] body.public-home .hero::before {
+    background: linear-gradient(180deg, rgba(250, 249, 246, 0.99) 0%, rgba(250, 249, 246, 0.88) 48%, rgba(250, 249, 246, 0.22) 100%) !important;
+  }
+}
 body.public-home .closing-section { background: linear-gradient(135deg, #071225, #123475) !important; }
 
 @media (max-width: 900px) {
