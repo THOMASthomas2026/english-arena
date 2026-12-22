@@ -3524,7 +3524,7 @@ html[data-theme="dark"] body.public-home .hero::after {
 /* Keep the North Shewa landscape as the hero backdrop after removing the
    separate portrait foreground layer. */
 html[data-theme] body.public-home .hero {
-  background: url("../assets/images/north-shewa-hero.png") center / cover no-repeat !important;
+  background: url("../assets/images/north-shewa-farmer.png") center 52% / cover no-repeat !important;
 }
 
 html[data-theme] body.public-home .hero-photo {
