@@ -7,7 +7,8 @@
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="../css/tokens.css">
   <link rel="stylesheet" href="../css/app.css">
-  <link rel="stylesheet" href="../css/design-system.css?v=theme-consistency-14">
+  <link rel="stylesheet" href="../css/design-system.css?v=theme-consistency-15">
+  <link rel="stylesheet" href="../css/enhancements.css?v=1">
 </head>
 <body class="app-page">
   <div class="arena-shell">
@@ -27,7 +28,7 @@
     </section>
 
     <!-- Accessibility & Theme Preferences -->
-    <section class="two-col-grid" aria-label="Appearance Preferences">
+    <section id="settings" class="two-col-grid" aria-label="Appearance and Study Preferences">
       <div class="surface-card">
         <div class="section-header">
           <h3>Color Theme</h3>
@@ -36,6 +37,32 @@
         <div id="settings-theme-controls" class="quiz-controls"></div>
       </div>
 
+      <div class="surface-card">
+        <div class="section-header">
+          <h3>Daily Study Goal</h3>
+        </div>
+        <p class="section-sub">Choose how many practice questions you want to answer each day (5 to 100).</p>
+        <div class="settings-goal-row">
+          <input id="settings-daily-goal" class="app-input" type="number" min="5" max="100" step="1" value="20" aria-label="Daily question goal">
+          <button id="save-daily-goal-btn" type="button" class="btn btn-primary btn-sm">Save Goal</button>
+          <span id="settings-goal-status" class="topic-meta" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="surface-card" aria-label="Your Study Progress">
+      <div class="section-header">
+        <div>
+          <h3>Your Study Progress</h3>
+          <p class="section-sub">Real progress stored privately for your student profile on this device.</p>
+        </div>
+        <button id="reset-progress-btn" type="button" class="btn btn-ghost btn-sm">Reset My Progress</button>
+      </div>
+      <div id="settings-progress-summary" class="settings-progress-summary"></div>
+      <div class="quiz-controls-group">
+        <a href="quiz.html?mode=mistakes" class="btn btn-secondary btn-sm">Mistake Review</a>
+        <a href="quiz.html?mode=bookmarks" class="btn btn-secondary btn-sm">Saved Questions</a>
+      </div>
     </section>
 
     <!-- Educational Content Credits -->

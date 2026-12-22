@@ -1,0 +1,400 @@
+/* English Arena — Scoped enhancements for Dashboard, Study Library, and Settings */
+
+/* Dashboard Live Overview Strip */
+.dashboard-stats-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.dashboard-stat-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  padding: 18px 20px;
+  border: 1px solid var(--ds-border);
+  border-radius: var(--premium-radius, 16px);
+  background: var(--ds-surface);
+  box-shadow: var(--ds-shadow-card);
+  transition: transform 180ms ease, border-color 180ms ease;
+}
+
+.dashboard-stat-tile:hover {
+  border-color: var(--ds-border-strong);
+  transform: translateY(-2px);
+}
+
+.dashboard-stat-label {
+  color: var(--ds-text-2);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.dashboard-stat-value {
+  color: var(--ds-text);
+  font-size: clamp(1.5rem, 2.4vw, 1.95rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.dashboard-stat-note {
+  color: var(--ds-muted);
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.dashboard-goal-bar {
+  width: 100%;
+  height: 7px;
+  margin-top: 4px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--ds-surface-2);
+}
+
+.dashboard-goal-bar-fill {
+  display: block;
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--ds-brand), #20b87b);
+  transition: width 320ms ease;
+}
+
+/* Dashboard Smart Guidance + Quick Shortcuts */
+.dashboard-action-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.dashboard-guidance-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px 24px;
+  border-left: 4px solid var(--ds-brand) !important;
+}
+
+.dashboard-guidance-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dashboard-guidance-label {
+  color: var(--ds-brand);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.dashboard-guidance-copy strong {
+  color: var(--ds-text);
+  font-size: clamp(1.18rem, 1.8vw, 1.4rem);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.dashboard-guidance-copy p {
+  margin: 0;
+  color: var(--ds-text-2);
+  font-size: 0.96rem;
+  line-height: 1.55;
+}
+
+.dashboard-guidance-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.dashboard-shortcuts-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 22px 24px;
+}
+
+.dashboard-shortcuts-card h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.dashboard-shortcut-list {
+  display: grid;
+  gap: 9px;
+}
+
+.dashboard-shortcut-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 14px;
+  border: 1px solid var(--ds-border);
+  border-radius: 12px;
+  background: var(--ds-surface-2);
+  color: var(--ds-text) !important;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.dashboard-shortcut-item:hover,
+.dashboard-shortcut-item:focus-visible {
+  background: var(--ds-hover);
+  border-color: var(--ds-brand);
+  transform: translateX(2px);
+}
+
+.dashboard-shortcut-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ds-text-2);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.dashboard-shortcut-pill {
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--ds-brand-soft);
+  color: var(--ds-brand);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.dashboard-shortcut-pill.is-warn {
+  background: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+/* Dashboard Recent Activity & Achievements Split */
+.dashboard-insights-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 16px;
+  margin-top: 28px;
+  margin-bottom: 28px;
+}
+
+.dashboard-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 22px 24px;
+}
+
+.dashboard-results-list {
+  display: grid;
+  gap: 10px;
+}
+
+.dashboard-result-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 13px 16px;
+  border: 1px solid var(--ds-border);
+  border-radius: 12px;
+  background: var(--ds-surface-2);
+}
+
+.dashboard-result-row h3 {
+  margin: 0 0 3px;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--ds-text);
+}
+
+.dashboard-result-row p {
+  margin: 0;
+  font-size: 0.83rem;
+  color: var(--ds-text-2);
+}
+
+.dashboard-result-score {
+  flex: 0 0 auto;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.dashboard-result-score.is-good {
+  background: var(--success-bg);
+  color: var(--success-text);
+  border: 1px solid var(--success-border);
+}
+
+.dashboard-result-score.is-mid {
+  background: var(--warning-bg);
+  color: var(--warning-text);
+  border: 1px solid var(--warning-border);
+}
+
+.dashboard-result-score.is-low {
+  background: var(--danger-bg);
+  color: var(--danger-text);
+  border: 1px solid var(--danger-border);
+}
+
+.dashboard-empty-state {
+  margin: 0;
+  padding: 18px;
+  border: 1px dashed var(--ds-border-strong);
+  border-radius: 12px;
+  color: var(--ds-text-2);
+  font-size: 0.94rem;
+  line-height: 1.55;
+  text-align: center;
+}
+
+.dashboard-badges-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.dashboard-badge-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 13px;
+  border: 1px solid var(--ds-border);
+  border-radius: 12px;
+  background: var(--ds-surface-2);
+  opacity: 0.62;
+}
+
+.dashboard-badge-tile.is-unlocked {
+  opacity: 1;
+  background: var(--ds-brand-soft);
+  border-color: color-mix(in srgb, var(--ds-brand) 38%, var(--ds-border));
+}
+
+.dashboard-badge-tile strong {
+  color: var(--ds-text);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.dashboard-badge-tile span {
+  color: var(--ds-text-2);
+  font-size: 0.78rem;
+  line-height: 1.35;
+}
+
+/* Study Library Live Progress Strip */
+.library-progress-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.library-progress-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 1px solid var(--ds-border);
+  border-radius: 999px;
+  background: var(--ds-surface-2);
+  color: var(--ds-text-2);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.library-progress-chip strong {
+  color: var(--ds-brand);
+}
+
+/* About / Settings Goal & Progress Controls */
+.settings-goal-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.settings-goal-row input[type="number"] {
+  width: 96px;
+  padding: 0 12px;
+}
+
+.settings-progress-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 12px 0 16px;
+  color: var(--ds-text-2);
+  font-size: 0.92rem;
+}
+
+.settings-progress-summary strong {
+  color: var(--ds-text);
+}
+
+/* Conversation Studio persisted note indicator */
+.conversation-controls button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .dashboard-stats-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard-action-grid,
+  .dashboard-insights-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .dashboard-stats-strip {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .dashboard-stat-tile {
+    padding: 14px;
+  }
+
+  .dashboard-badges-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-result-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .dashboard-guidance-actions > * {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dashboard-stat-tile,
+  .dashboard-shortcut-item,
+  .dashboard-goal-bar-fill {
+    transition: none;
+  }
+}

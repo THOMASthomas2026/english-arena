@@ -138,4 +138,56 @@ document.addEventListener("DOMContentLoaded", async () => {
   });
 
   renderFeedbackHistory();
+
+  // Daily study goal & progress summary controls
+  const goalInput = document.getElementById("settings-daily-goal");
+  const goalBtn = document.getElementById("save-daily-goal-btn");
+  const goalStatus = document.getElementById("settings-goal-status");
+  const progressSummary = document.getElementById("settings-progress-summary");
+  const resetProgressBtn = document.getElementById("reset-progress-btn");
+
+  function renderProgressSummary() {
+    const progress = storage.getProgress();
+    if (goalInput) goalInput.value = String(progress.dailyGoal || 20);
+    if (!progressSummary) return;
+    const analytics = storage.computeAnalytics(dataset.allQuestions);
+    progressSummary.innerHTML = `
+      <span><strong>${analytics.totalQuizzes}</strong> quizzes completed</span>
+      <span><strong>${analytics.overallAccuracy}%</strong> accuracy</span>
+      <span><strong>${analytics.mistakeCount}</strong> active mistakes</span>
+      <span><strong>${(progress.bookmarks || []).length}</strong> saved questions</span>
+      <span><strong>${(progress.lessonsCompleted || []).length}</strong> grammar lessons done</span>
+    `;
+  }
+
+  if (goalBtn && goalInput) {
+    goalBtn.addEventListener("click", () => {
+      const value = Math.round(Number(goalInput.value));
+      if (!Number.isFinite(value) || value < 5 || value > 100) {
+        if (goalStatus) goalStatus.textContent = "Enter a number from 5 to 100.";
+        goalInput.focus();
+        return;
+      }
+      storage.setDailyGoal(value);
+      if (goalStatus) goalStatus.textContent = `Goal saved (${value} questions/day).`;
+      renderProgressSummary();
+    });
+  }
+
+  if (resetProgressBtn) {
+    resetProgressBtn.addEventListener("click", async () => {
+      const ok = await nav.confirmModal({
+        title: "Reset Your Study Progress?",
+        message: "This clears quiz history, active mistakes, bookmarks, streaks, and completed lessons for your profile on this device. This cannot be undone.",
+        confirmLabel: "Reset Progress",
+        danger: true
+      });
+      if (!ok) return;
+      storage.resetAllProgress();
+      if (goalStatus) goalStatus.textContent = "Progress reset.";
+      renderProgressSummary();
+    });
+  }
+
+  renderProgressSummary();
 });

@@ -201,6 +201,22 @@ document.addEventListener("DOMContentLoaded", async () => {
       opt.value = "all_english";
       opt.textContent = `All ${dataset.allQuestions.length} English Questions`;
       setupFilterValue.appendChild(opt);
+    } else if (scope === "mistakes") {
+      setupFilterLabel.textContent = "3. Mistake Review";
+      setupFilterValue.disabled = true;
+      const count = Object.keys(storage.getProgress().mistakes || {}).length;
+      const opt = document.createElement("option");
+      opt.value = "all";
+      opt.textContent = count > 0 ? `All ${count} Missed Question${count === 1 ? "" : "s"}` : "No active mistakes yet";
+      setupFilterValue.appendChild(opt);
+    } else if (scope === "bookmarks") {
+      setupFilterLabel.textContent = "3. Saved Questions";
+      setupFilterValue.disabled = true;
+      const count = storage.getBookmarks().length;
+      const opt = document.createElement("option");
+      opt.value = "all";
+      opt.textContent = count > 0 ? `All ${count} Saved Question${count === 1 ? "" : "s"}` : "No saved questions yet";
+      setupFilterValue.appendChild(opt);
     } else {
       setupFilterLabel.textContent = "3. Exam Scope";
       setupFilterValue.disabled = true;
@@ -255,6 +271,10 @@ document.addEventListener("DOMContentLoaded", async () => {
         pool = pool.filter((q) => q.topic === filterValue || q.category === filterValue);
       }
       return pool;
+    }
+    if (scope === "bookmarks") {
+      const bookmarkIds = storage.getBookmarks();
+      return bookmarkIds.map((id) => dataset.questionsById.get(id)).filter(Boolean);
     }
     return [];
   }
@@ -830,6 +850,12 @@ document.addEventListener("DOMContentLoaded", async () => {
     } else if (scope === "full_all") {
       quizName = `All English Questions (${pool.length})`;
       subject = "All English Questions";
+    } else if (scope === "mistakes") {
+      quizName = `Mistake Review (${pool.length} Qs)`;
+      subject = "Mistake Review";
+    } else if (scope === "bookmarks") {
+      quizName = `Saved Questions (${pool.length} Qs)`;
+      subject = "Saved Questions";
     }
 
     beginSession({
@@ -1009,6 +1035,9 @@ document.addEventListener("DOMContentLoaded", async () => {
       resumeHref: "quiz.html?preset=learning_tenses"
     });
   } else if (modeParam === "mistakes") {
+    setupScope.value = "mistakes";
+    populateFilterDropdown();
+    updateAvailabilityPreview();
     const pool = buildQuestionPool("mistakes", topicParam || "all");
     if (pool.length > 0) {
       beginSession({
@@ -1019,6 +1048,25 @@ document.addEventListener("DOMContentLoaded", async () => {
         questions: pool,
         resumeHref: `quiz.html?mode=mistakes${topicParam ? `&topic=${encodeURIComponent(topicParam)}` : ""}`
       });
+    } else {
+      setupAvailability.textContent = "Great job — you have no missed questions waiting for review.";
+    }
+  } else if (modeParam === "bookmarks") {
+    setupScope.value = "bookmarks";
+    populateFilterDropdown();
+    updateAvailabilityPreview();
+    const pool = buildQuestionPool("bookmarks", "all");
+    if (pool.length > 0) {
+      beginSession({
+        quizName: `Saved Questions (${pool.length} Qs)`,
+        subject: "Saved Questions",
+        quizMode: quizModeParam === "exam" ? "exam" : "learning",
+        scopeMode: "bookmarks",
+        questions: pool,
+        resumeHref: "quiz.html?mode=bookmarks"
+      });
+    } else {
+      setupAvailability.textContent = "No saved questions yet. Click Save on any question to bookmark it for later.";
     }
   } else if (modeParam === "topic" && topicParam) {
     setupScope.value = "topic";

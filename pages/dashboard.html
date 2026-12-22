@@ -7,7 +7,8 @@
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="../css/tokens.css">
   <link rel="stylesheet" href="../css/app.css">
-  <link rel="stylesheet" href="../css/design-system.css?v=theme-consistency-14">
+  <link rel="stylesheet" href="../css/design-system.css?v=theme-consistency-15">
+  <link rel="stylesheet" href="../css/enhancements.css?v=1">
 </head>
 <body class="app-page dashboard-page">
   <div class="arena-shell">
@@ -16,23 +17,104 @@
     <section class="page-header dashboard-welcome" aria-labelledby="welcome-heading">
       <div class="page-header-copy">
         <span class="dashboard-eyebrow">Your learning space</span>
-        <h1 id="welcome-heading">Good morning</h1>
-        <p id="welcome-subtitle">Welcome to your learning space. What would you like to learn today?</p>
+        <h1 id="welcome-heading">Welcome back</h1>
+        <p id="welcome-subtitle">Track your real progress, jump back into unfinished practice, and focus on what matters most today.</p>
       </div>
     </section>
 
     <main class="dashboard-content">
+      <section class="dashboard-stats-strip" aria-label="Your study progress summary">
+        <article class="dashboard-stat-tile">
+          <span class="dashboard-stat-label">Today's Goal</span>
+          <strong id="stat-today-goal" class="dashboard-stat-value">0 / 20</strong>
+          <div class="dashboard-goal-bar" aria-hidden="true"><span id="stat-goal-fill" class="dashboard-goal-bar-fill"></span></div>
+          <span id="stat-goal-note" class="dashboard-stat-note">Questions answered today</span>
+        </article>
+        <article class="dashboard-stat-tile">
+          <span class="dashboard-stat-label">Study Streak</span>
+          <strong id="stat-streak" class="dashboard-stat-value">0 days</strong>
+          <span id="stat-xp-note" class="dashboard-stat-note">0 XP earned</span>
+        </article>
+        <article class="dashboard-stat-tile">
+          <span class="dashboard-stat-label">Overall Accuracy</span>
+          <strong id="stat-accuracy" class="dashboard-stat-value">—</strong>
+          <span id="stat-quizzes-note" class="dashboard-stat-note">0 quizzes completed</span>
+        </article>
+        <article class="dashboard-stat-tile">
+          <span class="dashboard-stat-label">Grammar Progress</span>
+          <strong id="stat-lessons" class="dashboard-stat-value">0 / 16</strong>
+          <span id="stat-vocab-note" class="dashboard-stat-note">0 vocab words studied</span>
+        </article>
+      </section>
+
+      <section class="dashboard-action-grid" aria-label="Recommended next steps and shortcuts">
+        <article class="surface-card dashboard-guidance-card">
+          <div id="dashboard-guidance-content">
+            <div class="dashboard-guidance-copy">
+              <span class="dashboard-guidance-label">Next step</span>
+              <strong>Loading your learning plan…</strong>
+              <p>Checking your recent study activity and progress.</p>
+            </div>
+          </div>
+        </article>
+
+        <aside class="surface-card dashboard-shortcuts-card" aria-labelledby="shortcuts-heading">
+          <h2 id="shortcuts-heading">Quick Review &amp; Tools</h2>
+          <div class="dashboard-shortcut-list">
+            <a class="dashboard-shortcut-item" href="quiz.html?mode=mistakes">
+              <span>Mistake Review</span>
+              <span class="dashboard-shortcut-meta"><span id="shortcut-mistakes-count" class="dashboard-shortcut-pill">0</span><span aria-hidden="true">→</span></span>
+            </a>
+            <a class="dashboard-shortcut-item" href="quiz.html?mode=bookmarks">
+              <span>Saved Questions</span>
+              <span class="dashboard-shortcut-meta"><span id="shortcut-bookmarks-count" class="dashboard-shortcut-pill">0</span><span aria-hidden="true">→</span></span>
+            </a>
+            <a class="dashboard-shortcut-item" href="about.html#settings">
+              <span>Daily Goal &amp; Settings</span>
+              <span class="dashboard-shortcut-meta"><span aria-hidden="true">→</span></span>
+            </a>
+          </div>
+        </aside>
+      </section>
+
       <section class="dashboard-modules" aria-labelledby="modules-heading">
         <div class="dashboard-section-heading"><span class="dashboard-section-kicker">Explore</span><h2 id="modules-heading">Choose a module</h2></div>
         <div class="modules-grid">
-          <article class="surface-card feature-card dashboard-module-card dashboard-library-card"><div class="dashboard-module-icon" aria-hidden="true">▤</div><div class="feature-card-body"><span class="dashboard-card-kicker">Your learning hub</span><h3>Study Library</h3><p>Read materials, practise interactively, listen, and review your progress in one place.</p></div><a class="dashboard-module-arrow" href="library.html" aria-label="Open Study Library">↗</a></article>
-          <article class="surface-card feature-card dashboard-module-card"><div class="dashboard-module-icon" aria-hidden="true">✦</div><div class="feature-card-body"><span class="dashboard-card-kicker">Reasoning skills</span><h3>Aptitude Practice</h3><p>Train your reasoning skills.</p></div><a class="dashboard-module-arrow" href="aptitude.html" aria-label="Open Aptitude Practice">↗</a></article>
-          <article class="surface-card feature-card dashboard-module-card"><div class="dashboard-module-icon" aria-hidden="true">Aa</div><div class="feature-card-body"><span class="dashboard-card-kicker">English foundations</span><h3>Grammar Academy</h3><p>Master English grammar.</p></div><a class="dashboard-module-arrow" href="grammar.html" aria-label="Open Grammar Academy">↗</a></article>
-          <article class="surface-card feature-card dashboard-module-card"><div class="dashboard-module-icon" aria-hidden="true">✓</div><div class="feature-card-body"><span class="dashboard-card-kicker">Timed practice</span><h3>Exam Arena</h3><p>Practice exam questions.</p></div><a class="dashboard-module-arrow" href="quiz.html" aria-label="Open Exam Arena">↗</a></article>
-          <article class="surface-card feature-card dashboard-module-card"><div class="dashboard-module-icon" aria-hidden="true">Ab</div><div class="feature-card-body"><span class="dashboard-card-kicker">Word power</span><h3>Vocabulary Practice</h3><p>Build your word power.</p></div><a class="dashboard-module-arrow" href="vocabulary.html" aria-label="Open Vocabulary Practice">↗</a></article>
-          <article class="surface-card feature-card dashboard-module-card"><div class="dashboard-module-icon" aria-hidden="true">▤</div><div class="feature-card-body"><span class="dashboard-card-kicker">Reading skills</span><h3>Reading Comprehension</h3><p>Improve reading comprehension.</p></div><a class="dashboard-module-arrow" href="reading.html" aria-label="Open Reading Comprehension">↗</a></article>
-          <article class="surface-card feature-card dashboard-module-card"><div class="dashboard-module-icon" aria-hidden="true">•••</div><div class="feature-card-body"><span class="dashboard-card-kicker">Speaking skills</span><h3>Conversation Practice</h3><p>Develop spoken English.</p></div><a class="dashboard-module-arrow" href="conversation.html" aria-label="Open Conversation Practice">↗</a></article>
+          <article class="surface-card feature-card dashboard-module-card dashboard-library-card"><div class="dashboard-module-icon" aria-hidden="true">▤</div><div class="feature-card-body"><span class="dashboard-card-kicker">Your learning hub</span><h3>Study Library</h3><p>Explore every connected learning path and source topic in one place.</p></div><a class="dashboard-module-arrow" href="library.html" aria-label="Open Study Library">↗</a></article>
+          <article class="surface-card feature-card dashboard-module-card"><div class="dashboard-module-icon" aria-hidden="true">∑</div><div class="feature-card-body"><span class="dashboard-card-kicker">Reasoning skills</span><h3>Aptitude Practice</h3><p>Train quantitative and logical reasoning skills.</p></div><a class="dashboard-module-arrow" href="aptitude.html" aria-label="Open Aptitude Practice">↗</a></article>
+          <article class="surface-card feature-card dashboard-module-card"><div class="dashboard-module-icon" aria-hidden="true">Aa</div><div class="feature-card-body"><span class="dashboard-card-kicker">English foundations</span><h3>Grammar Academy</h3><p>Master Grade 9–12 English grammar lessons.</p></div><a class="dashboard-module-arrow" href="grammar.html" aria-label="Open Grammar Academy">↗</a></article>
+          <article class="surface-card feature-card dashboard-module-card"><div class="dashboard-module-icon" aria-hidden="true">✓</div><div class="feature-card-body"><span class="dashboard-card-kicker">Timed practice</span><h3>Exam Arena</h3><p>Take full exams, topic drills, and saved reviews.</p></div><a class="dashboard-module-arrow" href="quiz.html" aria-label="Open Exam Arena">↗</a></article>
+          <article class="surface-card feature-card dashboard-module-card"><div class="dashboard-module-icon" aria-hidden="true">Ab</div><div class="feature-card-body"><span class="dashboard-card-kicker">Word power</span><h3>Vocabulary Practice</h3><p>Build meanings, synonyms, antonyms, and exam skills.</p></div><a class="dashboard-module-arrow" href="vocabulary.html" aria-label="Open Vocabulary Practice">↗</a></article>
+          <article class="surface-card feature-card dashboard-module-card"><div class="dashboard-module-icon" aria-hidden="true">¶</div><div class="feature-card-body"><span class="dashboard-card-kicker">Reading skills</span><h3>Reading Comprehension</h3><p>Read passages with audio and linked exam questions.</p></div><a class="dashboard-module-arrow" href="reading.html" aria-label="Open Reading Comprehension">↗</a></article>
+          <article class="surface-card feature-card dashboard-module-card"><div class="dashboard-module-icon" aria-hidden="true">↔</div><div class="feature-card-body"><span class="dashboard-card-kicker">Speaking skills</span><h3>Conversation Practice</h3><p>Develop natural spoken English with audio models.</p></div><a class="dashboard-module-arrow" href="conversation.html" aria-label="Open Conversation Practice">↗</a></article>
+          <article class="surface-card feature-card dashboard-module-card"><div class="dashboard-module-icon" aria-hidden="true">12</div><div class="feature-card-body"><span class="dashboard-card-kicker">Study reference</span><h3>Grade 12 Notes</h3><p>Read guided textbook lessons and verbal analogies.</p></div><a class="dashboard-module-arrow" href="notes.html" aria-label="Open Grade 12 Notes">↗</a></article>
         </div>
+      </section>
+
+      <section class="dashboard-insights-grid" aria-label="Recent activity and achievements">
+        <article class="surface-card dashboard-panel">
+          <div class="section-header">
+            <div>
+              <span class="dashboard-section-kicker">Learning history</span>
+              <h2 id="recent-heading">Recent results</h2>
+            </div>
+            <a class="btn btn-ghost btn-sm" href="quiz.html">New session</a>
+          </div>
+          <div id="recent-results-box">
+            <p class="dashboard-empty-state">No quiz activity yet. Start your first session to build your study record.</p>
+          </div>
+        </article>
+
+        <article class="surface-card dashboard-panel">
+          <div class="section-header">
+            <div>
+              <span class="dashboard-section-kicker">Milestones</span>
+              <h2 id="badges-heading">Achievements</h2>
+            </div>
+            <span id="badges-summary" class="badge">0 / 8</span>
+          </div>
+          <div id="dashboard-badges-grid" class="dashboard-badges-grid"></div>
+        </article>
       </section>
 
       <section class="dashboard-profiles" aria-labelledby="profiles-heading">

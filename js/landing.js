@@ -34,21 +34,6 @@ document.addEventListener("DOMContentLoaded", () => {
       // Keep verified fallback values already rendered in the HTML.
     });
 
-  if (false) {
-    minimalFooter.innerHTML = `
-      <div class="app-footer-brand">
-        <img src="assets/images/english-arena-mark.svg" alt="English Arena logo" class="app-footer-logo">
-        <span>English Arena</span>
-      </div>
-      <p class="app-footer-tagline">Learn. Practice. Achieve.</p>
-      <div class="app-footer-meta">
-        <span>© 2026 English Arena. All rights reserved.</span>
-        <a href="https://thomi.pages.dev/" target="_blank" rel="noopener noreferrer">Designed &amp; Developed by Thomas Tadege Eshibel</a>
-        <a href="#about">About &amp; Feedback</a>
-      </div>
-    `;
-  }
-
   function syncThemeButton() {
     const dark = storage.getTheme() === "dark";
     themeToggle.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
@@ -72,11 +57,10 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("[data-open-login]").forEach((button) => {
     button.addEventListener("click", () => {
       const destination = button.dataset.authDestination;
-      if (destination) {
-        const url = new URL(window.location.href);
-        url.searchParams.set("returnTo", destination);
-        window.history.replaceState({}, "", url);
-      }
+      const url = new URL(window.location.href);
+      if (destination) url.searchParams.set("returnTo", destination);
+      else url.searchParams.delete("returnTo");
+      window.history.replaceState({}, "", url);
       if (typeof loginDialog.showModal === "function") loginDialog.showModal();
       else loginDialog.setAttribute("open", "");
     });

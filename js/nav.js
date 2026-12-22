@@ -79,7 +79,9 @@ window.EnglishArena.nav = (() => {
     {
       label: "Practice & Track",
       items: [
-        { id: "quiz", label: "Exam Arena", href: "quiz.html", icon: ICONS.quiz }
+        { id: "quiz", label: "Exam Arena", href: "quiz.html", icon: ICONS.quiz },
+        { id: "mistakes", label: "Mistake Review", href: "quiz.html?mode=mistakes", icon: ICONS.reading },
+        { id: "saved", label: "Saved Questions", href: "quiz.html?mode=bookmarks", icon: ICONS.bookmarkOutline }
       ]
     },
     {

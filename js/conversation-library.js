@@ -50,9 +50,34 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
 
   storage.recordLibraryActivity({ resourceId: "conversations", type: "practice-start" });
+  const studentKey = user.studentId || "default";
+  const PRACTICED_KEY = `english_arena_conv_practiced_${studentKey}`;
+  const ROLEPLAY_KEY = `english_arena_conv_roleplay_${studentKey}`;
+  const loadPracticed = () => {
+    try {
+      const parsed = JSON.parse(localStorage.getItem(PRACTICED_KEY) || "[]");
+      return new Set(Array.isArray(parsed) ? parsed : []);
+    } catch (error) {
+      return new Set();
+    }
+  };
+  const savePracticed = (set) => {
+    try {
+      localStorage.setItem(PRACTICED_KEY, JSON.stringify(Array.from(set)));
+    } catch (error) {
+      // Ignore storage quota errors
+    }
+  };
+  try {
+    const savedNote = localStorage.getItem(ROLEPLAY_KEY);
+    if (savedNote && roleplayResponse) roleplayResponse.value = savedNote;
+  } catch (error) {
+    // Ignore storage read errors
+  }
+
   let topic = "all";
   let index = 0;
-  const practiced = new Set();
+  const practiced = loadPracticed();
 
   function visibleConversations() {
     return topic === "all" ? conversations : conversations.filter((item) => item.topic === topic);
@@ -74,14 +99,17 @@ document.addEventListener("DOMContentLoaded", async () => {
     index = Math.max(0, Math.min(index, list.length - 1));
     const item = list[index];
     const key = `${item.topic}-${item.number}`;
+    const isPracticed = practiced.has(key);
     countEl.textContent = `Prompt ${index + 1} of ${list.length}`;
     progressFill.style.width = `${((index + 1) / list.length) * 100}%`;
+    previous.disabled = index === 0;
+    next.disabled = index >= list.length - 1;
     card.innerHTML = `
       <div class="conversation-card-kicker">${escapeHtml(item.topic)} · Source prompt ${item.number}</div>
       <div class="conversation-turn conversation-turn-prompt"><span>Student prompt</span><p>${escapeHtml(item.prompt)}</p><button class="btn btn-ghost btn-sm" type="button" data-speak="prompt">Listen</button></div>
       <div class="conversation-turn conversation-turn-response"><span>Natural answer examples</span><div data-model-response><ul class="conversation-model-list">${(item.responseParts || [item.response]).map((part) => `<li>${escapeHtml(part)}</li>`).join("")}</ul></div><div class="conversation-turn-actions"><button class="btn btn-ghost btn-sm" type="button" data-toggle-response aria-pressed="false">Hide examples</button><button class="btn btn-ghost btn-sm" type="button" data-speak="response">Listen</button></div></div>
       <div class="conversation-coaching"><strong>Practice cue</strong><span>Answer first in your own words. Then listen to the model and notice the useful expression.</span></div>
-      <div class="conversation-practice-state" aria-live="polite">${practiced.has(key) ? "Practiced in this session" : "Not marked yet"}</div>`;
+      <div class="conversation-practice-state" aria-live="polite">${isPracticed ? "✓ Practiced (saved to your profile)" : "Not practiced yet"}</div>`;
     card.querySelector('[data-speak="prompt"]').addEventListener("click", () => speak(item.prompt));
     card.querySelector('[data-speak="response"]').addEventListener("click", () => speak((item.responseParts || [item.response]).join(". ")));
     card.querySelector("[data-toggle-response]").addEventListener("click", (event) => {
@@ -93,16 +121,17 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (listenAll) {
       listenAll.onclick = () => speak(`${item.prompt}. ${(item.responseParts || [item.response]).join(". ")}`);
     }
-    practice.textContent = practiced.has(key) ? "Practiced" : "Mark practiced";
-    practice.disabled = practiced.has(key);
+    practice.textContent = isPracticed ? "Practiced" : "Mark practiced";
+    practice.disabled = isPracticed;
   }
 
   topicSelect.addEventListener("change", () => { topic = topicSelect.value; index = 0; renderCard(); });
-  previous.addEventListener("click", () => { index -= 1; renderCard(); });
-  next.addEventListener("click", () => { index += 1; renderCard(); });
+  previous.addEventListener("click", () => { if (index > 0) { index -= 1; renderCard(); } });
+  next.addEventListener("click", () => { if (index < visibleConversations().length - 1) { index += 1; renderCard(); } });
   practice.addEventListener("click", () => {
     const item = visibleConversations()[index];
     practiced.add(`${item.topic}-${item.number}`);
+    savePracticed(practiced);
     storage.recordLibraryActivity({ resourceId: "conversations", type: "conversation-practice" });
     renderCard();
   });
@@ -110,8 +139,14 @@ document.addEventListener("DOMContentLoaded", async () => {
   document.getElementById("roleplay-save").addEventListener("click", () => {
     const value = roleplayResponse.value.trim();
     if (!value) { roleplayStatus.textContent = "Write a response first."; return; }
+    try {
+      localStorage.setItem(ROLEPLAY_KEY, value);
+    } catch (error) {
+      roleplayStatus.textContent = "Unable to save note on this device right now.";
+      return;
+    }
     storage.recordLibraryActivity({ resourceId: "conversations", topicId: "role-play", type: "topic-complete" });
-    roleplayStatus.textContent = "Your practice note is saved for this student profile.";
+    roleplayStatus.textContent = "Your practice note is saved to your student profile on this device.";
   });
 
   const promptLines = beginnerText.split(/\r?\n/)
