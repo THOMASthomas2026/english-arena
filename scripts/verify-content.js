@@ -67,6 +67,7 @@ const exam = inspectQuestions("questions-exam-pdf1.json");
 const grammar = inspectQuestions("questions-grammar-pdf2.json");
 const selective = inspectQuestions("questions-selective-english.json");
 const analogies = inspectQuestions("grade12-verbal-analogies.json");
+const satEntrance = inspectQuestions("library-sat-entrance-2015-2017.json");
 const aptitude = inspectQuestions("aptitude-original-questions.json");
 const conversations = questionList("basic-conversations.json");
 const vocabulary = readJson("vocabulary.json");
@@ -95,13 +96,14 @@ function noteTextForStats() {
   return fs.readFileSync(path.join(dataDir, "grade12-note.txt"), "utf8");
 }
 
-const englishBanks = [exam, grammar, selective, analogies];
+const englishBanks = [satEntrance, exam, grammar, selective, analogies];
 const stats = {
   generatedAt: new Date().toISOString(),
   questionBanks: {
     english: {
       records: englishBanks.reduce((sum, bank) => sum + bank.records, 0) + grade12EnglishScoredQuestions,
       uniquePrompts: new Set([
+        ...questionList("library-sat-entrance-2015-2017.json"),
         ...questionList("questions-exam-pdf1.json"),
         ...questionList("questions-grammar-pdf2.json"),
         ...questionList("questions-selective-english.json"),
@@ -109,6 +111,7 @@ const stats = {
       ].map((question) => String(question.question || "").trim().replace(/\s+/g, " ").toLowerCase()).filter(Boolean)).size + grade12EnglishScoredQuestions,
       sources: {
         entranceExam: exam.records,
+        satEntrance: satEntrance.records,
         grammar: grammar.records,
         selectiveEnglish: selective.records,
         verbalAnalogies: analogies.records,
@@ -132,7 +135,7 @@ const stats = {
     readingPassages: (readJson("reading-passages.json").passages || []).length,
     conversationPrompts: uniqueValidItems(conversations, ["prompt"])
   },
-  validation: { exam, grammar, selective, analogies, aptitude }
+  validation: { satEntrance, exam, grammar, selective, analogies, aptitude }
 };
 
 const invalidSources = Object.entries(stats.validation).filter(([, value]) => value.invalidRecords.length || value.duplicateIds.length || value.missingExplanations.length);

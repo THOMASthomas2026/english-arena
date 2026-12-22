@@ -10,11 +10,12 @@ const stats = JSON.parse(fs.readFileSync(path.join(root, "data", "content-stats.
 const studyLibrary = JSON.parse(fs.readFileSync(path.join(root, "data", "study-library.json"), "utf8"));
 
 test("verified content inventory contains the published question counts", () => {
-  assert.equal(stats.questionBanks.english.records, 362);
-  assert.equal(stats.questionBanks.english.uniquePrompts, 362);
+  assert.equal(stats.questionBanks.english.records, 604);
+  assert.equal(stats.questionBanks.english.uniquePrompts, 604);
   assert.equal(stats.questionBanks.aptitude.records, 100);
   assert.equal(stats.questionBanks.aptitude.uniquePrompts, 100);
   assert.equal(stats.questionBanks.english.sources.verbalAnalogies, 50);
+  assert.equal(stats.questionBanks.english.sources.satEntrance, 242);
   assert.equal(stats.questionBanks.english.sources.grade12EnglishPractice, 45);
   assert.equal(stats.questionBanks.english.sources.grade12EnglishScored, 45);
   assert.equal(stats.questionBanks.english.sources.grade12EnglishUnscored, 0);

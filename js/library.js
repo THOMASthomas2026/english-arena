@@ -114,7 +114,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     { id: "analogies", label: "Grade 12 Verbal Analogies (11.pdf)", questions: dataset.teacherAnalogies || [] },
     { id: "self_test", label: "Full 105-Question Self-Test", questions: dataset.examPdf1 || [] },
     { id: "grammar_bank", label: "Grammar Bank (54 Questions)", questions: dataset.grammarPdf2 || [] },
-    { id: "all_library", label: "All Entrance & English Questions", questions: [...satQuestions, ...(dataset.allQuestions || [])] }
+    { id: "all_library", label: "All Entrance & English Questions", questions: [...(dataset.allQuestions || [])] }
   ];
 
   // Shared embedded Exam / Question Engine (used by BOTH English Exam Arena & Aptitude!)

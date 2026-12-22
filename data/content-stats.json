@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2026-12-22T14:47:18.068Z",
+  "generatedAt": "2026-12-22T15:52:10.138Z",
   "questionBanks": {
     "english": {
-      "records": 362,
-      "uniquePrompts": 362,
+      "records": 604,
+      "uniquePrompts": 604,
       "sources": {
         "entranceExam": 105,
+        "satEntrance": 242,
         "grammar": 54,
         "selectiveEnglish": 108,
         "verbalAnalogies": 50,
@@ -30,6 +31,14 @@
     "conversationPrompts": 61
   },
   "validation": {
+    "satEntrance": {
+      "records": 242,
+      "uniqueIds": 242,
+      "uniquePrompts": 242,
+      "invalidRecords": [],
+      "duplicateIds": [],
+      "missingExplanations": []
+    },
     "exam": {
       "records": 105,
       "uniqueIds": 105,

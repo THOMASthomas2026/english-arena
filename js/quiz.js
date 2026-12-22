@@ -180,6 +180,19 @@ document.addEventListener("DOMContentLoaded", async () => {
       setupRandomCount.max = String(dataset.allQuestions.length);
       setupRandomCountHelp.textContent =
         `Enter a whole number from 1 to ${dataset.allQuestions.length}. Questions are selected randomly without repeats.`;
+    } else if (["sat_2025", "sat_2024", "sat_2022", "sat_verbal"].includes(scope)) {
+      setupFilterLabel.textContent = "3. Entrance Set";
+      setupFilterValue.disabled = true;
+      const labels = {
+        sat_2025: "2025 English Entrance Exam",
+        sat_2024: "2024 English Entrance Exam",
+        sat_2022: "2022 English Entrance Exam",
+        sat_verbal: "DBU SAT Verbal Reasoning"
+      };
+      const opt = document.createElement("option");
+      opt.value = scope;
+      opt.textContent = labels[scope];
+      setupFilterValue.appendChild(opt);
     } else if (scope === "full_selective") {
       setupFilterLabel.textContent = "3. Practice Set";
       setupFilterValue.disabled = true;
@@ -250,6 +263,15 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (scope === "random") {
       const count = getRequestedRandomCount();
       return count === null ? [] : shuffle(dataset.allQuestions).slice(0, count);
+    }
+    if (["sat_2025", "sat_2024", "sat_2022", "sat_verbal"].includes(scope)) {
+      const topicByScope = {
+        sat_2025: "English Entrance 2025",
+        sat_2024: "English Entrance 2024",
+        sat_2022: "English Entrance 2022",
+        sat_verbal: "SAT Verbal Reasoning"
+      };
+      return dataset.satEntrance.filter((q) => q.topic === topicByScope[scope]);
     }
     if (scope === "full_exam") {
       return [...dataset.examPdf1];
@@ -838,6 +860,15 @@ document.addEventListener("DOMContentLoaded", async () => {
     } else if (scope === "random") {
       quizName = `Random Mix (${pool.length} Qs)`;
       subject = "Mixed Topics";
+    } else if (["sat_2025", "sat_2024", "sat_2022", "sat_verbal"].includes(scope)) {
+      const labels = {
+        sat_2025: "2025 English Entrance Exam",
+        sat_2024: "2024 English Entrance Exam",
+        sat_2022: "2022 English Entrance Exam",
+        sat_verbal: "DBU SAT Verbal Reasoning"
+      };
+      quizName = `${labels[scope]} (${pool.length} Questions)`;
+      subject = labels[scope];
     } else if (scope === "full_exam") {
       quizName = "Full 105-Question Self-Test";
       subject = "Full 105-Question Self-Test";
@@ -1005,7 +1036,22 @@ document.addEventListener("DOMContentLoaded", async () => {
     });
   }
 
-  if (preset === "full_exam") {
+  if (["sat_2025", "sat_2024", "sat_2022", "sat_verbal"].includes(preset)) {
+    const labels = {
+      sat_2025: "2025 English Entrance Exam",
+      sat_2024: "2024 English Entrance Exam",
+      sat_2022: "2022 English Entrance Exam",
+      sat_verbal: "DBU SAT Verbal Reasoning"
+    };
+    beginSession({
+      quizName: labels[preset],
+      subject: labels[preset],
+      quizMode: "learning",
+      scopeMode: preset,
+      questions: buildQuestionPool(preset, "all"),
+      resumeHref: `quiz.html?preset=${preset}`
+    });
+  } else if (preset === "full_exam") {
     launchFullExamBtn.click();
   } else if (preset === "selective_english") {
     beginSession({

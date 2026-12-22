@@ -22,7 +22,7 @@ window.EnglishArena.data = (() => {
         if (window.location.protocol === "file:") {
           throw new Error("Local file protocol uses fallback bundle");
         }
-        const [contentMap, flagsDoc, lessonsDoc, readingDoc, pdf1Doc, pdf2Doc, selectiveEnglishDoc, vocabularyDoc, teacherAnalogiesDoc] =
+        const [contentMap, flagsDoc, lessonsDoc, readingDoc, pdf1Doc, pdf2Doc, selectiveEnglishDoc, vocabularyDoc, teacherAnalogiesDoc, satEntranceDoc] =
           await Promise.all([
             fetchJSON(`${basePath}/data/content-map.json`),
             fetchJSON(`${basePath}/data/source-flags.json`),
@@ -32,7 +32,8 @@ window.EnglishArena.data = (() => {
             fetchJSON(`${basePath}/data/questions-grammar-pdf2.json`),
             fetchJSON(`${basePath}/data/questions-selective-english.json`),
             fetchJSON(`${basePath}/data/vocabulary.json`),
-            fetchJSON(`${basePath}/data/grade12-verbal-analogies.json`)
+            fetchJSON(`${basePath}/data/grade12-verbal-analogies.json`),
+            fetchJSON(`${basePath}/data/library-sat-entrance-2015-2017.json`)
           ]);
 
         cache = normalize({
@@ -44,6 +45,7 @@ window.EnglishArena.data = (() => {
           grammarPdf2: pdf2Doc.questions || [],
           selectiveEnglish: selectiveEnglishDoc.questions || [],
           teacherAnalogies: teacherAnalogiesDoc.questions || [],
+          satEntrance: satEntranceDoc.questions || [],
           vocabulary: vocabularyDoc
         });
       } catch (err) {
@@ -69,7 +71,15 @@ window.EnglishArena.data = (() => {
       topic: q.topic || q.type || "Verbal Analogies",
       correctAnswer: q.correctAnswer || q.answer
     }));
+    const satEntrance = (raw.satEntrance || []).map((q) => ({
+      ...q,
+      source: q.source || "Eng ans SAT Entrance Exam 2015-2017.pdf",
+      category: q.category || "Entrance & SAT",
+      topic: q.topic || q.section || "Entrance & SAT",
+      originalQuestionNumber: q.originalQuestionNumber || q.number
+    }));
     const allQuestions = [
+      ...satEntrance,
       ...(raw.examPdf1 || []),
       ...(raw.grammarPdf2 || []),
       ...(raw.selectiveEnglish || []),
@@ -96,6 +106,7 @@ window.EnglishArena.data = (() => {
       grammarPdf2: raw.grammarPdf2 || [],
       selectiveEnglish: raw.selectiveEnglish || [],
       teacherAnalogies,
+      satEntrance,
       vocabulary: Array.isArray(raw.vocabulary)
         ? raw.vocabulary
         : [
