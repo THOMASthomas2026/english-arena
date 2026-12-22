@@ -29,9 +29,17 @@ test("published question banks contain no invalid or duplicate records", () => {
   }
 });
 
-test("Study Library publishes five canonical resources and all supplied source files", () => {
+test("Study Library publishes exactly the five supplied PDF resources", () => {
   assert.equal(studyLibrary.materials.length, 5);
   assert.equal(new Set(studyLibrary.materials.map((material) => material.id)).size, 5);
+  assert.deepEqual(studyLibrary.materials.map((material) => material.title), [
+    "22.pdf",
+    "11.pdf",
+    "160 Basic English conversations.pdf",
+    "Basic English for Beginners 2019.pdf",
+    "Eng ans SAT Entrance Exam 2015-2017.pdf"
+  ]);
+  assert.ok(studyLibrary.materials.every((material) => material.format === "PDF"));
   const sourceLabels = studyLibrary.materials
     .flatMap((material) => material.sourceFiles || [])
     .map((source) => source.label);
