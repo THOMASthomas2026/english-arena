@@ -4629,6 +4629,64 @@ body.app-page.dashboard-page .modules-grid .feature-card:hover {
   border-top-color: var(--ds-brand) !important;
 }
 
+/* Keep every dashboard module card on the same visual contract: equal
+   geometry, aligned label/title/body content, and one shared action position. */
+body.app-page.dashboard-page .dashboard-module-card {
+  display: flex;
+  min-height: 220px !important;
+  height: 100%;
+  flex-direction: column;
+  gap: 0;
+  padding: 20px !important;
+  border: 1px solid var(--ds-border) !important;
+  border-top: 3px solid var(--ds-brand) !important;
+  border-radius: 16px !important;
+  background: var(--ds-surface) !important;
+  box-shadow: var(--ds-shadow-card) !important;
+}
+
+body.app-page.dashboard-page .dashboard-module-card .dashboard-module-icon {
+  flex: 0 0 auto;
+  margin-bottom: 16px;
+}
+
+body.app-page.dashboard-page .dashboard-module-card .feature-card-body {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+body.app-page.dashboard-page .dashboard-card-kicker {
+  display: block;
+  min-height: 1em;
+  margin-bottom: 8px;
+  color: var(--ds-muted) !important;
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+body.app-page.dashboard-page .dashboard-module-card h3 {
+  margin: 0 0 7px;
+  font-size: 1.12rem !important;
+  line-height: 1.25;
+}
+
+body.app-page.dashboard-page .dashboard-module-card p {
+  margin: 0;
+  font-size: .92rem;
+  line-height: 1.45;
+}
+
+body.app-page.dashboard-page .dashboard-module-arrow {
+  right: 18px;
+  bottom: 17px;
+}
+
 /* Premium blue-and-gold learning surfaces shared by the study experiences. */
 body.app-page.library-page,
 body.app-page.notes-page,
