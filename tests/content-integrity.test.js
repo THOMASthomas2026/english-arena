@@ -7,6 +7,7 @@ const test = require("node:test");
 
 const root = path.resolve(__dirname, "..");
 const stats = JSON.parse(fs.readFileSync(path.join(root, "data", "content-stats.json"), "utf8"));
+const studyLibrary = JSON.parse(fs.readFileSync(path.join(root, "data", "study-library.json"), "utf8"));
 
 test("verified content inventory contains the published question counts", () => {
   assert.equal(stats.questionBanks.english.records, 356);
@@ -25,5 +26,14 @@ test("published question banks contain no invalid or duplicate records", () => {
     assert.deepEqual(bank.invalidRecords, []);
     assert.deepEqual(bank.duplicateIds, []);
     assert.deepEqual(bank.missingExplanations, []);
+  }
+});
+
+test("Study Library publishes all five original teacher files", () => {
+  assert.equal(studyLibrary.materials.length, 5);
+  for (const material of studyLibrary.materials) {
+    assert.ok(material.file, `${material.id} should have an original file link`);
+    const absoluteFile = path.resolve(root, "pages", material.file);
+    assert.ok(fs.existsSync(absoluteFile), `${material.id} file should exist: ${absoluteFile}`);
   }
 });
