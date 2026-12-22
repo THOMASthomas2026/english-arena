@@ -4687,6 +4687,45 @@ body.app-page.dashboard-page .dashboard-module-arrow {
   bottom: 17px;
 }
 
+/* Keep the Light/Dark switch inside the first content card on every logged-in
+   page. It remains in the same top-right corner on desktop and mobile. */
+body.app-page .page-theme-host {
+  position: relative !important;
+}
+
+body.app-page .page-theme-controls {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin: 0;
+}
+
+body.app-page .page-theme-controls .theme-switch-row {
+  gap: 4px;
+  padding: 3px;
+}
+
+body.app-page .page-theme-controls .theme-chip {
+  min-height: 34px;
+  padding: 5px 10px;
+  font-size: .78rem;
+}
+
+@media (max-width: 640px) {
+  body.app-page .page-theme-host {
+    padding-top: 64px !important;
+  }
+
+  body.app-page .page-theme-controls {
+    top: 12px;
+    right: 12px;
+  }
+}
+
 /* Premium blue-and-gold learning surfaces shared by the study experiences. */
 body.app-page.library-page,
 body.app-page.notes-page,

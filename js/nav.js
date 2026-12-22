@@ -159,9 +159,6 @@ window.EnglishArena.nav = (() => {
         </a>
       </div>
       <div class="mobile-topbar-right">
-        <button id="mobile-theme-btn" type="button" class="icon-btn" aria-label="Toggle Light or Dark Mode" title="Switch Theme">
-          ${currentTheme === "dark" ? ICONS.sun : ICONS.moon}
-        </button>
         <button id="mobile-sound-btn" type="button" class="icon-btn" aria-label="Toggle sound">
           ${soundEnabled ? ICONS.soundOn : ICONS.soundOff}
         </button>
@@ -230,7 +227,7 @@ window.EnglishArena.nav = (() => {
     `;
 
     const desktopThemeCorner = document.createElement("div");
-    desktopThemeCorner.className = "desktop-top-actions";
+    desktopThemeCorner.className = "page-theme-controls";
     desktopThemeCorner.innerHTML = `
       <div class="theme-switch-row theme-switch-corner" role="group" aria-label="Color Theme">
         <button id="theme-light-btn" type="button" class="theme-chip ${currentTheme === "light" ? "is-active" : ""}" data-theme-choice="light">
@@ -243,7 +240,15 @@ window.EnglishArena.nav = (() => {
         </button>
       </div>
     `;
-    headerMount.insertAdjacentElement("afterend", desktopThemeCorner);
+    const themeHost = shell.querySelector(
+      ".page-header, .library-hero, .hero-banner, .conversation-hero, #setup-panel, .surface-card:not(#app-topbar)"
+    );
+    if (themeHost) {
+      themeHost.classList.add("page-theme-host");
+      themeHost.appendChild(desktopThemeCorner);
+    } else {
+      headerMount.insertAdjacentElement("afterend", desktopThemeCorner);
+    }
 
     const layout = document.createElement("div");
     layout.className = "app-layout";
@@ -299,11 +304,6 @@ window.EnglishArena.nav = (() => {
     }
 
     function updateThemeButtons(theme) {
-      const mobThemeBtn = document.getElementById("mobile-theme-btn");
-      if (mobThemeBtn) {
-        mobThemeBtn.innerHTML = theme === "dark" ? ICONS.sun : ICONS.moon;
-        mobThemeBtn.setAttribute("aria-label", theme === "dark" ? "Switch to Light Mode" : "Switch to Dark Mode");
-      }
       document.querySelectorAll("[data-theme-choice]").forEach((btn) => {
         btn.classList.toggle("is-active", btn.dataset.themeChoice === theme);
       });
@@ -314,12 +314,8 @@ window.EnglishArena.nav = (() => {
       updateThemeButtons(next);
     }
 
-    const mobThemeBtn = document.getElementById("mobile-theme-btn");
     const lightBtn = document.getElementById("theme-light-btn");
     const darkBtn = document.getElementById("theme-dark-btn");
-    if (mobThemeBtn) {
-      mobThemeBtn.addEventListener("click", () => applyThemeChoice(storage.toggleTheme()));
-    }
     if (lightBtn) lightBtn.addEventListener("click", () => applyThemeChoice("light"));
     if (darkBtn) darkBtn.addEventListener("click", () => applyThemeChoice("dark"));
 
