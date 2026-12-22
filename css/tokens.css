@@ -188,8 +188,8 @@
 }
 
 [data-reading-size="normal"] {
-  --reading-font-size: 1rem;
-  --reading-line-height: 1.78;
+  --reading-font-size: 1.16rem;
+  --reading-line-height: 1.88;
 }
 
 [data-reading-size="large"] {

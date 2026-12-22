@@ -60,7 +60,11 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   function renderTopics() {
     const topics = ["all", ...new Set(conversations.map((item) => item.topic))];
-    topicSelect.innerHTML = topics.map((item) => `<option value="${escapeHtml(item)}">${item === "all" ? "All conversation prompts" : escapeHtml(item)}</option>`).join("");
+    topicSelect.innerHTML = topics.map((item) => {
+      const count = item === "all" ? conversations.length : conversations.filter((entry) => entry.topic === item).length;
+      const label = item === "all" ? "All conversations" : item;
+      return `<option value="${escapeHtml(item)}">${escapeHtml(label)} · ${count} prompts</option>`;
+    }).join("");
     topicSelect.value = topic;
   }
 

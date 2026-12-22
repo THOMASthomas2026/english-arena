@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const user = nav.init("conversation", "Spoken English · 210 Dialogues");
   if (!user) return;
 
-  const categoryFilters = document.getElementById("conversation-category-filters");
+  const categorySelect = document.getElementById("conversation-category-select");
   const searchInput = document.getElementById("conversation-search");
   const cardArea = document.getElementById("conversation-card-area");
   const metaArea = document.getElementById("conversation-meta");
@@ -25,11 +25,11 @@ document.addEventListener("DOMContentLoaded", async () => {
   let currentIndex = 0;
   let answerRevealed = false;
 
-  categoryFilters.innerHTML = [
-    '<button type="button" class="filter-pill is-active" data-category="all">All 210</button>',
+  categorySelect.innerHTML = [
+    `<option value="all">All conversations · ${dataset.items.length} prompts</option>`,
     ...dataset.categories.map(
       (category) =>
-        `<button type="button" class="filter-pill" data-category="${category.number}">${nav.escapeHtml(category.name)} · ${category.count}</button>`
+        `<option value="${category.number}">${nav.escapeHtml(category.name)} · ${category.count} prompts</option>`
     )
   ].join("");
 
@@ -159,13 +159,8 @@ document.addEventListener("DOMContentLoaded", async () => {
     });
   }
 
-  categoryFilters.addEventListener("click", (event) => {
-    const button = event.target.closest("[data-category]");
-    if (!button) return;
-    categoryFilters.querySelectorAll("[data-category]").forEach((filter) =>
-      filter.classList.toggle("is-active", filter === button)
-    );
-    activeCategory = button.dataset.category;
+  categorySelect.addEventListener("change", () => {
+    activeCategory = categorySelect.value;
     if (sound) sound.playSelect();
     applyFilters();
   });
@@ -191,9 +186,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     activeCategory = "all";
     searchTerm = "";
     searchInput.value = "";
-    categoryFilters.querySelectorAll("[data-category]").forEach((filter) =>
-      filter.classList.toggle("is-active", filter.dataset.category === "all")
-    );
+    categorySelect.value = "all";
     if (sound) sound.stopSpeaking();
     applyFilters();
   });

@@ -16,10 +16,6 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
   });
 
-  // Reading text size control
-  const readingMount = document.getElementById("settings-reading-size");
-  if (readingMount) nav.renderReadingControls(readingMount);
-
   // Theme control buttons synced with sidebar
   const themeMount = document.getElementById("settings-theme-controls");
   function renderThemeControl() {
@@ -47,8 +43,6 @@ document.addEventListener("DOMContentLoaded", async () => {
       document.querySelectorAll("[data-theme-choice]").forEach((chip) => {
         chip.classList.toggle("is-active", chip.dataset.themeChoice === next);
       });
-      const mobBtn = document.getElementById("mobile-theme-btn");
-      if (mobBtn) mobBtn.innerHTML = next === "dark" ? nav.ICONS.sun : nav.ICONS.moon;
       renderThemeControl();
     });
   }

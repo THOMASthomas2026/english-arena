@@ -6725,3 +6725,76 @@ body.app-page.dashboard-page .dashboard-utility-link:focus-visible {
   body.app-page.dashboard-page .dashboard-welcome { padding: 24px 20px 26px !important; }
   body.app-page.dashboard-page .modules-grid { grid-template-columns: 1fr !important; }
 }
+
+/* Premium navigation finish: consistent, tactile, and theme-safe. */
+body.app-page .app-sidebar {
+  background: linear-gradient(180deg, var(--ds-surface), color-mix(in srgb, var(--ds-brand-soft) 22%, var(--ds-surface)));
+  border-right: 1px solid var(--ds-border);
+  box-shadow: 14px 0 34px rgba(15, 23, 42, .08);
+  padding: 18px 14px;
+}
+
+body.app-page .sidebar-header {
+  padding: 8px 10px 18px;
+  border-bottom: 1px solid var(--ds-border);
+}
+
+body.app-page .sidebar-group { margin-top: 22px; }
+
+body.app-page .sidebar-group-label {
+  margin: 0 10px 9px;
+  color: var(--ds-brand);
+  font-size: .67rem;
+  font-weight: 900;
+  letter-spacing: .16em;
+}
+
+body.app-page .sidebar-link {
+  min-height: 46px;
+  margin: 4px 0;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-radius: 13px;
+  color: var(--ds-text-muted);
+  transition: transform .18s ease, background .18s ease, border-color .18s ease, color .18s ease, box-shadow .18s ease;
+}
+
+body.app-page .sidebar-link:hover,
+body.app-page .sidebar-link:focus-visible {
+  transform: translateX(3px);
+  color: var(--ds-text-primary);
+  background: var(--ds-hover);
+  border-color: var(--ds-border-strong);
+}
+
+body.app-page .sidebar-link.is-active,
+body.app-page .sidebar-link.is-active:hover {
+  color: var(--ds-brand);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--ds-brand-soft) 78%, var(--ds-surface)), var(--ds-surface));
+  border-color: color-mix(in srgb, var(--ds-brand) 32%, var(--ds-border));
+  box-shadow: inset 3px 0 0 var(--ds-brand), 0 8px 18px rgba(15, 23, 42, .08);
+}
+
+body.app-page .sidebar-link .sidebar-icon { color: currentColor; }
+
+body.app-page .sidebar-footer {
+  margin-top: 18px;
+  padding: 12px;
+  border: 1px solid var(--ds-border);
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--ds-surface-raised) 78%, var(--ds-brand-soft));
+}
+
+body.app-page .sidebar-action-btn {
+  width: 100%;
+  min-height: 42px;
+  justify-content: flex-start;
+  border-radius: 11px;
+}
+
+body.app-page .mobile-topbar {
+  border-bottom: 1px solid var(--ds-border);
+  background: color-mix(in srgb, var(--ds-surface) 88%, transparent);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, .08);
+  backdrop-filter: blur(16px);
+}

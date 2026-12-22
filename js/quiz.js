@@ -29,7 +29,6 @@ document.addEventListener("DOMContentLoaded", async () => {
   const bookmarkBtn = document.getElementById("bookmark-btn");
   const quizSpeakBtn = document.getElementById("quiz-speak-btn");
   const reportQuestionLink = document.getElementById("report-question-link");
-  const quizReadingSizeEl = document.getElementById("quiz-reading-size");
   const counterEl = document.getElementById("quiz-counter");
   const timerEl = document.getElementById("quiz-timer");
   const examTopProgress = document.getElementById("exam-top-progress");
@@ -181,13 +180,6 @@ document.addEventListener("DOMContentLoaded", async () => {
       setupRandomCount.max = String(dataset.allQuestions.length);
       setupRandomCountHelp.textContent =
         `Enter a whole number from 1 to ${dataset.allQuestions.length}. Questions are selected randomly without repeats.`;
-    } else if (scope === "saved") {
-      setupFilterLabel.textContent = "3. Saved Scope";
-      setupFilterValue.disabled = true;
-      const opt = document.createElement("option");
-      opt.value = "all_saved";
-      opt.textContent = "All Bookmarked Questions";
-      setupFilterValue.appendChild(opt);
     } else if (scope === "full_selective") {
       setupFilterLabel.textContent = "3. Practice Set";
       setupFilterValue.disabled = true;
@@ -254,10 +246,6 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
     if (scope === "full_all") {
       return [...dataset.allQuestions];
-    }
-    if (scope === "saved") {
-      const ids = storage.getBookmarks();
-      return ids.map((id) => dataset.questionsById.get(id)).filter(Boolean);
     }
     if (scope === "mistakes") {
       const progress = storage.getProgress();
@@ -830,9 +818,6 @@ document.addEventListener("DOMContentLoaded", async () => {
     } else if (scope === "random") {
       quizName = `Random Mix (${pool.length} Qs)`;
       subject = "Mixed Topics";
-    } else if (scope === "saved") {
-      quizName = `Saved Questions (${pool.length} Qs)`;
-      subject = "Saved Questions";
     } else if (scope === "full_exam") {
       quizName = "Full 105-Question Self-Test";
       subject = "Full 105-Question Self-Test";
@@ -960,8 +945,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
   });
 
-  // Initialize setup dropdowns, reading controls, and handle URL deep links
-  if (quizReadingSizeEl) nav.renderReadingControls(quizReadingSizeEl);
+  // Initialize setup dropdowns and handle URL deep links
   populateFilterDropdown();
 
   const urlParams = new URLSearchParams(window.location.search);
@@ -1024,18 +1008,6 @@ document.addEventListener("DOMContentLoaded", async () => {
       questions: buildQuestionPool("topic", "Tenses"),
       resumeHref: "quiz.html?preset=learning_tenses"
     });
-  } else if (modeParam === "saved") {
-    const pool = buildQuestionPool("saved", "all");
-    if (pool.length > 0) {
-      beginSession({
-        quizName: `Saved Questions (${pool.length} Qs)`,
-        subject: "Saved Questions",
-        quizMode: "learning",
-        scopeMode: "saved",
-        questions: pool,
-        resumeHref: "saved.html"
-      });
-    }
   } else if (modeParam === "mistakes") {
     const pool = buildQuestionPool("mistakes", topicParam || "all");
     if (pool.length > 0) {
@@ -1045,7 +1017,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         quizMode: "learning",
         scopeMode: "mistakes",
         questions: pool,
-        resumeHref: "progress.html#mistakes"
+        resumeHref: `quiz.html?mode=mistakes${topicParam ? `&topic=${encodeURIComponent(topicParam)}` : ""}`
       });
     }
   } else if (modeParam === "topic" && topicParam) {

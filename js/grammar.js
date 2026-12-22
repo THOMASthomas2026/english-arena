@@ -9,9 +9,6 @@ document.addEventListener("DOMContentLoaded", async () => {
   const topicSelectEl = document.getElementById("grammar-topic-select");
   const lessonDetailEl = document.getElementById("lesson-detail");
   const progressBadge = document.getElementById("grammar-progress-badge");
-  const readingSizeEl = document.getElementById("grammar-reading-size");
-  if (readingSizeEl) nav.renderReadingControls(readingSizeEl);
-
   const dataset = await data.load("..");
   const lessons = dataset.lessons;
   const params = new URLSearchParams(window.location.search);

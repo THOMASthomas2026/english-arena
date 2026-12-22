@@ -518,18 +518,13 @@ window.EnglishArena.storage = (() => {
     return setTheme(getTheme() === "dark" ? "light" : "dark");
   }
 
-  // Adjustable reading text size ("small" | "normal" | "large")
+  // Reading content is intentionally fixed at the comfortable large scale.
   function getReadingSize() {
-    try {
-      const saved = localStorage.getItem(KEYS.FONT_SIZE);
-      return ["small", "normal", "large"].includes(saved) ? saved : "normal";
-    } catch (e) {
-      return "normal";
-    }
+    return "large";
   }
 
   function applyReadingSize(size) {
-    const valid = ["small", "normal", "large"].includes(size) ? size : "normal";
+    const valid = "large";
     if (typeof document !== "undefined" && document.documentElement) {
       document.documentElement.setAttribute("data-reading-size", valid);
     }
@@ -547,7 +542,7 @@ window.EnglishArena.storage = (() => {
   }
 
   function resetReadingSize() {
-    return setReadingSize("normal");
+    return setReadingSize("large");
   }
 
   // Question bookmarks

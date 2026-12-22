@@ -225,12 +225,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       setupAvailability.textContent = `Enter a whole number from 1 to ${randomCountInput.max}.`;
       startBtn.disabled = true;
     } else {
-      const unscored = pool.filter((question) => question.correctAnswer === null).length;
-      const scored = pool.length - unscored;
-      const modeLabel = setupMode.value === "exam" ? "Exam mode" : "Learning mode";
-      setupAvailability.textContent = pool.length
-        ? `${pool.length} questions ready · ${scored} scored${unscored ? ` · ${unscored} not scored` : ""} · ${modeLabel}`
-        : "No questions match this topic.";
+      setupAvailability.textContent = "";
       startBtn.disabled = pool.length === 0 || (setupSet.value === "exam100" && pool.length < 100);
     }
     start100ExamBtn.disabled = questions.length < 100;

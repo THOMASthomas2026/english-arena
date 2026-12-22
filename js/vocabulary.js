@@ -65,8 +65,6 @@ document.addEventListener("DOMContentLoaded", async () => {
   let examTimerId = null;
   const todayKey = new Date().toISOString().slice(0, 10);
 
-  if (document.getElementById("vocab-reading-size")) nav.renderReadingControls(document.getElementById("vocab-reading-size"));
-
   const gradeEntries = () => {
     if (selectedGrade !== "all") return vocabularyByGrade[selectedGrade] || [];
     return [
@@ -399,11 +397,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     const requested = examCount?.value === "custom"
       ? Math.min(Math.floor(Number(examCustomCount?.value)), available.length)
       : Math.min(Number(examCount?.value), available.length);
-    if (requested < 50) {
+    if (!Number.isSafeInteger(requested) || requested < 1) {
       if (examAvailability) {
-        examAvailability.textContent = examCount?.value === "custom"
-          ? "Enter a whole-number count from 50 up to the available questions."
-          : "At least 50 verified vocabulary questions are required for an exam.";
+        examAvailability.textContent = "Enter a whole-number count from 1 up to the available questions.";
       }
       return;
     }

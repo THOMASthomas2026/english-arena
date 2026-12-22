@@ -26,14 +26,10 @@ window.EnglishArena.nav = (() => {
       '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>',
     conversation:
       '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/><path d="M8 9h8"/><path d="M8 13h5"/></svg>',
-    saved:
-      '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>',
     bookmarkOutline:
       '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>',
     bookmarkFilled:
       '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>',
-    progress:
-      '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>',
     about:
       '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>',
     sun:
@@ -83,9 +79,7 @@ window.EnglishArena.nav = (() => {
     {
       label: "Practice & Track",
       items: [
-        { id: "quiz", label: "Exam Arena", href: "quiz.html", icon: ICONS.quiz },
-        { id: "saved", label: "Saved Questions", href: "saved.html", icon: ICONS.saved },
-        { id: "progress", label: "My Progress", href: "progress.html", icon: ICONS.progress }
+        { id: "quiz", label: "Exam Arena", href: "quiz.html", icon: ICONS.quiz }
       ]
     },
     {
@@ -337,34 +331,6 @@ window.EnglishArena.nav = (() => {
     return user;
   }
 
-  // Apply the persistent large reading setting without per-page controls.
-  function renderReadingControls(container) {
-    if (!container || !window.EnglishArena.storage) return;
-    const storage = window.EnglishArena.storage;
-    const current = storage.getReadingSize();
-    const options = [
-      { value: "small", label: "Small", description: "Compact reading" },
-      { value: "normal", label: "Normal", description: "Recommended" },
-      { value: "large", label: "Large", description: "Comfortable reading" }
-    ];
-    container.innerHTML = options.map((option) => `
-      <button type="button" class="reading-size-option${option.value === current ? " is-active" : ""}"
-        data-reading-size-option="${option.value}" aria-pressed="${option.value === current}">
-        <strong>${option.label}</strong><span>${option.description}</span>
-      </button>
-    `).join("");
-    container.querySelectorAll("[data-reading-size-option]").forEach((button) => {
-      button.addEventListener("click", () => {
-        const selected = storage.setReadingSize(button.dataset.readingSizeOption);
-        container.querySelectorAll("[data-reading-size-option]").forEach((item) => {
-          const active = item.dataset.readingSizeOption === selected;
-          item.classList.toggle("is-active", active);
-          item.setAttribute("aria-pressed", String(active));
-        });
-      });
-    });
-  }
-
   function cleanSpeechText(text) {
     return String(text || "")
       .replace(/_{2,}|-{3,}/g, " blank ")
@@ -553,7 +519,6 @@ window.EnglishArena.nav = (() => {
     escapeHtml,
     formatSourceName,
     confirmModal,
-    renderReadingControls,
     renderExplanationHtml,
     buildExplanationSpeechText,
     cleanSpeechText,

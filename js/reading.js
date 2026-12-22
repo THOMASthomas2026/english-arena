@@ -8,9 +8,6 @@ document.addEventListener("DOMContentLoaded", async () => {
   const tabsEl = document.getElementById("passage-tabs");
   const workspaceEl = document.getElementById("reading-workspace");
   const essayGridEl = document.getElementById("essay-notes-grid");
-  const readingSizeEl = document.getElementById("reading-reading-size");
-  if (readingSizeEl) nav.renderReadingControls(readingSizeEl);
-
   const dataset = await data.load("..");
   const passages = dataset.reading.passages || [];
   let activePassageId = passages[0] && passages[0].id;

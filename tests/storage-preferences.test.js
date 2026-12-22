@@ -29,11 +29,11 @@ function createStorageHarness() {
   return context.window.EnglishArena.storage;
 }
 
-test("reading-size preferences default to normal and persist valid selections", () => {
+test("reading-size preferences stay fixed at the large reading scale", () => {
   const storage = createStorageHarness();
-  assert.equal(storage.getReadingSize(), "normal");
-  assert.equal(storage.setReadingSize("small"), "small");
-  assert.equal(storage.getReadingSize(), "small");
-  assert.equal(storage.setReadingSize("invalid"), "normal");
-  assert.equal(storage.getReadingSize(), "normal");
+  assert.equal(storage.getReadingSize(), "large");
+  assert.equal(storage.setReadingSize("small"), "large");
+  assert.equal(storage.getReadingSize(), "large");
+  assert.equal(storage.setReadingSize("invalid"), "large");
+  assert.equal(storage.getReadingSize(), "large");
 });

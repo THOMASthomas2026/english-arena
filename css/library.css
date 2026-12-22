@@ -58,6 +58,8 @@
 .library-conversation-workspace p { margin: 0; color: var(--text-secondary); }
 .library-conversation-topic-label, .library-roleplay-label { display: grid; gap: 7px; color: var(--text-secondary); font-size: .8rem; font-weight: 700; }
 .library-conversation-topic-label { min-width: min(280px, 100%); }
+.conversation-topic-picker { display: grid; min-width: min(360px, 100%); gap: 8px; color: var(--text-secondary); font-size: .78rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.conversation-topic-picker .app-select { min-height: 48px; border: 1px solid color-mix(in srgb, var(--primary) 24%, var(--border-subtle)); border-radius: 14px; background: linear-gradient(135deg, var(--bg-surface), var(--primary-soft)); color: var(--text-primary); font-size: 1rem; font-weight: 700; box-shadow: 0 8px 20px color-mix(in srgb, var(--primary) 10%, transparent); }
 .library-conversation-card { display: grid; gap: 14px; max-width: 76ch; width: 100%; margin: 0 auto; }
 .library-conversation-card .conversation-turn { margin: 0; }
 .library-conversation-status { color: var(--text-secondary); font-size: .84rem; text-align: center; }

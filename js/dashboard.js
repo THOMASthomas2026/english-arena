@@ -1,7 +1,6 @@
 // Main Dashboard controller for English Arena.
 // The dashboard intentionally renders only personalized navigation and recent
-// activity; progress, feedback, saved questions, and study data remain in
-// their dedicated pages and storage modules.
+// activity and feedback remain available through the shared navigation.
 document.addEventListener("DOMContentLoaded", async () => {
   const { nav, storage, data } = window.EnglishArena;
   const user = nav.init("dashboard", "Grade 12 Exam Preparation");
@@ -68,7 +67,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         label: "Revision recommended",
         title: `Review ${analytics.mistakeCount} missed question${analytics.mistakeCount === 1 ? "" : "s"}.`,
         detail: firstWeakTopic && firstWeakTopic.activeMistakes > 0 ? `${firstWeakTopic.topic} currently has ${firstWeakTopic.activeMistakes} active mistake${firstWeakTopic.activeMistakes === 1 ? "" : "s"}.` : "Your mistake list is the clearest place to continue.",
-        href: "progress.html#mistakes",
+        href: `quiz.html?mode=mistakes${firstWeakTopic ? `&topic=${encodeURIComponent(firstWeakTopic.topic)}` : ""}`,
         action: "Open mistake review"
       };
     } else if (firstWeakTopic) {
