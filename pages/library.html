@@ -21,7 +21,7 @@
         <p>Master English, strengthen your reasoning skills, and prepare confidently for entrance examinations through structured lessons and interactive practice.</p>
       </div>
       <div class="library-hero-actions">
-        <a class="btn btn-primary" href="quiz.html">Start a practice session</a>
+        <a id="library-start-practice" class="btn btn-primary" href="#library-learning">Start a practice session</a>
         <a class="btn btn-secondary" href="progress.html">View progress</a>
       </div>
     </section>
@@ -32,7 +32,7 @@
         <h2 id="continue-title">Ready for your next step?</h2>
         <p id="library-continue-copy">Choose a learning path to begin your first session.</p>
       </div>
-      <a id="library-continue-action" class="btn btn-primary" href="quiz.html">Start learning</a>
+      <a id="library-continue-action" class="btn btn-primary" href="#library-learning">Start learning</a>
     </section>
 
     <section class="library-stat-strip" aria-label="Study Library statistics">
@@ -66,6 +66,23 @@
         <div class="library-session-summary"><strong id="library-session-availability">Loading available questions…</strong><span id="library-session-breakdown"></span></div>
         <div class="library-session-actions"><button id="library-session-generate" type="button" class="btn btn-primary">Generate session</button><button id="library-session-open-notes" type="button" class="btn btn-secondary" hidden>Read related notes</button></div>
       </div>
+
+      <section id="library-conversation-workspace" class="library-conversation-workspace surface-card" hidden aria-labelledby="library-conversation-title">
+        <div class="section-header">
+          <div><span class="library-eyebrow">CONVERSATION PRACTICE</span><h2 id="library-conversation-title">Everyday Conversations</h2><p>Answer the student prompt in your own words, then compare it with the teacher-provided model.</p></div>
+          <label class="library-conversation-topic-label">Topic<select id="library-conversation-topic" class="app-select"></select></label>
+        </div>
+        <div class="conversation-progress" aria-label="Conversation progress"><span id="library-conversation-progress"></span></div>
+        <div class="library-conversation-card">
+          <div class="conversation-card-kicker" id="library-conversation-kicker"></div>
+          <div class="conversation-turn conversation-turn-prompt"><span>Student prompt</span><p id="library-conversation-prompt"></p><button id="library-conversation-listen-prompt" class="btn btn-ghost btn-sm" type="button">Listen</button></div>
+          <div class="conversation-turn conversation-turn-response"><span>Teacher-provided model response</span><p id="library-conversation-response"></p><div class="conversation-turn-actions"><button id="library-conversation-toggle-response" class="btn btn-ghost btn-sm" type="button" aria-pressed="false">Hide model</button><button id="library-conversation-listen-response" class="btn btn-ghost btn-sm" type="button">Listen</button></div></div>
+          <div class="conversation-coaching"><strong>Practice cue</strong><span>Speak first in your own words. Then compare the useful expression and try again.</span></div>
+          <label class="library-roleplay-label">Your response<textarea id="library-conversation-response-input" class="app-textarea" rows="4" placeholder="Write or speak your own response here..."></textarea></label>
+          <div class="library-conversation-status" id="library-conversation-status" aria-live="polite">Not marked yet</div>
+        </div>
+        <div class="conversation-controls"><button id="library-conversation-previous" type="button" class="btn btn-secondary">Previous</button><button id="library-conversation-practice" type="button" class="btn btn-primary">Mark practiced</button><button id="library-conversation-next" type="button" class="btn btn-secondary">Next</button></div>
+      </section>
 
       <section id="library-session-workspace" class="library-session-workspace" hidden>
         <div class="library-session-main surface-card">

@@ -1,0 +1,11 @@
+{
+  "name": "english-arena",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node scripts/verify-content.js",
+    "test": "node --test tests/*.test.js",
+    "verify:content": "node scripts/verify-content.js",
+    "serve": "node scripts/serve.js"
+  }
+}

@@ -14,6 +14,8 @@ function sendResult(res, statusCode, success, headers) {
   res.setHeader("Content-Type", "application/json; charset=utf-8");
   res.setHeader("Cache-Control", "no-store, max-age=0");
   res.setHeader("X-Content-Type-Options", "nosniff");
+  res.setHeader("X-Frame-Options", "DENY");
+  res.setHeader("Referrer-Policy", "no-referrer");
   Object.entries(headers || {}).forEach(([name, value]) => res.setHeader(name, value));
   res.end(JSON.stringify({ success }));
 }

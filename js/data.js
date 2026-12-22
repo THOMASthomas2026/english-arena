@@ -72,7 +72,8 @@ window.EnglishArena.data = (() => {
     const allQuestions = [
       ...(raw.examPdf1 || []),
       ...(raw.grammarPdf2 || []),
-      ...(raw.selectiveEnglish || [])
+      ...(raw.selectiveEnglish || []),
+      ...teacherAnalogies
     ];
     const questionsById = new Map();
     allQuestions.forEach((q) => questionsById.set(q.id, q));

@@ -711,12 +711,19 @@ body.public-home a {
   border: 1px solid var(--landing-border);
   border-left: 4px solid var(--landing-blue);
   border-radius: 14px;
-  background: linear-gradient(135deg, var(--landing-bg), var(--landing-blue-soft));
+  background: var(--landing-surface);
+  box-shadow: 0 10px 30px rgba(32, 44, 50, 0.06);
+  transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
 }
 
 .resource-stat-aptitude {
-  border-left-color: #347b4c;
-  background: linear-gradient(135deg, var(--landing-bg), rgba(52, 123, 76, 0.1));
+  border-left-color: var(--landing-cyan);
+}
+
+.resource-stat-card:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--landing-blue) 45%, var(--landing-border));
+  box-shadow: 0 16px 36px rgba(32, 44, 50, 0.1);
 }
 
 .resource-stat-value {
@@ -729,7 +736,7 @@ body.public-home a {
 }
 
 .resource-stat-aptitude .resource-stat-value {
-  color: #347b4c;
+  color: var(--landing-cyan);
 }
 
 .resource-stat-copy h3 {
@@ -1209,6 +1216,45 @@ body.public-home a {
 
 .button-light:hover {
   background: #eaf2ff;
+}
+
+.library-highlight-section {
+  border-block: 1px solid var(--landing-border);
+  background: color-mix(in srgb, var(--landing-surface) 78%, var(--landing-blue) 5%);
+}
+
+.library-highlight {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding-block: 52px;
+}
+
+.library-highlight h2 {
+  max-width: 18ch;
+  margin: 0 0 12px;
+  color: var(--landing-text);
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+}
+
+.library-highlight p:not(.eyebrow) {
+  max-width: 68ch;
+  margin: 0;
+  color: var(--landing-muted);
+  line-height: 1.75;
+}
+
+@media (max-width: 640px) {
+  .library-highlight {
+    align-items: stretch;
+    flex-direction: column;
+    padding-block: 40px;
+  }
+
+  .library-highlight .button {
+    width: 100%;
+  }
 }
 
 .site-footer {
@@ -3498,6 +3544,57 @@ body.public-home :is(.resource-stat-card, .pathway-card,
   .feature-preview, .login-dialog-card, .contribution-dialog-panel) {
   border: 1px solid var(--landing-card-border) !important;
   border-radius: 14px !important;
+}
+
+/* Keep the learning pathways balanced and presentation-ready. Both cards use
+   the same grid, spacing, surface, and action alignment so the pair reads as
+   one intentional product section. */
+body.public-home .resource-pathway-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  align-items: stretch;
+  gap: 22px !important;
+}
+
+body.public-home .resource-pathway-grid .pathway-card,
+body.public-home .resource-pathway-grid .pathway-card + .pathway-card {
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  padding: 32px !important;
+  border: 1px solid var(--landing-card-border) !important;
+  border-top: 3px solid var(--landing-card-accent) !important;
+  border-radius: 18px !important;
+  background: var(--landing-card-bg) !important;
+}
+
+body.public-home .resource-pathway-grid .pathway-card h3 {
+  margin-bottom: 12px;
+  font-size: clamp(1.8rem, 2.8vw, 2.45rem);
+}
+
+body.public-home .resource-pathway-grid .pathway-feature-list {
+  flex: 1;
+}
+
+body.public-home .resource-pathway-grid .pathway-card-actions {
+  margin-top: 20px;
+}
+
+body.public-home .resource-pathway-grid .pathway-aptitude .pathway-link,
+body.public-home .resource-pathway-grid .pathway-english .pathway-link {
+  color: var(--landing-card-accent) !important;
+}
+
+@media (max-width: 760px) {
+  body.public-home .resource-pathway-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  body.public-home .resource-pathway-grid .pathway-card,
+  body.public-home .resource-pathway-grid .pathway-card + .pathway-card {
+    min-height: auto;
+    padding: 26px !important;
+  }
 }
 
 /* Some legacy landing selectors include html[data-theme] and therefore have

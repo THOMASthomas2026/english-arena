@@ -1,0 +1,74 @@
+{
+  "generatedAt": "2026-12-22T09:30:48.008Z",
+  "questionBanks": {
+    "english": {
+      "records": 356,
+      "uniquePrompts": 356,
+      "sources": {
+        "entranceExam": 105,
+        "grammar": 54,
+        "selectiveEnglish": 108,
+        "verbalAnalogies": 50,
+        "grade12EnglishPractice": 45,
+        "grade12EnglishScored": 39,
+        "grade12EnglishUnscored": 6
+      }
+    },
+    "aptitude": {
+      "records": 100,
+      "uniquePrompts": 100,
+      "topics": 10
+    }
+  },
+  "resources": {
+    "vocabularyEntries": 363,
+    "vocabularyPracticeItems": 654,
+    "grammarLessons": 16,
+    "grade12NoteTopics": 17,
+    "grade12NoteSections": 41,
+    "readingPassages": 3,
+    "conversationPrompts": 61
+  },
+  "validation": {
+    "exam": {
+      "records": 105,
+      "uniqueIds": 105,
+      "uniquePrompts": 105,
+      "invalidRecords": [],
+      "duplicateIds": [],
+      "missingExplanations": []
+    },
+    "grammar": {
+      "records": 54,
+      "uniqueIds": 54,
+      "uniquePrompts": 54,
+      "invalidRecords": [],
+      "duplicateIds": [],
+      "missingExplanations": []
+    },
+    "selective": {
+      "records": 108,
+      "uniqueIds": 108,
+      "uniquePrompts": 108,
+      "invalidRecords": [],
+      "duplicateIds": [],
+      "missingExplanations": []
+    },
+    "analogies": {
+      "records": 50,
+      "uniqueIds": 50,
+      "uniquePrompts": 50,
+      "invalidRecords": [],
+      "duplicateIds": [],
+      "missingExplanations": []
+    },
+    "aptitude": {
+      "records": 100,
+      "uniqueIds": 100,
+      "uniquePrompts": 100,
+      "invalidRecords": [],
+      "duplicateIds": [],
+      "missingExplanations": []
+    }
+  }
+}

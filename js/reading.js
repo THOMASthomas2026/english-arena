@@ -94,10 +94,13 @@ document.addEventListener("DOMContentLoaded", async () => {
           <article class="surface-card reading-question-card">
             <div class="quiz-meta-row">
               <span class="badge">Question ${q.originalQuestionNumber}</span>
+              <div class="quiz-controls-group">
+              ${sound && sound.canSpeak() ? `<button type="button" class="btn btn-secondary btn-xs" data-read-question="${q.id}">Listen to Question</button>` : ""}
               <button type="button" class="btn btn-ghost btn-xs bookmark-btn ${isSaved ? "is-bookmarked" : ""}" data-reading-bookmark="${q.id}">
                 ${isSaved ? nav.ICONS.bookmarkFilled : nav.ICONS.bookmarkOutline}
                 <span>${isSaved ? "Saved" : "Save"}</span>
               </button>
+              </div>
             </div>
             <p class="quiz-prompt quiz-prompt-compact">${escapeHtml(nav.formatQuestionText(q.question))}</p>
             <div class="options-list">${optionsHtml}</div>
@@ -152,6 +155,14 @@ document.addEventListener("DOMContentLoaded", async () => {
       btn.addEventListener("click", () => {
         const qObj = dataset.questionsById.get(btn.dataset.readExplain);
         if (sound && qObj) sound.speak(nav.buildExplanationSpeechText(qObj));
+      });
+    });
+    workspaceEl.querySelectorAll("[data-read-question]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const qObj = dataset.questionsById.get(btn.dataset.readQuestion);
+        if (!qObj || !sound) return;
+        const options = Object.entries(qObj.options || {}).map(([letter, text]) => `Option ${letter}: ${nav.cleanSpeechText(text)}.`).join(" ");
+        sound.speak(`${nav.cleanSpeechText(qObj.question)}. ${options}`);
       });
     });
 

@@ -56,6 +56,8 @@ test("accepts the configured password and returns only a success flag", () => {
   assert.deepEqual(result.body, { success: true });
   assert.equal(JSON.stringify(result.body).includes(testPassword), false);
   assert.equal(result.headers["cache-control"], "no-store, max-age=0");
+  assert.equal(result.headers["x-content-type-options"], "nosniff");
+  assert.equal(result.headers["x-frame-options"], "DENY");
 });
 
 test("rejects an incorrect password without returning secret data", () => {

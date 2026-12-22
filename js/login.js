@@ -126,7 +126,11 @@
       }
 
       window.EnglishArena.storage.setUser(cleanedName);
-      window.location.href = "pages/dashboard.html";
+      const requestedReturn = new URLSearchParams(window.location.search).get("returnTo");
+      const safeReturn = requestedReturn && /^pages\/[a-z0-9_-]+\.html(?:[?#].*)?$/i.test(requestedReturn)
+        ? requestedReturn
+        : "pages/dashboard.html";
+      window.location.href = safeReturn;
     } finally {
       if (submitButton) submitButton.disabled = false;
       form.removeAttribute("aria-busy");

@@ -13,6 +13,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const pathGrid = document.getElementById("library-path-grid");
   const continueCopy = document.getElementById("library-continue-copy");
   const continueAction = document.getElementById("library-continue-action");
+  const startPractice = document.getElementById("library-start-practice");
   const statLessons = document.getElementById("library-stat-lessons");
   const statQuestions = document.getElementById("library-stat-questions");
   const statAccuracy = document.getElementById("library-stat-accuracy");
@@ -49,12 +50,26 @@ document.addEventListener("DOMContentLoaded", async () => {
   const sessionNext = document.getElementById("library-session-next");
   const sessionSubmit = document.getElementById("library-session-submit");
   const sessionBack = document.getElementById("library-learning-back");
+  const conversationWorkspace = document.getElementById("library-conversation-workspace");
+  const conversationTopic = document.getElementById("library-conversation-topic");
+  const conversationProgress = document.getElementById("library-conversation-progress");
+  const conversationKicker = document.getElementById("library-conversation-kicker");
+  const conversationPrompt = document.getElementById("library-conversation-prompt");
+  const conversationResponse = document.getElementById("library-conversation-response");
+  const conversationResponseInput = document.getElementById("library-conversation-response-input");
+  const conversationStatus = document.getElementById("library-conversation-status");
+  const conversationToggleResponse = document.getElementById("library-conversation-toggle-response");
+  const conversationPrevious = document.getElementById("library-conversation-previous");
+  const conversationPractice = document.getElementById("library-conversation-practice");
+  const conversationNext = document.getElementById("library-conversation-next");
   let library;
   let activeCategory = "all";
   let selectedPath = "entrance";
   let dataset;
   let session = null;
   let sessionTimerId = null;
+  let conversations = [];
+  let conversationSession = null;
 
   try {
     const response = await fetch("../data/study-library.json");
@@ -65,6 +80,12 @@ document.addEventListener("DOMContentLoaded", async () => {
     return;
   }
   dataset = await data.load("..");
+  try {
+    const conversationResponseData = await fetch("../data/basic-conversations.json", { cache: "no-cache" });
+    if (conversationResponseData.ok) conversations = await conversationResponseData.json();
+  } catch (error) {
+    conversations = [];
+  }
 
   const repairText = (value) => String(value || "")
     .replace(/â€™/g, "’").replace(/â€œ/g, "“").replace(/â€/g, "”")
@@ -109,6 +130,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     const lastResource = library.materials.find((material) => material.id === activity.lastResourceId);
     if (lastResource) {
+      continueAction.dataset.continueTarget = "resource";
       continueCopy.textContent = `Continue with ${lastResource.title}. Your progress is saved to this student profile.`;
       continueAction.textContent = "Continue reading";
       continueAction.dataset.resourceId = lastResource.id;
@@ -122,6 +144,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       const lastHref = String(progress.lastActivity.href);
       const isConversation = lastHref.includes("conversation");
       const isQuiz = lastHref.includes("quiz") || lastHref.includes("aptitude");
+      continueAction.dataset.continueTarget = isConversation ? "conversation" : isQuiz ? "entrance" : "grade12";
       continueCopy.textContent = `Continue ${progress.lastActivity.label || "your last session"} from Study Library.`;
       continueAction.textContent = "Continue in Study Library";
       continueAction.href = "#library-learning";
@@ -219,11 +242,71 @@ document.addEventListener("DOMContentLoaded", async () => {
       ? "Configure a real question session from the available English Arena question bank."
       : "This learning path is available as a teacher-provided reading or speaking resource.";
     learningView.hidden = false;
+    conversationWorkspace.hidden = true;
+    document.querySelector(".library-learning-config").hidden = false;
     document.querySelector(".library-paths")?.setAttribute("hidden", "");
     document.querySelector(".library-continue")?.setAttribute("hidden", "");
     document.querySelector(".library-stat-strip")?.setAttribute("hidden", "");
     document.querySelector(".library-hero")?.scrollIntoView({ behavior: "smooth", block: "start" });
     renderSessionTopics();
+  }
+
+  function visibleConversations() {
+    if (!conversationSession || conversationSession.topic === "all") return conversations;
+    return conversations.filter((item) => item.topic === conversationSession.topic);
+  }
+
+  function renderConversationTopics() {
+    const topics = ["all", ...new Set(conversations.map((item) => item.topic).filter(Boolean))];
+    conversationTopic.innerHTML = topics.map((topic) => `<option value="${escapeHtml(topic)}">${topic === "all" ? "All conversation prompts" : escapeHtml(topic)}</option>`).join("");
+    conversationTopic.value = conversationSession.topic;
+  }
+
+  function renderConversation() {
+    const list = visibleConversations();
+    if (!list.length) {
+      conversationStatus.textContent = "No conversation prompts are available for this topic.";
+      conversationPrompt.textContent = "";
+      conversationResponse.textContent = "";
+      conversationPractice.disabled = true;
+      return;
+    }
+    conversationSession.index = Math.max(0, Math.min(conversationSession.index, list.length - 1));
+    const item = list[conversationSession.index];
+    const key = `${item.topic}-${item.number}`;
+    conversationKicker.textContent = `${item.topic || "Conversation"} · Source prompt ${item.number || conversationSession.index + 1}`;
+    conversationPrompt.textContent = item.prompt || "No prompt available.";
+    conversationResponse.textContent = item.response || "No model response was printed for this item.";
+    conversationResponse.hidden = false;
+    conversationToggleResponse.textContent = "Hide model";
+    conversationToggleResponse.setAttribute("aria-pressed", "false");
+    conversationProgress.style.width = `${((conversationSession.index + 1) / list.length) * 100}%`;
+    conversationStatus.textContent = conversationSession.practiced.has(key) ? "Practiced in this session" : `Prompt ${conversationSession.index + 1} of ${list.length}`;
+    conversationPractice.disabled = conversationSession.practiced.has(key);
+    conversationPractice.textContent = conversationSession.practiced.has(key) ? "Practiced" : "Mark practiced";
+    conversationPrevious.disabled = conversationSession.index === 0;
+    conversationNext.disabled = conversationSession.index === list.length - 1;
+  }
+
+  function speakConversation(text) {
+    if (sound?.speak) sound.speak(text);
+  }
+
+  function openConversationView() {
+    selectedPath = "conversation";
+    learningView.hidden = false;
+    document.querySelector(".library-learning-config").hidden = true;
+    sessionWorkspace.hidden = true;
+    sessionResults.hidden = true;
+    conversationWorkspace.hidden = false;
+    document.querySelector(".library-paths")?.setAttribute("hidden", "");
+    document.querySelector(".library-continue")?.setAttribute("hidden", "");
+    document.querySelector(".library-stat-strip")?.setAttribute("hidden", "");
+    conversationSession = { topic: "all", index: 0, practiced: new Set() };
+    renderConversationTopics();
+    renderConversation();
+    storage.recordLibraryActivity({ resourceId: "conversations", type: "practice-start" });
+    learningView.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   function renderSessionNavigator() {
@@ -460,6 +543,10 @@ document.addEventListener("DOMContentLoaded", async () => {
     const path = event.target.closest("[data-library-path]");
     if (!path) return;
     event.preventDefault();
+    if (path.dataset.libraryPath === "conversation") {
+      openConversationView();
+      return;
+    }
     if (path.dataset.libraryPath === "beginner" || path.dataset.libraryPath === "conversation") {
       const material = library.materials.find((item) => item.id === (path.dataset.libraryPath === "beginner" ? "beginners" : "conversations"));
       if (material) {
@@ -469,7 +556,20 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
     openLearningView(path.dataset.libraryPath);
   });
-  pathSelect.addEventListener("change", () => { selectedPath = pathSelect.value; renderSessionTopics(); });
+  startPractice?.addEventListener("click", (event) => {
+    event.preventDefault();
+    openLearningView("entrance");
+  });
+  continueAction?.addEventListener("click", (event) => {
+    if (continueAction.getAttribute("href") !== "#library-learning" || continueAction.dataset.continueTarget) return;
+    event.preventDefault();
+    openLearningView("entrance");
+  });
+  pathSelect.addEventListener("change", () => {
+    selectedPath = pathSelect.value;
+    if (selectedPath === "conversation") openConversationView();
+    else renderSessionTopics();
+  });
   topicsSelect.addEventListener("change", updateSessionAvailability);
   orderSelect.addEventListener("change", updateSessionAvailability);
   countSelect.addEventListener("change", () => { customCount.hidden = countSelect.value !== "custom"; updateSessionAvailability(); });
@@ -478,6 +578,8 @@ document.addEventListener("DOMContentLoaded", async () => {
   generateButton.addEventListener("click", generateSession);
   sessionBack.addEventListener("click", () => {
     learningView.hidden = true;
+    conversationWorkspace.hidden = true;
+    document.querySelector(".library-learning-config").hidden = false;
     document.querySelector(".library-paths")?.removeAttribute("hidden");
     document.querySelector(".library-continue")?.removeAttribute("hidden");
     document.querySelector(".library-stat-strip")?.removeAttribute("hidden");
@@ -485,9 +587,32 @@ document.addEventListener("DOMContentLoaded", async () => {
   sessionPrevious.addEventListener("click", () => { if (session.currentIndex > 0) { session.currentIndex -= 1; renderSessionQuestion(); } });
   sessionNext.addEventListener("click", () => { if (session.currentIndex < session.questions.length - 1) { session.currentIndex += 1; renderSessionQuestion(); } else if (session.mode !== "exam") finishSession(); });
   sessionSubmit.addEventListener("click", finishSession);
+  conversationTopic.addEventListener("change", () => { conversationSession.topic = conversationTopic.value; conversationSession.index = 0; renderConversation(); });
+  conversationPrevious.addEventListener("click", () => { if (conversationSession.index > 0) { conversationSession.index -= 1; renderConversation(); } });
+  conversationNext.addEventListener("click", () => { if (conversationSession.index < visibleConversations().length - 1) { conversationSession.index += 1; renderConversation(); } });
+  conversationPractice.addEventListener("click", () => {
+    const item = visibleConversations()[conversationSession.index];
+    if (!item) return;
+    conversationSession.practiced.add(`${item.topic}-${item.number}`);
+    storage.recordLibraryActivity({ resourceId: "conversations", topicId: item.topic || "General Conversation", type: "conversation-practice" });
+    renderConversation();
+  });
+  document.getElementById("library-conversation-listen-prompt").addEventListener("click", () => speakConversation(conversationPrompt.textContent));
+  document.getElementById("library-conversation-listen-response").addEventListener("click", () => speakConversation(conversationResponse.textContent));
+  conversationToggleResponse.addEventListener("click", () => {
+    conversationResponse.hidden = !conversationResponse.hidden;
+    conversationToggleResponse.textContent = conversationResponse.hidden ? "Show model" : "Hide model";
+    conversationToggleResponse.setAttribute("aria-pressed", String(conversationResponse.hidden));
+  });
   sessionFlag.addEventListener("click", () => { const id = session.questions[session.currentIndex].id; session.flagged.has(id) ? session.flagged.delete(id) : session.flagged.add(id); storage.toggleFlag(id); renderSessionQuestion(); });
   sessionSave.addEventListener("click", () => { storage.toggleBookmark(session.questions[session.currentIndex].id); renderSessionQuestion(); });
-  sessionListen.addEventListener("click", () => { if (sound?.speak) sound.speak(session.questions[session.currentIndex].question); });
+    sessionListen.addEventListener("click", () => {
+      const question = session.questions[session.currentIndex];
+      if (!question || !sound?.speak) return;
+      const options = Object.entries(question.options || {}).map(([letter, text]) => `Option ${letter}: ${nav.cleanSpeechText(text)}.`).join(" ");
+      const chosen = session.answers[question.id];
+      sound.speak(chosen ? nav.buildExplanationSpeechText(question) : `${nav.cleanSpeechText(question.question)}. ${options}`);
+    });
   document.getElementById("library-results-retry").addEventListener("click", () => { session.finished = false; session.answers = {}; session.flagged = new Set(); session.currentIndex = 0; session.startedAt = Date.now(); sessionResults.hidden = true; sessionWorkspace.hidden = false; renderSessionQuestion(); });
   document.getElementById("library-results-home").addEventListener("click", () => sessionBack.click());
   document.getElementById("library-session-open-notes").addEventListener("click", () => {

@@ -10,6 +10,7 @@ window.EnglishArena.storage = (() => {
     FONT_SIZE: "english_arena_font_size",
     FEEDBACK: "english_arena_feedback_v1"
   };
+  const SESSION_TTL_MS = 12 * 60 * 60 * 1000;
 
   const DEFAULT_PROGRESS = {
     xp: 0,
@@ -252,6 +253,13 @@ window.EnglishArena.storage = (() => {
   function getUser() {
     const user = safeParse(localStorage.getItem(KEYS.USER), null);
     if (!user || typeof user.username !== "string" || !user.username.trim()) return null;
+    if (user.expiresAt) {
+      const expiresAt = Date.parse(user.expiresAt);
+      if (!Number.isFinite(expiresAt) || expiresAt <= Date.now()) {
+        localStorage.removeItem(KEYS.USER);
+        return null;
+      }
+    }
     const displayName = normalizeDisplayName(user.username);
     const studentId = user.studentId || getStudentId(displayName);
     return { ...user, username: displayName, studentId };
@@ -272,7 +280,8 @@ window.EnglishArena.storage = (() => {
       username: displayName,
       studentId,
       authType: "shared-class-password",
-      loggedInAt: new Date().toISOString()
+      loggedInAt: new Date().toISOString(),
+      expiresAt: new Date(Date.now() + SESSION_TTL_MS).toISOString()
     };
     safeSave(KEYS.USER, sessionUser);
     return sessionUser;
@@ -286,7 +295,13 @@ window.EnglishArena.storage = (() => {
   function requireAuth(loginPath = "../index.html") {
     const user = getUser();
     if (!user) {
-      window.location.href = loginPath;
+      const inPages = /\/pages\//i.test(window.location.pathname);
+      const currentPath = `${inPages ? "pages/" : ""}${window.location.pathname.split("/").pop() || "dashboard.html"}${window.location.search}${window.location.hash}`;
+      const safeReturnTo = /^[-a-z0-9_/\.]+\.html(?:[?#].*)?$/i.test(currentPath)
+        ? currentPath.replace(/^\.\//, "")
+        : "pages/dashboard.html";
+      const separator = loginPath.includes("?") ? "&" : "?";
+      window.location.href = `${loginPath}${separator}returnTo=${encodeURIComponent(safeReturnTo)}`;
       return null;
     }
     return user;

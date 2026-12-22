@@ -749,6 +749,7 @@ document.addEventListener("DOMContentLoaded", async () => {
           </div>
         </div>
         <p class="review-question">${escapeHtml(nav.formatQuestionText(q.question))}</p>
+        ${sound && sound.canSpeak() ? `<button type="button" class="btn btn-secondary btn-xs review-listen-btn" data-review-listen="${q.id}">Listen to Question &amp; Options</button>` : ""}
         ${session.scratchpad[q.id] ? `<div class="exam-review-note"><strong>Scratchpad:</strong> ${escapeHtml(session.scratchpad[q.id])}</div>` : ""}
         <div><strong>Your answer:</strong> ${escapeHtml(chosenDisplay)}</div>
         ${nav.renderExplanationHtml(q)}
@@ -767,6 +768,14 @@ document.addEventListener("DOMContentLoaded", async () => {
         if (sound && res.bookmarked) sound.playSelect();
         btn.classList.toggle("is-bookmarked", res.bookmarked);
         btn.innerHTML = `${res.bookmarked ? nav.ICONS.bookmarkFilled : nav.ICONS.bookmarkOutline}<span>${res.bookmarked ? "Saved" : "Save"}</span>`;
+      });
+    });
+    reviewList.querySelectorAll("[data-review-listen]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const q = session.questions.find((item) => item.id === btn.dataset.reviewListen);
+        if (!q || !sound) return;
+        const options = Object.entries(q.options || {}).map(([letter, text]) => `Option ${letter}: ${nav.cleanSpeechText(text)}.`).join(" ");
+        sound.speak(`${nav.cleanSpeechText(q.question)}. ${options}`);
       });
     });
   }

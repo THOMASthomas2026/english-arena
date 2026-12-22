@@ -180,6 +180,7 @@ document.addEventListener("DOMContentLoaded", async () => {
           <span class="badge badge-warn">Repeat Mastery: ${entry.masteryCount || 0} / 2</span>
         </div>
         <p class="review-question">${escapeHtml(question.question)}</p>
+        ${sound && sound.canSpeak() ? `<button type="button" class="btn btn-secondary btn-sm mistake-listen-btn" data-qid="${question.id}">Listen to Question &amp; Options</button>` : ""}
         ${nav.renderExplanationHtml(question)}
         <div class="review-actions">
           <a href="about.html?qid=${encodeURIComponent(question.id)}#feedback" class="btn btn-ghost btn-sm">Report Issue</a>
@@ -196,6 +197,14 @@ document.addEventListener("DOMContentLoaded", async () => {
         if (sound) sound.playSelect();
         storage.removeMistakeManually(qId);
         renderAll();
+      });
+    });
+    mistakesListEl.querySelectorAll(".mistake-listen-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const question = dataset.questionsById.get(btn.dataset.qid);
+        if (!question || !sound) return;
+        const options = Object.entries(question.options || {}).map(([letter, text]) => `Option ${letter}: ${nav.cleanSpeechText(text)}.`).join(" ");
+        sound.speak(`${nav.cleanSpeechText(question.question)}. ${options}`);
       });
     });
   }

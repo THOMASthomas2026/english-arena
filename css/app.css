@@ -1081,6 +1081,107 @@ body.app-page :is(a, button, input, select, textarea):focus-visible {
   font-weight: 700;
 }
 
+.dashboard-guidance {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--space-6);
+  border-left: 3px solid var(--color-blue);
+}
+
+.dashboard-guidance .dashboard-section-heading {
+  margin-bottom: var(--space-3);
+}
+
+.dashboard-guidance-content {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--space-6);
+  width: 100%;
+}
+
+.dashboard-guidance-copy {
+  display: grid;
+  gap: var(--space-2);
+  max-width: 62ch;
+}
+
+.dashboard-guidance-copy strong {
+  color: var(--text-primary);
+  font-size: var(--text-lg);
+}
+
+.dashboard-guidance-copy p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.dashboard-guidance-label {
+  color: var(--color-blue);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.dashboard-library-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  border-left: 3px solid var(--color-blue);
+}
+
+.dashboard-library-mark {
+  display: grid;
+  flex: 0 0 3rem;
+  width: 3rem;
+  height: 3rem;
+  place-items: center;
+  border-radius: 1rem;
+  color: #fff;
+  background: var(--color-blue);
+  font-size: 1.35rem;
+}
+
+.dashboard-library-copy {
+  display: grid;
+  flex: 1;
+  gap: .35rem;
+}
+
+.dashboard-library-copy h2,
+.dashboard-library-copy p {
+  margin: 0;
+}
+
+.dashboard-library-copy h2 {
+  color: var(--text-primary);
+  font-size: var(--text-lg);
+}
+
+.dashboard-library-copy p {
+  max-width: 68ch;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 640px) {
+  .dashboard-library-card {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .dashboard-library-card .btn {
+    width: 100%;
+  }
+
+  .dashboard-guidance,
+  .dashboard-guidance-content {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
+
 .random-count-control {
   display: flex;
   flex-direction: column;
@@ -5068,4 +5169,13 @@ body.app-page .feedback-box {
     .option-btn, .filter-pill) {
     transition: none;
   }
+}
+.dashboard-card-kicker {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--color-blue);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
 }

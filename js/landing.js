@@ -4,9 +4,37 @@ document.addEventListener("DOMContentLoaded", () => {
   const themeToggle = document.querySelector(".theme-toggle");
   const menuToggle = document.querySelector(".mobile-menu-toggle");
   const navigation = document.getElementById("primary-navigation");
-  const minimalFooter = document.querySelector("[data-minimal-footer]");
+  fetch("data/content-stats.json", { cache: "no-cache" })
+    .then((response) => response.ok ? response.json() : null)
+    .then((stats) => {
+      if (!stats) return;
+      const englishQuestions = Number(stats.questionBanks?.english?.records) || 0;
+      const aptitudeQuestions = Number(stats.questionBanks?.aptitude?.records) || 0;
+      const grade12EnglishScored = Number(stats.questionBanks?.english?.sources?.grade12EnglishScored) || 0;
+      const aptitudeTopics = Number(stats.questionBanks?.aptitude?.topics) || 0;
+      const vocabularyPractice = Number(stats.resources?.vocabularyPracticeItems) || 0;
+      const grade12NoteTopics = Number(stats.resources?.grade12NoteTopics) || 0;
+      const grade12NoteSections = Number(stats.resources?.grade12NoteSections) || 0;
+      const values = {
+        "english-total": `${englishQuestions + vocabularyPractice}+`,
+        "english-question-count": `${englishQuestions}+`,
+        "aptitude-count": `${aptitudeQuestions}+`,
+        "grade12-english-scored": `${grade12EnglishScored}+`,
+        "aptitude-topics": `${aptitudeTopics}+`,
+        "vocabulary-practice-count": `${vocabularyPractice}+`,
+        "grade12-note-topics": `${grade12NoteTopics}+`,
+        "grade12-note-sections": `${grade12NoteSections}+`
+      };
+      document.querySelectorAll("[data-content-stat]").forEach((element) => {
+        const value = values[element.dataset.contentStat];
+        if (value !== undefined) element.textContent = value;
+      });
+    })
+    .catch(() => {
+      // Keep verified fallback values already rendered in the HTML.
+    });
 
-  if (minimalFooter) {
+  if (false) {
     minimalFooter.innerHTML = `
       <div class="app-footer-brand">
         <img src="assets/images/english-arena-mark.svg" alt="English Arena logo" class="app-footer-logo">
@@ -43,6 +71,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
   document.querySelectorAll("[data-open-login]").forEach((button) => {
     button.addEventListener("click", () => {
+      const destination = button.dataset.authDestination;
+      if (destination) {
+        const url = new URL(window.location.href);
+        url.searchParams.set("returnTo", destination);
+        window.history.replaceState({}, "", url);
+      }
       if (typeof loginDialog.showModal === "function") loginDialog.showModal();
       else loginDialog.setAttribute("open", "");
     });
