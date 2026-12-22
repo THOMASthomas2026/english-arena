@@ -3,7 +3,7 @@
     "number": 1,
     "topic": "Personal profile",
     "prompt": "Where are you from?",
-    "response": "IÃ¢â‚¬â„¢m from London"
+    "response": "I’m from London"
   },
   {
     "number": 2,
@@ -21,18 +21,18 @@
     "number": 4,
     "topic": "Personal profile",
     "prompt": "What is your family name?",
-    "response": "My family name is Brown. This is another way of asking someoneÃ¢â‚¬â„¢s surname. Family name and surname mean the same thing"
+    "response": "My family name is Brown. This is another way of asking someone’s surname. Family name and surname mean the same thing"
   },
   {
     "number": 5,
     "topic": "Personal profile",
-    "prompt": "WhatÃ¢â‚¬â„¢s your first name?",
+    "prompt": "What’s your first name?",
     "response": "My first name is John."
   },
   {
     "number": 6,
     "topic": "Personal profile",
-    "prompt": "WhatÃ¢â‚¬â„¢s your address?",
+    "prompt": "What’s your address?",
     "response": "I stay at, 13 United Street."
   },
   {
@@ -44,26 +44,26 @@
   {
     "number": 8,
     "topic": "Personal profile",
-    "prompt": "WhatÃ¢â‚¬â„¢s your telephone number?",
+    "prompt": "What’s your telephone number?",
     "response": "My cellphone number is 845 676."
   },
   {
     "number": 9,
     "topic": "Personal profile",
-    "prompt": "Whatâ€™s your email address?",
+    "prompt": "What’s your email address?",
     "response": "You can email me at john@gmail.com"
   },
   {
     "number": 10,
     "topic": "Personal profile",
-    "prompt": "WhatÃ¢â‚¬â„¢s your email address?",
+    "prompt": "Could you tell me your email address?",
     "response": "You can email me at john@gmail.com"
   },
   {
     "number": 11,
     "topic": "Personal profile",
     "prompt": "How old are you?",
-    "response": "Thirty-eight. // IÃ¢â‚¬â„¢m Thirty-eight years old."
+    "response": "Thirty-eight. // I’m Thirty-eight years old."
   },
   {
     "number": 12,
@@ -80,14 +80,14 @@
   {
     "number": 14,
     "topic": "Personal profile",
-    "prompt": "WhatÃ¢â‚¬â„¢s your marital status?",
-    "response": "IÃ¢â‚¬â„¢m married.  I am single  I am divorced  I am engaged"
+    "prompt": "What’s your marital status?",
+    "response": "I’m married.  I am single  I am divorced  I am engaged"
   },
   {
     "number": 15,
     "topic": "Personal profile",
-    "prompt": "What do you do? or WhatÃ¢â‚¬â„¢s your job?",
-    "response": "IÃ¢â‚¬â„¢m an English teacher.  I teach English at the High School."
+    "prompt": "What do you do? or What’s your job?",
+    "response": "I’m an English teacher.  I teach English at the High School."
   },
   {
     "number": 16,
@@ -111,7 +111,7 @@
     "number": 19,
     "topic": "Personal profile",
     "prompt": "Have you got a car / job / house / etc.?",
-    "response": "Yes, IÃ¢â‚¬â„¢ve got a hatch back.  Yes, I drive a sedan. A hatch back car has a full width door at the back end, that opens upwards to provide easy access for loading. A sedan car is a four-door vehicle that often seats four to five people and has characteristics such as a closed roof."
+    "response": "Yes, I’ve got a hatch back.  Yes, I drive a sedan. A hatch back car has a full width door at the back end, that opens upwards to provide easy access for loading. A sedan car is a four-door vehicle that often seats four to five people and has characteristics such as a closed roof."
   },
   {
     "number": 20,
@@ -123,7 +123,7 @@
     "number": 21,
     "topic": "Personal profile",
     "prompt": "Have you got any children?",
-    "response": "Yes, IÃ¢â‚¬â„¢ve got three children Ã¢â‚¬â€œ two boys and a daughter.  No, not yet."
+    "response": "Yes, I’ve got three children — two boys and a daughter.  No, not yet."
   },
   {
     "number": 22,
@@ -147,7 +147,7 @@
     "number": 25,
     "topic": "Personal profile",
     "prompt": "Could you speak English when you were five years old?",
-    "response": "Yes, I could speak English when I was five years old. No, I couldnâ€™t. English is not my native language."
+    "response": "Yes, I could speak English when I was five years old. No, I couldn’t. English is not my native language."
   },
   {
     "number": 26,
@@ -165,7 +165,7 @@
     "number": 28,
     "topic": "Shopping",
     "prompt": "How can I help you? // May I help you?",
-    "response": "Yes. IÃ¢â‚¬â„¢m looking for a sweater.  No thanks, I am just looking around."
+    "response": "Yes. I’m looking for a sweater.  No thanks, I am just looking around."
   },
   {
     "number": 29,
@@ -177,7 +177,7 @@
     "number": 30,
     "topic": "Shopping",
     "prompt": "Have you got something bigger?",
-    "response": "Certainly, weâ€™ve got larger sizes as well."
+    "response": "Certainly, we’ve got larger sizes as well."
   },
   {
     "number": 31,
@@ -200,26 +200,26 @@
   {
     "number": 34,
     "topic": "Everyday questions",
-    "prompt": "WhatÃ¢â‚¬â„¢s that?",
-    "response": "ItÃ¢â‚¬â„¢s a smart watch."
+    "prompt": "What’s that?",
+    "response": "It’s a smart watch."
   },
   {
     "number": 35,
     "topic": "Everyday questions",
     "prompt": "What time is it?",
-    "response": "ItÃ¢â‚¬â„¢s one oÃ¢â‚¬â„¢clock."
+    "response": "It’s one o’clock."
   },
   {
     "number": 36,
     "topic": "Everyday questions",
     "prompt": "May I open the window?",
-    "response": "Certainly. ItÃ¢â‚¬â„¢s very hot in the office today?"
+    "response": "Certainly. It’s very hot in the office today?"
   },
   {
     "number": 37,
     "topic": "Everyday questions",
     "prompt": "Is there a bakery near here?",
-    "response": "Yes. There is a bakery nearby, take the next corner and itÃ¢â‚¬â„¢s next to the bank."
+    "response": "Yes. There is a bakery nearby, take the next corner and it’s next to the bank."
   },
   {
     "number": 38,
@@ -231,31 +231,31 @@
     "number": 39,
     "topic": "Everyday questions",
     "prompt": "Who wrote this article?",
-    "response": "Michelle wrote this article Ã¢â‚¬Å“The Sun Also RisesÃ¢â‚¬Â."
+    "response": "Michelle wrote this article “The Sun Also Rises”."
   },
   {
     "number": 40,
     "topic": "Everyday questions",
     "prompt": "Is there any rice?",
-    "response": "Yes, thereÃ¢â‚¬â„¢s a lot of rice left."
+    "response": "Yes, there’s a lot of rice left."
   },
   {
     "number": 41,
     "topic": "Everyday questions",
     "prompt": "Are there any sandwiches?",
-    "response": "No, there arenÃ¢â‚¬â„¢t any sandwiches left."
+    "response": "No, there aren’t any sandwiches left."
   },
   {
     "number": 42,
     "topic": "Everyday questions",
     "prompt": "Is this your book?",
-    "response": "No, I think itÃ¢â‚¬â„¢s his book."
+    "response": "No, I think it’s his book."
   },
   {
     "number": 43,
     "topic": "Everyday questions",
     "prompt": "Whose is that?",
-    "response": "Itâ€™s Henry. My sister's fiancÃ©."
+    "response": "It’s Henry. My sister's fiancé."
   },
   {
     "number": 44,
@@ -267,31 +267,31 @@
     "number": 45,
     "topic": "Using like and preferences",
     "prompt": "What does she look like?",
-    "response": "SheÃ¢â‚¬â„¢s tall and slim with blonde hair."
+    "response": "She’s tall and slim with blonde hair."
   },
   {
     "number": 46,
     "topic": "Using like and preferences",
     "prompt": "What would you like to eat?",
-    "response": "IÃ¢â‚¬â„¢d like a burger, chips and soda."
+    "response": "I’d like a burger, chips and soda."
   },
   {
     "number": 47,
     "topic": "Using like and preferences",
     "prompt": "What is it like?",
-    "response": "ItÃ¢â‚¬â„¢s an interesting country many things to see and do."
+    "response": "It’s an interesting country many things to see and do."
   },
   {
     "number": 48,
     "topic": "Using like and preferences",
-    "prompt": "WhatÃ¢â‚¬â„¢s the weather like?",
-    "response": "ItÃ¢â‚¬â„¢s raining heavily at the moment."
+    "prompt": "What’s the weather like?",
+    "response": "It’s raining heavily at the moment."
   },
   {
     "number": 49,
     "topic": "Using like and preferences",
     "prompt": "Would you like some coffee?",
-    "response": "Yes, thank you. IÃ¢â‚¬â„¢d like some coffee."
+    "response": "Yes, thank you. I’d like some coffee."
   },
   {
     "number": 50,
@@ -302,8 +302,8 @@
   {
     "number": 51,
     "topic": "Opinions",
-    "prompt": "WhatÃ¢â‚¬â„¢s it about?",
-    "response": "ItÃ¢â‚¬â„¢s about a young girl who has many adventures."
+    "prompt": "What’s it about?",
+    "response": "It’s about a young girl who has many adventures."
   },
   {
     "number": 52,
@@ -315,13 +315,13 @@
     "number": 53,
     "topic": "Opinions",
     "prompt": "Is it difficult to prepare for IELTS?",
-    "response": "ItÃ¢â‚¬â„¢s not if your practice well."
+    "response": "It’s not if your practice well."
   },
   {
     "number": 54,
     "topic": "Opinions",
-    "prompt": "What are your views on Donald Trump as the AmericaÃ¢â‚¬â„¢s",
-    "response": "President?  ThatÃ¢â‚¬â„¢s a good question, well I am speechless."
+    "prompt": "What are your views on Donald Trump as the America’s",
+    "response": "President?  That’s a good question, well I am speechless."
   },
   {
     "number": 55,
@@ -338,8 +338,8 @@
   {
     "number": 57,
     "topic": "Suggestions",
-    "prompt": "How about I pick you up at eight oÃ¢â‚¬â„¢clock on my way to the",
-    "response": "airport? Great. IÃ¢â‚¬â„¢ll see you then."
+    "prompt": "How about I pick you up at eight o’clock on my way to the",
+    "response": "airport? Great. I’ll see you then."
   },
   {
     "number": 58,
@@ -350,19 +350,19 @@
   {
     "number": 59,
     "topic": "Suggestions",
-    "prompt": "Why donÃ¢â‚¬â„¢t you take some time out and rest?",
-    "response": "ThatÃ¢â‚¬â„¢s a good idea."
+    "prompt": "Why don’t you take some time out and rest?",
+    "response": "That’s a good idea."
   },
   {
     "number": 60,
     "topic": "Suggestions",
     "prompt": "What shall we do this evening?",
-    "response": "LetÃ¢â‚¬â„¢s go see a movie."
+    "response": "Let’s go see a movie."
   },
   {
     "number": 61,
     "topic": "Suggestions",
-    "prompt": "Why donÃ¢â‚¬â„¢t we go out visit some old friends this afternoon?",
+    "prompt": "Why don’t we go out visit some old friends this afternoon?",
     "response": "Yes, that sounds like a great idea. I have nothing to wear to the party. You could wear your Blue jacket and black shoes."
   }
 ]

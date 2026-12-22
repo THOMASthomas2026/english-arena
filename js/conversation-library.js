@@ -15,10 +15,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const roleplayStatus = document.getElementById("roleplay-status");
   const listenAll = document.getElementById("conversation-listen-all");
 
-  const repairText = (value) => String(value || "")
-    .replace(/â€™/g, "’").replace(/â€œ/g, "“").replace(/â€/g, "”")
-    .replace(/â€“/g, "–").replace(/â€”/g, "—").replace(/â€¦/g, "…")
-    .replace(/Â/g, "");
+  const repairText = (value) => String(value || "");
   const escapeHtml = (value) => repairText(value).replace(/[&<>"']/g, (char) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   }[char]));

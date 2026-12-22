@@ -87,32 +87,29 @@ document.addEventListener("DOMContentLoaded", async () => {
     conversations = [];
   }
 
-  const repairText = (value) => String(value || "")
-    .replace(/â€™/g, "’").replace(/â€œ/g, "“").replace(/â€/g, "”")
-    .replace(/â€“/g, "–").replace(/â€”/g, "—").replace(/â€¦/g, "…")
-    .replace(/Â/g, "");
+  const repairText = (value) => String(value || "");
   const escapeHtml = (value) => repairText(value).replace(/[&<>"']/g, (char) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   }[char]));
 
   const learningPaths = [
-    { id: "entrance", label: "Entrance Exam Preparation", description: "Build confidence with timed self-test and selective English practice.", icon: "⌁", href: "#library-learning", cta: "Practice exam questions" },
-    { id: "grade12", label: "Grade 12 English", description: "Read the teacher’s notes and move from a concept directly into practice.", icon: "Aa", href: "#library-learning", cta: "Open Grade 12 Notes" },
-    { id: "grammar", label: "Grammar and Language Skills", description: "Strengthen tenses, voice, clauses, agreement, and sentence structure.", icon: "◌", href: "#library-learning", cta: "Start grammar practice" },
-    { id: "vocabulary", label: "Vocabulary Development", description: "Grow the words and meanings you need for confident communication.", icon: "✦", href: "#library-learning", cta: "Build vocabulary" },
-    { id: "reasoning", label: "Verbal Reasoning and Analogies", description: "Train relationships, patterns, and analogy reasoning from Grade 12 notes.", icon: "↔", href: "#library-learning", cta: "Practice analogies" },
-    { id: "reading", label: "Reading Comprehension", description: "Improve main-idea, inference, detail, and vocabulary-in-context skills.", icon: "▤", href: "#library-learning", cta: "Read and practice" },
-    { id: "beginner", label: "Beginner English", description: "Use guided introductions and everyday prompts to build speaking confidence.", icon: "•", href: "#library-learning", cta: "Open beginner material" },
-    { id: "conversation", label: "Everyday Conversations", description: "Listen, repeat, adapt model responses, and practise natural dialogue.", icon: "◍", href: "#library-learning", cta: "Open Conversation Studio" }
+    { id: "entrance", label: "Entrance Exam Preparation", description: "Build confidence with timed self-test and selective English practice.", icon: "quiz", href: "#library-learning", cta: "Practice exam questions" },
+    { id: "grade12", label: "Grade 12 English", description: "Read the teacher’s notes and move from a concept directly into practice.", icon: "reading", href: "#library-learning", cta: "Open Grade 12 Notes" },
+    { id: "grammar", label: "Grammar and Language Skills", description: "Strengthen tenses, voice, clauses, agreement, and sentence structure.", icon: "grammar", href: "#library-learning", cta: "Start grammar practice" },
+    { id: "vocabulary", label: "Vocabulary Development", description: "Grow the words and meanings you need for confident communication.", icon: "vocabulary", href: "#library-learning", cta: "Build vocabulary" },
+    { id: "reasoning", label: "Verbal Reasoning and Analogies", description: "Train relationships, patterns, and analogy reasoning from Grade 12 notes.", icon: "progress", href: "#library-learning", cta: "Practice analogies" },
+    { id: "reading", label: "Reading Comprehension", description: "Improve main-idea, inference, detail, and vocabulary-in-context skills.", icon: "reading", href: "#library-learning", cta: "Read and practice" },
+    { id: "beginner", label: "Beginner English", description: "Use guided introductions and everyday prompts to build speaking confidence.", icon: "conversation", href: "#library-learning", cta: "Open beginner material" },
+    { id: "conversation", label: "Everyday Conversations", description: "Listen, repeat, adapt model responses, and practise natural dialogue.", icon: "conversation", href: "#library-learning", cta: "Open Conversation Studio" }
   ];
 
   function renderLearningPaths() {
     if (!pathGrid) return;
     pathGrid.innerHTML = learningPaths.map((path) => `
       <a class="library-path-card surface-card" href="${path.href}" data-library-path="${path.id}">
-        <span class="library-path-icon" aria-hidden="true">${path.icon}</span>
+        <span class="library-path-icon" aria-hidden="true">${nav.ICONS[path.icon] || nav.ICONS.reading}</span>
         <span class="library-path-body"><strong>${escapeHtml(path.label)}</strong><span>${escapeHtml(path.description)}</span></span>
-        <span class="library-path-arrow" aria-hidden="true">→</span>
+        <span class="library-path-arrow" aria-hidden="true">${nav.ICONS.arrowRight}</span>
       </a>
     `).join("");
   }

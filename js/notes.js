@@ -165,15 +165,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     return;
   }
 
-  sourceText = sourceText
-    .replace(/â€¦/g, "...")
-    .replace(/â€“/g, "-")
-    .replace(/â€”/g, "-")
-    .replace(/â€˜/g, "'")
-    .replace(/â€™/g, "'")
-    .replace(/â€œ/g, '"')
-    .replace(/â€�/g, '"')
-    .replace(/Â/g, "");
+  sourceText = String(sourceText || "");
 
   const sections = [];
   let current = null;
