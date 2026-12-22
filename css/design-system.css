@@ -3871,6 +3871,47 @@ body.public-home .hero-cattle-addition img {
   }
 }
 
+/* Final responsive hero image correction. This file loads after landing.css,
+   so the winning rule must preserve the full student portrait on narrow
+   screens and keep the light-mode photograph clear. */
+html[data-theme] body.public-home .hero {
+  background-position: center center !important;
+  background-size: cover !important;
+  filter: none !important;
+}
+
+html[data-theme="light"] body.public-home .hero {
+  background-image: linear-gradient(90deg, rgba(250, 249, 246, .58) 0%, rgba(250, 249, 246, .22) 42%, rgba(250, 249, 246, .03) 78%), url("../assets/images/north-shewa-farmer.png") !important;
+}
+
+html[data-theme="dark"] body.public-home .hero {
+  background-image: linear-gradient(90deg, rgba(8, 18, 38, .68) 0%, rgba(8, 18, 38, .34) 42%, rgba(8, 18, 38, .06) 78%), url("../assets/images/north-shewa-farmer.png") !important;
+}
+
+@media (max-width: 1100px) {
+  html[data-theme] body.public-home .hero {
+    min-height: 780px !important;
+    background-position: 88% center !important;
+    background-size: auto 100% !important;
+  }
+}
+
+@media (max-width: 760px) {
+  html[data-theme] body.public-home .hero {
+    min-height: 760px !important;
+    background-position: 91% center !important;
+    background-size: auto 100% !important;
+  }
+
+  html[data-theme="light"] body.public-home .hero::before {
+    background: linear-gradient(180deg, rgba(250, 249, 246, .58) 0%, rgba(250, 249, 246, .18) 48%, rgba(250, 249, 246, .03) 100%) !important;
+  }
+
+  html[data-theme="dark"] body.public-home .hero::before {
+    background: linear-gradient(180deg, rgba(8, 18, 38, .68) 0%, rgba(8, 18, 38, .30) 48%, rgba(8, 18, 38, .08) 100%) !important;
+  }
+}
+
 /* Final shared readability and responsive overrides. */
 body.app-page { font-size: 1.0625rem; line-height: 1.6; }
 body.app-page .app-sidebar { width: 264px; flex-basis: 264px; padding: 22px 16px; }
