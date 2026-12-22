@@ -3521,10 +3521,10 @@ html[data-theme="dark"] body.public-home .hero::after {
   background: linear-gradient(180deg, transparent 0%, rgba(17, 18, 20, 0.36) 100%) !important;
 }
 
-/* Render the original high-resolution asset on its own layer so image
-   enhancement never softens or recolors the typography above it. */
+/* Keep the North Shewa landscape as the hero backdrop after removing the
+   separate portrait foreground layer. */
 html[data-theme] body.public-home .hero {
-  background: none !important;
+  background: url("../assets/images/north-shewa-hero.png") center / cover no-repeat !important;
 }
 
 html[data-theme] body.public-home .hero-photo {

@@ -3859,3 +3859,17 @@ body.public-home .hero {
 body.public-home .hero-copy-band {
   grid-column: 1;
 }
+
+/* Keep the North Shewa landscape as the hero backdrop while the portrait
+   foreground remains removed. */
+html[data-theme="light"] body.public-home .hero {
+  background-image: linear-gradient(90deg, rgba(250, 249, 246, .96) 0%, rgba(250, 249, 246, .78) 46%, rgba(250, 249, 246, .18) 100%), url("../assets/images/north-shewa-hero.png") !important;
+  background-position: center, center;
+  background-size: cover, cover;
+}
+
+html[data-theme="dark"] body.public-home .hero {
+  background-image: linear-gradient(90deg, rgba(8, 18, 38, .96) 0%, rgba(8, 18, 38, .78) 46%, rgba(8, 18, 38, .2) 100%), url("../assets/images/north-shewa-hero.png") !important;
+  background-position: center, center;
+  background-size: cover, cover;
+}
