@@ -77,3 +77,19 @@ test("temporarily unavailable review destinations are not exposed in the UI", ()
     assert.doesNotMatch(content, /Mistake Review|Saved Questions|quiz\.html\?mode=(mistakes|bookmarks)/);
   }
 });
+
+test("Study Library Notes and Reading sources have real structured content", () => {
+  const notes = JSON.parse(fs.readFileSync(path.join(root, "data", "grade12-notes.json"), "utf8"));
+  const reading = JSON.parse(fs.readFileSync(path.join(root, "data", "reading-passages.json"), "utf8"));
+  assert.equal(notes.topics.length, 17);
+  assert.ok(notes.topics.every((topic) => topic.id && topic.unit && topic.intro && Array.isArray(topic.sections) && topic.sections.length > 0));
+  assert.equal(reading.passages.length, 3);
+  assert.ok(reading.passages.every((passage) => passage.title && passage.text && passage.questionIds.length > 0));
+  const libraryScript = fs.readFileSync(path.join(root, "js", "library.js"), "utf8");
+  assert.match(libraryScript, /noteTitles/);
+  assert.match(libraryScript, /sec\.text/);
+  assert.match(libraryScript, /passage\.questionIds/);
+  assert.match(libraryScript, /const beginnerAnswers = \[/);
+  assert.match(libraryScript, /data-bp-answer/);
+  assert.match(libraryScript, /Show answer/);
+});

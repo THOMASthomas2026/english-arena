@@ -164,6 +164,18 @@
 }
 .library-beginner-btn:hover { border-color: var(--primary); }
 .library-beginner-btn small { color: var(--primary); font-weight: 700; }
+.library-beginner-card {
+  display: grid;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  background: var(--bg-surface-2);
+}
+.library-beginner-heading { display: grid; gap: 4px; }
+.library-beginner-heading small { color: var(--primary); font-weight: 700; }
+.library-beginner-heading span { color: var(--text-primary); line-height: 1.45; }
+.library-beginner-answer { margin: 0; color: var(--text-primary); line-height: 1.5; }
 
 /* Responsive */
 @media (max-width: 980px) { .library-path-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

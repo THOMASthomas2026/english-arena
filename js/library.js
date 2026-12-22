@@ -91,7 +91,31 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
 
   const satQuestions = Array.isArray(satData?.questions) ? satData.questions : [];
-  const allNotesTopics = Array.isArray(notesData?.topics) ? notesData.topics : [];
+  const noteTitles = {
+    gender: "Gender forms",
+    "extreme-adjectives": "Extreme adjectives",
+    "participle-adjectives": "-ing and -ed adjectives",
+    "spoken-english": "Introductions, requests & instructions",
+    "opinions-advice": "Opinions & advice",
+    "social-expressions": "Wishes, sympathy & celebrations",
+    invitations: "Invitations & polite responses",
+    "plans-agreement": "Plans, certainty & agreement",
+    directions: "Asking for & giving directions",
+    telephone: "Telephone conversations",
+    "essay-overview": "The four essay purposes",
+    expository: "Expository writing",
+    descriptive: "Descriptive writing",
+    narrative: "Narrative writing",
+    argumentative: "Argumentative writing",
+    "verbal-analogies": "Verbal analogies",
+    "sentence-completion": "Sentence completion"
+  };
+  const allNotesTopics = (Array.isArray(notesData?.topics) ? notesData.topics : []).map((topic) => ({
+    ...topic,
+    title: topic.title || noteTitles[topic.id] || String(topic.id || "Grade 12 topic").replace(/[-_]+/g, " "),
+    summary: topic.summary || topic.intro || "",
+    pageRange: topic.pageRange || topic.pages || ""
+  }));
   const allAptitudeQuestions = Array.isArray(aptitudeData?.questions) ? aptitudeData.questions : [];
   const allConversations = (Array.isArray(basicConvs) ? basicConvs : [])
     .filter((item) => !/source item|answer line/i.test(`${item.prompt} ${item.response}`))
@@ -104,6 +128,32 @@ document.addEventListener("DOMContentLoaded", async () => {
     .map((line) => line.replace(/^[^A-Za-z?]+/, "").trim())
     .filter((line) => line.includes("?") && line.length < 180)
     .slice(0, 24);
+  const beginnerAnswers = [
+    "People usually call me [nickname].",
+    "My name means [meaning].",
+    "My hometown is [town or city].",
+    "I come from [country or region].",
+    "I am living in [city or town] now.",
+    "I have lived there for [length of time].",
+    "I can speak [languages].",
+    "My mother tongue is [language].",
+    "Yes, I am an only child. / No, I have [number] brothers and sisters.",
+    "I have [number] brothers and [number] sisters.",
+    "My father's name is [name].",
+    "My mother's name is [name].",
+    "My father is a [job].",
+    "My mother is a [job].",
+    "There are [number] people in my family.",
+    "I am the eldest / youngest child in my family.",
+    "My best friend is [name].",
+    "My role model is [person] because [reason].",
+    "[Person] inspires me most because [reason].",
+    "I help my family by [helpful activity].",
+    "My favorite subject is [subject] because [reason].",
+    "I find [subject] difficult, but I am working hard to improve.",
+    "My favorite teacher is [teacher's name] because [reason].",
+    "I like my school because it helps me learn and make good friends."
+  ];
 
   const ENGLISH_SETS = [
     { id: "sat_2025", label: "2025 English Entrance Exam", questions: satQuestions.filter((q) => q.topic === "English Entrance 2025") },
@@ -416,38 +466,55 @@ document.addEventListener("DOMContentLoaded", async () => {
       const topic = allNotesTopics[idx];
       if (!topic) return;
       const sections = topic.sections || [];
+      const done = (storage.getProgress().lessonsCompleted || []).includes(topic.id);
+      const topicSpeech = [topic.title, topic.intro, topic.prerequisites, ...(topic.objectives || []), ...sections.flatMap((section) => [section.title, section.text]), topic.summary].filter(Boolean).join(". ");
       activeMount.innerHTML = `
         <section class="surface-card library-module-controls">
           <label>Choose a topic
             <select id="lib-note-select" class="app-select">
-              ${allNotesTopics.map((t, i) => `<option value="${i}" ${i === idx ? "selected" : ""}>${i + 1}. ${escapeHtml(t.title)}</option>`).join("")}
+              ${allNotesTopics.map((t, i) => `<option value="${i}" ${i === idx ? "selected" : ""}>${i + 1}. ${escapeHtml(t.title || `Topic ${i + 1}`)}</option>`).join("")}
             </select>
           </label>
           <div class="library-inline-actions" style="align-self:end;">
             <button id="lib-note-prev" type="button" class="btn btn-secondary btn-sm" ${idx === 0 ? "disabled" : ""}>Previous</button>
             <button id="lib-note-next" type="button" class="btn btn-secondary btn-sm" ${idx >= allNotesTopics.length - 1 ? "disabled" : ""}>Next</button>
-            <button id="lib-note-listen" type="button" class="btn btn-primary btn-sm">Listen</button>
+            <button id="lib-note-listen" type="button" class="btn btn-secondary btn-sm">Listen</button>
+            <button id="lib-note-complete" type="button" class="btn btn-primary btn-sm">${done ? "Studied ✓" : "Mark studied"}</button>
           </div>
         </section>
         <article class="surface-card library-lesson-card">
           <span class="library-eyebrow">Topic ${idx + 1} of ${allNotesTopics.length}${topic.pageRange ? ` · Pages ${escapeHtml(topic.pageRange)}` : ""}</span>
           <h3>${escapeHtml(topic.title)}</h3>
-          ${topic.summary ? `<p>${escapeHtml(topic.summary)}</p>` : ""}
+          ${topic.intro ? `<p class="library-note-intro">${escapeHtml(topic.intro)}</p>` : ""}
+          ${Array.isArray(topic.objectives) && topic.objectives.length ? `<section class="library-lesson-section"><h4>Learning objectives</h4><ul>${topic.objectives.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul></section>` : ""}
+          ${topic.prerequisites ? `<section class="library-lesson-section"><h4>Before you begin</h4><p>${escapeHtml(topic.prerequisites)}</p></section>` : ""}
           ${sections.map((sec) => `
             <section class="library-lesson-section">
               <h4>${escapeHtml(sec.heading || sec.title || "Lesson section")}</h4>
-              ${Array.isArray(sec.paragraphs) ? sec.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("") : sec.content ? `<p>${escapeHtml(sec.content)}</p>` : ""}
+              ${sec.text ? `<p>${escapeHtml(sec.text)}</p>` : ""}
+              ${Array.isArray(sec.paragraphs) ? sec.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("") : ""}
               ${Array.isArray(sec.bullets) && sec.bullets.length ? `<ul>${sec.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join("")}</ul>` : ""}
               ${Array.isArray(sec.examples) && sec.examples.length ? `<ul>${sec.examples.map((ex) => `<li><strong>Example:</strong> ${escapeHtml(typeof ex === "string" ? ex : ex.text || JSON.stringify(ex))}</li>`).join("")}</ul>` : ""}
             </section>
           `).join("")}
+          ${topic.workedExample ? `<section class="library-lesson-section library-worked-example"><h4>Worked example</h4><p><strong>${escapeHtml(topic.workedExample.question || "Example")}</strong></p><p>${escapeHtml(topic.workedExample.given || "")}</p>${Array.isArray(topic.workedExample.steps) ? `<ol>${topic.workedExample.steps.map((step) => `<li>${escapeHtml(step)}</li>`).join("")}</ol>` : ""}<p><strong>Answer:</strong> ${escapeHtml(topic.workedExample.answer || "")}</p><p>${escapeHtml(topic.workedExample.lesson || "")}</p></section>` : ""}
+          ${topic.summary ? `<section class="library-lesson-section"><h4>Key takeaway</h4><p>${escapeHtml(topic.summary)}</p></section>` : ""}
+          ${Array.isArray(topic.commonMistakes) && topic.commonMistakes.length ? `<section class="library-lesson-section"><h4>Common mistakes</h4><ul>${topic.commonMistakes.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul></section>` : ""}
+          ${Array.isArray(topic.examTips) && topic.examTips.length ? `<section class="library-lesson-section"><h4>Exam tips</h4><ul>${topic.examTips.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul></section>` : ""}
+          ${topic.selfCheck ? `<details class="library-lesson-section"><summary>Self-check: ${escapeHtml(topic.selfCheck.question || "Check your understanding")}</summary><p><strong>Answer:</strong> ${escapeHtml(topic.selfCheck.answer || "")}</p><p>${escapeHtml(topic.selfCheck.explanation || "")}</p></details>` : ""}
+          <p class="topic-meta">Source: structured Grade 12 note content from the supplied PDF/DOCX materials.</p>
         </article>
       `;
       document.getElementById("lib-note-select").addEventListener("change", (e) => { idx = Number(e.target.value); renderNote(); });
       document.getElementById("lib-note-prev").addEventListener("click", () => { if (idx > 0) { idx -= 1; renderNote(); } });
       document.getElementById("lib-note-next").addEventListener("click", () => { if (idx < allNotesTopics.length - 1) { idx += 1; renderNote(); } });
       document.getElementById("lib-note-listen").addEventListener("click", () => {
-        speakText([topic.title, topic.summary || "", ...sections.flatMap((s) => [s.heading || "", ...(s.paragraphs || []), s.content || ""])].join(". "));
+        speakText(topicSpeech);
+      });
+      document.getElementById("lib-note-complete").addEventListener("click", () => {
+        storage.toggleLessonCompleted(topic.id, topic.title);
+        renderProgressStrip();
+        renderNote();
       });
     }
     renderNote();
@@ -569,15 +636,19 @@ document.addEventListener("DOMContentLoaded", async () => {
   // Embedded Reading Comprehension view
   function mountReading() {
     stopActiveTimer();
-    const passages = (dataset.reading && dataset.reading.passages) || [];
+    const passages = Array.isArray(dataset.reading?.passages) ? dataset.reading.passages.filter((passage) => passage && passage.text) : [];
     activeTitle.textContent = "Reading Comprehension";
-    activeMeta.textContent = `${passages.length} passages`;
+    const readingQuestionCount = passages.reduce((count, passage) => count + (passage.questionIds || []).length, 0);
+    activeMeta.textContent = `${passages.length} passages · ${readingQuestionCount} questions`;
     let idx = 0;
 
     function renderPassage() {
       const p = passages[idx];
-      if (!p) return;
-      const linked = (dataset.examPdf1 || []).filter((q) => q.passageId === p.id);
+      if (!p) {
+        activeMount.innerHTML = '<p class="dashboard-empty-state">Reading passages are unavailable.</p>';
+        return;
+      }
+      const linked = (p.questionIds || []).map((id) => dataset.questionsById.get(id)).filter((question) => question && question.question && question.options);
       activeMount.innerHTML = `
         <section class="surface-card" style="padding:16px; display:flex; flex-wrap:wrap; gap:8px;">
           ${passages.map((item, i) => `<button type="button" class="filter-pill ${i === idx ? "is-active" : ""}" data-pidx="${i}">${escapeHtml(item.title || `Passage ${i + 1}`)}</button>`).join("")}
@@ -585,15 +656,18 @@ document.addEventListener("DOMContentLoaded", async () => {
         <div class="reading-layout">
           <article class="surface-card library-lesson-card">
             <div class="library-path-topline">
-              <h3>${escapeHtml(p.title || `Passage ${idx + 1}`)}</h3>
+              <div>
+                <span class="library-eyebrow">Passage ${escapeHtml(String(p.number || idx + 1))}${p.pages ? ` · Source page ${escapeHtml(p.pages)}` : ""}</span>
+                <h3>${escapeHtml(p.title || `Passage ${idx + 1}`)}</h3>
+              </div>
               <button id="lib-read-listen" type="button" class="btn btn-secondary btn-sm">Listen</button>
             </div>
-            <p class="passage-text" style="white-space:pre-line; line-height:1.8;">${escapeHtml(p.text || p.body || "")}</p>
+            <p class="passage-text" style="white-space:pre-line; line-height:1.8;">${escapeHtml(p.text)}</p>
           </article>
           <section class="library-workspace-body">
             ${linked.map((q, qi) => `
               <article class="surface-card reading-question-card" style="padding:18px; display:grid; gap:10px;">
-                <strong>Q${qi + 1}. ${escapeHtml(q.question)}</strong>
+                <strong>Question ${escapeHtml(String(q.originalQuestionNumber || q.number || qi + 1))}. ${escapeHtml(q.question)}</strong>
                 <div class="options-list">
                   ${Object.entries(q.options || {}).map(([k, v]) => `<button type="button" class="option-btn" data-rq="${escapeHtml(q.id)}" data-rk="${escapeHtml(k)}"><span class="option-key">${escapeHtml(k)}</span><span class="option-main">${escapeHtml(v)}</span></button>`).join("")}
                 </div>
@@ -687,7 +761,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         <section class="surface-card library-lesson-card" id="lib-beginner-section">
           <h3>Beginner speaking prompts (Basic English for Beginners 2019.pdf)</h3>
           <div class="library-beginner-grid">
-            ${beginnerPrompts.map((bp, i) => `<button type="button" class="library-beginner-btn" data-bp="${i}"><small>Prompt ${i + 1} · Listen</small><span>${escapeHtml(bp)}</span></button>`).join("")}
+            ${beginnerPrompts.map((bp, i) => `<article class="library-beginner-card"><div class="library-beginner-heading"><small>Prompt ${i + 1}</small><span>${escapeHtml(bp)}</span></div><div class="library-inline-actions"><button type="button" class="btn btn-secondary btn-sm" data-bp="${i}">Listen</button><button type="button" class="btn btn-ghost btn-sm" data-bp-answer="${i}" aria-expanded="false">Show answer</button></div><p class="library-beginner-answer" data-bp-answer-text="${i}" hidden><strong>Model answer:</strong> ${escapeHtml(beginnerAnswers[i] || "Answer in your own words and include one supporting detail.")}</p></article>`).join("")}
           </div>
         </section>
       `;
@@ -712,6 +786,16 @@ document.addEventListener("DOMContentLoaded", async () => {
       document.getElementById("lib-conv-note-listen").addEventListener("click", () => speakText(document.getElementById("lib-conv-note").value));
       activeMount.querySelectorAll("[data-bp]").forEach((btn) => {
         btn.addEventListener("click", () => speakText(beginnerPrompts[Number(btn.dataset.bp)]));
+      });
+      activeMount.querySelectorAll("[data-bp-answer]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const answer = activeMount.querySelector(`[data-bp-answer-text="${btn.dataset.bpAnswer}"]`);
+          if (!answer) return;
+          const shouldShow = answer.hidden;
+          answer.hidden = !shouldShow;
+          btn.setAttribute("aria-expanded", String(shouldShow));
+          btn.textContent = shouldShow ? "Hide answer" : "Show answer";
+        });
       });
       if (preset === "beginner") {
         document.getElementById("lib-beginner-section")?.scrollIntoView({ behavior: "smooth", block: "start" });
