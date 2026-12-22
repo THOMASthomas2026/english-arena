@@ -5807,6 +5807,11 @@ body.app-page.dashboard-page .dashboard-content {
   gap: clamp(24px, 3vw, 42px);
 }
 
+body.app-page.dashboard-page .dashboard-modules,
+body.app-page.dashboard-page .dashboard-recent {
+  grid-column: 1 / -1;
+}
+
 body.app-page.dashboard-page .dashboard-section-heading {
   display: flex;
   align-items: baseline;
