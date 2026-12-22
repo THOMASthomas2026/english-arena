@@ -2,6 +2,7 @@
 const http = require("http");
 const fs = require("fs");
 const path = require("path");
+const validateClassPassword = require("../api/validate-class-password");
 
 const rootDir = path.resolve(__dirname, "..");
 const port = Number(process.env.PORT) || 3000;
@@ -17,7 +18,30 @@ const MIME_TYPES = {
   ".svg": "image/svg+xml"
 };
 
+function handleApiRequest(req, res) {
+  if ((req.url || "").split("?")[0] !== "/api/validate-class-password") return false;
+
+  if (req.method !== "POST") {
+    validateClassPassword(req, res);
+    return true;
+  }
+
+  const chunks = [];
+  let totalBytes = 0;
+  req.on("data", (chunk) => {
+    totalBytes += chunk.length;
+    if (totalBytes <= 4096) chunks.push(chunk);
+  });
+  req.on("end", () => {
+    req.body = Buffer.concat(chunks, Math.min(totalBytes, 4096));
+    validateClassPassword(req, res);
+  });
+  return true;
+}
+
 const server = http.createServer((req, res) => {
+  if (handleApiRequest(req, res)) return;
+
   const reqPath = (req.url || "/").split("?")[0];
   const safePath = path.normalize(reqPath).replace(/^(\.\.[/\\])+/, "");
   let filePath = path.join(rootDir, safePath === "/" || safePath === "\\" ? "index.html" : safePath);

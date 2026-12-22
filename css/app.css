@@ -22,6 +22,19 @@
 /* ==========================================================================
    1. Post-Login Canvas & App Shell
    ========================================================================== */
+/* Mathematical content stays readable inside narrow question cards and on mobile. */
+mjx-container {
+  color: inherit;
+  max-width: 100%;
+}
+mjx-container[display="true"] {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.35rem 0;
+}
+
 body.app-page {
   position: relative;
   display: block;

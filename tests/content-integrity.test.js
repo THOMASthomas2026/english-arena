@@ -96,3 +96,17 @@ test("Study Library Notes and Reading sources have real structured content", () 
   assert.match(libraryScript, /lesson\.grammarRule/);
   assert.match(libraryScript, /lesson\.importantNotes/);
 });
+
+test("mathematical content has one shared dynamic typesetting layer", () => {
+  const mathRenderer = fs.readFileSync(path.join(root, "js", "math-render.js"), "utf8");
+  assert.match(mathRenderer, /mathjax@3\/es5\/tex-mml-chtml\.js/);
+  assert.match(mathRenderer, /inlineMath/);
+  assert.match(mathRenderer, /displayMath/);
+  assert.match(mathRenderer, /typeset: false/);
+  assert.match(mathRenderer, /MutationObserver/);
+  assert.match(mathRenderer, /\\\\frac/);
+  for (const page of ["library.html", "quiz.html", "aptitude.html", "notes.html", "grammar.html", "reading.html"]) {
+    const html = fs.readFileSync(path.join(root, "pages", page), "utf8");
+    assert.match(html, /math-render\.js/);
+  }
+});
