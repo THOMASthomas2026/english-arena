@@ -6614,3 +6614,114 @@ body.public-home .app-minimal-site-footer .app-footer-meta a:focus-visible {
     text-align: center;
   }
 }
+
+/* Final premium dashboard overrides. Keep these last so the shared legacy
+   layers cannot flatten the dashboard's remaining cards. */
+body.app-page.dashboard-page .dashboard-content {
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 34px !important;
+}
+
+body.app-page.dashboard-page .dashboard-welcome {
+  position: relative;
+  padding: 28px 30px 30px !important;
+  border: 1px solid var(--ds-border) !important;
+  border-left: 4px solid var(--ds-brand) !important;
+  border-radius: 20px !important;
+  background:
+    radial-gradient(circle at 92% 10%, color-mix(in srgb, var(--ds-brand) 16%, transparent), transparent 34%),
+    linear-gradient(135deg, var(--ds-surface), color-mix(in srgb, var(--ds-brand-soft) 22%, var(--ds-surface))) !important;
+  box-shadow: 0 18px 44px color-mix(in srgb, var(--ds-brand) 10%, transparent) !important;
+}
+
+body.app-page.dashboard-page .modules-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 18px !important;
+}
+
+body.app-page.dashboard-page .dashboard-module-card {
+  --module-accent: #4f46e5;
+  min-height: 210px !important;
+  padding: 22px !important;
+  border: 1px solid color-mix(in srgb, var(--module-accent) 25%, var(--ds-border)) !important;
+  border-top: 3px solid var(--module-accent) !important;
+  border-radius: 18px !important;
+  background:
+    radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--module-accent) 15%, transparent), transparent 45%),
+    linear-gradient(145deg, var(--ds-surface), color-mix(in srgb, var(--module-accent) 5%, var(--ds-surface))) !important;
+  box-shadow: 0 12px 30px color-mix(in srgb, var(--module-accent) 9%, transparent) !important;
+}
+
+body.app-page.dashboard-page .dashboard-module-card:nth-child(2) { --module-accent: #0f766e; }
+body.app-page.dashboard-page .dashboard-module-card:nth-child(3) { --module-accent: #2563eb; }
+body.app-page.dashboard-page .dashboard-module-card:nth-child(4) { --module-accent: #d97706; }
+body.app-page.dashboard-page .dashboard-module-card:nth-child(5) { --module-accent: #be185d; }
+body.app-page.dashboard-page .dashboard-module-card:nth-child(6) { --module-accent: #0891b2; }
+body.app-page.dashboard-page .dashboard-module-card:nth-child(7) { --module-accent: #7c3aed; }
+
+body.app-page.dashboard-page .dashboard-module-card:hover {
+  border-color: color-mix(in srgb, var(--module-accent) 62%, var(--ds-border)) !important;
+  border-top-color: var(--module-accent) !important;
+  background:
+    radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--module-accent) 23%, transparent), transparent 48%),
+    linear-gradient(145deg, var(--ds-hover), color-mix(in srgb, var(--module-accent) 9%, var(--ds-hover))) !important;
+  box-shadow: 0 20px 42px color-mix(in srgb, var(--module-accent) 18%, transparent) !important;
+  transform: translateY(-5px);
+}
+
+body.app-page.dashboard-page .dashboard-module-card .dashboard-module-icon {
+  color: var(--module-accent) !important;
+  background: color-mix(in srgb, var(--module-accent) 13%, var(--ds-surface)) !important;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--module-accent) 22%, transparent);
+}
+
+body.app-page.dashboard-page .dashboard-module-card .dashboard-module-arrow {
+  color: var(--module-accent) !important;
+  background: color-mix(in srgb, var(--module-accent) 11%, var(--ds-surface)) !important;
+  box-shadow: 0 6px 14px color-mix(in srgb, var(--module-accent) 12%, transparent);
+}
+
+body.app-page.dashboard-page .dashboard-module-card:hover .dashboard-module-arrow,
+body.app-page.dashboard-page .dashboard-module-arrow:focus-visible {
+  color: #fff !important;
+  background: var(--module-accent) !important;
+}
+
+body.app-page.dashboard-page .dashboard-profile-card {
+  border-radius: 18px !important;
+  background: linear-gradient(145deg, var(--ds-surface), color-mix(in srgb, var(--ds-brand-soft) 14%, var(--ds-surface))) !important;
+  box-shadow: var(--ds-shadow-card) !important;
+}
+
+body.app-page.dashboard-page .dashboard-profile-photo {
+  border: 1px solid var(--ds-border-strong);
+  box-shadow: 0 8px 18px rgba(15, 23, 42, .12);
+}
+
+body.app-page.dashboard-page .dashboard-utility-link {
+  min-height: 56px;
+  border: 1px solid var(--ds-border) !important;
+  border-radius: 14px;
+  background: var(--ds-surface) !important;
+  box-shadow: var(--ds-shadow-card);
+}
+
+body.app-page.dashboard-page .dashboard-utility-link:hover,
+body.app-page.dashboard-page .dashboard-utility-link:focus-visible {
+  border-color: var(--ds-brand) !important;
+  background: var(--ds-hover) !important;
+  box-shadow: var(--ds-shadow-hover);
+}
+
+@media (max-width: 1100px) {
+  body.app-page.dashboard-page .modules-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+}
+
+@media (max-width: 800px) {
+  body.app-page.dashboard-page .modules-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+
+@media (max-width: 560px) {
+  body.app-page.dashboard-page .dashboard-welcome { padding: 24px 20px 26px !important; }
+  body.app-page.dashboard-page .modules-grid { grid-template-columns: 1fr !important; }
+}
