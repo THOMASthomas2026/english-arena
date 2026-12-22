@@ -4916,13 +4916,15 @@ html[data-theme="light"] body.app-page {
   --ivory-surface: #ffffff;
   --ivory-surface-soft: #fbfaf7;
   --ivory-ink: #1d2028;
-  --ivory-muted: #6d7280;
+  /* Keep secondary copy readable at the small sizes used by labels and
+     metadata. This is intentionally darker than the editorial page ink. */
+  --ivory-muted: #59636d;
   --ivory-border: #e5e1d9;
   --ivory-border-strong: #d6d0c5;
   --ivory-cobalt: #4f46e5;
   --ivory-cobalt-dark: #3f36c6;
   --ivory-cobalt-soft: #eeecff;
-  --ivory-emerald: #2f9e68;
+  --ivory-emerald: #207a4e;
   --ivory-emerald-dark: #207a4e;
   --ivory-emerald-soft: #e8f7ee;
   --ivory-danger: #d94b55;
@@ -4936,6 +4938,124 @@ html[data-theme="light"] body.app-page {
   color: var(--ivory-ink) !important;
   font-size: 18px !important;
   line-height: 1.6;
+}
+
+/* ========================================================================
+   Light-theme contrast guardrails
+   ========================================================================
+   The editorial layer above is shared by every authenticated page. These
+   rules keep its tokens authoritative for descendants that previously
+   inherited a dark-palette value or a low-contrast accent. */
+html[data-theme="light"] body.app-page {
+  --text-primary: var(--ivory-ink);
+  --text-body: var(--ivory-ink);
+  --text-secondary: var(--ivory-muted);
+  --text-muted: #59636d;
+  --primary: var(--ivory-cobalt-dark);
+  --primary-hover: #3027a2;
+  --accent: var(--ivory-emerald-dark);
+  --bg-canvas: var(--ivory-page);
+  --bg-surface: var(--ivory-surface);
+  --bg-surface-2: var(--ivory-surface-soft);
+}
+
+html[data-theme="light"] body.app-page .brand-sub,
+html[data-theme="light"] body.app-page .sidebar-group-label,
+html[data-theme="light"] body.app-page .dashboard-section-kicker,
+html[data-theme="light"] body.app-page .dashboard-eyebrow {
+  color: #59636d !important;
+}
+
+html[data-theme="light"] body.app-page :is(.btn-primary, .button-primary,
+  a.btn-primary, a.button-primary):not(:disabled) {
+  color: #fff !important;
+  background: var(--ivory-cobalt) !important;
+  border-color: var(--ivory-cobalt) !important;
+}
+
+html[data-theme="light"] body.app-page :is(.btn-primary, .button-primary,
+  a.btn-primary, a.button-primary):not(:disabled):hover,
+html[data-theme="light"] body.app-page :is(.btn-primary, .button-primary,
+  a.btn-primary, a.button-primary):not(:disabled):focus-visible {
+  color: #fff !important;
+  background: var(--ivory-cobalt-dark) !important;
+  border-color: var(--ivory-cobalt-dark) !important;
+}
+
+html[data-theme="light"] body.app-page :is(.btn-primary, .button-primary,
+  a.btn-primary, a.button-primary) > * {
+  color: inherit !important;
+  background: transparent !important;
+}
+
+html[data-theme="light"] body.app-page :is(.btn-primary, .button-primary,
+  a.btn-primary, a.button-primary):disabled,
+html[data-theme="light"] body.app-page .is-disabled {
+  color: #59636d !important;
+  background: #eef0ed !important;
+  border-color: #cbd3cd !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="light"] body.app-page .library-eyebrow,
+html[data-theme="light"] body.app-page .conversation-card-kicker {
+  color: var(--ivory-emerald-dark) !important;
+}
+
+html[data-theme="light"] body.app-page :is(.library-hero p,
+  .library-continue p, .library-stat-strip span, .library-path-body span,
+  .library-session-summary span, .library-session-question-meta,
+  .library-session-nav .qnav-legend, .library-results-stats,
+  .library-conversation-workspace p, .library-conversation-status,
+  .library-search-label, .library-status, .library-card-topline,
+  .library-card p, .library-topic-list span, .library-card-facts span,
+  .library-archive-note p, .library-empty span, .library-reader-tools,
+  .library-text-loading, .library-text-reader-toolbar label,
+  .library-text-toc span, .library-text-nav-btn,
+  .library-text-content .library-text-list-item, .library-doc-preview p) {
+  color: var(--ivory-muted) !important;
+}
+
+html[data-theme="light"] body.app-page :is(.library-stat-strip strong,
+  .library-path-body strong, .library-session-main h3,
+  .library-card h2, .library-card-facts strong, .library-text-content h3,
+  .library-text-content p, .library-text-content li) {
+  color: var(--ivory-ink) !important;
+}
+
+html[data-theme="light"] body.app-page :is(.library-path-icon,
+  .library-path-arrow, .library-source-materials > summary,
+  .library-results-score, .library-practice-link,
+  .library-reader-tools a, .library-text-reader a) {
+  color: var(--ivory-cobalt-dark) !important;
+}
+
+html[data-theme="light"] body.app-page :is(.notes-source-hint,
+  .notes-breadcrumb, .notes-reading-percent, .conversation-speaker) {
+  color: var(--ivory-muted) !important;
+}
+
+html[data-theme="light"] body.app-page :is(.notes-self-check > summary,
+  .notes-source-details > summary) {
+  color: var(--ivory-ink) !important;
+  background: var(--ivory-surface-soft) !important;
+}
+
+html[data-theme="light"] body.app-page .conversation-avatar {
+  color: #fff !important;
+}
+
+html[data-theme="light"] body.app-page .speaker-selam {
+  background: linear-gradient(135deg, #245e8c, #3f36c6) !important;
+}
+
+html[data-theme="light"] body.app-page .speaker-bekalu {
+  background: linear-gradient(135deg, #176b60, #245e8c) !important;
+}
+
+html[data-theme="light"] body.app-page .app-footer-tagline,
+html[data-theme="light"] body.app-page .app-footer-meta {
+  color: #59636d !important;
 }
 
 html[data-theme="light"] body.app-page .app-layout {
@@ -4984,7 +5104,7 @@ html[data-theme="light"] body.app-page .sidebar-group-label,
 html[data-theme="light"] body.app-page .brand-sub,
 html[data-theme="light"] body.app-page .dashboard-eyebrow,
 html[data-theme="light"] body.app-page .dashboard-section-kicker {
-  color: #8a8175 !important;
+  color: #59636d !important;
 }
 
 html[data-theme="light"] body.app-page .brand,
@@ -5186,6 +5306,15 @@ html[data-theme="light"] body.app-page .badge {
   color: var(--ivory-cobalt) !important;
   background: var(--ivory-cobalt-soft) !important;
   border-color: #d9d4ff !important;
+}
+
+html[data-theme="light"] body.app-page.grammar-page .badge,
+html[data-theme="light"] body.app-page.grammar-page .badge-ok {
+  color: #3f36c6 !important;
+}
+
+html[data-theme="light"] body.app-page .library-conversation-workspace .conversation-turn > span {
+  color: #1d2028 !important;
 }
 
 html[data-theme="light"] body.app-page .badge-violet {
