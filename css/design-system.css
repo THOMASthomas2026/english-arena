@@ -3881,7 +3881,7 @@ html[data-theme] body.public-home .hero {
 }
 
 html[data-theme="light"] body.public-home .hero {
-  background-image: url("../assets/images/north-shewa-farmer.png") !important;
+  background-image: url("../assets/images/north-shewa-hero-clean.jpg") !important;
   background-blend-mode: normal !important;
 }
 
@@ -3892,8 +3892,57 @@ html[data-theme="light"] body.public-home .hero::after {
 }
 
 html[data-theme="dark"] body.public-home .hero {
-  background-image: url("../assets/images/north-shewa-farmer.png") !important;
+  background-image: url("../assets/images/north-shewa-hero-clean.jpg") !important;
   background-blend-mode: normal !important;
+}
+
+.hero-getaw-quote {
+  margin: 14px 0 22px;
+  padding: 10px 16px;
+  max-width: 520px;
+  border-left: 3px solid #f2b705;
+  border-radius: 0 12px 12px 0;
+  background: rgba(11, 27, 22, 0.48);
+  backdrop-filter: blur(6px);
+  color: #f6faf7;
+  font-family: "Noto Sans Ethiopic", "Abyssinica SIL", "Nyala", sans-serif;
+}
+
+.hero-getaw-quote-text {
+  margin: 0 0 6px;
+  font-size: clamp(1rem, 1.55vw, 1.24rem);
+  font-weight: 700;
+  line-height: 1.55;
+  color: #ffffff;
+}
+
+.hero-getaw-quote footer {
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: #f2d479;
+}
+
+.hero-getaw-quote footer span {
+  font-weight: 500;
+  color: rgba(246, 250, 247, 0.9);
+}
+
+html[data-theme="light"] .hero-getaw-quote {
+  background: rgba(255, 255, 255, 0.86);
+  color: #13253b;
+}
+
+html[data-theme="light"] .hero-getaw-quote-text {
+  color: #13253b;
+}
+
+html[data-theme="light"] .hero-getaw-quote footer {
+  color: #145c40;
+}
+
+html[data-theme="light"] .hero-getaw-quote footer span {
+  color: #2f5646;
 }
 
 html[data-theme="dark"] body.public-home .hero::before,

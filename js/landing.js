@@ -4,6 +4,54 @@ document.addEventListener("DOMContentLoaded", () => {
   const themeToggle = document.querySelector(".theme-toggle");
   const menuToggle = document.querySelector(".mobile-menu-toggle");
   const navigation = document.getElementById("primary-navigation");
+
+  // These assets are deliberately opt-in: the interface must never imply that
+  // a substitute image or synthetic recording is Getaw's authentic material.
+  const getawPortrait = document.querySelector(".hero-portrait");
+  const getawPortraitImage = getawPortrait?.querySelector("img");
+  if (getawPortraitImage && getawPortrait) {
+    getawPortraitImage.addEventListener("load", () => getawPortrait.removeAttribute("hidden"), { once: true });
+    getawPortraitImage.addEventListener("error", () => getawPortrait.setAttribute("hidden", ""), { once: true });
+    if (getawPortraitImage.complete) {
+      if (getawPortraitImage.naturalWidth > 0) getawPortrait.removeAttribute("hidden");
+      else getawPortrait.setAttribute("hidden", "");
+    }
+  }
+
+  const voiceButton = document.querySelector("[data-getaw-audio]");
+  const voicePlayer = document.querySelector("[data-getaw-audio-player]");
+  const voiceStatus = document.querySelector("[data-getaw-audio-status]");
+  if (voiceButton && voicePlayer && voiceStatus) {
+    voicePlayer.src = "assets/audio/getaw-amharic.mp3";
+    voicePlayer.addEventListener("canplay", () => {
+      voiceButton.disabled = false;
+      voiceButton.removeAttribute("aria-disabled");
+      voiceButton.setAttribute("aria-label", "Play Getaw's Amharic message");
+      voiceStatus.textContent = "Play Getaw's authentic Amharic message";
+    }, { once: true });
+    voicePlayer.addEventListener("error", () => {
+      voiceButton.disabled = true;
+      voiceButton.setAttribute("aria-disabled", "true");
+      voiceStatus.textContent = "Authentic voice recording coming soon";
+    }, { once: true });
+    voiceButton.addEventListener("click", async () => {
+      if (voicePlayer.paused) await voicePlayer.play();
+      else voicePlayer.pause();
+    });
+    voicePlayer.addEventListener("play", () => {
+      voiceButton.classList.add("is-playing");
+      voiceButton.querySelector(".hero-audio-icon").textContent = "❚❚";
+      voiceButton.setAttribute("aria-label", "Pause Getaw's Amharic message");
+      voiceStatus.textContent = "Playing Getaw's message";
+    });
+    voicePlayer.addEventListener("pause", () => {
+      voiceButton.classList.remove("is-playing");
+      voiceButton.querySelector(".hero-audio-icon").textContent = "▶";
+      voiceButton.setAttribute("aria-label", "Play Getaw's Amharic message");
+      voiceStatus.textContent = "Getaw's message paused";
+    });
+    voicePlayer.addEventListener("ended", () => voicePlayer.dispatchEvent(new Event("pause")));
+  }
   fetch("data/content-stats.json", { cache: "no-cache" })
     .then((response) => response.ok ? response.json() : null)
     .then((stats) => {

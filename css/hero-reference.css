@@ -1,0 +1,579 @@
+/* Exact hero layout matching the user's target reference on both desktop & tablet/mobile. */
+
+/* Clean frosted navbar */
+html[data-theme] body.public-home .site-header {
+  position: absolute !important;
+  z-index: 20 !important;
+  top: 12px !important;
+  left: 50% !important;
+  width: min(100% - 24px, 1180px) !important;
+  transform: translateX(-50%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.78) !important;
+  border-radius: 18px !important;
+  background: rgba(255, 255, 255, 0.9) !important;
+  box-shadow: 0 10px 28px rgba(10, 46, 33, 0.14) !important;
+  backdrop-filter: blur(12px) !important;
+}
+
+html[data-theme] body.public-home .site-header-inner {
+  min-height: 58px !important;
+  height: auto !important;
+  padding: 5px 12px !important;
+}
+
+html[data-theme] body.public-home .site-header .primary-navigation a {
+  color: #164f39 !important;
+  font-weight: 700 !important;
+}
+
+html[data-theme] body.public-home .site-header .theme-toggle {
+  color: #164f39 !important;
+  border-color: rgba(22, 79, 57, 0.25) !important;
+  background: rgba(255, 255, 255, 0.85) !important;
+}
+
+html[data-theme] body.public-home .site-header .header-login {
+  border: 1.5px solid rgba(22, 79, 57, 0.32) !important;
+  border-radius: 999px !important;
+  background: #ffffff !important;
+  color: #124d36 !important;
+  box-shadow: 0 4px 12px rgba(10, 46, 33, 0.08) !important;
+}
+
+/* Audio language pill cleanly tucked under navbar, never covering the man's head */
+html[data-theme] body.public-home .welcome-audio-nav-controls {
+  position: absolute !important;
+  z-index: 19 !important;
+  top: 76px !important;
+  left: 50% !important;
+  width: auto !important;
+  min-height: 34px !important;
+  margin: 0 !important;
+  padding: 3px 6px !important;
+  border-radius: 999px !important;
+  border: 1px solid rgba(255, 255, 255, 0.85) !important;
+  background: rgba(255, 255, 255, 0.94) !important;
+  box-shadow: 0 6px 16px rgba(10, 46, 33, 0.14) !important;
+  transform: translateX(-50%) !important;
+}
+
+html[data-theme] body.public-home .welcome-audio-nav-controls button {
+  color: #145c40 !important;
+}
+
+/* Hero container: remove any stray left border line */
+html[data-theme] body.public-home .hero,
+html[data-theme] body.public-home .hero-copy-band,
+html[data-theme] body.public-home .hero-content,
+html[data-theme] body.public-home .hero-copy {
+  border-left: 0 !important;
+  box-shadow: none !important;
+}
+
+html[data-theme] body.public-home .hero {
+  position: relative !important;
+  min-height: clamp(620px, 84vh, 800px) !important;
+  display: block !important;
+  overflow: hidden !important;
+  background-image: url("../assets/images/north-shewa-hero-adjusted.png") !important;
+  background-position: center 12% !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-blend-mode: normal !important;
+}
+
+html[data-theme] body.public-home .hero::before,
+html[data-theme] body.public-home .hero::after {
+  display: none !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+
+html[data-theme] body.public-home .hero-copy-band {
+  min-height: inherit !important;
+  display: flex !important;
+  align-items: flex-start !important;
+  background: transparent !important;
+}
+
+html[data-theme] body.public-home .hero-content {
+  width: min(100% - 48px, 1180px) !important;
+  padding: 0 !important;
+  margin: 0 auto !important;
+}
+
+/* Left-half quote block staying cleanly in the blue sky above the mountains */
+html[data-theme] body.public-home .hero-copy {
+  position: relative !important;
+  z-index: 3 !important;
+  max-width: min(520px, 50%) !important;
+  padding: 132px 0 36px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-align: center !important;
+}
+
+html[data-theme] body.public-home .hero .eyebrow,
+html[data-theme] body.public-home .hero-cattle-addition,
+html[data-theme] body.public-home .hero-note {
+  display: none !important;
+}
+
+.hero-quote-speaker {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 10px;
+  border: 2px solid #145c40;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.94);
+  color: #145c40;
+  box-shadow: 0 6px 18px rgba(10, 46, 33, 0.14);
+}
+
+html[data-theme="light"] body.public-home .hero h1#hero-title,
+html[data-theme="dark"] body.public-home .hero h1#hero-title {
+  max-width: none !important;
+  margin: 0 !important;
+  color: #124734 !important;
+  font-family: "Noto Sans Ethiopic", "Abyssinica SIL", "Nyala", "Segoe UI", sans-serif !important;
+  font-size: clamp(1.3rem, 2.75vw, 2.55rem) !important;
+  font-weight: 800 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.32 !important;
+  text-shadow: 0 2px 12px rgba(255, 255, 255, 0.85) !important;
+}
+
+html[data-theme] body.public-home .hero h1#hero-title::after {
+  display: none !important;
+}
+
+.hero-quote-swoosh {
+  display: block;
+  width: min(320px, 82%);
+  height: auto;
+  margin: 6px auto 8px;
+}
+
+.hero-quote-attribution {
+  display: inline-block;
+  margin: 0 0 12px !important;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 4px 12px rgba(10, 46, 33, 0.12);
+  color: #13253b;
+  font-family: "Noto Sans Ethiopic", "Abyssinica SIL", "Nyala", "Segoe UI", sans-serif;
+  font-size: clamp(0.76rem, 1.05vw, 0.92rem);
+  line-height: 1.35;
+}
+
+.hero-quote-attribution strong {
+  color: #124734;
+  font-weight: 800;
+}
+
+.hero-quote-attribution span {
+  color: #1e3b30;
+  font-weight: 600;
+}
+
+/* Buttons stay SIDE BY SIDE right beneath the quote */
+html[data-theme] body.public-home .hero-actions {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  margin-top: 4px !important;
+}
+
+html[data-theme] body.public-home .hero-actions .button {
+  white-space: nowrap !important;
+  min-height: 44px !important;
+  padding: 10px 20px !important;
+  font-size: clamp(0.78rem, 1.05vw, 0.95rem) !important;
+  border-radius: 999px !important;
+}
+
+html[data-theme] body.public-home .hero-actions .button-primary {
+  border: 0 !important;
+  background: #145c40 !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  box-shadow: 0 8px 20px rgba(13, 68, 46, 0.28) !important;
+}
+
+html[data-theme] body.public-home .hero-actions .button-outline {
+  border: 1.5px solid rgba(20, 92, 64, 0.28) !important;
+  background: rgba(255, 255, 255, 0.95) !important;
+  color: #145c40 !important;
+  font-weight: 700 !important;
+  box-shadow: 0 6px 16px rgba(10, 46, 33, 0.1) !important;
+}
+
+/* Tablet / Square / Narrow desktop (like user's ~760px screenshot) */
+@media (max-width: 900px) {
+  html[data-theme] body.public-home .hero {
+    min-height: 600px !important;
+    background-position: 56% 100% !important;
+    background-size: cover !important;
+  }
+
+  html[data-theme] body.public-home .hero-content {
+    width: min(100% - 28px, 860px) !important;
+  }
+
+  html[data-theme] body.public-home .hero-copy {
+    max-width: 56% !important;
+    padding: 120px 0 28px !important;
+  }
+
+  .hero-quote-speaker {
+    width: 44px;
+    height: 44px;
+    margin-bottom: 8px;
+  }
+
+  html[data-theme="light"] body.public-home .hero h1#hero-title,
+  html[data-theme="dark"] body.public-home .hero h1#hero-title {
+    font-size: clamp(1.18rem, 3.1vw, 1.85rem) !important;
+  }
+
+  html[data-theme] body.public-home .hero-actions .button {
+    padding: 9px 14px !important;
+    min-height: 38px !important;
+    font-size: 0.78rem !important;
+  }
+}
+
+/* Small smartphone */
+@media (max-width: 520px) {
+  html[data-theme] body.public-home .hero {
+    min-height: 540px !important;
+    background-position: 62% 100% !important;
+  }
+
+  html[data-theme] body.public-home .hero-copy {
+    max-width: 100% !important;
+    padding: 118px 0 24px !important;
+  }
+
+  html[data-theme] body.public-home .hero-actions {
+    flex-wrap: wrap !important;
+  }
+}
+
+/* Final polish: use the clean portrait asset, give the hero more breathing room,
+   and keep the navigation legible in either theme. */
+html[data-theme] body.public-home .hero {
+  min-height: clamp(720px, 88vh, 920px) !important;
+  background-image: url("../assets/images/north-shewa-hero-adjusted.png") !important;
+  background-size: cover !important;
+  background-position: center center !important;
+}
+
+html[data-theme="light"] body.public-home .site-header {
+  background: rgba(255, 255, 255, .94) !important;
+  border-color: rgba(20, 92, 64, .22) !important;
+}
+
+html[data-theme="light"] body.public-home .site-header .primary-navigation a,
+html[data-theme="light"] body.public-home .site-header .theme-toggle,
+html[data-theme="light"] body.public-home .site-header .header-login {
+  color: #145c40 !important;
+}
+
+html[data-theme="dark"] body.public-home .site-header {
+  background: rgba(7, 18, 37, .92) !important;
+  border-color: rgba(164, 222, 194, .28) !important;
+}
+
+html[data-theme="dark"] body.public-home .site-header .primary-navigation a,
+html[data-theme="dark"] body.public-home .site-header .theme-toggle,
+html[data-theme="dark"] body.public-home .site-header .header-login {
+  color: #d7f4e3 !important;
+}
+
+html[data-theme="dark"] body.public-home .site-header .header-login {
+  background: rgba(12, 45, 66, .84) !important;
+  border-color: rgba(164, 222, 194, .42) !important;
+}
+
+html[data-theme="dark"] body.public-home .site-header .theme-toggle {
+  background: #0c2d42 !important;
+  border: 2px solid #18b98a !important;
+  color: #f4fff9 !important;
+  box-shadow: 0 0 0 2px rgba(7, 18, 37, .72) !important;
+}
+
+html[data-theme="dark"] body.public-home .site-header .theme-toggle svg {
+  stroke: #f4fff9 !important;
+  color: #f4fff9 !important;
+}
+
+html[data-theme="light"] body.public-home .site-header .theme-toggle {
+  background: #ffffff !important;
+  border: 2px solid #145c40 !important;
+  color: #145c40 !important;
+}
+
+html[data-theme="light"] body.public-home .site-header .theme-toggle svg {
+  stroke: #145c40 !important;
+  color: #145c40 !important;
+}
+
+html[data-theme] body.public-home .hero-message-band {
+  min-height: 250px !important;
+  background: #071225 !important;
+  color: #c4d1b6 !important;
+}
+
+html[data-theme] body.public-home .hero-message-band-inner {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, .82fr) !important;
+  align-items: center !important;
+  gap: clamp(32px, 8vw, 120px) !important;
+  min-height: 250px !important;
+  padding-block: 48px !important;
+}
+
+html[data-theme] body.public-home .hero-message-title {
+  max-width: 13ch;
+  color: #9fb497 !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: clamp(2.2rem, 4.5vw, 4.2rem) !important;
+  font-weight: 700 !important;
+  line-height: .98 !important;
+}
+
+html[data-theme] body.public-home .hero-message-title span {
+  color: #eabf2f !important;
+}
+
+html[data-theme] body.public-home .hero-message-support {
+  max-width: 24ch;
+  padding-left: 18px;
+  border-left: 3px solid #18a877;
+  color: #b9c6b0 !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: clamp(1rem, 1.8vw, 1.45rem) !important;
+  line-height: 1.25 !important;
+}
+
+@media (max-width: 760px) {
+  html[data-theme] body.public-home .hero {
+    min-height: 680px !important;
+    background-position: center center !important;
+  }
+
+  html[data-theme] body.public-home .hero-message-band,
+  html[data-theme] body.public-home .hero-message-band-inner {
+    min-height: 300px !important;
+  }
+
+  html[data-theme] body.public-home .hero-message-band-inner {
+    grid-template-columns: 1fr !important;
+    gap: 28px !important;
+  }
+}
+
+/* Keep the navigation visible while the page scrolls. */
+html[data-theme] body.public-home .site-header {
+  position: fixed !important;
+  top: 0 !important;
+  z-index: 100 !important;
+}
+
+/* The clean hero asset contains only scenery and portraits; no baked-in
+   buttons or audio controls should appear behind the live HTML controls. */
+html[data-theme] body.public-home .hero {
+  background-image: url("../assets/images/north-shewa-hero-adjusted.png") !important;
+  background-repeat: no-repeat !important;
+  background-blend-mode: normal !important;
+}
+
+/* Keep both theme variants on the clean asset so the live buttons are never
+   duplicated by an older promotional background image. */
+html[data-theme="light"] body.public-home .hero,
+html[data-theme="dark"] body.public-home .hero {
+  background-image: url("../assets/images/north-shewa-hero-adjusted.png") !important;
+}
+
+/* Restore readable contrast across every light-mode card and text block. */
+html[data-theme="light"] body.public-home .contribution-section,
+html[data-theme="light"] body.public-home .about-section,
+html[data-theme="light"] body.public-home .learning-section,
+html[data-theme="light"] body.public-home .features-section {
+  color: #202c32 !important;
+}
+
+html[data-theme="light"] body.public-home .contribution-card,
+html[data-theme="light"] body.public-home .resource-stat-card,
+html[data-theme="light"] body.public-home .pathway-card,
+html[data-theme="light"] body.public-home .feature-preview {
+  background: #ffffff !important;
+  color: #202c32 !important;
+  border-color: rgba(20, 92, 64, .16) !important;
+}
+
+html[data-theme="light"] body.public-home .contribution-card h3,
+html[data-theme="light"] body.public-home .contribution-card h4,
+html[data-theme="light"] body.public-home .contribution-intro h2,
+html[data-theme="light"] body.public-home .about-section h2,
+html[data-theme="light"] body.public-home .learning-section h2,
+html[data-theme="light"] body.public-home .features-section h2,
+html[data-theme="light"] body.public-home .resource-stat-copy h3,
+html[data-theme="light"] body.public-home .pathway-card h3 {
+  color: #202c32 !important;
+}
+
+html[data-theme="light"] body.public-home .contribution-role,
+html[data-theme="light"] body.public-home .contribution-description,
+html[data-theme="light"] body.public-home .resource-stat-copy p,
+html[data-theme="light"] body.public-home .pathway-card p,
+html[data-theme="light"] body.public-home .pathway-feature-list,
+html[data-theme="light"] body.public-home .about-copy,
+html[data-theme="light"] body.public-home .section-heading-note,
+html[data-theme="light"] body.public-home .features-copy > p {
+  color: #53636b !important;
+}
+
+html[data-theme="light"] body.public-home .contribution-button,
+html[data-theme="light"] body.public-home .pathway-link {
+  background: #145c40 !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="light"] body.public-home .contribution-label,
+html[data-theme="light"] body.public-home .resource-stat-value,
+html[data-theme="light"] body.public-home .eyebrow {
+  color: #176b50 !important;
+}
+
+/* Keep the four contributor messages readable in light mode, including the
+   close mark and the name/role signature at the end of each message. */
+html[data-theme="light"] body.public-home .contribution-dialog,
+html[data-theme="light"] body.public-home .contribution-dialog-panel {
+  color: #202c32 !important;
+  background: #ffffff !important;
+  border-color: #c9d8cd !important;
+}
+
+html[data-theme="light"] body.public-home .contribution-dialog-header {
+  border-bottom-color: #dbe6de !important;
+}
+
+html[data-theme="light"] body.public-home .contribution-dialog-label {
+  color: #176b50 !important;
+}
+
+html[data-theme="light"] body.public-home .contribution-dialog-header h2,
+html[data-theme="light"] body.public-home .contribution-dialog-body {
+  color: #202c32 !important;
+}
+
+html[data-theme="light"] body.public-home .contribution-dialog-close {
+  border-color: #9ab9a6 !important;
+  color: #145c40 !important;
+  background: #eef6f0 !important;
+}
+
+html[data-theme="light"] body.public-home .contribution-dialog-close:hover,
+html[data-theme="light"] body.public-home .contribution-dialog-close:focus-visible {
+  background: #dceee1 !important;
+  outline: 2px solid #176b50 !important;
+}
+
+html[data-theme="light"] body.public-home .contribution-signature strong {
+  color: #173438 !important;
+}
+
+html[data-theme="light"] body.public-home .contribution-signature span {
+  color: #53636b !important;
+}
+
+html[data-theme="light"] body.public-home .contribution-message-emphasis {
+  color: #145c40 !important;
+}
+
+/* Keep the student in frame when a narrow viewport crops the wide landscape. */
+@media (max-width: 900px) {
+  html[data-theme] body.public-home .hero {
+    background-size: auto 94% !important;
+    background-position: 74% 0% !important;
+  }
+}
+
+@media (max-width: 520px) {
+  html[data-theme] body.public-home .hero {
+    background-size: auto 94% !important;
+    background-position: 66% 0% !important;
+  }
+}
+
+/* Anchor the quote block to the content column so resizing the viewport does
+   not make the Amharic heading drift with the photographic crop. */
+html[data-theme] body.public-home .hero-copy {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 520px !important;
+  max-width: 520px !important;
+  margin: 0 !important;
+}
+
+@media (max-width: 900px) {
+  html[data-theme] body.public-home .hero-copy {
+    left: 0 !important;
+    width: min(520px, calc(100vw - 28px)) !important;
+    max-width: none !important;
+    padding-top: 180px !important;
+  }
+
+  html[data-theme] body.public-home .hero h1#hero-title {
+    font-size: clamp(1.05rem, 3vw, 1.45rem) !important;
+    line-height: 1.24 !important;
+  }
+
+  html[data-theme] body.public-home .hero-quote-attribution {
+    font-size: .7rem !important;
+  }
+}
+
+@media (max-width: 520px) {
+  html[data-theme] body.public-home .hero-copy {
+    padding-top: 220px !important;
+  }
+
+  html[data-theme] body.public-home .hero h1#hero-title {
+    font-size: 1rem !important;
+  }
+
+  html[data-theme] body.public-home .hero-quote-swoosh {
+    width: min(220px, 72%) !important;
+  }
+}
+
+/* High-contrast quote treatment over the photographic hero. */
+html[data-theme] body.public-home .hero h1#hero-title {
+  color: #ffffff !important;
+  text-shadow: 0 2px 0 #123044, 0 4px 16px rgba(0, 0, 0, .9) !important;
+}
+
+html[data-theme] body.public-home .hero-quote-attribution {
+  color: #102f29 !important;
+  background: rgba(255, 255, 255, .96) !important;
+  box-shadow: 0 3px 14px rgba(0, 0, 0, .35) !important;
+}
+
+html[data-theme] body.public-home .hero-quote-attribution strong {
+  color: #0b5a3f !important;
+}
+
+html[data-theme] body.public-home .hero-quote-attribution span {
+  color: #1b3d36 !important;
+}
+

@@ -3949,11 +3949,11 @@ html[data-theme] body.public-home .hero {
 }
 
 html[data-theme="light"] body.public-home .hero {
-  background-image: linear-gradient(90deg, rgba(250, 249, 246, .72) 0%, rgba(250, 249, 246, .34) 42%, rgba(250, 249, 246, .04) 78%), url("../assets/images/north-shewa-farmer.png") !important;
+  background-image: linear-gradient(90deg, rgba(250, 249, 246, .72) 0%, rgba(250, 249, 246, .34) 42%, rgba(250, 249, 246, .04) 78%), url("../assets/images/north-shewa-hero-clean.jpg") !important;
 }
 
 html[data-theme="dark"] body.public-home .hero {
-  background-image: linear-gradient(90deg, rgba(8, 18, 38, .78) 0%, rgba(8, 18, 38, .42) 42%, rgba(8, 18, 38, .08) 78%), url("../assets/images/north-shewa-farmer.png") !important;
+  background-image: linear-gradient(90deg, rgba(8, 18, 38, .78) 0%, rgba(8, 18, 38, .42) 42%, rgba(8, 18, 38, .08) 78%), url("../assets/images/north-shewa-hero-clean.jpg") !important;
 }
 
 @media (max-width: 1100px) {
@@ -3972,6 +3972,6 @@ html[data-theme="dark"] body.public-home .hero {
   }
 
   html[data-theme="light"] body.public-home .hero {
-    background-image: linear-gradient(180deg, rgba(250, 249, 246, .76) 0%, rgba(250, 249, 246, .34) 48%, rgba(250, 249, 246, .04) 100%), url("../assets/images/north-shewa-farmer.png") !important;
+    background-image: linear-gradient(180deg, rgba(250, 249, 246, .76) 0%, rgba(250, 249, 246, .34) 48%, rgba(250, 249, 246, .04) 100%), url("../assets/images/north-shewa-hero-clean.jpg") !important;
   }
 }
