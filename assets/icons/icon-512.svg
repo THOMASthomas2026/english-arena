@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 192 192" role="img" aria-label="English Arena">
+  <rect width="192" height="192" rx="40" fill="#0b1120"/>
+  <circle cx="96" cy="96" r="66" fill="#0f766e"/>
+  <path d="M42 78 96 50l54 28-54 28-54-28Z" fill="none" stroke="#f2b705" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M62 91v26c18 17 50 17 68 0V91M150 78v38" fill="none" stroke="#f7f4ec" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
