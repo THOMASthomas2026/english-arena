@@ -1,4 +1,4 @@
-const CACHE_NAME = "english-arena-v1";
+const CACHE_NAME = "english-arena-v3";
 const OFFLINE_URL = "/offline.html";
 const PRECACHE_URLS = [
   "/", "/index.html", OFFLINE_URL, "/manifest.json",

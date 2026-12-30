@@ -14,33 +14,54 @@
 
   function dismiss() {
     try { localStorage.setItem(INSTALL_DISMISSED_KEY, "1"); } catch { /* optional storage */ }
+    removeInstallAction();
+  }
+
+  function isEligiblePage() {
+    const isPublicHome = document.body?.classList.contains("public-home");
+    const isHomePath = /(?:^|\/)index\.html$|(?:^|\/)$/i.test(window.location.pathname);
+    const loginDialog = document.getElementById("login-dialog");
+    const storage = window.EnglishArena?.storage;
+    const authenticated = typeof storage?.getUser === "function" && Boolean(storage.getUser());
+    return isPublicHome && isHomePath && !authenticated && !loginDialog?.open;
+  }
+
+  function getInstallMount() {
+    return isEligiblePage() ? document.querySelector(".header-actions") : null;
+  }
+
+  function removeInstallAction() {
+    document.querySelectorAll("[data-pwa-install]").forEach((action) => action.remove());
   }
 
   function showInstallPrompt() {
-    if (isStandalone() || isDismissed() || document.querySelector("[data-pwa-install]") || document.querySelector("[data-pwa-installed]")) return;
+    if (!deferredPrompt || !isEligiblePage() || isStandalone() || isDismissed()) {
+      if (!isEligiblePage() || isStandalone()) removeInstallAction();
+      return;
+    }
+    const mount = getInstallMount();
+    if (!mount || mount.querySelector("[data-pwa-install]")) return;
 
-    const banner = document.createElement("aside");
-    banner.className = "pwa-install-banner";
-    banner.setAttribute("data-pwa-install", "true");
-    banner.setAttribute("aria-label", "Install English Arena");
-    banner.innerHTML = `
-      <div class="pwa-install-copy"><strong>Install English Arena</strong><span>Keep your study space one tap away.</span></div>
-      <div class="pwa-install-actions"><button type="button" class="pwa-install-button" data-pwa-install-action>Install</button><button type="button" class="pwa-install-dismiss" data-pwa-dismiss aria-label="Dismiss install suggestion">Not now</button></div>
+    const action = document.createElement("button");
+    action.type = "button";
+    action.className = "pwa-install-action";
+    action.setAttribute("data-pwa-install", "true");
+    action.setAttribute("aria-label", "Install English Arena app");
+    action.title = "Install English Arena app";
+    action.innerHTML = `
+      <svg class="pwa-install-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"/></svg>
+      <span class="pwa-install-label">Install App</span>
     `;
-    document.body.appendChild(banner);
+    mount.insertBefore(action, mount.firstChild);
 
-    banner.querySelector("[data-pwa-install-action]").addEventListener("click", async () => {
-      if (!deferredPrompt) {
-        banner.querySelector(".pwa-install-copy span").textContent = "Use your browser menu and choose Add to Home screen.";
-        return;
-      }
+    action.addEventListener("click", async () => {
+      if (!deferredPrompt) return;
       deferredPrompt.prompt();
+      action.remove();
       const result = await deferredPrompt.userChoice;
       deferredPrompt = null;
-      if (result.outcome === "accepted") banner.remove();
-      else dismiss();
+      if (result.outcome !== "accepted") dismiss();
     });
-    banner.querySelector("[data-pwa-dismiss]").addEventListener("click", () => { dismiss(); banner.remove(); });
   }
 
   window.addEventListener("beforeinstallprompt", (event) => {
@@ -48,10 +69,16 @@
     deferredPrompt = event;
     showInstallPrompt();
   });
-  window.addEventListener("appinstalled", () => { deferredPrompt = null; document.querySelector("[data-pwa-install]")?.remove(); });
+  window.addEventListener("appinstalled", () => { deferredPrompt = null; removeInstallAction(); });
 
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", () => navigator.serviceWorker.register("/service-worker.js", { scope: "/" }).catch(() => {}));
   }
-  window.addEventListener("load", showInstallPrompt);
+  window.addEventListener("load", () => {
+    showInstallPrompt();
+    document.querySelectorAll("[data-open-login]").forEach((button) => {
+      button.addEventListener("click", removeInstallAction, { once: true });
+    });
+    document.getElementById("login-dialog")?.addEventListener("close", showInstallPrompt);
+  });
 })();

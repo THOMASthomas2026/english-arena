@@ -36,3 +36,18 @@ test("service worker has versioned caching, lifecycle updates, and offline navig
   assert.match(worker, /offline\.html/);
   assert.match(worker, /request\.mode === "navigate"/);
 });
+
+test("install runtime mounts a navigation action instead of a floating popup", () => {
+  const runtime = read("js/pwa.js");
+  const styles = read("css/pwa.css");
+  assert.match(runtime, /beforeinstallprompt/);
+  assert.match(runtime, /public-home/);
+  assert.match(runtime, /storage\?\.getUser/);
+  assert.match(runtime, /login-dialog/);
+  assert.match(runtime, /\.header-actions/);
+  assert.doesNotMatch(runtime, /\.mobile-topbar-right/);
+  assert.doesNotMatch(runtime, /pwa-install-banner/);
+  assert.doesNotMatch(styles, /position:\s*fixed/);
+  assert.match(styles, /max-width:\s*1024px/);
+  assert.doesNotMatch(styles, /body\.app-page/);
+});
