@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 192 192" role="img" aria-label="English Arena">
   <rect width="192" height="192" rx="40" fill="#f7f4ec"/>
   <rect x="5" y="5" width="182" height="182" rx="36" fill="none" stroke="#d8d1be" stroke-width="4"/>
-  <circle cx="96" cy="96" r="66" fill="#0f766e"/>
-  <path d="M42 78 96 50l54 28-54 28-54-28Z" fill="none" stroke="#f2b705" stroke-width="9" stroke-linejoin="round"/>
-  <path d="M62 91v26c18 17 50 17 68 0V91M150 78v38" fill="none" stroke="#f7f4ec" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="96" cy="77" r="48" fill="#0f766e"/>
+  <path d="M55 72 96 51l41 21-41 21-41-21Z" fill="none" stroke="#f2b705" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M70 82v19c14 13 38 13 52 0V82M137 72v29" fill="none" stroke="#f7f4ec" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="96" y="151" text-anchor="middle" fill="#155e5b" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">English Arena</text>
 </svg>
